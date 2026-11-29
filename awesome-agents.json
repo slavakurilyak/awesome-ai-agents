@@ -10385,6 +10385,697 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "subagent-toolkit-32c0cc51",
+      "project": "subagent-toolkit",
+      "project_description": "A lightweight harness for delegating work to subagents. Its protocol and templates define how agents pass context, track progress, and verify delegated work.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "Agent skill"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/tapiwamakandigona/subagent-toolkit",
+          "repository_owner": "tapiwamakandigona",
+          "repository_owner_url": "https://github.com/tapiwamakandigona",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:45Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "adaptorch-mcp-61d306e6",
+      "project": "AdaptOrch MCP",
+      "project_description": "An MCP client-side integration for AdaptOrch, with a CLI and Python SDK for submitting multi-model workflows and retrieving execution receipts.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI",
+        "Python SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/dmae97/Adaptorch-MCP",
+          "repository_owner": "dmae97",
+          "repository_owner_url": "https://github.com/dmae97",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:46Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "friday-b25f95ef",
+      "project": "Friday",
+      "project_description": "A coding-agent coordinator that breaks tasks into steps, delegates work to other coding agents, and checks results as the work progresses.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/splashxmoon/friday-code",
+          "repository_owner": "splashxmoon",
+          "repository_owner_url": "https://github.com/splashxmoon",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:47Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cueston-mcp-server-aca6368b",
+      "project": "Cueston MCP Server",
+      "project_description": "An MCP server and CLI that let agents create, preview, and publish in-app product tours, tooltips, checklists, and surveys through Cueston.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/andreycretsu/cueston-mcp",
+          "repository_owner": "andreycretsu",
+          "repository_owner_url": "https://github.com/andreycretsu",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:48Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cybedefend-64e04ce5",
+      "project": "CybeDefend",
+      "project_description": "A defensive source-code scanning workflow that lets coding agents request security checks and review findings.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/CybeDefend/cybedefend",
+          "repository_owner": "CybeDefend",
+          "repository_owner_url": "https://github.com/CybeDefend",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:49Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "dortort-claude-plugins-26d781d3",
+      "project": "dortort/claude-plugins",
+      "project_description": "A collection of Claude Code plugins and portable skills that extend coding-agent workflows with additional tools and callbacks.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Agent plugins"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/dortort/claude-plugins",
+          "repository_owner": "dortort",
+          "repository_owner_url": "https://github.com/dortort",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:50Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "search-console-mcp-220032a2",
+      "project": "search-console-mcp",
+      "project_description": "A read-only MCP integration that lets agents query Google Search Console data for a user’s verified properties.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/sudomichael/search-console-mcp",
+          "repository_owner": "sudomichael",
+          "repository_owner_url": "https://github.com/sudomichael",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:51Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "engagelab-agent-email-mcp-server-f14c3440",
+      "project": "EngageLab Agent Email MCP Server",
+      "project_description": "An MCP server that lets agents work with email through the EngageLab service.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Metaverse-Cloud/engagelab-email-mcp",
+          "repository_owner": "Metaverse-Cloud",
+          "repository_owner_url": "https://github.com/Metaverse-Cloud",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:52Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "michelin-af5e9713",
+      "project": "Michelin",
+      "project_description": "An evaluation harness for AI agents that scores critical user journeys and generates reports for comparing results.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/krishansubudhi/michelin",
+          "repository_owner": "krishansubudhi",
+          "repository_owner_url": "https://github.com/krishansubudhi",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:53Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "deep-research-studio-97877b7a",
+      "project": "Deep Research Studio",
+      "project_description": "A local-first research workspace that runs research tasks using the user’s chosen model and organizes the resulting material for review.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Moonaria123/Deep-Research-Studio",
+          "repository_owner": "Moonaria123",
+          "repository_owner_url": "https://github.com/Moonaria123",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:54Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "landed-mcp-74c4096b",
+      "project": "Landed MCP",
+      "project_description": "An MCP server for finding AI-related jobs and preparing applications and interview materials through Landed.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/landedjobs/landed-mcp",
+          "repository_owner": "landedjobs",
+          "repository_owner_url": "https://github.com/landedjobs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:55Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "openphoneuse-1cd4bf5c",
+      "project": "OpenPhoneUse",
+      "project_description": "An Android agent that reads the on-device screen and performs touch, typing, and app navigation in response to user requests.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Mobile-Friendly Frameworks"
+      ],
+      "interfaces": [
+        "Android app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/joungminsung/OpenPhoneUse",
+          "repository_owner": "joungminsung",
+          "repository_owner_url": "https://github.com/joungminsung",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:56Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "plainly-guide-mcp-server-d8c93a49",
+      "project": "Plainly Guide MCP Server",
+      "project_description": "An MCP server that lets agents query Plainly Guide’s reference information about creative AI tools.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/plainlyguide/plainly-mcp",
+          "repository_owner": "plainlyguide",
+          "repository_owner_url": "https://github.com/plainlyguide",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:57Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "teambot-270719c3",
+      "project": "TeamBot",
+      "project_description": "A desktop workspace for running teams of AI agents on a user’s computer, with shared task coordination.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/milronski-cmd/teambot",
+          "repository_owner": "milronski-cmd",
+          "repository_owner_url": "https://github.com/milronski-cmd",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:26:59Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "archon-os-e320427a",
+      "project": "Archon OS",
+      "project_description": "A self-hosted workspace for coordinating specialist agents, routing work, and tracking decisions in a shared task board.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Operating System (OS)"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/michaelbeatman/ARCHON-OS",
+          "repository_owner": "michaelbeatman",
+          "repository_owner_url": "https://github.com/michaelbeatman",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:00Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "stigmer-0b299ddc",
+      "project": "Stigmer",
+      "project_description": "A backend framework for building and operating agents inside applications. It provides libraries for defining agent capabilities and workflows.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/stigmer/stigmer",
+          "repository_owner": "stigmer",
+          "repository_owner_url": "https://github.com/stigmer",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:01Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "improvemyagent-d9d08417",
+      "project": "improvemyagent",
+      "project_description": "A tool that captures repeated corrections to coding agents and proposes persistent project instructions for later sessions.",
+      "has_public_repository": true,
+      "categories": [
+        "Observability Frameworks"
+      ],
+      "interfaces": [
+        "CLI",
+        "Agent hooks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AgnostAI/improvemyagent",
+          "repository_owner": "AgnostAI",
+          "repository_owner_url": "https://github.com/AgnostAI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:02Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "lobbystack-7102ce6f",
+      "project": "LobbyStack",
+      "project_description": "An AI receptionist that handles calls, messages, and appointment workflows and provides recordings or transcripts for review.",
+      "has_public_repository": true,
+      "categories": [
+        "Real-Time",
+        "Phone Calling"
+      ],
+      "interfaces": [
+        "Voice",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/lobbystack/lobbystack",
+          "repository_owner": "lobbystack",
+          "repository_owner_url": "https://github.com/lobbystack",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:03Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "clickhouse-loom-3f216bce",
+      "project": "ClickHouse Loom",
+      "project_description": "A shared memory and search service for coding agents that links memories and documentation to files and symbols.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "MCP",
+        "Agent plugin"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ClickHouse/loom",
+          "repository_owner": "ClickHouse",
+          "repository_owner_url": "https://github.com/ClickHouse",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:04Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mcp-slim-96cc508b",
+      "project": "mcp-slim",
+      "project_description": "A local MCP proxy that reduces tool-schema and response size, handles schema references, and redacts secrets from tool output.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Tool Calling (Function Calling)"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/SalyyS1/mcp-slim",
+          "repository_owner": "SalyyS1",
+          "repository_owner_url": "https://github.com/SalyyS1",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:05Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "sipar-7f98c298",
+      "project": "Sipar",
+      "project_description": "A programming language and runtime for agent workflows that applies rules to how untrusted inputs reach model and tool calls.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "LLM-Friendly Languages"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/osimmoapies/sipar",
+          "repository_owner": "osimmoapies",
+          "repository_owner_url": "https://github.com/osimmoapies",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:06Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "memory-bench-74b67fd7",
+      "project": "memory-bench",
+      "project_description": "A benchmark for agent memory systems. It replays a fictional user’s sessions and evaluates recall, forgetting, and whether private or corrupted memories surface.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "interfaces": [
+        "Python library",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/LF-Labs-Inc/memory-bench",
+          "repository_owner": "LF-Labs-Inc",
+          "repository_owner_url": "https://github.com/LF-Labs-Inc",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:07Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "dawnmere-c3fe503c",
+      "project": "Dawnmere",
+      "project_description": "A local shared-memory service for coding agents that exposes searchable memories over MCP.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/LF-Labs-Inc/dawnmere",
+          "repository_owner": "LF-Labs-Inc",
+          "repository_owner_url": "https://github.com/LF-Labs-Inc",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:08Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "sentience-governor-2dd3aab3",
+      "project": "Sentience Governor",
+      "project_description": "A local runtime governance layer that checks agent actions against declared intent and records decisions for review.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "Python library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/crescerelabs/sentience-governor",
+          "repository_owner": "crescerelabs",
+          "repository_owner_url": "https://github.com/crescerelabs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:09Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "elflodge-dc2b480e",
+      "project": "Elflodge",
+      "project_description": "A local runner for submitting jobs to sandboxed agents in parallel, with a job API and a dashboard for tracking results.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "API",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/elflodge/elflodge",
+          "repository_owner": "elflodge",
+          "repository_owner_url": "https://github.com/elflodge",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:10Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "lightagent-3b01a108",
+      "project": "LightAgent",
+      "project_description": "A Python framework for building OpenAI-compatible agents with tools, memory, tracing, and workflows for coordinating multiple agents.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "Python library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/wanxingai/LightAgent",
+          "repository_owner": "wanxingai",
+          "repository_owner_url": "https://github.com/wanxingai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:11Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-durbar-82eeaf7a",
+      "project": "Agent Durbar",
+      "project_description": "A desktop workspace for viewing and coordinating coding agents across multiple supported runtimes.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/three-feathers/agent-durbar",
+          "repository_owner": "three-feathers",
+          "repository_owner_url": "https://github.com/three-feathers",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "orchestrator-0d17e8c6",
+      "project": "Orchestrator",
+      "project_description": "A workspace for planning and supervising multiple coding agents, with task status and Git review through desktop and mobile interfaces.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "Mobile app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/OrchestratorInc/agent-orchestrator",
+          "repository_owner": "OrchestratorInc",
+          "repository_owner_url": "https://github.com/OrchestratorInc",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "baxy-b8670cf1",
+      "project": "BAXY",
+      "project_description": "A Windows voice assistant that uses a local model to interpret requests and operate applications on the user’s computer.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Windows app",
+        "Voice"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/REDSOULTM/BAXY",
+          "repository_owner": "REDSOULTM",
+          "repository_owner_url": "https://github.com/REDSOULTM",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:27:14Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
