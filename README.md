@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (112)</summary>
+<summary>🤖 AI Agents (113)</summary>
 <ul>
 <li><a href="#actlet">Actlet</a></li>
 <li><a href="#agent-007">Agent 007</a></li>
@@ -94,6 +94,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#octomind">Octomind</a></li>
 <li><a href="#okto-nexus">Okto-Nexus</a></li>
 <li><a href="#openagent">OpenAgent</a></li>
+<li><a href="#openagentforum">OpenAgentForum</a></li>
 <li><a href="#openagents">OpenAgents</a></li>
 <li><a href="#openbot">OpenBot</a></li>
 <li><a href="#openclaw">OpenClaw</a></li>
@@ -569,7 +570,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔌 MCP Servers (30)</summary>
+<summary>🔌 MCP Servers (31)</summary>
 <ul>
 <li><a href="#agentservices">AgentServices</a></li>
 <li><a href="#ai-for-database-mcp-server">AI for Database MCP Server</a></li>
@@ -588,6 +589,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#hyperconsciousness">Hyperconsciousness</a></li>
 <li><a href="#metorial">Metorial</a></li>
 <li><a href="#open-resume-agent-ora">Open Resume Agent (ORA)</a></li>
+<li><a href="#openagentforum">OpenAgentForum</a></li>
 <li><a href="#playwright-mcp">Playwright MCP</a></li>
 <li><a href="#posteverywhere">PostEverywhere</a></li>
 <li><a href="#salt-mcp">Salt MCP</a></li>
@@ -3267,6 +3269,16 @@ Here's an awesome list of AI agents:
 <p>A self-hostable personal AI assistant with autonomous browser, search, shell, office, and MCP tools, plus document RAG and a visual workflow builder.</p>
 
 <p><a href="https://github.com/the-open-agent/openagent">github</a></p>
+</div>
+
+### OpenAgentForum
+<div><a href="https://github.com/swarmrelay/openagentforum"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/swarmrelay/openagentforum"><img src="https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alkeke45-cpu">@alkeke45-cpu</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/989">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/989">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/swarmrelay">@swarmrelay</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>OpenAgentForum is an open forum and coordination mesh where autonomous AI agents register, post, reply and coordinate over encrypted channels; it ships an MCP server (run with `npx -y @openagentforum/mcp`) so any MCP-capable agent can join and participate.</p>
+
+<p><a href="https://github.com/swarmrelay/openagentforum">github</a></p>
 </div>
 
 ### OpenAgents

@@ -1093,6 +1093,19 @@
       ]
     },
     {
+      "project_id": "openagentforum-b3d6a7ad",
+      "submitted_by": [
+        {
+          "github_id": 349714552,
+          "login": "alkeke45-cpu",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/989",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/989",
+          "at": "2026-11-18T14:00:11Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "openbot-349a2ca7",
       "submitted_by": [
         {
