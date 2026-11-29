@@ -12805,6 +12805,614 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "praxi-bot-369f717b",
+      "project": "Praxi-Bot",
+      "project_description": "A local Rust and Tauri workspace for running agents, automating desktop tasks, and assigning permissions to workflows that use local or hosted models.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/emreocell/Praxi-Bot",
+          "repository_owner": "emreocell",
+          "repository_owner_url": "https://github.com/emreocell",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:04Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agenttime-32764e1d",
+      "project": "AgentTime",
+      "project_description": "A local activity ledger that separates coding-agent execution time from time waiting for human review.",
+      "has_public_repository": true,
+      "categories": [
+        "Observability Frameworks",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ccclucky/agent-time",
+          "repository_owner": "ccclucky",
+          "repository_owner_url": "https://github.com/ccclucky",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:05Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "forgemind-021a1400",
+      "project": "ForgeMind",
+      "project_description": "An Android workspace for interacting with assistants, connecting tools, and organizing scoped memory and conversations.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants",
+        "Mobile-Friendly Frameworks"
+      ],
+      "interfaces": [
+        "Android app",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/DIIIUA/ForgeMind",
+          "repository_owner": "DIIIUA",
+          "repository_owner_url": "https://github.com/DIIIUA",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:06Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "kraft-310b46c2",
+      "project": "Kraft",
+      "project_description": "A local orchestrator for taking coding-agent work from a specification to a pull request, with pauses for decisions that need human input.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/itsOmidKarami/kraft",
+          "repository_owner": "itsOmidKarami",
+          "repository_owner_url": "https://github.com/itsOmidKarami",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:07Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent8088-ff704690",
+      "project": "Agent8088",
+      "project_description": "An agent harness for planning and executing tasks with local models. It records tool outcomes so failures can be inspected.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Local Inference"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/palindrome-rl/AGENT8088",
+          "repository_owner": "palindrome-rl",
+          "repository_owner_url": "https://github.com/palindrome-rl",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:08Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "hermoso-mcp-bda90a00",
+      "project": "Hermoso MCP",
+      "project_description": "An MCP server and CLI for using Hermoso to research ads, prepare creatives, and manage campaigns through connected channels.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/hermoso-ai/hermoso",
+          "repository_owner": "hermoso-ai",
+          "repository_owner_url": "https://github.com/hermoso-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:09Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "memosync-dcf0e457",
+      "project": "MemoSync",
+      "project_description": "A local workbench for reviewing and managing memory shared across coding-agent sessions.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/SLEEPYBQ/MemoSync",
+          "repository_owner": "SLEEPYBQ",
+          "repository_owner_url": "https://github.com/SLEEPYBQ",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:10Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "bettertradingagents-34da21a8",
+      "project": "BetterTradingAgents",
+      "project_description": "A multi-agent stock research and paper-trading platform. It includes a backtesting interface for comparing research and simulated results.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI",
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/kingabzpro/BetterTradingAgents",
+          "repository_owner": "kingabzpro",
+          "repository_owner_url": "https://github.com/kingabzpro",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:11Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "academic-commercialization-agent-000fed6b",
+      "project": "Academic Commercialization Agent",
+      "project_description": "An agent workflow that summarizes research papers into cited technology-transfer assessments, including maturity, market context, and risks.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI",
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/shuxiachai/academic-commercialization-agent",
+          "repository_owner": "shuxiachai",
+          "repository_owner_url": "https://github.com/shuxiachai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "pando-90841d0e",
+      "project": "pando",
+      "project_description": "A terminal workspace for running coding agents side by side in Git worktrees and reviewing their changes.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Terminal UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/xseman/pando",
+          "repository_owner": "xseman",
+          "repository_owner_url": "https://github.com/xseman",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "lazymind-2e4d6297",
+      "project": "LazyMind",
+      "project_description": "A runtime for organizing and running reusable AI skills, with a chat interface for inspecting and directing the work.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/LazyAGI/LazyMind",
+          "repository_owner": "LazyAGI",
+          "repository_owner_url": "https://github.com/LazyAGI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:14Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "codeaf-662d16a9",
+      "project": "CodeAF",
+      "project_description": "A coding workflow for coordinating agent work and reviewing software changes using open-model providers.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Agent-Field/CodeAF",
+          "repository_owner": "Agent-Field",
+          "repository_owner_url": "https://github.com/Agent-Field",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:15Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "recued-a98f035d",
+      "project": "Recued",
+      "project_description": "A self-hosted gateway that gives agents scoped tools for connected accounts while keeping credentials in the gateway and requiring approvals for configured actions.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "API",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/recued/recued",
+          "repository_owner": "recued",
+          "repository_owner_url": "https://github.com/recued",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:17Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "bivy-afc0a6ed",
+      "project": "Bivy",
+      "project_description": "A self-hostable workspace for running coding agents on user-controlled machines and following their sessions remotely.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Web UI",
+        "Mobile app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/bivysh/bivy",
+          "repository_owner": "bivysh",
+          "repository_owner_url": "https://github.com/bivysh",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:18Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "marketmirror-7ebf76b7",
+      "project": "MarketMirror",
+      "project_description": "A simulator for comparing how synthetic buyers respond to marketing materials or pricing. It records objections for later review.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/DarkWorldCoder/market-mirror",
+          "repository_owner": "DarkWorldCoder",
+          "repository_owner_url": "https://github.com/DarkWorldCoder",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:19Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "spyhop-65b11cb6",
+      "project": "Spyhop",
+      "project_description": "A macOS dashboard for tracking active coding-agent sessions and viewing their progress across terminal applications.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Observability Frameworks",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "macOS app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/leeleelee3264/spyhop",
+          "repository_owner": "leeleelee3264",
+          "repository_owner_url": "https://github.com/leeleelee3264",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:20Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "5dive-openagent-83ba26d0",
+      "project": "5dive OpenAgent",
+      "project_description": "An agent identity and messaging specification with a CLI for running the protocol between agents.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Standardization"
+      ],
+      "interfaces": [
+        "CLI",
+        "Protocol"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/5dive-ai/openagent",
+          "repository_owner": "5dive-ai",
+          "repository_owner_url": "https://github.com/5dive-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:21Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agenc-core-2985dadf",
+      "project": "AgenC Core",
+      "project_description": "An agent framework for planning tasks, calling tools, and recording outcomes across different model providers.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "SDK",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/tetsuo-ai/agenc-core",
+          "repository_owner": "tetsuo-ai",
+          "repository_owner_url": "https://github.com/tetsuo-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:22Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "privacyscrubber-mcp-server-acff8d9f",
+      "project": "PrivacyScrubber MCP Server",
+      "project_description": "An MCP server that detects and redacts personally identifying information and secrets before text is shared with an agent.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/moxno/privacyscrubber-mcp",
+          "repository_owner": "moxno",
+          "repository_owner_url": "https://github.com/moxno",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:35Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "nis-6a518e03",
+      "project": "NIS",
+      "project_description": "A backend runtime for a self-hosted AI workbench, with reusable tools, conversation memory, and messaging integrations.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Siwendelimao/Niusdream",
+          "repository_owner": "Siwendelimao",
+          "repository_owner_url": "https://github.com/Siwendelimao",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:36Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "hcom-ac66555f",
+      "project": "hcom",
+      "project_description": "A terminal coordination tool that lets coding-agent sessions exchange messages and track one another’s activity.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI",
+        "Terminal UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/aannoo/hcom",
+          "repository_owner": "aannoo",
+          "repository_owner_url": "https://github.com/aannoo",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:37Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "portable-hermes-agent-3a9ad11d",
+      "project": "Portable Hermes Agent",
+      "project_description": "A Windows desktop distribution of the Hermes agent with a graphical workspace and support for local model providers.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Windows app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/aivrar/portable-hermes-agent",
+          "repository_owner": "aivrar",
+          "repository_owner_url": "https://github.com/aivrar",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:38Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "helicon-3a649af6",
+      "project": "Helicon",
+      "project_description": "An unofficial desktop and VS Code workspace for Muse Code sessions, including conversation threads, inline diffs, and approvals.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "VS Code extension"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/HarjjotSinghh/helicon",
+          "repository_owner": "HarjjotSinghh",
+          "repository_owner_url": "https://github.com/HarjjotSinghh",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:39Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "markus-ecc5d0d0",
+      "project": "Markus",
+      "project_description": "A web workspace for building and coordinating AI agent teams and tracking their work.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/markus-global/markus",
+          "repository_owner": "markus-global",
+          "repository_owner_url": "https://github.com/markus-global",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:40Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "future-agi-871a7ebd",
+      "project": "Future AGI",
+      "project_description": "A platform for evaluating and observing AI applications with execution traces, datasets, and simulation workflows.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks",
+        "Observability Frameworks"
+      ],
+      "interfaces": [
+        "SDK",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/future-agi/future-agi",
+          "repository_owner": "future-agi",
+          "repository_owner_url": "https://github.com/future-agi",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:35:41Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
