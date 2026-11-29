@@ -2026,6 +2026,20 @@
       ]
     },
     {
+      "project_id": "worktable-e2263354",
+      "submitted_by": [
+        {
+          "github_id": 54336759,
+          "login": "obkaro",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/974",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1071",
+          "at": "2026-11-16T22:53:06Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "xmcp-docs-4c8c5cc2",
       "submitted_by": [
         {
