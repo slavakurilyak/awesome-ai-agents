@@ -348,6 +348,20 @@
       ]
     },
     {
+      "project_id": "appubot-b80af85d",
+      "submitted_by": [
+        {
+          "github_id": 190377061,
+          "login": "sarthakguptadev",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1038",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1068",
+          "at": "2026-11-25T09:23:59Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "arize-phoenix-aea0984b",
       "submitted_by": [
         {

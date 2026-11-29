@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (122)</summary>
+<summary>🤖 AI Agents (123)</summary>
 <ul>
 <li><a href="#actlet">Actlet</a></li>
 <li><a href="#agent-007">Agent 007</a></li>
@@ -42,6 +42,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#aider">Aider</a></li>
 <li><a href="#alicebot">Alice&amp;Bot</a></li>
 <li><a href="#anus">ANUS</a></li>
+<li><a href="#appubot">AppuBot</a></li>
 <li><a href="#arachne">Arachne</a></li>
 <li><a href="#aster">Aster</a></li>
 <li><a href="#atomic-agent">Atomic Agent</a></li>
@@ -583,9 +584,10 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>👤 Personal Assistants (13)</summary>
+<summary>👤 Personal Assistants (14)</summary>
 <ul>
 <li><a href="#anymodelbot">AnyModelBot</a></li>
+<li><a href="#appubot">AppuBot</a></li>
 <li><a href="#cogito-studio">Cogito Studio</a></li>
 <li><a href="#hermes-agent-chinese-pack">Hermes Agent Chinese Pack</a></li>
 <li><a href="#hivekeep">Hivekeep</a></li>
@@ -1343,6 +1345,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/aporthq/aport-agent-guardrails">github</a></p>
 <p><strong>Capabilities:</strong> pre-action authorization · tool call policy enforcement · local and API evaluation</p>
 <p><strong>Interfaces:</strong> Node.js package · Python package</p>
+</div>
+
+### AppuBot
+<div><a href="https://github.com/sarthakguptadev/AppuBot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sarthakguptadev/AppuBot"><img src="https://img.shields.io/github/stars/sarthakguptadev/AppuBot?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/sarthakguptadev">@sarthakguptadev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1038">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1068">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sarthakguptadev">@sarthakguptadev</a></p>
+<p>🤖 AI Agents | 👤 Personal Assistants</p>
+
+<p>A desktop app for running teams of AI agents that can collaborate, use local apps and files, and handle scheduled tasks.</p>
+
+<p><a href="https://github.com/sarthakguptadev/AppuBot">github</a></p>
+<p><strong>Interfaces:</strong> Desktop app</p>
 </div>
 
 ### Arachne
