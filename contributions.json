@@ -256,6 +256,19 @@
       ]
     },
     {
+      "project_id": "anymodelbot-173b51f0",
+      "submitted_by": [
+        {
+          "github_id": 34772565,
+          "login": "magnus-minor",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/901",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/907",
+          "at": "2026-11-01T16:24:34Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "arize-phoenix-aea0984b",
       "submitted_by": [
         {

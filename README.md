@@ -552,8 +552,9 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>👤 Personal Assistants (12)</summary>
+<summary>👤 Personal Assistants (13)</summary>
 <ul>
+<li><a href="#anymodelbot">AnyModelBot</a></li>
 <li><a href="#cogito-studio">Cogito Studio</a></li>
 <li><a href="#hermes-agent-chinese-pack">Hermes Agent Chinese Pack</a></li>
 <li><a href="#hivekeep">Hivekeep</a></li>
@@ -1217,6 +1218,16 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/anus-dev/anus">github</a></p>
 <p><strong>Capabilities:</strong> Read code, edit files, and run shell commands · Route requests to available free models · Retry on provider rate limits and show model availability</p>
 <p><strong>Interfaces:</strong> Terminal UI · CLI</p>
+</div>
+
+### AnyModelBot
+<div><a href="https://github.com/modelflare-ai/AnyModelBot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/modelflare-ai/AnyModelBot"><img src="https://img.shields.io/github/stars/modelflare-ai/AnyModelBot?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/magnus-minor">@magnus-minor</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/901">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/907">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/modelflare-ai">@modelflare-ai</a></p>
+<p>👤 Personal Assistants</p>
+
+<p>A local-first personal AI assistant with a desktop app and locally hosted web interface. It can run background tasks and carry persistent skills across conversations, with model access through the Modelflare API.</p>
+
+<p><a href="https://github.com/modelflare-ai/AnyModelBot">github</a></p>
 </div>
 
 ### APort Agent Guardrails

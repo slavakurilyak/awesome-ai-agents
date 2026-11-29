@@ -9136,6 +9136,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "anymodelbot-173b51f0",
+      "project": "AnyModelBot",
+      "project_description": "A local-first personal AI assistant with a desktop app and locally hosted web interface. It can run background tasks and carry persistent skills across conversations, with model access through the Modelflare API.",
+      "has_public_repository": true,
+      "categories": [
+        "Personal Assistants"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/modelflare-ai/AnyModelBot",
+          "repository_owner": "modelflare-ai",
+          "repository_owner_url": "https://github.com/modelflare-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:08:38Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
