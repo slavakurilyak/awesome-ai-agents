@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (118)</summary>
+<summary>🤖 AI Agents (119)</summary>
 <ul>
 <li><a href="#actlet">Actlet</a></li>
 <li><a href="#agent-007">Agent 007</a></li>
@@ -122,6 +122,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#sandbase-harness">SandBase Harness</a></li>
 <li><a href="#screenpipe">Screenpipe</a></li>
 <li><a href="#smartipedia">Smartipedia</a></li>
+<li><a href="#sol-next">Sol Next</a></li>
 <li><a href="#solveathome">solveathome</a></li>
 <li><a href="#somora">somora</a></li>
 <li><a href="#spaceapp">SpaceApp</a></li>
@@ -320,6 +321,13 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#observatory-by-the-context-company">Observatory by The Context Company</a></li>
 <li><a href="#orcareplay">OrcaReplay</a></li>
 <li><a href="#project-telos">Project Telos</a></li>
+</ul>
+</details>
+
+<details>
+<summary>📱 Mobile-Friendly Frameworks (1)</summary>
+<ul>
+<li><a href="#sol-next">Sol Next</a></li>
 </ul>
 </details>
 
@@ -4143,6 +4151,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/User0856/snaprender-integrations">github</a></p>
 <p><strong>Capabilities:</strong> website screenshots · image and PDF capture · remote MCP tools</p>
 <p><strong>Interfaces:</strong> MCP · SDK · API</p>
+</div>
+
+### Sol Next
+<div><a href="https://github.com/chongyangzhang92-hub/Sol-Next"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/chongyangzhang92-hub/Sol-Next"><img src="https://img.shields.io/github/stars/chongyangzhang92-hub/Sol-Next?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/chongyangzhang92-hub">@chongyangzhang92-hub</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1059">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1062">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/chongyangzhang92-hub">@chongyangzhang92-hub</a></p>
+<p>🤖 AI Agents | 📱 Mobile-Friendly Frameworks</p>
+
+<p>An Android AI agent for running scheduled and on-demand tasks across apps. It uses a Rust runtime and Kotlin Android app with a managed background display.</p>
+
+<p><a href="https://github.com/chongyangzhang92-hub/Sol-Next">github</a></p>
+<p><strong>Interfaces:</strong> Android app</p>
 </div>
 
 ### solveathome
