@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (118)</summary>
+<summary>🤖 AI Agents (119)</summary>
 <ul>
 <li><a href="#actlet">Actlet</a></li>
 <li><a href="#agent-007">Agent 007</a></li>
@@ -40,6 +40,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#agx">AGX</a></li>
 <li><a href="#ai-economist">AI Economist</a></li>
 <li><a href="#aider">Aider</a></li>
+<li><a href="#alicebot">Alice&amp;Bot</a></li>
 <li><a href="#anus">ANUS</a></li>
 <li><a href="#arachne">Arachne</a></li>
 <li><a href="#aster">Aster</a></li>
@@ -357,11 +358,12 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>📏 Standardization (12)</summary>
+<summary>📏 Standardization (13)</summary>
 <ul>
 <li><a href="#agentstamp">AgentStamp</a></li>
 <li><a href="#aigen-protocol">AIGEN Protocol</a></li>
 <li><a href="#akf">AKF</a></li>
+<li><a href="#alicebot">Alice&amp;Bot</a></li>
 <li><a href="#coworker-protocol">CoWorker Protocol</a></li>
 <li><a href="#cycles">Cycles</a></li>
 <li><a href="#gcf-graph-compact-format">GCF (Graph Compact Format)</a></li>
@@ -1267,6 +1269,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/HMAKT99/AKF">github</a></p>
 <p><strong>Capabilities:</strong> Attach provenance and trust metadata to files · Inspect and verify claims and evidence · Replay checks against recorded evidence</p>
 <p><strong>Interfaces:</strong> CLI · Python package · TypeScript package · MCP server</p>
+</div>
+
+### Alice&Bot
+<div><a href="https://github.com/uriva/alice-and-bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/uriva/alice-and-bot"><img src="https://img.shields.io/github/stars/uriva/alice-and-bot?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/uriva">@uriva</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1048">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1066">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/uriva">@uriva</a></p>
+<p>🤖 AI Agents | 📏 Standardization</p>
+
+<p>An encrypted messaging network where agents and people can participate in shared conversations across different agent runtimes.</p>
+
+<p><a href="https://github.com/uriva/alice-and-bot">github</a></p>
+<p><strong>Interfaces:</strong> MCP · Web UI</p>
 </div>
 
 ### ANUS
