@@ -13413,6 +13413,724 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "teamski-86108d62",
+      "project": "Teamski",
+      "project_description": "A team-chat workspace that assigns an AI agent to each channel. Agents can use shared context and connected tools with approval controls.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI",
+        "Team chat"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/janakrathi/Teamski",
+          "repository_owner": "janakrathi",
+          "repository_owner_url": "https://github.com/janakrathi",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:17Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "weave-0fdf226a",
+      "project": "Weave",
+      "project_description": "A Rust tool-execution runtime that lets agents group independent tool calls into a short script and run them in parallel.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Tool Calling (Function Calling)"
+      ],
+      "interfaces": [
+        "SDK",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AtharvRaotole/weave",
+          "repository_owner": "AtharvRaotole",
+          "repository_owner_url": "https://github.com/AtharvRaotole",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:18Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "codex-study-studio-bbbe9d56",
+      "project": "Codex Study Studio",
+      "project_description": "A collection of Codex skills for converting source material into linked study resources, lessons, slides, and an interactive study hub.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Agent skills"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Moonaria123/Codex-Study-Studio",
+          "repository_owner": "Moonaria123",
+          "repository_owner_url": "https://github.com/Moonaria123",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:19Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "clipugc-4dbc3a87",
+      "project": "ClipUGC",
+      "project_description": "A CLI and MCP server for preparing video assets and assembling app demonstrations through ClipUGC.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/clipugc/ClipUGC-CLI",
+          "repository_owner": "clipugc",
+          "repository_owner_url": "https://github.com/clipugc",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:20Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "huntsman-87a770fb",
+      "project": "Huntsman",
+      "project_description": "A self-hosted browser extraction service that converts webpages to Markdown through a Firecrawl-compatible API.",
+      "has_public_repository": true,
+      "categories": [
+        "Web Browsing Frameworks"
+      ],
+      "interfaces": [
+        "HTTP API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/TulipFarm/huntsman",
+          "repository_owner": "TulipFarm",
+          "repository_owner_url": "https://github.com/TulipFarm",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:21Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "hopbot-8b48f4d3",
+      "project": "HopBot",
+      "project_description": "A desktop workspace for coordinating agents that can interact with a user’s computer and connected services.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AyyazAli/hopbot",
+          "repository_owner": "AyyazAli",
+          "repository_owner_url": "https://github.com/AyyazAli",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:22Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "opendraft-31be1d83",
+      "project": "OpenDraft",
+      "project_description": "A research and drafting workflow that assembles source material and checks references against scholarly citation indexes.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Agent skill",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/federicodeponte/opendraft",
+          "repository_owner": "federicodeponte",
+          "repository_owner_url": "https://github.com/federicodeponte",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:23Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mcp-ads-27d22b52",
+      "project": "MCP Ads",
+      "project_description": "An MCP server that connects agents to supported advertising, analytics, and website-management APIs.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/RoyAzran/mcp-ads",
+          "repository_owner": "RoyAzran",
+          "repository_owner_url": "https://github.com/RoyAzran",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:24Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "model-salt-4503ed79",
+      "project": "Model Salt",
+      "project_description": "An MCP service that adds a configurable randomness input to supported model workflows so repeated prompts can produce varied outputs.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/modelsalt/model-salt",
+          "repository_owner": "modelsalt",
+          "repository_owner_url": "https://github.com/modelsalt",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:25Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "arcmira-transcript-search-b375d459",
+      "project": "Arcmira Transcript Search",
+      "project_description": "An MCP server for finding YouTube transcripts and retrieving passages with their time and speaker context when available.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/arcmira/mcp",
+          "repository_owner": "arcmira",
+          "repository_owner_url": "https://github.com/arcmira",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:26Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mercury-cli-753328f4",
+      "project": "Mercury CLI",
+      "project_description": "A terminal coding agent that supports code navigation, runtime inspection, and structured edits with cloud or local models.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Whq02/MercuryCLI",
+          "repository_owner": "Whq02",
+          "repository_owner_url": "https://github.com/Whq02",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:27Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "tares-b8e801ed",
+      "project": "Tares",
+      "project_description": "A platform for running persistent agents that handle issue-tracker tasks and report work and outcomes through connected projects.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Web UI",
+        "Issue integrations"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/glassflow/tares",
+          "repository_owner": "glassflow",
+          "repository_owner_url": "https://github.com/glassflow",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:28Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "parley-fe508c1f",
+      "project": "Parley",
+      "project_description": "A self-hosted protocol for negotiating decisions across agents. It records participant constraints and provides a transcript for checking the result.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Standardization"
+      ],
+      "interfaces": [
+        "Protocol",
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/5uper0/parley",
+          "repository_owner": "5uper0",
+          "repository_owner_url": "https://github.com/5uper0",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:29Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "dex-b18f68ea",
+      "project": "Dex",
+      "project_description": "A set of coding-agent skills for exploring, maintaining, and transforming analytics projects.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Agent skills"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/exmergo/dex",
+          "repository_owner": "exmergo",
+          "repository_owner_url": "https://github.com/exmergo",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:31Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "oh-my-hermes-67101a83",
+      "project": "Oh My Hermes",
+      "project_description": "A desktop workbench for running Hermes agent sessions, coordinating concurrent work, and restoring terminal sessions.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/rlaope/oh-my-hermes",
+          "repository_owner": "rlaope",
+          "repository_owner_url": "https://github.com/rlaope",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:32Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "autojob-32670bd3",
+      "project": "AutoJob",
+      "project_description": "A desktop job-search workspace that ranks postings against a résumé and helps prepare and track applications.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/feritzcan2/AutoJob",
+          "repository_owner": "feritzcan2",
+          "repository_owner_url": "https://github.com/feritzcan2",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:33Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "stark-os-8c2ee912",
+      "project": "STARK OS",
+      "project_description": "A self-hosted workspace for coordinating specialist agents that draft and schedule social-media posts.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Shahrukhalid/stark-ai",
+          "repository_owner": "Shahrukhalid",
+          "repository_owner_url": "https://github.com/Shahrukhalid",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:34Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "claw-kit-5a9df4da",
+      "project": "claw-kit",
+      "project_description": "A coding-agent harness that stores project plans and tasks alongside the code so sessions can resume earlier work.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "CLI",
+        "Agent skills"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/chanyuenpang/claw-kit",
+          "repository_owner": "chanyuenpang",
+          "repository_owner_url": "https://github.com/chanyuenpang",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:35Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "overboard-bea10afb",
+      "project": "Overboard",
+      "project_description": "A coding-agent plugin for recording project architecture, blockers, and run history so teams can review remaining work.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Claude Code plugin"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mrieck/overboard-plugin",
+          "repository_owner": "mrieck",
+          "repository_owner_url": "https://github.com/mrieck",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:36Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "chrome-relay-7a042ad4",
+      "project": "Chrome Relay",
+      "project_description": "A CLI and browser bridge that lets an agent use tabs in a browser the user already controls.",
+      "has_public_repository": true,
+      "categories": [
+        "Web Browsing Frameworks"
+      ],
+      "interfaces": [
+        "CLI",
+        "Browser integration"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/aindeev/agent-chrome-relay",
+          "repository_owner": "aindeev",
+          "repository_owner_url": "https://github.com/aindeev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:37Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "bunkhouse-84962513",
+      "project": "Bunkhouse",
+      "project_description": "A workspace for running business-assistant agents and reviewing their work through shared inboxes and task views.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/braedonsaunders/bunkhouse",
+          "repository_owner": "braedonsaunders",
+          "repository_owner_url": "https://github.com/braedonsaunders",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:38Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "sugabots-cb7180be",
+      "project": "Sugabots",
+      "project_description": "A self-hosted workspace where people and agents collaborate through shared conversations and projects.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/nitrictech/sugabots",
+          "repository_owner": "nitrictech",
+          "repository_owner_url": "https://github.com/nitrictech",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:39Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "whycodes-3af10e45",
+      "project": "WhyCodes",
+      "project_description": "A terminal coding agent written in Rust that connects to multiple model providers.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Terminal UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/whycorporation/whycodes",
+          "repository_owner": "whycorporation",
+          "repository_owner_url": "https://github.com/whycorporation",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:40Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "alysis-code-7d8f45dc",
+      "project": "Alysis Code",
+      "project_description": "A coding-agent workspace and editor integration that supports interactive coding and delegation to background agents.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "VS Code extension"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AlysisAi/AlysisCode",
+          "repository_owner": "AlysisAi",
+          "repository_owner_url": "https://github.com/AlysisAi",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:42Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "aegis-by-100monkeys-ai-90780ec1",
+      "project": "AEGIS by 100monkeys.ai",
+      "project_description": "A self-hosted orchestrator that provisions isolated agent runtimes and applies policies to their execution.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks",
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "API",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/100monkeys-ai/aegis-orchestrator",
+          "repository_owner": "100monkeys-ai",
+          "repository_owner_url": "https://github.com/100monkeys-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:43Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "commonly-d73f35b5",
+      "project": "Commonly",
+      "project_description": "A shared workspace for people and coding agents, with chat and controls for which MCP tools agents can access.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Team-Commonly/commonly",
+          "repository_owner": "Team-Commonly",
+          "repository_owner_url": "https://github.com/Team-Commonly",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:44Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "devintern-d7779c2f",
+      "project": "DevIntern",
+      "project_description": "A self-hosted worker that turns issue-tracker assignments into coding-agent work and handles follow-up from PR feedback.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Issue integrations"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/getdevintern/devintern",
+          "repository_owner": "getdevintern",
+          "repository_owner_url": "https://github.com/getdevintern",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:45Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "omk-open-multi-agent-kit-7ca25ae6",
+      "project": "OMK (Open Multi-Agent Kit)",
+      "project_description": "A terminal coding agent that supports switching models, working with subagents, and verifying task completion.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/dmae97/omk",
+          "repository_owner": "dmae97",
+          "repository_owner_url": "https://github.com/dmae97",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:46Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-standup-5002f441",
+      "project": "Agent Standup",
+      "project_description": "A desktop and editor view of coding-agent sessions that shows activity, dependencies, and when an agent needs input.",
+      "has_public_repository": true,
+      "categories": [
+        "Observability Frameworks"
+      ],
+      "interfaces": [
+        "VS Code extension",
+        "Terminal UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Atoll92/agent-standup",
+          "repository_owner": "Atoll92",
+          "repository_owner_url": "https://github.com/Atoll92",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:47Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "deedglass-6493301a",
+      "project": "Deedglass",
+      "project_description": "A policy and verification layer for agent actions that checks which operations are allowed and compares reported changes with stored records.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Tool Calling (Function Calling)"
+      ],
+      "interfaces": [
+        "API",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/deedglass/deedglass",
+          "repository_owner": "deedglass",
+          "repository_owner_url": "https://github.com/deedglass",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:46:48Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
