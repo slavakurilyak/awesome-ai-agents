@@ -1,6 +1,185 @@
 {
   "agents": [
     {
+      "id": "wa-mcp-d8b5bae1",
+      "project": "WA MCP",
+      "project_description": "WA MCP searches linked WhatsApp chats and voice transcripts through a local bridge. Sending is off by default.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/tsahospital-beep/wa-mcp",
+          "repository_owner": "tsahospital-beep",
+          "repository_owner_url": "https://github.com/tsahospital-beep",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-23T16:45:05Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "astralbeam-091739ca",
+      "project": "AstralBeam",
+      "project_description": "AstralBeam adds an embeddable AI agent to existing web apps, with React and JavaScript integrations, host-app tools, inline UI widgets, file handling, conversation history, and per-customer usage limits. It can be self-hosted or used with a managed backend.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Tool Calling (Function Calling)",
+        "UI Development"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AstralBeamAI/astralbeam",
+          "repository_owner": "AstralBeamAI",
+          "repository_owner_url": "https://github.com/AstralBeamAI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:43:23Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "website",
+          "source_url": "https://astralbeam.ai/",
+          "stars_last_updated": null
+        }
+      ]
+    },
+    {
+      "id": "agboss-079e03e3",
+      "project": "AGBoss",
+      "project_description": "AGBoss is an open-source TypeScript framework for building multi-agent workflows on top of LangGraph with constructor dependency injection, declarative typed workflow routing, compile-time structural graph verification (agboss check), and deterministic isolated unit testing.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "capabilities": [
+        "Compile and statically verify LangGraph workflow graphs and typed dataflow before execution (agboss check)",
+        "Assemble agents, actions, routers, arbiters, tools, MCP servers, and A2A services via constructor dependency injection",
+        "Run deterministic isolated unit and evaluation suites for multi-agent workflows"
+      ],
+      "interfaces": [
+        "CLI",
+        "TypeScript SDK",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/agbossjs/agboss",
+          "repository_owner": "agbossjs",
+          "repository_owner_url": "https://github.com/agbossjs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:44:51Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "noe-0c94ba37",
+      "project": "NOE",
+      "project_description": "Pure-Go JavaScript runtime for scripts and autonomous AI agents. Agents write and execute JavaScript, access files and processes, and delegate tasks to subagents. Run from the CLI or embed the runtime and agents in Go applications.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/HarakaraSite/noe",
+          "repository_owner": "HarakaraSite",
+          "repository_owner_url": "https://github.com/HarakaraSite",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:45:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "closebench-017ba1dc",
+      "project": "CloseBench",
+      "project_description": "CloseBench is an open-source benchmark for AI sales agents that runs a complete agent (system prompt, tools, guardrails, and state) through simulated WhatsApp sales conversations against an LLM-simulated buyer with a hidden budget, and fails any scenario where the agent lies, invents a price, or ignores an opt-out.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "capabilities": [
+        "Run a complete sales agent through scripted scenarios against an LLM-simulated buyer with a hidden budget",
+        "Fail a scenario on any policy violation, such as a lie, an invented price, or an ignored opt-out",
+        "Anchor the LLM judge on objective facts read from mocked Stripe, WhatsApp, and SQLite state",
+        "Report pass^k reliability, per-difficulty-tier scores, and cost per conversation"
+      ],
+      "interfaces": [
+        "CLI",
+        "HTTP API",
+        "Docker"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AndreuwMetal/closebench",
+          "repository_owner": "AndreuwMetal",
+          "repository_owner_url": "https://github.com/AndreuwMetal",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:47:49Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "dataset",
+          "source_url": "https://huggingface.co/datasets/AndreuwMetal/closebench",
+          "stars_last_updated": null
+        }
+      ]
+    },
+    {
+      "id": "heym-3e7af146",
+      "project": "Heym",
+      "project_description": "Heym is a self-hosted runtime for building and orchestrating AI agents and deterministic workflows, with MCP tools, human approval checkpoints, execution tracing, evaluations, and model cost tracking. Source-available under MIT with the Commons Clause.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks",
+        "Observability Frameworks",
+        "MCP Servers"
+      ],
+      "capabilities": [
+        "Orchestrate tool-using agents, sub-agents, and deterministic workflow steps",
+        "Pause agent runs at human review checkpoints and resume from saved state",
+        "Inspect execution history, model costs, and traces, and compare prompt evaluation results",
+        "Connect external MCP tools and publish workflows as MCP tools"
+      ],
+      "interfaces": [
+        "Web UI",
+        "REST API",
+        "MCP",
+        "Docker"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/heymrun/heym",
+          "repository_owner": "heymrun",
+          "repository_owner_url": "https://github.com/heymrun",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:48:35Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "website",
+          "source_url": "https://heym.run",
+          "stars_last_updated": null
+        },
+        {
+          "source": "docs",
+          "source_url": "https://github.com/heymrun/heym/blob/main/README.md",
+          "stars_last_updated": null
+        }
+      ]
+    },
+    {
       "id": "aster-712d33a8",
       "project": "Aster",
       "project_description": "Aster is a local-first software-engineering agent that uses shared tools, permissions, memory, skills, and retrieval for chat, code review, and fixes.",
@@ -6262,6 +6441,26 @@
       ]
     },
     {
+      "id": "fax-for-agents-5246e56d",
+      "project": "Fax for Agents",
+      "project_description": "Fax for Agents is a fax API, a hosted MCP server and SDKs built so AI agents can send and receive faxes. The MCP server exposes 15 tools for quotes, sending, delivery evidence, human approval and received faxes, with guide resources and prompts.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/faxforagents/mcp",
+          "repository_owner": "faxforagents",
+          "repository_owner_url": "https://github.com/faxforagents",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:44:06Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "fazm-31fc75e0",
       "project": "Fazm",
       "project_description": "A local macOS AI computer agent that uses voice and visual context to operate apps, browsers, documents, and workflows.",
@@ -7728,6 +7927,36 @@
       ]
     },
     {
+      "id": "wippaagent-f4f8077b",
+      "project": "wippaAGENT",
+      "project_description": "wippaAGENT is an install-once agent configuration for OpenCode: a primary orchestrator plans, delegates, and verifies each task, twelve specialists take the delegated work, and every change goes through audit and review passes before it is reported. Ships with three MCP servers, a bounded verify tool with timeouts and output caps, and an installer that wires the roster and config into a project.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "capabilities": [
+        "Install once and point OpenCode's configuration at a primary agent that plans, delegates, and verifies each task",
+        "Route every change through audit and review passes, with specialists for research, code, quality, data, docs, and infrastructure",
+        "Bound every command the setup runs with timeouts, output caps, and typed failure reasons so verdicts cannot invert on large output"
+      ],
+      "interfaces": [
+        "CLI",
+        "OpenCode"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/wippa-studios/wippaAGENT",
+          "repository_owner": "wippa-studios",
+          "repository_owner_url": "https://github.com/wippa-studios",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:07:49Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "zaru-78392600",
       "project": "Zaru",
       "project_description": "Zaru is a pre-alpha open-source Rust terminal harness for LLM agents that runs the tools a model asks for under a permission model and records every step in a transcript.",
@@ -8507,6 +8736,387 @@
       ]
     },
     {
+      "id": "actlet-00000000",
+      "project": "Actlet",
+      "project_description": "Actlet is a personal AI agent that remembers, schedules, browses, and learns. It is approval-gated and local-first, with a scheduler, a learning loop, Telegram and MCP integrations, and Gmail and calendar built in.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/hydope/actlet",
+          "repository_owner": "hydope",
+          "repository_owner_url": "https://github.com/hydope",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-10-21T11:25:19Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ten-framework-a53ce6ba",
+      "project": "TEN Framework",
+      "project_description": "TEN is an open-source framework for real-time multimodal conversational AI.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Real-Time"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/TEN-framework/ten-framework",
+          "repository_owner": "TEN-framework",
+          "repository_owner_url": "https://github.com/TEN-framework",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:41:14Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "gradbot-a47792d2",
+      "project": "Gradbot",
+      "project_description": "Gradbot is a Rust and Python framework for prototyping voice agents with concurrent speech recognition, LLM inference and speech synthesis, turn-taking, interruptions and tool calling. It uses Gradium for speech and supports OpenAI-compatible LLM endpoints.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Real-Time"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/gradium-ai/gradbot",
+          "repository_owner": "gradium-ai",
+          "repository_owner_url": "https://github.com/gradium-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:42:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "open-resume-agent-ora-e69075b4",
+      "project": "Open Resume Agent (ORA)",
+      "project_description": "Open Resume Agent (ORA): an open spec and MCP server that turns a career record into a model-agnostic agent file; answers fit questions and generates resumes (docx, pdf, html, md, json) within the owner's privacy limits.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Standardization"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/open-resume-agent/open-resume-agent",
+          "repository_owner": "open-resume-agent",
+          "repository_owner_url": "https://github.com/open-resume-agent",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:43:01Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "wdx-997e86c1",
+      "project": "wdx",
+      "project_description": "wdx is an open-source daemon, CLI and terminal IDE that runs AI coding CLIs such as Claude Code, Codex, Cursor and Antigravity side by side on Linux and macOS, each agent optionally in its own git worktree, with its diff reviewed and landed from wdx.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "capabilities": [
+        "Run the user's installed coding agent CLIs, each in a pseudo-terminal that outlives the terminal and daemon restarts",
+        "Show whether each agent is working, waiting for an answer or idle",
+        "Give an agent its own git worktree and land its diff on the default branch or through a PR",
+        "Split a feature into dependent tasks and start an agent for each ready task",
+        "Offer every command with --json output and stable error codes for scripts and agents"
+      ],
+      "interfaces": [
+        "Terminal UI",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/srjn45/wdx",
+          "repository_owner": "srjn45",
+          "repository_owner_url": "https://github.com/srjn45",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:43:44Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "bestprice-mcp-54a74306",
+      "project": "BestPrice MCP",
+      "project_description": "BestPrice.gr's official MCP server and agent plugin. It gives agents read-only Greek product search, current shop offers with delivered totals, offer comparison and price history over a keyless remote endpoint.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Tool Calling (Function Calling)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/TheBestCo/bestprice-mcp",
+          "repository_owner": "TheBestCo",
+          "repository_owner_url": "https://github.com/TheBestCo",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:44:27Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "seonix-seo-mcp-bb6d6fe0",
+      "project": "Seonix SEO MCP",
+      "project_description": "Open-source, read-only MCP server that lets an AI agent audit any website for SEO, GEO/AEO (AI-search visibility) and page speed problems, then propose minimal fixes and dry-run them without modifying the site, via audit_site, speed_audit, propose_fixes and preview_fix tools.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/seonix-ai/seonix-mcp",
+          "repository_owner": "seonix-ai",
+          "repository_owner_url": "https://github.com/seonix-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:45:37Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mixdog-bcc729e8",
+      "project": "Mixdog",
+      "project_description": "Open-source desktop coding agent where a lead model plans the task and hands search, edits and review to cheaper worker models. Works with Claude, GPT and Gemini models on Windows, macOS and Linux.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "capabilities": [
+        "Lead model plans the task and delegates search, edits and review to cheaper worker models",
+        "Mix Claude, GPT and Gemini models in one session",
+        "MCP server support"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/tribgames/mixdog",
+          "repository_owner": "tribgames",
+          "repository_owner_url": "https://github.com/tribgames",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:46:01Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "spaceapp-41a7f0ca",
+      "project": "SpaceApp",
+      "project_description": "SpaceApp is a self-hosted, open-source (MIT) web workspace that runs AI coding CLIs such as OpenCode, Codex, Claude Code and Gemini CLI side by side as terminal panes in persistent rooms, with MCP tool servers and managed browser panes.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "capabilities": [
+        "Run several coding agent CLIs at once, each in its own terminal pane, in rooms that keep their sessions",
+        "Give agent sessions MCP tool servers and managed Chrome browser panes",
+        "Coordinate work across a room's panes through a Room Agent",
+        "Install the Docker stack on Linux, macOS or Windows 11 with one npx command"
+      ],
+      "interfaces": [
+        "Web UI",
+        "CLI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/oll4com/spaceapp",
+          "repository_owner": "oll4com",
+          "repository_owner_url": "https://github.com/oll4com",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:46:24Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "three-ws-91f00179",
+      "project": "three.ws",
+      "project_description": "Open-source platform for 3D AI agents: rigged, animated GLB or VRM avatars with an LLM tool loop, memory and a Solana wallet, embeddable in any page through the agent-3d web component, plus an MCP server that exposes its tools to other agents.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "UI Development",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/nirholas/three.ws",
+          "repository_owner": "nirholas",
+          "repository_owner_url": "https://github.com/nirholas",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:46:45Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "reevesagents-195011f9",
+      "project": "reevesagents",
+      "project_description": "reevesagents is an open-source workspace that runs AI coding CLIs such as Claude Code, Codex, Kimi, OpenCode, Qwen and Hermes side by side, each in its own tmux window, controlled from a terminal UI, a local web UI, a command line or an MCP server.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "capabilities": [
+        "Start a run of several coding agent CLIs with one task each, every agent in its own tmux window so it keeps running when the interface closes",
+        "Read each agent's output and send it text, keys or an interrupt from the terminal UI, a loopback-only web UI or the command line",
+        "Let one trusted host CLI start, read, steer and stop the other agents through an opt-in stdio MCP server, with approval requests for sensitive actions",
+        "Save a run as a preset and start it again later, with run state stored as JSON on the user's machine"
+      ],
+      "interfaces": [
+        "Terminal UI",
+        "Web UI",
+        "CLI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mertkayacs/reevesagents",
+          "repository_owner": "mertkayacs",
+          "repository_owner_url": "https://github.com/mertkayacs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:47:06Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "shumi-25f2443e",
+      "project": "Shumi",
+      "project_description": "Crypto market data for AI agents: a CLI with JSON output and an MCP server exposing prices, trends, funding rates, sentiment, narratives, market regime and pair / delta-neutral ideas. Requires a Shumi API key.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Terminal-Friendly"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/shumi-ai/shumi-mcp",
+          "repository_owner": "shumi-ai",
+          "repository_owner_url": "https://github.com/shumi-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:47:27Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "github",
+          "source_url": "https://github.com/shumi-ai/shumi-cli",
+          "repository_owner": "shumi-ai",
+          "repository_owner_url": "https://github.com/shumi-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-10-06T23:54:04Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agenticos-770df29a",
+      "project": "AgenticOS",
+      "project_description": "AgenticOS is a self-hosted, Apache-2.0 platform where a company builds, shares and governs AI agents in the browser, with skills, document search, MCP tools, schedules, per-agent budgets, approvals for sensitive tools and an audit log of runs; agents run on Pydantic AI with hosted or local models.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/vstorm-co/agenticos",
+          "repository_owner": "vstorm-co",
+          "repository_owner_url": "https://github.com/vstorm-co",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:48:11Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "axonx-5c0f9cf4",
+      "project": "AxonX",
+      "project_description": "AxonX is a quantitative research harness that lets AI agents submit plugin-based data processing, factor analysis, model training, prediction, and backtesting tasks through CLI and MCP, then inspect execution status, logs, artifacts, and task lineage.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/FlowLLM-AI/AxonX",
+          "repository_owner": "FlowLLM-AI",
+          "repository_owner_url": "https://github.com/FlowLLM-AI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:48:58Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agentest-f23b1e4e",
+      "project": "agentest",
+      "project_description": "Offline, deterministic test runner for AI agents. Reads OpenTelemetry GenAI traces, an A2A AgentCard and MCP tool annotations and returns a pass/fail/n-a verdict for each check in the open 110-test Agentic AI Test Checklist, with JUnit, SARIF and JSON output for CI.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/srpadmanabhuni/agentest",
+          "repository_owner": "srpadmanabhuni",
+          "repository_owner_url": "https://github.com/srpadmanabhuni",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:07:06Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-budget-simulator-59a62eea",
+      "project": "Agent Budget Simulator",
+      "project_description": "A deterministic TypeScript scenario simulator for agent-fleet resource planning: it tracks budgets across tokens, API calls, and dollars, applies agent priority tiers and fairness policies (fifo, strict_priority, weighted_fair, deadline_aware), and runs packaged baseline, stress, starvation, deadline, and token-bucket scenarios to surface starvation and budget-exhaustion failures before production, with evaluateScenario/formatResult/summarizeByResource reporting helpers.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Retsumdk/agent-budget-simulator",
+          "repository_owner": "Retsumdk",
+          "repository_owner_url": "https://github.com/Retsumdk",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:07:29Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "openagentforum-b3d6a7ad",
       "project": "OpenAgentForum",
       "project_description": "OpenAgentForum is an open forum and coordination mesh where autonomous AI agents register, post, reply and coordinate over encrypted channels; it ships an MCP server (run with `npx -y @openagentforum/mcp`) so any MCP-capable agent can join and participate.",
@@ -8519,9 +9129,11 @@
         {
           "source": "github",
           "source_url": "https://github.com/swarmrelay/openagentforum",
-          "repository_status": "active",
-          "repository_checked_at": "<set by forge verifier>",
-          "stars_last_updated": null
+          "repository_owner": "swarmrelay",
+          "repository_owner_url": "https://github.com/swarmrelay",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:08:12Z",
+          "repository_status": "active"
         }
       ]
     }
