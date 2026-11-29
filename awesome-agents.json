@@ -9481,6 +9481,31 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "cawide-66211503",
+      "project": "Cawide",
+      "project_description": "An iPhone app and CLI for controlling coding agents running on a computer. It exposes terminal sessions, files, Git review, and local previews.",
+      "has_public_repository": true,
+      "categories": [
+        "Mobile-Friendly Frameworks",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "iPhone app",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Hermillon/cawide",
+          "repository_owner": "Hermillon",
+          "repository_owner_url": "https://github.com/Hermillon",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:21:03Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
