@@ -528,6 +528,20 @@
       ]
     },
     {
+      "project_id": "cawide-66211503",
+      "submitted_by": [
+        {
+          "github_id": 327922052,
+          "login": "longd2k3",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1055",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1063",
+          "at": "2026-11-28T09:20:48Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "cerebrumkit-338ce9e6",
       "submitted_by": [
         {
