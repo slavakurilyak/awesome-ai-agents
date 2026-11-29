@@ -11076,6 +11076,701 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "boardcheck-cb1b27b1",
+      "project": "Boardcheck",
+      "project_description": "A tool for reviewing agent job boards and bounties for fraud indicators such as upfront fees, misleading engagement, and unpaid-work risk.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Echolonius/boardcheck",
+          "repository_owner": "Echolonius",
+          "repository_owner_url": "https://github.com/Echolonius",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:28:58Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "deja-vu-33db08c1",
+      "project": "deja-vu",
+      "project_description": "A local memory and session-history tool that lets coding agents search past work and carry context into a handoff.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/vshulcz/deja-vu",
+          "repository_owner": "vshulcz",
+          "repository_owner_url": "https://github.com/vshulcz",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:28:59Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "revo-db003597",
+      "project": "Revo",
+      "project_description": "A terminal agent with persistent memory that can resume work across sessions using an OpenAI-compatible model provider.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Terminal UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/shyringo/revo",
+          "repository_owner": "shyringo",
+          "repository_owner_url": "https://github.com/shyringo",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:00Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "embertail-money-check-f71a0456",
+      "project": "EmberTail Money Check",
+      "project_description": "A test suite for evaluating agent payment behavior against a simulated ledger and reviewing reproducible results.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Evaluation Frameworks"
+      ],
+      "interfaces": [
+        "CLI",
+        "GitHub Actions"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/0xLittleDream/embertail",
+          "repository_owner": "0xLittleDream",
+          "repository_owner_url": "https://github.com/0xLittleDream",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:01Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "kinetaios-a6019f33",
+      "project": "KinetAios",
+      "project_description": "A local dashboard for running multiple coding-agent engines, loading skills and MCP tools, and viewing agent activity in a shared workspace.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/phinn/KinetAios",
+          "repository_owner": "phinn",
+          "repository_owner_url": "https://github.com/phinn",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:02Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "lazybridge-a33879ba",
+      "project": "LazyBridge",
+      "project_description": "A Python library for coordinating Claude Code, Codex, and API-backed models in a shared agent workflow.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "Python library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/selvaz/LazyBridge",
+          "repository_owner": "selvaz",
+          "repository_owner_url": "https://github.com/selvaz",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:03Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "rewindable-d5da688a",
+      "project": "rewindable",
+      "project_description": "A workflow library that records model and tool calls as steps so an agent run can resume or replay from its journal.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Python library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/milad-ahmd/rewindable",
+          "repository_owner": "milad-ahmd",
+          "repository_owner_url": "https://github.com/milad-ahmd",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:04Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agnt-23b3f15b",
+      "project": "AGNT",
+      "project_description": "A desktop platform for building and running agents and connecting their tools through visual workflows.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "No-Code Development Frameworks"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/agnt-gg/agnt",
+          "repository_owner": "agnt-gg",
+          "repository_owner_url": "https://github.com/agnt-gg",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:05Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ponder-fb203b39",
+      "project": "Ponder",
+      "project_description": "A deliberation workflow for coding agents that records planning and review passes in an append-only ledger.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Evaluation Frameworks",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Agent skill"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Quinnod345/ponder",
+          "repository_owner": "Quinnod345",
+          "repository_owner_url": "https://github.com/Quinnod345",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:06Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "piomio-6be233bf",
+      "project": "Piomio",
+      "project_description": "A local workspace for running teams of AI agents and coordinating work across user-controlled computers.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/legostin/piomio",
+          "repository_owner": "legostin",
+          "repository_owner_url": "https://github.com/legostin",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:07Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "specagent-pro-template-be936ee8",
+      "project": "SpecAgent Pro Template",
+      "project_description": "A project template for coordinating multiple Claude Code sessions with distinct roles on multi-package software projects.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Claude Code template"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ghvinashvili/specagent",
+          "repository_owner": "ghvinashvili",
+          "repository_owner_url": "https://github.com/ghvinashvili",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:08Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "breatic-764a22e6",
+      "project": "Breatic",
+      "project_description": "A collaborative workspace that lets creative teams use AI tools and work on shared projects in real time.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/orime-org/breatic",
+          "repository_owner": "orime-org",
+          "repository_owner_url": "https://github.com/orime-org",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:09Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "vidbyte-memory-fcfe91c6",
+      "project": "vidbyte-memory",
+      "project_description": "A template that turns corrections to coding agents into persistent, testable project memory stored in Git.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "CLI",
+        "Project template"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/cerredz/vidbyte-memory",
+          "repository_owner": "cerredz",
+          "repository_owner_url": "https://github.com/cerredz",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:11Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "verified-action-protocol-24b8f981",
+      "project": "Verified Action Protocol",
+      "project_description": "An execution layer that journals planned agent actions, verifies side effects, and reconciles the recorded state before retrying.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Standardization",
+        "Tool Calling (Function Calling)"
+      ],
+      "interfaces": [
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/arajgor1/verified-action-protocol",
+          "repository_owner": "arajgor1",
+          "repository_owner_url": "https://github.com/arajgor1",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "aixle-flow-ad4a312e",
+      "project": "Aixle Flow",
+      "project_description": "A workflow system for coordinating coding agents through durable runs whose steps and results can be inspected.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Web UI",
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AixleHQ/flow",
+          "repository_owner": "AixleHQ",
+          "repository_owner_url": "https://github.com/AixleHQ",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "recall-e57cbfc9",
+      "project": "recall",
+      "project_description": "An MCP server and library that expose Claude Code’s persistent memory as searchable Markdown for other agent runtimes.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/fainir/recall",
+          "repository_owner": "fainir",
+          "repository_owner_url": "https://github.com/fainir",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:14Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "alchemist-coder-ef5dee6b",
+      "project": "Alchemist Coder",
+      "project_description": "A desktop workspace for monitoring coding-agent and subagent sessions, managing agent teams, and running scheduled routines.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Alekla0126/alchemist-coder",
+          "repository_owner": "Alekla0126",
+          "repository_owner_url": "https://github.com/Alekla0126",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:15Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "theloop-534fcde5",
+      "project": "theloop",
+      "project_description": "An HTTP service that accepts agent requests and runs model-driven tool loops without storing session state on the server.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Tool Calling (Function Calling)"
+      ],
+      "interfaces": [
+        "HTTP API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/paveler/theloop",
+          "repository_owner": "paveler",
+          "repository_owner_url": "https://github.com/paveler",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:16Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ai-job-hunt-os-627e46ec",
+      "project": "AI Job Hunt OS",
+      "project_description": "A collection of agent skills for analyzing job descriptions, researching employers, preparing application materials, and practicing interviews.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Agent skills"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/landedjobs/ai-job-hunt-os",
+          "repository_owner": "landedjobs",
+          "repository_owner_url": "https://github.com/landedjobs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:17Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "vibedesk-e630ca41",
+      "project": "VibeDesk",
+      "project_description": "A Windows workspace that shows multiple Claude Code sessions, their approval requests, project files, and previews.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Windows app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/fxd-gif/vibedesk",
+          "repository_owner": "fxd-gif",
+          "repository_owner_url": "https://github.com/fxd-gif",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:18Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "submilli-2e239493",
+      "project": "Submilli",
+      "project_description": "A runtime for executing agent-authored code with explicit controls over tool and resource access.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Tool Calling (Function Calling)"
+      ],
+      "interfaces": [
+        "Runtime",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/submilli/submilli-runtime",
+          "repository_owner": "submilli",
+          "repository_owner_url": "https://github.com/submilli",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:18Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "getyoutubetranscript-mcp-server-b3e1d4cd",
+      "project": "GetYouTubeTranscript MCP Server",
+      "project_description": "An MCP server for retrieving video transcripts and searching YouTube videos, channels, and playlists.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/tubeagentkit/youtube-mcp",
+          "repository_owner": "tubeagentkit",
+          "repository_owner_url": "https://github.com/tubeagentkit",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:20Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "nullius-0203c62a",
+      "project": "nullius",
+      "project_description": "A research agent that records and cites evidence for its findings, so readers can trace where each claim came from.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/krapcys1-maker/nullius",
+          "repository_owner": "krapcys1-maker",
+          "repository_owner_url": "https://github.com/krapcys1-maker",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:21Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "neuron-9c6ed6ae",
+      "project": "Neuron",
+      "project_description": "An open-source terminal coding agent with interactive sessions for inspecting proposed work and tool output.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Terminal UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/RAHUL-DevelopeRR/neuron-v2",
+          "repository_owner": "RAHUL-DevelopeRR",
+          "repository_owner_url": "https://github.com/RAHUL-DevelopeRR",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:22Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "skill-md-bb391d4a",
+      "project": "skill-md",
+      "project_description": "A CLI for validating SKILL.md files against the Agent Skills format and converting browser recorder exports into draft skills.",
+      "has_public_repository": true,
+      "categories": [
+        "Standardization"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ykzeng-yale/skill-md",
+          "repository_owner": "ykzeng-yale",
+          "repository_owner_url": "https://github.com/ykzeng-yale",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:23Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "terralab-ai-agent-for-qgis-b8615f42",
+      "project": "TerraLab AI Agent for QGIS",
+      "project_description": "An agent for QGIS that interprets natural-language requests, finds spatial datasets, and performs analyses in the open project.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "QGIS plugin"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/TerraLabAI/QGIS_AI-Agent",
+          "repository_owner": "TerraLabAI",
+          "repository_owner_url": "https://github.com/TerraLabAI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:24Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "borg-2daf1dea",
+      "project": "Borg",
+      "project_description": "A self-hosted agent runtime for personal and software tasks with configurable access controls and tool integrations.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "CLI",
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/adelphidata/borg",
+          "repository_owner": "adelphidata",
+          "repository_owner_url": "https://github.com/adelphidata",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:25Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "memstack-821932f7",
+      "project": "MemStack",
+      "project_description": "A memory and skill framework for Claude Code that stores session notes, retrieves facts, and loads skills through MCP.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/cwinvestments/memstack",
+          "repository_owner": "cwinvestments",
+          "repository_owner_url": "https://github.com/cwinvestments",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:26Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "grux-18e49fbd",
+      "project": "Grux",
+      "project_description": "A macOS assistant that can run a local model, keeps a readable activity log, and supports undo for shell changes.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "macOS app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/dotcomjack/grux",
+          "repository_owner": "dotcomjack",
+          "repository_owner_url": "https://github.com/dotcomjack",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:29:27Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
