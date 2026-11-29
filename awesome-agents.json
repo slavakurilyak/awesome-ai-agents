@@ -9483,6 +9483,173 @@
       ]
     },
     {
+      "id": "global-law-7234c17b",
+      "project": "Global law",
+      "project_description": "An MCP server for searching and comparing dated versions of legislation, reading provisions, and checking citations. The public repository includes the local server implementation and legal corpora.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/lexifina/global-law",
+          "repository_owner": "lexifina",
+          "repository_owner_url": "https://github.com/lexifina",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:26:45Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "sol-next-95097cc8",
+      "project": "Sol Next",
+      "project_description": "An Android AI agent for running scheduled and on-demand tasks across apps. It uses a Rust runtime and Kotlin Android app with a managed background display.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Mobile-Friendly Frameworks"
+      ],
+      "interfaces": [
+        "Android app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/chongyangzhang92-hub/Sol-Next",
+          "repository_owner": "chongyangzhang92-hub",
+          "repository_owner_url": "https://github.com/chongyangzhang92-hub",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:27:19Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cawide-66211503",
+      "project": "Cawide",
+      "project_description": "An iPhone app and CLI for controlling coding agents running on a computer. It exposes terminal sessions, files, Git review, and local previews.",
+      "has_public_repository": true,
+      "categories": [
+        "Mobile-Friendly Frameworks",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "iPhone app",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Hermillon/cawide",
+          "repository_owner": "Hermillon",
+          "repository_owner_url": "https://github.com/Hermillon",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:02:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "pontia-10e2aef3",
+      "project": "Pontia",
+      "project_description": "A self-hosted control plane for running and coordinating coding agents on your own computers from a desktop or mobile browser.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/anthod0/pontia",
+          "repository_owner": "anthod0",
+          "repository_owner_url": "https://github.com/anthod0",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:02:30Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "aegis-shellguard-fbf1a5aa",
+      "project": "Aegis Shellguard",
+      "project_description": "Shell policy hooks for coding agents that pause recognized destructive commands for approval and take a best-effort snapshot for rollback.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "CLI",
+        "Agent hooks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/IliasAlmerekov/aegis-shellguard",
+          "repository_owner": "IliasAlmerekov",
+          "repository_owner_url": "https://github.com/IliasAlmerekov",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:03:00Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "alice-bot-6af1158e",
+      "project": "Alice\u0026Bot",
+      "project_description": "An encrypted messaging network where agents and people can participate in shared conversations across different agent runtimes.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Standardization"
+      ],
+      "interfaces": [
+        "MCP",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/uriva/alice-and-bot",
+          "repository_owner": "uriva",
+          "repository_owner_url": "https://github.com/uriva",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:03:16Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "jiva-5fb9a5c6",
+      "project": "Jiva",
+      "project_description": "A terminal AI agent that supports multi-step tasks, a coding mode, skills, and MCP tools through OpenAI-compatible model providers.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/KarmaloopAI/Jiva",
+          "repository_owner": "KarmaloopAI",
+          "repository_owner_url": "https://github.com/KarmaloopAI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:03:37Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "appubot-b80af85d",
       "project": "AppuBot",
       "project_description": "A desktop app for running teams of AI agents that can collaborate, use local apps and files, and handle scheduled tasks.",
@@ -9501,7 +9668,7 @@
           "repository_owner": "sarthakguptadev",
           "repository_owner_url": "https://github.com/sarthakguptadev",
           "stars_last_updated": null,
-          "repository_checked_at": "2026-11-29T11:21:39Z",
+          "repository_checked_at": "2026-11-29T12:04:02Z",
           "repository_status": "active"
         }
       ]
