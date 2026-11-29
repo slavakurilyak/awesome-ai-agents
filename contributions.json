@@ -953,6 +953,19 @@
       ]
     },
     {
+      "project_id": "lantern-works-a6a03ce3",
+      "submitted_by": [
+        {
+          "github_id": 268781603,
+          "login": "connormatthewdouglas",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/990",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/990",
+          "at": "2026-11-18T14:57:14Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "lobe-chat-122f7633",
       "maintained_by": [
         {

@@ -575,7 +575,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔌 MCP Servers (35)</summary>
+<summary>🔌 MCP Servers (36)</summary>
 <ul>
 <li><a href="#agentservices">AgentServices</a></li>
 <li><a href="#ai-for-database-mcp-server">AI for Database MCP Server</a></li>
@@ -595,6 +595,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#heym">Heym</a></li>
 <li><a href="#human-pages-mcp-server">Human Pages MCP Server</a></li>
 <li><a href="#hyperconsciousness">Hyperconsciousness</a></li>
+<li><a href="#lantern-works">Lantern Works</a></li>
 <li><a href="#metorial">Metorial</a></li>
 <li><a href="#open-resume-agent-ora">Open Resume Agent (ORA)</a></li>
 <li><a href="#openagentforum">OpenAgentForum</a></li>
@@ -2805,6 +2806,18 @@ Here's an awesome list of AI agents:
 <p>LangSmith provides tools for debugging, testing, evaluating, and monitoring LLM applications, integrating seamlessly with LangChain for comprehensive AI agent observability</p>
 
 <p><a href="https://github.com/langchain-ai/langsmith-sdk">github</a> | <a href="https://docs.smith.langchain.com">docs</a> | <a href="https://smith.langchain.com">website</a></p>
+</div>
+
+### Lantern Works
+<div><a href="https://github.com/connormatthewdouglas/agent-work-stack-deals"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/connormatthewdouglas/agent-work-stack-deals"><img src="https://img.shields.io/github/stars/connormatthewdouglas/agent-work-stack-deals?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/connormatthewdouglas">@connormatthewdouglas</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/990">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/990">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/connormatthewdouglas">@connormatthewdouglas</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Lantern Works is a free MCP server that compares cloud GPU rental prices, reports price changes, and lists deals. The local uvx package is read-only; the hosted endpoint adds optional price watches and alerts. Agents can use the hosted Streamable HTTP endpoint with no API key, or run it locally with uvx lantern-works-deals-mcp.</p>
+
+<p><a href="https://github.com/connormatthewdouglas/agent-work-stack-deals">github</a></p>
+<p><strong>Capabilities:</strong> Compare hourly GPU rental prices across tracked cloud providers · Report price changes and list AI-infra deals · Estimate GPU job or stack cost from a description</p>
+<p><strong>Interfaces:</strong> MCP server</p>
 </div>
 
 ### LiteLLM
