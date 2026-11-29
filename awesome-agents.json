@@ -9481,6 +9481,30 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "pontia-10e2aef3",
+      "project": "Pontia",
+      "project_description": "A self-hosted control plane for running and coordinating coding agents on your own computers from a desktop or mobile browser.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/anthod0/pontia",
+          "repository_owner": "anthod0",
+          "repository_owner_url": "https://github.com/anthod0",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:21:08Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
