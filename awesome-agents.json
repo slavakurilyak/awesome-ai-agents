@@ -9481,6 +9481,31 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "alice-bot-6af1158e",
+      "project": "Alice\u0026Bot",
+      "project_description": "An encrypted messaging network where agents and people can participate in shared conversations across different agent runtimes.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Standardization"
+      ],
+      "interfaces": [
+        "MCP",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/uriva/alice-and-bot",
+          "repository_owner": "uriva",
+          "repository_owner_url": "https://github.com/uriva",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:21:22Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
