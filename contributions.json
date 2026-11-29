@@ -687,6 +687,19 @@
       ]
     },
     {
+      "project_id": "fsb-full-self-browsing-7e4324a4",
+      "submitted_by": [
+        {
+          "github_id": 83905676,
+          "login": "LakshmanTurlapati",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/812",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/812",
+          "at": "2026-10-19T09:50:00Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "gradbot-a47792d2",
       "submitted_by": [
         {
