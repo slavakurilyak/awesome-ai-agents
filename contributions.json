@@ -146,6 +146,19 @@
       ]
     },
     {
+      "project_id": "agentdecisionharness-aba16972",
+      "submitted_by": [
+        {
+          "github_id": 66699813,
+          "login": "garroshub",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/739",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/739",
+          "at": "2026-10-10T13:16:08Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "agentest-f23b1e4e",
       "submitted_by": [
         {
