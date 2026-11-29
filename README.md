@@ -279,7 +279,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>📊 Evaluation Frameworks (18)</summary>
+<summary>📊 Evaluation Frameworks (19)</summary>
 <ul>
 <li><a href="#agent-budget-simulator">Agent Budget Simulator</a></li>
 <li><a href="#agent-money-bench">Agent Money Bench</a></li>
@@ -288,6 +288,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#agentfix-mini-scanner">agentfix-mini-scanner</a></li>
 <li><a href="#agentleak">AgentLeak</a></li>
 <li><a href="#agentops">AgentOps</a></li>
+<li><a href="#agentry">Agentry</a></li>
 <li><a href="#arize-phoenix">Arize Phoenix</a></li>
 <li><a href="#browserbash">BrowserBash</a></li>
 <li><a href="#clawbench">ClawBench</a></li>
@@ -1056,6 +1057,17 @@ Here's an awesome list of AI agents:
 <p>The Agent OS is an experimental platform for creating self-evolving, autonomous AI agents capable of writing and executing their own code, designed to be a long-term environment for such agents and supports various programming languages</p>
 
 <p><a href="https://github.com/smartcomputer-ai/agent-os">github</a></p>
+</div>
+
+### Agentry
+<div><a href="https://github.com/dortort/agentry"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dortort/agentry"><img src="https://img.shields.io/github/stars/dortort/agentry?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dortort">@dortort</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1025">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1072">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dortort">@dortort</a></p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>An end-to-end testing framework for agent CLIs, MCP servers, and skills. It drives agents, checks tool calls and filesystem effects, and supports replay in CI.</p>
+
+<p><a href="https://github.com/dortort/agentry">github</a></p>
+<p><strong>Interfaces:</strong> CLI · TypeScript library</p>
 </div>
 
 ### Agents Squads
