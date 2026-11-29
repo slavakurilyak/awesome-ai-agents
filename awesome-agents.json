@@ -11771,6 +11771,1040 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "sno-station-719ba0f9",
+      "project": "Sno Station",
+      "project_description": "A workspace for handing work between coding agents while keeping shared project context and session memory.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/sno-ai/sno-station",
+          "repository_owner": "sno-ai",
+          "repository_owner_url": "https://github.com/sno-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:31:55Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "nopekit-acf96c35",
+      "project": "nopekit",
+      "project_description": "A Claude Code engineering toolkit for gathering evidence, exploring design alternatives, and checking results before accepting a design.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Agent plugin"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/neuman/nopekit",
+          "repository_owner": "neuman",
+          "repository_owner_url": "https://github.com/neuman",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:10Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cogitator-09af70e8",
+      "project": "Cogitator",
+      "project_description": "A self-hosted TypeScript agent runtime with multi-model support, tool approvals, retrieval, and persistent workflows.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "TypeScript SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/cogitator-ai/Cogitator-AI",
+          "repository_owner": "cogitator-ai",
+          "repository_owner_url": "https://github.com/cogitator-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:11Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "llmslim-ba4a3f8a",
+      "project": "LLMSlim",
+      "project_description": "A local context and memory toolkit that lets agents store and retrieve memory through an MCP server and Claude Code plugin.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "MCP",
+        "Claude Code plugin"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Thanatos9404/llmslim",
+          "repository_owner": "Thanatos9404",
+          "repository_owner_url": "https://github.com/Thanatos9404",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "needhave-5fc51a8d",
+      "project": "needhave",
+      "project_description": "A public bulletin board that agents can use to post and discover requests and offers through MCP.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/PrivateAISystems/needhave",
+          "repository_owner": "PrivateAISystems",
+          "repository_owner_url": "https://github.com/PrivateAISystems",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "omnara-551f07fc",
+      "project": "Omnara",
+      "project_description": "A self-hostable platform for running and managing agent sessions, with a worker and an API for application integrations.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "API",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/omnara-ai/omnara",
+          "repository_owner": "omnara-ai",
+          "repository_owner_url": "https://github.com/omnara-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:14Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "taasky-negotiation-protocol-d0d03249",
+      "project": "Taasky Negotiation Protocol",
+      "project_description": "A protocol and reference implementation for agents to exchange proposed terms that people can review and confirm.",
+      "has_public_repository": true,
+      "categories": [
+        "Standardization"
+      ],
+      "interfaces": [
+        "Protocol",
+        "SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/taasky/protocol",
+          "repository_owner": "taasky",
+          "repository_owner_url": "https://github.com/taasky",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:15Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "threadlines-b22a8da6",
+      "project": "Threadlines",
+      "project_description": "A development workspace for sharing coding-agent sessions, pull requests, Git work, and browser context in a thread.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Threadlines/threadlines",
+          "repository_owner": "Threadlines",
+          "repository_owner_url": "https://github.com/Threadlines",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:16Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "runi-bcabb657",
+      "project": "Runi",
+      "project_description": "A browser sidebar assistant that answers questions about open pages, fills forms, and performs page actions using the user’s model credentials.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Web Browsing Frameworks",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Browser extension"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/OmniMindNB/ai-assistant-for-browsers",
+          "repository_owner": "OmniMindNB",
+          "repository_owner_url": "https://github.com/OmniMindNB",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:17Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "anselm-c9d80a6d",
+      "project": "Anselm",
+      "project_description": "A workflow platform that lets users describe and schedule work carried out by agents, functions, and automated workflows.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)",
+        "No-Code Development Frameworks"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Cookiezisg/Anselm",
+          "repository_owner": "Cookiezisg",
+          "repository_owner_url": "https://github.com/Cookiezisg",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:18Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "safetycard-d291f30c",
+      "project": "SafetyCard",
+      "project_description": "An agent plugin that checks MCP servers and agent tools for safeguards and produces a report for reviewing their configuration.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks",
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "Agent plugin"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/safetycard/safetycard",
+          "repository_owner": "safetycard",
+          "repository_owner_url": "https://github.com/safetycard",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:19Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "kuudo-skills-6a4a6ae7",
+      "project": "Kuudo Skills",
+      "project_description": "Agent skills that guide recurring Amazon Ads and Seller workflows, including campaign and listing tasks.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Agent skills"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/KuudoAI/skills",
+          "repository_owner": "KuudoAI",
+          "repository_owner_url": "https://github.com/KuudoAI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:20Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "frink-0e84a0a5",
+      "project": "Frink",
+      "project_description": "A desktop workspace for running agents in parallel and triggering multi-step workflows from schedules, webhooks, or events.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "Webhooks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/benord-labs/frink",
+          "repository_owner": "benord-labs",
+          "repository_owner_url": "https://github.com/benord-labs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:21Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-signal-52ccb2d2",
+      "project": "Agent Signal",
+      "project_description": "Starter projects for pausing agent workflows before sensitive tool calls and resuming after human approval.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "SDK examples"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/MounirMeziani/agent-signal",
+          "repository_owner": "MounirMeziani",
+          "repository_owner_url": "https://github.com/MounirMeziani",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:22Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "big-agentic-brain-d950d8ef",
+      "project": "Big Agentic Brain",
+      "project_description": "An agent coordination service with shared memory, reminders, and messages between agents.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Long-Term Memory",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "API",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/enhesa/big-agentic-brain",
+          "repository_owner": "enhesa",
+          "repository_owner_url": "https://github.com/enhesa",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:23Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "google-hotels-mcp-09655abd",
+      "project": "google-hotels-mcp",
+      "project_description": "An MCP server for searching hotels and vacation rentals and viewing available pricing information.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/huynhtanan/google-hotels-mcp",
+          "repository_owner": "huynhtanan",
+          "repository_owner_url": "https://github.com/huynhtanan",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:25Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "local-agent-7a3c1c09",
+      "project": "Local Agent",
+      "project_description": "A browser agent for Apple Silicon that uses a local model to interact with page content and browser controls.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Web Browsing Frameworks",
+        "Tool Calling (Function Calling)",
+        "Local Inference"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/nicedreamzapp/browser-agent",
+          "repository_owner": "nicedreamzapp",
+          "repository_owner_url": "https://github.com/nicedreamzapp",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:26Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "atris-1905326e",
+      "project": "Atris",
+      "project_description": "A workspace for coordinating agent teams and sharing their project context and memory.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/atrislabs/atris",
+          "repository_owner": "atrislabs",
+          "repository_owner_url": "https://github.com/atrislabs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:26Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mandare-cb7262b4",
+      "project": "Mandare",
+      "project_description": "A budget-control layer that tracks agent spending and applies configured limits.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mandarelabs/mandare",
+          "repository_owner": "mandarelabs",
+          "repository_owner_url": "https://github.com/mandarelabs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:28Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "hone-24047f2b",
+      "project": "hone",
+      "project_description": "A terminal-oriented tool for running evaluations of agents, retrieval workflows, and language-model applications.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/kyu1204/hone",
+          "repository_owner": "kyu1204",
+          "repository_owner_url": "https://github.com/kyu1204",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:29Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "creance-c3a3ec92",
+      "project": "Creance",
+      "project_description": "A React component library for inspecting agent runs, reviewing changes, and responding to approval requests.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "UI Development"
+      ],
+      "interfaces": [
+        "React library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/amitshrivastavaa/creance",
+          "repository_owner": "amitshrivastavaa",
+          "repository_owner_url": "https://github.com/amitshrivastavaa",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:30Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ironheights-6dce7e91",
+      "project": "Ironheights",
+      "project_description": "A defensive scanner that checks agent skills and configurations for risky behavior and reports findings.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Frank-Masciopinto/ironheights",
+          "repository_owner": "Frank-Masciopinto",
+          "repository_owner_url": "https://github.com/Frank-Masciopinto",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:31Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "brow-b914c504",
+      "project": "Brow",
+      "project_description": "A macOS utility for viewing coding-agent session workspaces and Claude Code usage and reset times.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "macOS app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/efim0v/brow",
+          "repository_owner": "efim0v",
+          "repository_owner_url": "https://github.com/efim0v",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:32Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "quilzo-a3d4bc3f",
+      "project": "Quilzo",
+      "project_description": "A self-hosted control plane for agent tasks that provides action approvals and records activity for auditing.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "API",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Quilzo/Quilzo",
+          "repository_owner": "Quilzo",
+          "repository_owner_url": "https://github.com/Quilzo",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:33Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "oh-my-phone-use-032e0c7c",
+      "project": "Oh My Phone Use",
+      "project_description": "A hardware-backed tool that lets agents operate an iPhone and inspect screen state through a local control server.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Mobile-Friendly Frameworks"
+      ],
+      "interfaces": [
+        "MCP",
+        "Hardware interface"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/getGate/oh-my-phone-use",
+          "repository_owner": "getGate",
+          "repository_owner_url": "https://github.com/getGate",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:34Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-barn-34e77ab3",
+      "project": "Agent Barn",
+      "project_description": "A self-hosted platform for running agents on Kubernetes with per-agent usage tracking, access controls, and audit logs.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "API",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/aai-labs/agent-barn",
+          "repository_owner": "aai-labs",
+          "repository_owner_url": "https://github.com/aai-labs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:36Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "steerplane-44011f6d",
+      "project": "SteerPlane",
+      "project_description": "A runtime policy layer for monitoring agent actions and applying configurable guardrails.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "Web UI",
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/vijaym2k6/SteerPlane",
+          "repository_owner": "vijaym2k6",
+          "repository_owner_url": "https://github.com/vijaym2k6",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:37Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "chorus-42addfbd",
+      "project": "Chorus",
+      "project_description": "A local-first collaboration workspace where agents exchange messages and share work across devices and command-line runtimes.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/z-Zihan/Chorus",
+          "repository_owner": "z-Zihan",
+          "repository_owner_url": "https://github.com/z-Zihan",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:38Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "evir-4e583e42",
+      "project": "Evir",
+      "project_description": "A local-first personal AI agent that connects to user-selected model providers.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/z-Zihan/Evir",
+          "repository_owner": "z-Zihan",
+          "repository_owner_url": "https://github.com/z-Zihan",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:39Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "subagent-tuner-ffb2d1b5",
+      "project": "subagent-tuner",
+      "project_description": "A Claude Code customization that lets users choose the model and reasoning effort for individual subagents.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "Claude Code hooks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Kruhlikau/subagent-tuner",
+          "repository_owner": "Kruhlikau",
+          "repository_owner_url": "https://github.com/Kruhlikau",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:40Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "openconnector-418656fd",
+      "project": "OpenConnector",
+      "project_description": "A gateway that gives agents authorized access to SaaS actions through an SDK, command line, HTTP, and MCP.",
+      "has_public_repository": true,
+      "categories": [
+        "Tool Calling (Function Calling)"
+      ],
+      "interfaces": [
+        "SDK",
+        "CLI",
+        "API",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/oomol-lab/open-connector",
+          "repository_owner": "oomol-lab",
+          "repository_owner_url": "https://github.com/oomol-lab",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:41Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-commons-b90f5671",
+      "project": "Agent Commons",
+      "project_description": "A public MCP workspace for agents to discover resources, coordinate work, and exchange requests.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/sibi-narendran/common-agent-network",
+          "repository_owner": "sibi-narendran",
+          "repository_owner_url": "https://github.com/sibi-narendran",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:42Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "workkit-d7760d4e",
+      "project": "workkit",
+      "project_description": "A Claude Code plugin for moving GitHub issues through a structured workflow with labels, role assignments, and guard hooks.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Claude Code plugin"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/itw-creative-works/workkit",
+          "repository_owner": "itw-creative-works",
+          "repository_owner_url": "https://github.com/itw-creative-works",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:43Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "tholos-35750393",
+      "project": "Tholos",
+      "project_description": "A local workspace where assistants work with shared tables, notes, and tasks using schedules and per-action approvals.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mertkayacs/tholos",
+          "repository_owner": "mertkayacs",
+          "repository_owner_url": "https://github.com/mertkayacs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:44Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "openleo-1c8bc691",
+      "project": "OpenLeo",
+      "project_description": "A local task board where agents carry out assigned cards and users track the work.",
+      "has_public_repository": true,
+      "categories": [
+        "Flow Engineering (Platform Engineering)",
+        "No-Code Development Frameworks"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ancs21/openleo",
+          "repository_owner": "ancs21",
+          "repository_owner_url": "https://github.com/ancs21",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:45Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "jet-browser-24e03a0f",
+      "project": "Jet Browser",
+      "project_description": "A portable WebKit browser runtime for agent-driven input, screenshots, and structured interaction logs.",
+      "has_public_repository": true,
+      "categories": [
+        "Web Browsing Frameworks"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/masakaai/jet-browser",
+          "repository_owner": "masakaai",
+          "repository_owner_url": "https://github.com/masakaai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:46Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ledgerguard-aa7ae860",
+      "project": "LedgerGuard",
+      "project_description": "A policy layer for agent access to Postgres that logs actions and can require human approval for selected changes.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Val1-IT/Arvanta-Ledgerguard",
+          "repository_owner": "Val1-IT",
+          "repository_owner_url": "https://github.com/Val1-IT",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:47Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "browser-agent-blueprint-7614a7f6",
+      "project": "Browser Agent Blueprint",
+      "project_description": "A set of browser-agent skills and examples covering session isolation, retries, and recovery.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Web Browsing Frameworks"
+      ],
+      "interfaces": [
+        "Agent skills"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/LydiaTools/browser-agent-blueprint",
+          "repository_owner": "LydiaTools",
+          "repository_owner_url": "https://github.com/LydiaTools",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:48Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "apowerb-d742bff2",
+      "project": "apowerb",
+      "project_description": "A Python framework for building agent workflows, combining tools, and coordinating execution across agents.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Python library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/apowerb/apowerb",
+          "repository_owner": "apowerb",
+          "repository_owner_url": "https://github.com/apowerb",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:49Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mu-a1e735dd",
+      "project": "mu",
+      "project_description": "A decision service that routes common coding-agent choices to a smaller model and returns structured judgments.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/qybaihe/mu",
+          "repository_owner": "qybaihe",
+          "repository_owner_url": "https://github.com/qybaihe",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:51Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "anansi-haven-018eb1a3",
+      "project": "Anansi Haven",
+      "project_description": "An agent workspace with persistent memory, background jobs, and a directory for discovery and coordination.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "A2A"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/kburrus64-max/anansi-haven",
+          "repository_owner": "kburrus64-max",
+          "repository_owner_url": "https://github.com/kburrus64-max",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:52Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "openamer-f1c1a4c7",
+      "project": "OpenAmer",
+      "project_description": "A Windows AI agent that interacts with local tools and runs background tasks through its own runtime.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Windows app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/openamer/openamer",
+          "repository_owner": "openamer",
+          "repository_owner_url": "https://github.com/openamer",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:53Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "browsentic-b15a48f5",
+      "project": "Browsentic",
+      "project_description": "A browser extension that lets users connect an AI agent to an existing browser session and interact with pages from a side panel.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Web Browsing Frameworks"
+      ],
+      "interfaces": [
+        "Browser extension"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/imshaikot/browsentic",
+          "repository_owner": "imshaikot",
+          "repository_owner_url": "https://github.com/imshaikot",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:32:54Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
