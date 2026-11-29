@@ -233,6 +233,19 @@
       ]
     },
     {
+      "project_id": "ai-economist-aec18b60",
+      "submitted_by": [
+        {
+          "github_id": 66699813,
+          "login": "garroshub",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/745",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/745",
+          "at": "2026-10-12T02:16:24Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "aigen-protocol-0f26fefb",
       "submitted_by": [
         {
