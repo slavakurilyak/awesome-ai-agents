@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (121)</summary>
+<summary>🤖 AI Agents (122)</summary>
 <ul>
 <li><a href="#actlet">Actlet</a></li>
 <li><a href="#agent-007">Agent 007</a></li>
@@ -83,6 +83,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#hivemoot">Hivemoot</a></li>
 <li><a href="#insumerapi-agent-tools">InsumerAPI Agent Tools</a></li>
 <li><a href="#jev-social">Jev Social</a></li>
+<li><a href="#jiva">Jiva</a></li>
 <li><a href="#jobappagent">JobAppAgent</a></li>
 <li><a href="#k8s4claw">k8s4claw</a></li>
 <li><a href="#kodema">Kodema</a></li>
@@ -547,7 +548,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>💻 Terminal-Friendly (21)</summary>
+<summary>💻 Terminal-Friendly (22)</summary>
 <ul>
 <li><a href="#agent-manager">agent-manager</a></li>
 <li><a href="#agenttrace">AgentTrace</a></li>
@@ -559,6 +560,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#evalid">evalid</a></li>
 <li><a href="#gptme">gptme</a></li>
 <li><a href="#hermes-agent">Hermes Agent</a></li>
+<li><a href="#jiva">Jiva</a></li>
 <li><a href="#lucinate">lucinate</a></li>
 <li><a href="#nanocoder">Nanocoder</a></li>
 <li><a href="#opus-manager">Opus Manager</a></li>
@@ -2751,6 +2753,17 @@ Here's an awesome list of AI agents:
 <p>jevme is a voice-controlled macOS agent that uses accessibility controls to operate apps, executes commands as the user speaks, and learns reusable tasks from demonstrations.</p>
 
 <p><a href="https://github.com/danielyedaniel/jevme">github</a></p>
+</div>
+
+### Jiva
+<div><a href="https://github.com/KarmaloopAI/Jiva"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/KarmaloopAI/Jiva"><img src="https://img.shields.io/github/stars/KarmaloopAI/Jiva?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/abi-chatterjee">@abi-chatterjee</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1039">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1067">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/KarmaloopAI">@KarmaloopAI</a></p>
+<p>🤖 AI Agents | 💻 Terminal-Friendly</p>
+
+<p>A terminal AI agent that supports multi-step tasks, a coding mode, skills, and MCP tools through OpenAI-compatible model providers.</p>
+
+<p><a href="https://github.com/KarmaloopAI/Jiva">github</a></p>
+<p><strong>Interfaces:</strong> CLI · MCP</p>
 </div>
 
 ### JobAppAgent

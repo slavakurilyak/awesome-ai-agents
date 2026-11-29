@@ -1017,6 +1017,19 @@
       ]
     },
     {
+      "project_id": "jiva-5fb9a5c6",
+      "submitted_by": [
+        {
+          "github_id": 35539779,
+          "login": "abi-chatterjee",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1039",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1067",
+          "at": "2026-11-25T13:02:21Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "jobappagent-e47a4af0",
       "submitted_by": [
         {
