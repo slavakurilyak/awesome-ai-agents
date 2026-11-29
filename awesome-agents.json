@@ -9357,6 +9357,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "o9-rd-mao-governance-397eb5c5",
+      "project": "O9-RD-MAO-Governance",
+      "project_description": "A CLI and workflow specification for coordinating software engineering agents. It checks stage transitions, validates baseline hashes, and guides review and quality assurance.",
+      "has_public_repository": true,
+      "categories": [
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Over9rowth/O9-RD-MAO-Governance",
+          "repository_owner": "Over9rowth",
+          "repository_owner_url": "https://github.com/Over9rowth",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:12:23Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

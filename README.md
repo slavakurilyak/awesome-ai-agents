@@ -515,11 +515,12 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔄 Flow Engineering (Platform Engineering) (5)</summary>
+<summary>🔄 Flow Engineering (Platform Engineering) (6)</summary>
 <ul>
 <li><a href="#covey">covey</a></li>
 <li><a href="#dspy">DSPY</a></li>
 <li><a href="#maestro">Maestro</a></li>
+<li><a href="#o9-rd-mao-governance">O9-RD-MAO-Governance</a></li>
 <li><a href="#rote">rote</a></li>
 <li><a href="#tale">Tale</a></li>
 </ul>
@@ -3250,6 +3251,16 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/nowork-studio/notfair-plugin">github</a></p>
 <p><strong>Capabilities:</strong> Audit SEO and GEO performance · Analyze and manage Google Ads · Analyze and manage Meta Ads · Review search and web analytics</p>
 <p><strong>Interfaces:</strong> Claude Code skills · Google Ads MCP · Meta Ads MCP · Google Search Console MCP · Google Analytics MCP</p>
+</div>
+
+### O9-RD-MAO-Governance
+<div><a href="https://github.com/Over9rowth/O9-RD-MAO-Governance"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Over9rowth/O9-RD-MAO-Governance"><img src="https://img.shields.io/github/stars/Over9rowth/O9-RD-MAO-Governance?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Over9rowth">@Over9rowth</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/910">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/910">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Over9rowth">@Over9rowth</a></p>
+<p>🔄 Flow Engineering (Platform Engineering)</p>
+
+<p>A CLI and workflow specification for coordinating software engineering agents. It checks stage transitions, validates baseline hashes, and guides review and quality assurance.</p>
+
+<p><a href="https://github.com/Over9rowth/O9-RD-MAO-Governance">github</a></p>
 </div>
 
 ### Observatory by The Context Company

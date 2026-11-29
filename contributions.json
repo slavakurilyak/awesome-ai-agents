@@ -1171,6 +1171,19 @@
       ]
     },
     {
+      "project_id": "o9-rd-mao-governance-397eb5c5",
+      "submitted_by": [
+        {
+          "github_id": 339502494,
+          "login": "Over9rowth",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/910",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/910",
+          "at": "2026-11-02T18:49:52Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "octomind-874fd462",
       "submitted_by": [
         {
