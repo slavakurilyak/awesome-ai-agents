@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (124)</summary>
+<summary>🤖 AI Agents (125)</summary>
 <ul>
 <li><a href="#actlet">Actlet</a></li>
 <li><a href="#agent-007">Agent 007</a></li>
@@ -130,6 +130,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#solveathome">solveathome</a></li>
 <li><a href="#somora">somora</a></li>
 <li><a href="#spaceapp">SpaceApp</a></li>
+<li><a href="#sqwakie">Sqwakie</a></li>
 <li><a href="#storyroute">StoryRoute</a></li>
 <li><a href="#strata">Strata</a></li>
 <li><a href="#synapse-messenger">Synapse Messenger</a></li>
@@ -539,7 +540,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔄 Flow Engineering (Platform Engineering) (8)</summary>
+<summary>🔄 Flow Engineering (Platform Engineering) (9)</summary>
 <ul>
 <li><a href="#covey">covey</a></li>
 <li><a href="#dspy">DSPY</a></li>
@@ -548,6 +549,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#maestro">Maestro</a></li>
 <li><a href="#o9-rd-mao-governance">O9-RD-MAO-Governance</a></li>
 <li><a href="#rote">rote</a></li>
+<li><a href="#sqwakie">Sqwakie</a></li>
 <li><a href="#tale">Tale</a></li>
 </ul>
 </details>
@@ -4339,6 +4341,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/echennells/sparkbtcbot">github</a></p>
 <p><strong>Capabilities:</strong> Create and manage a self-custodial Spark wallet · Send and receive Bitcoin through Spark and Lightning · Pay L402 APIs and perform token or merchant transactions with policy checks</p>
 <p><strong>Interfaces:</strong> Claude Code plugin · npm package · Agent skill</p>
+</div>
+
+### Sqwakie
+<div><a href="https://github.com/alexcarney460-hue/walkie"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/alexcarney460-hue/walkie"><img src="https://img.shields.io/github/stars/alexcarney460-hue/walkie?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alexcarney460-hue">@alexcarney460-hue</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/798">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1073">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/alexcarney460-hue">@alexcarney460-hue</a></p>
+<p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
+
+<p>A coordination workspace for coding agents. It shows active agent sessions and lets agents and teammates exchange messages and task context through project boards and MCP.</p>
+
+<p><a href="https://github.com/alexcarney460-hue/walkie">github</a></p>
+<p><strong>Interfaces:</strong> Desktop app · MCP</p>
 </div>
 
 ### Stagehand
