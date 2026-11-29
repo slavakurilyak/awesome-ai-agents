@@ -259,6 +259,19 @@
       ]
     },
     {
+      "project_id": "agentry-86b05880",
+      "submitted_by": [
+        {
+          "github_id": 1169721,
+          "login": "dortort",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1025",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1072",
+          "at": "2026-11-23T14:23:28Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "agentwatch-b652004b",
       "submitted_by": [
         {

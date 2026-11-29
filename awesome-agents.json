@@ -9745,6 +9745,30 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "agentry-86b05880",
+      "project": "Agentry",
+      "project_description": "An end-to-end testing framework for agent CLIs, MCP servers, and skills. It drives agents, checks tool calls and filesystem effects, and supports replay in CI.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "interfaces": [
+        "CLI",
+        "TypeScript library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/dortort/agentry",
+          "repository_owner": "dortort",
+          "repository_owner_url": "https://github.com/dortort",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:06:21Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
