@@ -396,8 +396,9 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🛡️ Safety Guardrails (Safeguarding) (27)</summary>
+<summary>🛡️ Safety Guardrails (Safeguarding) (28)</summary>
 <ul>
+<li><a href="#aegis-shellguard">Aegis Shellguard</a></li>
 <li><a href="#agent-express">Agent Express</a></li>
 <li><a href="#agent-stack">Agent Stack</a></li>
 <li><a href="#agent-trust-stack-mcp-server">Agent Trust Stack MCP Server</a></li>
@@ -713,6 +714,17 @@ Here's an awesome list of AI agents:
 <p>Actlet is a personal AI agent that remembers, schedules, browses, and learns. It is approval-gated and local-first, with a scheduler, a learning loop, Telegram and MCP integrations, and Gmail and calendar built in.</p>
 
 <p><a href="https://github.com/hydope/actlet">github</a></p>
+</div>
+
+### Aegis Shellguard
+<div><a href="https://github.com/IliasAlmerekov/aegis-shellguard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/IliasAlmerekov/aegis-shellguard"><img src="https://img.shields.io/github/stars/IliasAlmerekov/aegis-shellguard?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/IliasAlmerekov">@IliasAlmerekov</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1046">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1065">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/IliasAlmerekov">@IliasAlmerekov</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Shell policy hooks for coding agents that pause recognized destructive commands for approval and take a best-effort snapshot for rollback.</p>
+
+<p><a href="https://github.com/IliasAlmerekov/aegis-shellguard">github</a></p>
+<p><strong>Interfaces:</strong> CLI · Agent hooks</p>
 </div>
 
 ### AGBoss
