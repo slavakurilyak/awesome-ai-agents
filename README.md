@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (116)</summary>
+<summary>🤖 AI Agents (117)</summary>
 <ul>
 <li><a href="#actlet">Actlet</a></li>
 <li><a href="#agent-007">Agent 007</a></li>
@@ -57,6 +57,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#calai">Cal.ai</a></li>
 <li><a href="#cerebrumkit">CerebrumKit</a></li>
 <li><a href="#cline">Cline</a></li>
+<li><a href="#concord">Concord</a></li>
 <li><a href="#continue">Continue</a></li>
 <li><a href="#corellis">Corellis</a></li>
 <li><a href="#corvinos">CorvinOS</a></li>
@@ -578,7 +579,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔌 MCP Servers (37)</summary>
+<summary>🔌 MCP Servers (38)</summary>
 <ul>
 <li><a href="#agentservices">AgentServices</a></li>
 <li><a href="#ai-for-database-mcp-server">AI for Database MCP Server</a></li>
@@ -587,6 +588,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#bestprice-mcp">BestPrice MCP</a></li>
 <li><a href="#busabase">Busabase</a></li>
 <li><a href="#ceki-mcp-server">Ceki MCP Server</a></li>
+<li><a href="#concord">Concord</a></li>
 <li><a href="#context7">Context7</a></li>
 <li><a href="#court-rules">Court Rules</a></li>
 <li><a href="#cowork-by-slashman413">Cowork by slashman413</a></li>
@@ -1801,6 +1803,16 @@ Here's an awesome list of AI agents:
 <p>Cognee is an open-source framework aimed at simplifying data processing for large language models (LLMs) by creating knowledge graphs and data models, offering tools for information addition, knowledge creation, and similarity-based search</p>
 
 <p><a href="https://github.com/topoteretes/cognee">github</a></p>
+</div>
+
+### Concord
+<div><a href="https://github.com/Get-Concord-AI/concord-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Get-Concord-AI/concord-mcp"><img src="https://img.shields.io/github/stars/Get-Concord-AI/concord-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alexechoi">@alexechoi</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/792">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/792">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Get-Concord-AI">@Get-Concord-AI</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>Concord: local-first coordination layer (MCP server) that lets multiple coding agents share presence, claims, messages, handoffs and review packets.</p>
+
+<p><a href="https://github.com/Get-Concord-AI/concord-mcp">github</a></p>
 </div>
 
 ### ConnectOnion

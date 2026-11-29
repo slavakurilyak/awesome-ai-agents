@@ -528,6 +528,19 @@
       ]
     },
     {
+      "project_id": "concord-546aa40c",
+      "submitted_by": [
+        {
+          "github_id": 64334999,
+          "login": "alexechoi",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/792",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/792",
+          "at": "2026-10-16T13:57:02Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "court-rules-135414f1",
       "submitted_by": [
         {
