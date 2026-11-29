@@ -521,6 +521,19 @@
       ]
     },
     {
+      "project_id": "open-resume-agent-ora-e69075b4",
+      "submitted_by": [
+        {
+          "github_id": 12403937,
+          "login": "sangameshh",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/979",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/979",
+          "at": "2026-11-17T08:24:19Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "openagent-01756aa9",
       "submitted_by": [
         {
