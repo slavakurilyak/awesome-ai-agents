@@ -585,7 +585,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔌 MCP Servers (38)</summary>
+<summary>🔌 MCP Servers (39)</summary>
 <ul>
 <li><a href="#agentservices">AgentServices</a></li>
 <li><a href="#ai-for-database-mcp-server">AI for Database MCP Server</a></li>
@@ -603,6 +603,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#fax-for-agents">Fax for Agents</a></li>
 <li><a href="#fsb-full-self-browsing">FSB (Full Self Browsing)</a></li>
 <li><a href="#github-mcp-server">GitHub MCP Server</a></li>
+<li><a href="#global-law">Global law</a></li>
 <li><a href="#hermes-plant">Hermes Plant</a></li>
 <li><a href="#heym">Heym</a></li>
 <li><a href="#human-pages-mcp-server">Human Pages MCP Server</a></li>
@@ -2332,6 +2333,16 @@ Here's an awesome list of AI agents:
 <p>GitHub's official MCP server lets AI agents work with repositories, issues, pull requests, Actions, and code security through the Model Context Protocol.</p>
 
 <p><a href="https://github.com/github/github-mcp-server">github</a></p>
+</div>
+
+### Global law
+<div><a href="https://github.com/lexifina/global-law"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lexifina/global-law"><img src="https://img.shields.io/github/stars/lexifina/global-law?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alan-yahya">@alan-yahya</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/951">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/951">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lexifina">@lexifina</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>An MCP server for searching and comparing dated versions of legislation, reading provisions, and checking citations. The public repository includes the local server implementation and legal corpora.</p>
+
+<p><a href="https://github.com/lexifina/global-law">github</a></p>
 </div>
 
 ### GolemCore Bot
