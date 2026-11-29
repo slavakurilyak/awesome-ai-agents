@@ -2012,6 +2012,19 @@
       ]
     },
     {
+      "project_id": "xmcp-docs-4c8c5cc2",
+      "submitted_by": [
+        {
+          "github_id": 13522179,
+          "login": "ragojose",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1005",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1069",
+          "at": "2026-11-21T14:02:38Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "youtube-skills-for-ai-agents-4c99b1e9",
       "submitted_by": [
         {

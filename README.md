@@ -604,7 +604,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔌 MCP Servers (39)</summary>
+<summary>🔌 MCP Servers (40)</summary>
 <ul>
 <li><a href="#agentservices">AgentServices</a></li>
 <li><a href="#ai-for-database-mcp-server">AI for Database MCP Server</a></li>
@@ -645,6 +645,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#threews">three.ws</a></li>
 <li><a href="#upload-post-mcp">Upload-Post MCP</a></li>
 <li><a href="#wa-mcp">WA MCP</a></li>
+<li><a href="#xmcp-docs">xmcp Docs</a></li>
 </ul>
 </details>
 
@@ -4811,6 +4812,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/xmacna/funcionario-digital-agentget">github</a></p>
 <p><strong>Capabilities:</strong> Design lead qualification workflows · Define WhatsApp follow-up and handoff rules · Plan CRM data models and operating playbooks</p>
 <p><strong>Interfaces:</strong> AgentGet pack · Claude Code agent · Markdown instructions</p>
+</div>
+
+### xmcp Docs
+<div><a href="https://github.com/basementstudio/xmcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/basementstudio/xmcp"><img src="https://img.shields.io/github/stars/basementstudio/xmcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ragojose">@ragojose</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1005">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1069">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/basementstudio">@basementstudio</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>A documentation MCP server for the xmcp TypeScript framework. It lets agents search the docs, list pages, and retrieve individual pages.</p>
+
+<p><a href="https://github.com/basementstudio/xmcp">github</a></p>
+<p><strong>Interfaces:</strong> MCP</p>
 </div>
 
 ### YouTube Skills for AI Agents
