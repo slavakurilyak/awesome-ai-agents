@@ -15015,6 +15015,197 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "nia-d8eb8c23",
+      "project": "NIA",
+      "project_description": "A self-hosted writing workspace for preparing Substack drafts, reviewing research, and tracking publication activity.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/krapcys1-maker/nia-substack-agent",
+          "repository_owner": "krapcys1-maker",
+          "repository_owner_url": "https://github.com/krapcys1-maker",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T13:11:02Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "call-me-d8d2129e",
+      "project": "call-me",
+      "project_description": "A coding-agent plugin that lets an agent contact its user by phone when a workflow needs their attention.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Phone Calling"
+      ],
+      "interfaces": [
+        "Agent plugin",
+        "Phone"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/radres/call-me",
+          "repository_owner": "radres",
+          "repository_owner_url": "https://github.com/radres",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T13:11:03Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "apex-treasury-operator-33e005cc",
+      "project": "APEX Treasury Operator",
+      "project_description": "An agent workflow for recording activity and applying configured controls to a treasury on Circle’s Arc network.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/apexfaucet-hub/apex-treasury-operator",
+          "repository_owner": "apexfaucet-hub",
+          "repository_owner_url": "https://github.com/apexfaucet-hub",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T13:11:04Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-state-stack-831f5795",
+      "project": "Agent State Stack",
+      "project_description": "A toolkit for carrying shared project state between coding agents, with session handoff and views of tasks and dependencies.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "Agent hooks",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/rui08984-dot/agent-state-stack",
+          "repository_owner": "rui08984-dot",
+          "repository_owner_url": "https://github.com/rui08984-dot",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T13:11:05Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "sahkarmi-d380d360",
+      "project": "Sahkarmi",
+      "project_description": "A desktop workspace for running agents that work with local Windows apps and files and can pause for user approval.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Windows app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ganguydhrubo/Sahkarmi",
+          "repository_owner": "ganguydhrubo",
+          "repository_owner_url": "https://github.com/ganguydhrubo",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T13:11:06Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "provared-500b3eaf",
+      "project": "Provared",
+      "project_description": "A permission and receipt layer for recording which agent operations were authorized and what occurred during execution.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Standardization"
+      ],
+      "interfaces": [
+        "MCP",
+        "Protocol"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/provared/provared",
+          "repository_owner": "provared",
+          "repository_owner_url": "https://github.com/provared",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T13:11:07Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "solenta-2ba4770e",
+      "project": "Solenta",
+      "project_description": "A desktop workspace for running coding agents in parallel, with Git worktrees and shared project context.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/currentbits/solenta",
+          "repository_owner": "currentbits",
+          "repository_owner_url": "https://github.com/currentbits",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T13:11:08Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "revnu-agent-skills-48521ad2",
+      "project": "Revnu Agent Skills",
+      "project_description": "Public agent skills and plugins for research, outreach planning, and reviewing growth work through Revnu integrations.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Agent skills",
+        "Agent plugin"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/revnu-app/revnu-plugin",
+          "repository_owner": "revnu-app",
+          "repository_owner_url": "https://github.com/revnu-app",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T13:11:10Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
