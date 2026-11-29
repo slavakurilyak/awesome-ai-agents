@@ -143,6 +143,19 @@
       ]
     },
     {
+      "project_id": "bestprice-mcp-54a74306",
+      "submitted_by": [
+        {
+          "github_id": 796530,
+          "login": "phaistonian",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/879",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/879",
+          "at": "2026-10-29T13:56:37Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "blackvault-a88fc265",
       "submitted_by": [
         {
