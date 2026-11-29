@@ -1403,6 +1403,19 @@
       ]
     },
     {
+      "project_id": "scalekit-mcp-server-35edb591",
+      "submitted_by": [
+        {
+          "github_id": 279615021,
+          "login": "nishantchoudhary-sketch",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/747",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/747",
+          "at": "2026-10-12T10:49:41Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "seonix-seo-mcp-bb6d6fe0",
       "submitted_by": [
         {
