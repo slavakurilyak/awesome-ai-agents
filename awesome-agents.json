@@ -9481,6 +9481,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "global-law-7234c17b",
+      "project": "Global law",
+      "project_description": "An MCP server for searching and comparing dated versions of legislation, reading provisions, and checking citations. The public repository includes the local server implementation and legal corpora.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/lexifina/global-law",
+          "repository_owner": "lexifina",
+          "repository_owner_url": "https://github.com/lexifina",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:26:45Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
