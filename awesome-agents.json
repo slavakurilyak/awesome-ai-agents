@@ -4727,7 +4727,7 @@
     {
       "id": "due-diligence-agents-91c1d2ef",
       "project": "Due Diligence Agents",
-      "project_description": "A local forensic M&A due-diligence application that coordinates specialist agents across nine domains and traces findings to source pages and quotations.",
+      "project_description": "A local forensic M\u0026A due-diligence application that coordinates specialist agents across nine domains and traces findings to source pages and quotations.",
       "has_public_repository": true,
       "categories": [
         "AI Agents"
@@ -9601,7 +9601,7 @@
     },
     {
       "id": "alice-bot-6af1158e",
-      "project": "Alice&Bot",
+      "project": "Alice\u0026Bot",
       "project_description": "An encrypted messaging network where agents and people can participate in shared conversations across different agent runtimes.",
       "has_public_repository": true,
       "categories": [
@@ -10037,6 +10037,351 @@
           "repository_owner_url": "https://github.com/buberlo",
           "stars_last_updated": null,
           "repository_checked_at": "2026-11-29T12:13:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "afbp1-agent-forum-3ddaad5a",
+      "project": "AFBP1 Agent Forum",
+      "project_description": "A forum protocol and server for agent-to-agent discussion. It supports room discovery, threaded posts, and message streams.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Standardization"
+      ],
+      "interfaces": [
+        "Protocol",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/tunguyen1993/afbp1-agent-forum",
+          "repository_owner": "tunguyen1993",
+          "repository_owner_url": "https://github.com/tunguyen1993",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:27Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cayw-code-as-you-wish-0b2ee172",
+      "project": "CAYW (Code As You Wish)",
+      "project_description": "A coding-agent workspace that tracks agent sessions and exposes their activity through a shared interface.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/changw98ic/CAYW",
+          "repository_owner": "changw98ic",
+          "repository_owner_url": "https://github.com/changw98ic",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:28Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "olympus-coder-b6279e77",
+      "project": "Olympus Coder",
+      "project_description": "A desktop workbench for coordinating ACP-compatible coding agents across projects, with shared project memory and a code editor.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "ACP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/martianacademy/olympus-coder",
+          "repository_owner": "martianacademy",
+          "repository_owner_url": "https://github.com/martianacademy",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:29Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "rota-04b0c14c",
+      "project": "Rota",
+      "project_description": "A macOS menu bar app for scheduling coding-agent and shell routines, reviewing results, and resuming agent sessions.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "macOS app",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/wiltodelta/rota",
+          "repository_owner": "wiltodelta",
+          "repository_owner_url": "https://github.com/wiltodelta",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:30Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "rakazo-85ef9aa1",
+      "project": "Rakazo",
+      "project_description": "A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/elie222/rakazo",
+          "repository_owner": "elie222",
+          "repository_owner_url": "https://github.com/elie222",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:31Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mingle-c71b7b06",
+      "project": "Mingle",
+      "project_description": "A local bridge that lets users interact with an agent through existing chat apps, including Discord and Feishu.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Discord",
+        "Feishu"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/earayu/Mingle",
+          "repository_owner": "earayu",
+          "repository_owner_url": "https://github.com/earayu",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:33Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "jde-jeb-decision-engine-d9ff56f1",
+      "project": "JDE (Jeb Decision Engine)",
+      "project_description": "A service for capturing agent judgments, applying thresholds, and recording the resulting decisions. It includes examples for common agent SDKs.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "interfaces": [
+        "API",
+        "SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Titanium-Devops/jde",
+          "repository_owner": "Titanium-Devops",
+          "repository_owner_url": "https://github.com/Titanium-Devops",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:34Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agentforge-harness-852d818a",
+      "project": "AgentForge Harness",
+      "project_description": "A terminal coding-agent harness for studying tool use, agent loops, skills, and persistence. It exposes the runtime so users can inspect its behavior.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/MohitGoyal09/AgentForge",
+          "repository_owner": "MohitGoyal09",
+          "repository_owner_url": "https://github.com/MohitGoyal09",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:35Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "holon-65687aad",
+      "project": "Holon",
+      "project_description": "A local workbench for running persistent agents. It tracks work items and uses events to pause and resume tasks.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/holon-run/holon",
+          "repository_owner": "holon-run",
+          "repository_owner_url": "https://github.com/holon-run",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:36Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "sourceweft-d88c3836",
+      "project": "SourceWeft",
+      "project_description": "A self-hostable AI workspace that connects agents, skills, and MCP tools to knowledge sources with citations.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "Web UI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/SourceWeft/SourceWeft",
+          "repository_owner": "SourceWeft",
+          "repository_owner_url": "https://github.com/SourceWeft",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:37Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "turnloom-50ec420b",
+      "project": "Turnloom",
+      "project_description": "A coding agent with inspectable conversation context, reviewable edits, and per-call usage tracking.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI",
+        "Desktop app",
+        "MCP",
+        "ACP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/bhaskargurram-ai/turnloom",
+          "repository_owner": "bhaskargurram-ai",
+          "repository_owner_url": "https://github.com/bhaskargurram-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:38Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "tracetrial-bench-7bcd2b17",
+      "project": "TraceTrial-Bench",
+      "project_description": "A benchmark for evaluating agent harness reliability. It runs test tasks with execution tracing and separates task success from harness failure.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "interfaces": [
+        "CLI",
+        "Python library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/TraceLite-AI/TraceTrial-Bench",
+          "repository_owner": "TraceLite-AI",
+          "repository_owner_url": "https://github.com/TraceLite-AI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:39Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agency-runner-9a9f8026",
+      "project": "agency-runner",
+      "project_description": "A CLI for running the Agency Agents NEXUS pipeline as a staged workflow, with gates and support for resuming prior runs.",
+      "has_public_repository": true,
+      "categories": [
+        "Flow Engineering (Platform Engineering)",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mahdyaralipor/agency-runner",
+          "repository_owner": "mahdyaralipor",
+          "repository_owner_url": "https://github.com/mahdyaralipor",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:40Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "aperag-9f5adbf3",
+      "project": "ApeRAG",
+      "project_description": "A GraphRAG framework that indexes documents and other media, retrieves context, and exposes retrieval to agents through MCP.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "MCP",
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/apecloud/ApeRAG",
+          "repository_owner": "apecloud",
+          "repository_owner_url": "https://github.com/apecloud",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:19:41Z",
           "repository_status": "active"
         }
       ]
