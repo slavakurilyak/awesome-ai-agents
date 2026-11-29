@@ -855,6 +855,19 @@
       ]
     },
     {
+      "project_id": "jobappagent-e47a4af0",
+      "submitted_by": [
+        {
+          "github_id": 24986539,
+          "login": "vaibhavarora14",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/831",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/831",
+          "at": "2026-10-22T07:57:54Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "kith-14a88fd8",
       "submitted_by": [
         {
