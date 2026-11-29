@@ -324,6 +324,13 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
+<summary>📱 Mobile-Friendly Frameworks (1)</summary>
+<ul>
+<li><a href="#cawide">Cawide</a></li>
+</ul>
+</details>
+
+<details>
 <summary>📞 Phone Calling (1)</summary>
 <ul>
 <li><a href="#call4me">call4me</a></li>
@@ -533,13 +540,14 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>💻 Terminal-Friendly (20)</summary>
+<summary>💻 Terminal-Friendly (21)</summary>
 <ul>
 <li><a href="#agent-manager">agent-manager</a></li>
 <li><a href="#agenttrace">AgentTrace</a></li>
 <li><a href="#anus">ANUS</a></li>
 <li><a href="#atomic-agent">Atomic Agent</a></li>
 <li><a href="#ax">ax</a></li>
+<li><a href="#cawide">Cawide</a></li>
 <li><a href="#coven">Coven</a></li>
 <li><a href="#evalid">evalid</a></li>
 <li><a href="#gptme">gptme</a></li>
@@ -1713,6 +1721,17 @@ Here's an awesome list of AI agents:
 <p>CAMEL (Communicative Agents for Mind Exploration of Large Language Model Society) is an open-source library designed for studying autonomous and communicative agents, facilitating research in understanding their behaviors, capabilities, and potential risks through scalable techniques and cooperative frameworks, including role-playing, with extensive documentation, examples, and datasets, while also supporting integration with open-source models as backends for diverse applications</p>
 
 <p><a href="https://github.com/camel-ai/camel">github</a> | <a href="https://github.com/camel-ai">github profile</a></p>
+</div>
+
+### Cawide
+<div><a href="https://github.com/Hermillon/cawide"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Hermillon/cawide"><img src="https://img.shields.io/github/stars/Hermillon/cawide?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/longd2k3">@longd2k3</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1055">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1063">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Hermillon">@Hermillon</a></p>
+<p>📱 Mobile-Friendly Frameworks | 💻 Terminal-Friendly</p>
+
+<p>An iPhone app and CLI for controlling coding agents running on a computer. It exposes terminal sessions, files, Git review, and local previews.</p>
+
+<p><a href="https://github.com/Hermillon/cawide">github</a></p>
+<p><strong>Interfaces:</strong> iPhone app · CLI</p>
 </div>
 
 ### Ceki MCP Server
