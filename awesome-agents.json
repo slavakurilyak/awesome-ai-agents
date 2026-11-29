@@ -9483,6 +9483,26 @@
       ]
     },
     {
+      "id": "global-law-7234c17b",
+      "project": "Global law",
+      "project_description": "An MCP server for searching and comparing dated versions of legislation, reading provisions, and checking citations. The public repository includes the local server implementation and legal corpora.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/lexifina/global-law",
+          "repository_owner": "lexifina",
+          "repository_owner_url": "https://github.com/lexifina",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:26:45Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "sol-next-95097cc8",
       "project": "Sol Next",
       "project_description": "An Android AI agent for running scheduled and on-demand tasks across apps. It uses a Rust runtime and Kotlin Android app with a managed background display.",
@@ -9501,7 +9521,7 @@
           "repository_owner": "chongyangzhang92-hub",
           "repository_owner_url": "https://github.com/chongyangzhang92-hub",
           "stars_last_updated": null,
-          "repository_checked_at": "2026-11-29T11:20:56Z",
+          "repository_checked_at": "2026-11-29T11:27:19Z",
           "repository_status": "active"
         }
       ]
