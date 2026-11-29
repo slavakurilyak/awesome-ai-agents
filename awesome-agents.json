@@ -9794,6 +9794,276 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "seira-bot-78ebba57",
+      "project": "Seira.bot",
+      "project_description": "A desktop workspace for assigning roles and tasks to agents. It exposes task progress and agent actions for review.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/seira-bot/seira",
+          "repository_owner": "seira-bot",
+          "repository_owner_url": "https://github.com/seira-bot",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:12:54Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "apex-verify-3257b81d",
+      "project": "Apex Verify",
+      "project_description": "A CLI that derives verification checks from coding tasks and records whether changed behavior meets those checks.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/apex-engine-dev/apex-verify",
+          "repository_owner": "apex-engine-dev",
+          "repository_owner_url": "https://github.com/apex-engine-dev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:12:55Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "seekter-62994fcd",
+      "project": "Seekter",
+      "project_description": "A job-search agent for Claude Code that filters postings against user-defined rules and keeps a Markdown record of applications and skips.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Agent skill",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/selfishprimate/seekter",
+          "repository_owner": "selfishprimate",
+          "repository_owner_url": "https://github.com/selfishprimate",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:12:56Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "alphasift-837aaa9c",
+      "project": "AlphaSift",
+      "project_description": "A stock-screening toolkit with configurable filters and MCP tools for querying public market data and screening results.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ZhuLinsen/alphasift",
+          "repository_owner": "ZhuLinsen",
+          "repository_owner_url": "https://github.com/ZhuLinsen",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:12:57Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-first-browse-0e2854ce",
+      "project": "Agent First Browse",
+      "project_description": "A browser agent that navigates webpages and interacts with page elements through MCP or command-line controls.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Web Browsing Frameworks"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/SandeepAi369/Agent-first-browse",
+          "repository_owner": "SandeepAi369",
+          "repository_owner_url": "https://github.com/SandeepAi369",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:12:58Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "engineering-corpus-6467985d",
+      "project": "Engineering Corpus",
+      "project_description": "A research toolkit for finding how public software projects solved engineering problems. It cites exact source locations at pinned commits and records license information.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ymcbzrgn/engineering-corpus",
+          "repository_owner": "ymcbzrgn",
+          "repository_owner_url": "https://github.com/ymcbzrgn",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:12:59Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "farna-control-16f9a65c",
+      "project": "Farna Control",
+      "project_description": "A platform for coordinating agent delivery workflows with human approvals and evaluation gates.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/farnalabs/farna-control",
+          "repository_owner": "farnalabs",
+          "repository_owner_url": "https://github.com/farnalabs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:13:00Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "echoos-26089de9",
+      "project": "EchoOS",
+      "project_description": "A voice-native runtime that connects speech-to-speech models to MCP services and can require a spoken confirmation before write actions.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Real-Time"
+      ],
+      "interfaces": [
+        "Voice",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/justDance-everybody/EchoOS",
+          "repository_owner": "justDance-everybody",
+          "repository_owner_url": "https://github.com/justDance-everybody",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:13:04Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "rocketride-de9ec0b2",
+      "project": "RocketRide",
+      "project_description": "A runtime for building and deploying agent workflows, with tooling to configure pipelines and inspect their execution.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "SDK",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/rocketride-org/rocketride-server",
+          "repository_owner": "rocketride-org",
+          "repository_owner_url": "https://github.com/rocketride-org",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:13:08Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "channelgate-99dea77a",
+      "project": "ChannelGate",
+      "project_description": "A self-hosted gateway that runs coding agents from team chat. It isolates agent sessions by conversation and supports persistent memory, tools, and scheduled work.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Slack",
+        "Microsoft Teams",
+        "Google Chat",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/makeitfutureDev/channelgate",
+          "repository_owner": "makeitfutureDev",
+          "repository_owner_url": "https://github.com/makeitfutureDev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:13:11Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "aaf-gate-1a6a7fb8",
+      "project": "aaf-gate",
+      "project_description": "A deterministic policy gate for agent runtimes. It checks tool calls against rules and limits, provides a kill switch, and records decisions in an audit log.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "Agent hooks",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/buberlo/aaf-gate",
+          "repository_owner": "buberlo",
+          "repository_owner_url": "https://github.com/buberlo",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:13:13Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
