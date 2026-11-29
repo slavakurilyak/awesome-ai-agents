@@ -587,6 +587,19 @@
       ]
     },
     {
+      "project_id": "dc-hub-3ce3db01",
+      "submitted_by": [
+        {
+          "github_id": 249713699,
+          "login": "azmartone67",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/813",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/813",
+          "at": "2026-10-19T15:50:30Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "edgrapi-abb250f1",
       "submitted_by": [
         {
