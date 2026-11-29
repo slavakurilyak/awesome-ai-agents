@@ -788,6 +788,19 @@
       ]
     },
     {
+      "project_id": "seonix-seo-mcp-bb6d6fe0",
+      "submitted_by": [
+        {
+          "github_id": 66137293,
+          "login": "pahaa97",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/817",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/817",
+          "at": "2026-10-20T01:35:36Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "since-cutoff-bee823f6",
       "submitted_by": [
         {
