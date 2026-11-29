@@ -298,6 +298,19 @@
       ]
     },
     {
+      "project_id": "alice-bot-6af1158e",
+      "submitted_by": [
+        {
+          "github_id": 2490655,
+          "login": "uriva",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1048",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1066",
+          "at": "2026-11-26T13:58:13Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "anus-08571b9e",
       "submitted_by": [
         {
