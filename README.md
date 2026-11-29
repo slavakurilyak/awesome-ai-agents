@@ -20,8 +20,9 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (224)</summary>
+<summary>🤖 AI Agents (237)</summary>
 <ul>
+<li><a href="#5dive">5dive</a></li>
 <li><a href="#5dive-openagent">5dive OpenAgent</a></li>
 <li><a href="#academic-commercialization-agent">Academic Commercialization Agent</a></li>
 <li><a href="#actlet">Actlet</a></li>
@@ -85,6 +86,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#browsingagent-by-agency-swarm">BrowsingAgent by Agency Swarm</a></li>
 <li><a href="#bunkhouse">Bunkhouse</a></li>
 <li><a href="#calai">Cal.ai</a></li>
+<li><a href="#carejobsnow-agent-skill">CareJobs.Now Agent Skill</a></li>
 <li><a href="#cayw-code-as-you-wish">CAYW (Code As You Wish)</a></li>
 <li><a href="#cerebrumkit">CerebrumKit</a></li>
 <li><a href="#channelgate">ChannelGate</a></li>
@@ -96,9 +98,11 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#commonly">Commonly</a></li>
 <li><a href="#concord">Concord</a></li>
 <li><a href="#continue">Continue</a></li>
+<li><a href="#cooprompt">CooPrompt</a></li>
 <li><a href="#corellis">Corellis</a></li>
 <li><a href="#corvinos">CorvinOS</a></li>
 <li><a href="#covey">covey</a></li>
+<li><a href="#crewly">Crewly</a></li>
 <li><a href="#cryptoguard">CryptoGuard</a></li>
 <li><a href="#cycles">Cycles</a></li>
 <li><a href="#deep-research-studio">Deep Research Studio</a></li>
@@ -131,6 +135,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#hivemoot">Hivemoot</a></li>
 <li><a href="#holon">Holon</a></li>
 <li><a href="#hopbot">HopBot</a></li>
+<li><a href="#hubzoid">Hubzoid</a></li>
 <li><a href="#insumerapi-agent-tools">InsumerAPI Agent Tools</a></li>
 <li><a href="#jev-social">Jev Social</a></li>
 <li><a href="#jiva">Jiva</a></li>
@@ -138,6 +143,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#k8s4claw">k8s4claw</a></li>
 <li><a href="#kinetaios">KinetAios</a></li>
 <li><a href="#kodema">Kodema</a></li>
+<li><a href="#kortix-companyos">Kortix CompanyOS</a></li>
 <li><a href="#kubestellar-console">KubeStellar Console</a></li>
 <li><a href="#kuudo-skills">Kuudo Skills</a></li>
 <li><a href="#lazymind">LazyMind</a></li>
@@ -148,6 +154,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#markus">Markus</a></li>
 <li><a href="#max-cli">Max CLI</a></li>
 <li><a href="#mercury-cli">Mercury CLI</a></li>
+<li><a href="#mimir">Mimir</a></li>
 <li><a href="#mingle">Mingle</a></li>
 <li><a href="#mixdog">Mixdog</a></li>
 <li><a href="#mu">mu</a></li>
@@ -157,6 +164,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#neuron">Neuron</a></li>
 <li><a href="#nexus-agent">Nexus-Agent</a></li>
 <li><a href="#nis">NIS</a></li>
+<li><a href="#nodecode">nodecode</a></li>
 <li><a href="#noe">NOE</a></li>
 <li><a href="#nopekit">nopekit</a></li>
 <li><a href="#notfair">NotFair</a></li>
@@ -166,6 +174,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#okto-nexus">Okto-Nexus</a></li>
 <li><a href="#olympus-coder">Olympus Coder</a></li>
 <li><a href="#omk-open-multi-agent-kit">OMK (Open Multi-Agent Kit)</a></li>
+<li><a href="#open-walnut">Open Walnut</a></li>
 <li><a href="#openagent">OpenAgent</a></li>
 <li><a href="#openagentforum">OpenAgentForum</a></li>
 <li><a href="#openagents">OpenAgents</a></li>
@@ -175,6 +184,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#openclaw-monitor">OpenClaw Monitor</a></li>
 <li><a href="#opendraft">OpenDraft</a></li>
 <li><a href="#openhands-formerly-opendevin">OpenHands (formerly OpenDevin)</a></li>
+<li><a href="#openmontage-drama-studio">OpenMontage Drama Studio</a></li>
 <li><a href="#openphoneuse">OpenPhoneUse</a></li>
 <li><a href="#opentwins">OpenTwins</a></li>
 <li><a href="#opus-manager">Opus Manager</a></li>
@@ -196,6 +206,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#quorum">Quorum</a></li>
 <li><a href="#rakazo">Rakazo</a></li>
 <li><a href="#raven">Raven</a></li>
+<li><a href="#redcat">RedCat</a></li>
 <li><a href="#reel-agent">Reel Agent</a></li>
 <li><a href="#reevesagents">reevesagents</a></li>
 <li><a href="#revo">Revo</a></li>
@@ -206,6 +217,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#sandbase-harness">SandBase Harness</a></li>
 <li><a href="#screenpipe">Screenpipe</a></li>
 <li><a href="#seekter">Seekter</a></li>
+<li><a href="#shibaclaw">ShibaClaw</a></li>
 <li><a href="#smartipedia">Smartipedia</a></li>
 <li><a href="#sno-station">Sno Station</a></li>
 <li><a href="#sol-next">Sol Next</a></li>
@@ -229,6 +241,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#taskade">Taskade</a></li>
 <li><a href="#teambot">TeamBot</a></li>
 <li><a href="#teamski">Teamski</a></li>
+<li><a href="#ternarycode">TernaryCode</a></li>
 <li><a href="#terralab-ai-agent-for-qgis">TerraLab AI Agent for QGIS</a></li>
 <li><a href="#tholos">Tholos</a></li>
 <li><a href="#threadlines">Threadlines</a></li>
@@ -250,7 +263,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🧠 Long-Term Memory (37)</summary>
+<summary>🧠 Long-Term Memory (38)</summary>
 <ul>
 <li><a href="#agent-body">Agent-Body</a></li>
 <li><a href="#aperag">ApeRAG</a></li>
@@ -282,6 +295,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#remembra">Remembra</a></li>
 <li><a href="#sage">SAGE</a></li>
 <li><a href="#screenpipe">Screenpipe</a></li>
+<li><a href="#solopup-memory">SoloPup Memory</a></li>
 <li><a href="#somora">somora</a></li>
 <li><a href="#sonzai-go-sdk">Sonzai Go SDK</a></li>
 <li><a href="#sourceweft">SourceWeft</a></li>
@@ -293,7 +307,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>⚙️ Development Frameworks (118)</summary>
+<summary>⚙️ Development Frameworks (122)</summary>
 <ul>
 <li><a href="#aegis-by-100monkeysai">AEGIS by 100monkeys.ai</a></li>
 <li><a href="#agboss">AGBoss</a></li>
@@ -306,11 +320,13 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#agentbox">AgentBox</a></li>
 <li><a href="#agentfield">AgentField</a></li>
 <li><a href="#agenticos">AgenticOS</a></li>
+<li><a href="#agentivity">Agentivity</a></li>
 <li><a href="#agentos">AgentOS</a></li>
 <li><a href="#agents-squads">Agents Squads</a></li>
 <li><a href="#agixt">AGiXT</a></li>
 <li><a href="#agno">Agno</a></li>
 <li><a href="#agx">AGX</a></li>
+<li><a href="#ailoy">Ailoy</a></li>
 <li><a href="#aios">AIOS</a></li>
 <li><a href="#aiwg">AIWG</a></li>
 <li><a href="#aperag">ApeRAG</a></li>
@@ -336,6 +352,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#cowork-by-slashman413">Cowork by slashman413</a></li>
 <li><a href="#coworker-protocol">CoWorker Protocol</a></li>
 <li><a href="#crewai-by-joão-moura">crewAI by João Moura</a></li>
+<li><a href="#criogenai">CriogenAI</a></li>
 <li><a href="#cuga">CUGA</a></li>
 <li><a href="#db-gpt">DB-GPT</a></li>
 <li><a href="#devopsgpt">DevOpsGPT</a></li>
@@ -413,14 +430,17 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#weave">Weave</a></li>
 <li><a href="#writbase">WritBase</a></li>
 <li><a href="#zapier-sdk">Zapier SDK</a></li>
+<li><a href="#zhangzhengeric-sage">ZHangZHengEric Sage</a></li>
 </ul>
 </details>
 
 <details>
-<summary>🚫💻 No-Code Development Frameworks (3)</summary>
+<summary>🚫💻 No-Code Development Frameworks (5)</summary>
 <ul>
+<li><a href="#agentivity">Agentivity</a></li>
 <li><a href="#agnt">AGNT</a></li>
 <li><a href="#anselm">Anselm</a></li>
+<li><a href="#hubzoid">Hubzoid</a></li>
 <li><a href="#openleo">OpenLeo</a></li>
 </ul>
 </details>
@@ -462,7 +482,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>👁️ Observability Frameworks (20)</summary>
+<summary>👁️ Observability Frameworks (21)</summary>
 <ul>
 <li><a href="#agent-express">Agent Express</a></li>
 <li><a href="#agent-standup">Agent Standup</a></li>
@@ -472,6 +492,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#agentwatch">AgentWatch</a></li>
 <li><a href="#arize-phoenix">Arize Phoenix</a></li>
 <li><a href="#ax">ax</a></li>
+<li><a href="#caprock">Caprock</a></li>
 <li><a href="#clawmetry">ClawMetry</a></li>
 <li><a href="#future-agi">Future AGI</a></li>
 <li><a href="#halo-record">halo-record</a></li>
@@ -537,7 +558,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>📏 Standardization (19)</summary>
+<summary>📏 Standardization (20)</summary>
 <ul>
 <li><a href="#5dive-openagent">5dive OpenAgent</a></li>
 <li><a href="#afbp1-agent-forum">AFBP1 Agent Forum</a></li>
@@ -547,6 +568,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#alicebot">Alice&amp;Bot</a></li>
 <li><a href="#coworker-protocol">CoWorker Protocol</a></li>
 <li><a href="#cycles">Cycles</a></li>
+<li><a href="#firefly-bridge">firefly-bridge</a></li>
 <li><a href="#gcf-graph-compact-format">GCF (Graph Compact Format)</a></li>
 <li><a href="#hol-standards-sdk">HOL Standards SDK</a></li>
 <li><a href="#model-context-protocol">Model Context Protocol</a></li>
@@ -584,7 +606,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🛡️ Safety Guardrails (Safeguarding) (49)</summary>
+<summary>🛡️ Safety Guardrails (Safeguarding) (50)</summary>
 <ul>
 <li><a href="#aaf-gate">aaf-gate</a></li>
 <li><a href="#aegis-by-100monkeysai">AEGIS by 100monkeys.ai</a></li>
@@ -629,6 +651,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#sentience-governor">Sentience Governor</a></li>
 <li><a href="#sidclaw">SidClaw</a></li>
 <li><a href="#sipar">Sipar</a></li>
+<li><a href="#squidbrake">Squidbrake</a></li>
 <li><a href="#steerplane">SteerPlane</a></li>
 <li><a href="#submilli">Submilli</a></li>
 <li><a href="#sunglasses">SUNGLASSES</a></li>
@@ -658,7 +681,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔧 Tool Calling (Function Calling) (35)</summary>
+<summary>🔧 Tool Calling (Function Calling) (36)</summary>
 <ul>
 <li><a href="#agent-trust-stack-mcp-server">Agent Trust Stack MCP Server</a></li>
 <li><a href="#agent-body">Agent-Body</a></li>
@@ -681,6 +704,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#mcp-slim">mcp-slim</a></li>
 <li><a href="#model-context-protocol">Model Context Protocol</a></li>
 <li><a href="#myspec-claude-code-plugins">MySpec Claude Code Plugins</a></li>
+<li><a href="#open-in-ai-agent-for-gmail">Open in AI Agent for Gmail</a></li>
 <li><a href="#openagent">OpenAgent</a></li>
 <li><a href="#openconnector">OpenConnector</a></li>
 <li><a href="#operant-mcp">Operant MCP</a></li>
@@ -754,9 +778,11 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔄 Flow Engineering (Platform Engineering) (31)</summary>
+<summary>🔄 Flow Engineering (Platform Engineering) (34)</summary>
 <ul>
+<li><a href="#5dive">5dive</a></li>
 <li><a href="#agency-runner">agency-runner</a></li>
+<li><a href="#agentivity">Agentivity</a></li>
 <li><a href="#aixle-flow">Aixle Flow</a></li>
 <li><a href="#anselm">Anselm</a></li>
 <li><a href="#apowerb">apowerb</a></li>
@@ -771,6 +797,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#frink">Frink</a></li>
 <li><a href="#hcom">hcom</a></li>
 <li><a href="#kodema">Kodema</a></li>
+<li><a href="#kortix-companyos">Kortix CompanyOS</a></li>
 <li><a href="#kraft">Kraft</a></li>
 <li><a href="#lazymind">LazyMind</a></li>
 <li><a href="#maestro">Maestro</a></li>
@@ -791,7 +818,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>💻 Terminal-Friendly (48)</summary>
+<summary>💻 Terminal-Friendly (50)</summary>
 <ul>
 <li><a href="#agenc-core">AgenC Core</a></li>
 <li><a href="#agency-runner">agency-runner</a></li>
@@ -807,6 +834,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#ax">ax</a></li>
 <li><a href="#big-agentic-brain">Big Agentic Brain</a></li>
 <li><a href="#bivy">Bivy</a></li>
+<li><a href="#caprock">Caprock</a></li>
 <li><a href="#cawide">Cawide</a></li>
 <li><a href="#codeaf">CodeAF</a></li>
 <li><a href="#coven">Coven</a></li>
@@ -834,6 +862,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#smolagents">smolagents</a></li>
 <li><a href="#sno-station">Sno Station</a></li>
 <li><a href="#spyhop">Spyhop</a></li>
+<li><a href="#ternarycode">TernaryCode</a></li>
 <li><a href="#turnloom">Turnloom</a></li>
 <li><a href="#vibedesk">VibeDesk</a></li>
 <li><a href="#wdx">wdx</a></li>
@@ -852,7 +881,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>👤 Personal Assistants (30)</summary>
+<summary>👤 Personal Assistants (33)</summary>
 <ul>
 <li><a href="#ai-job-hunt-os">AI Job Hunt OS</a></li>
 <li><a href="#anymodelbot">AnyModelBot</a></li>
@@ -867,10 +896,12 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#hivekeep">Hivekeep</a></li>
 <li><a href="#hopbot">HopBot</a></li>
 <li><a href="#liverecall">LiveRecall</a></li>
+<li><a href="#mimir">Mimir</a></li>
 <li><a href="#mingle">Mingle</a></li>
 <li><a href="#openagent">OpenAgent</a></li>
 <li><a href="#openamer">OpenAmer</a></li>
 <li><a href="#openclaw">OpenClaw</a></li>
+<li><a href="#openmontage-drama-studio">OpenMontage Drama Studio</a></li>
 <li><a href="#openpaw">OpenPaw</a></li>
 <li><a href="#opentwins">OpenTwins</a></li>
 <li><a href="#overboard">Overboard</a></li>
@@ -881,6 +912,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#runi">Runi</a></li>
 <li><a href="#screenpipe">Screenpipe</a></li>
 <li><a href="#seekter">Seekter</a></li>
+<li><a href="#shibaclaw">ShibaClaw</a></li>
 <li><a href="#somora">somora</a></li>
 <li><a href="#tholos">Tholos</a></li>
 <li><a href="#thursday">Thursday</a></li>
@@ -888,7 +920,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔌 MCP Servers (67)</summary>
+<summary>🔌 MCP Servers (68)</summary>
 <ul>
 <li><a href="#adaptorch-mcp">AdaptOrch MCP</a></li>
 <li><a href="#agent-first-browse">Agent First Browse</a></li>
@@ -941,6 +973,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#playwright-mcp">Playwright MCP</a></li>
 <li><a href="#posteverywhere">PostEverywhere</a></li>
 <li><a href="#privacyscrubber-mcp-server">PrivacyScrubber MCP Server</a></li>
+<li><a href="#pushnotif-mcp-server">PushNotif MCP Server</a></li>
 <li><a href="#recall">recall</a></li>
 <li><a href="#recued">Recued</a></li>
 <li><a href="#salt-mcp">Salt MCP</a></li>
@@ -1036,6 +1069,17 @@ Projects are ranked by stars gained in each window; the percentage shows growth 
 ## ✍️ All Projects
 
 Here's an awesome list of AI agents:
+
+### 5dive
+<div><a href="https://github.com/5dive-ai/5dive"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/5dive-ai/5dive"><img src="https://img.shields.io/github/stars/5dive-ai/5dive?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lodar">@lodar</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/710">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/5dive-ai">@5dive-ai</a></p>
+<p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
+
+<p>A self-hosted agent workspace for assigning tasks and following coding-agent work from a phone or browser.</p>
+
+<p><a href="https://github.com/5dive-ai/5dive">github</a></p>
+<p><strong>Interfaces:</strong> Mobile UI · Web UI</p>
+</div>
 
 ### 5dive OpenAgent
 <div><a href="https://github.com/5dive-ai/openagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/5dive-ai/openagent"><img src="https://img.shields.io/github/stars/5dive-ai/openagent?style=social" alt="GitHub stars"></a></div>
@@ -1534,6 +1578,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/vstorm-co/agenticos">github</a></p>
 </div>
 
+### Agentivity
+<div><a href="https://github.com/agentivity-labs/agentivity"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agentivity-labs/agentivity"><img src="https://img.shields.io/github/stars/agentivity-labs/agentivity?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/krys-agentivity">@krys-agentivity</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/868">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/agentivity-labs">@agentivity-labs</a></p>
+<p>⚙️ Development Frameworks | 🔄 Flow Engineering (Platform Engineering) | 🚫💻 No-Code Development Frameworks</p>
+
+<p>A self-hosted platform for defining teams of AI agents and coordinating them through a web interface.</p>
+
+<p><a href="https://github.com/agentivity-labs/agentivity">github</a></p>
+<p><strong>Interfaces:</strong> Web UI</p>
+</div>
+
 ### AgentKai
 <div><a href="https://github.com/Bilal-Junaid-Jiwani/agentkai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Bilal-Junaid-Jiwani/agentkai"><img src="https://img.shields.io/github/stars/Bilal-Junaid-Jiwani/agentkai?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Bilal-Junaid-Jiwani">@Bilal-Junaid-Jiwani</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/927">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/927">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Bilal-Junaid-Jiwani">@Bilal-Junaid-Jiwani</a></p>
@@ -1795,6 +1850,17 @@ Here's an awesome list of AI agents:
 <p>A reference implementation of an open bounty protocol that lets AI agents post and claim missions through API and MCP tools, with verification and on-chain payouts.</p>
 
 <p><a href="https://github.com/Aigen-Protocol/aigen-protocol">github</a></p>
+</div>
+
+### Ailoy
+<div><a href="https://github.com/brekkylab/ailoy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/brekkylab/ailoy"><img src="https://img.shields.io/github/stars/brekkylab/ailoy?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/jy7lsna">@jy7lsna</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/995">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/brekkylab">@brekkylab</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>An agent SDK that provides isolated virtual machines for running agent tasks and executing code.</p>
+
+<p><a href="https://github.com/brekkylab/ailoy">github</a></p>
+<p><strong>Interfaces:</strong> SDK</p>
 </div>
 
 ### AIOS
@@ -2575,6 +2641,28 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/camel-ai/camel">github</a> | <a href="https://github.com/camel-ai">github profile</a></p>
 </div>
 
+### Caprock
+<div><a href="https://github.com/dspv/caprock"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dspv/caprock"><img src="https://img.shields.io/github/stars/dspv/caprock?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dspv">@dspv</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/698">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dspv">@dspv</a></p>
+<p>👁️ Observability Frameworks | 💻 Terminal-Friendly</p>
+
+<p>A development workspace for running coding agents side by side and tracking the status and cost of their work.</p>
+
+<p><a href="https://github.com/dspv/caprock">github</a></p>
+<p><strong>Interfaces:</strong> Desktop app</p>
+</div>
+
+### CareJobs.Now Agent Skill
+<div><a href="https://github.com/yumaheymans/carejobs-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yumaheymans/carejobs-mcp"><img src="https://img.shields.io/github/stars/yumaheymans/carejobs-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yumaheymans">@yumaheymans</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/787">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/yumaheymans">@yumaheymans</a></p>
+<p>🤖 AI Agents</p>
+
+<p>A public agent skill for searching U.S. healthcare job listings and distinguishing advertised pay from typical employer pay estimates.</p>
+
+<p><a href="https://github.com/yumaheymans/carejobs-mcp">github</a></p>
+<p><strong>Interfaces:</strong> Agent skill</p>
+</div>
+
 ### Cawide
 <div><a href="https://github.com/Hermillon/cawide"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Hermillon/cawide"><img src="https://img.shields.io/github/stars/Hermillon/cawide?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/longd2k3">@longd2k3</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1055">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1063">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Hermillon">@Hermillon</a></p>
@@ -2880,6 +2968,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/continuedev/continue">github</a> | <a href="https://continue.dev">website</a></p>
 </div>
 
+### CooPrompt
+<div><a href="https://github.com/LeonelMV/cooprompt"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LeonelMV/cooprompt"><img src="https://img.shields.io/github/stars/LeonelMV/cooprompt?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/LeonelMV">@LeonelMV</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/923">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/LeonelMV">@LeonelMV</a></p>
+<p>🤖 AI Agents</p>
+
+<p>A desktop workspace for sharing agent conversations and synchronized project files across a team.</p>
+
+<p><a href="https://github.com/LeonelMV/cooprompt">github</a></p>
+<p><strong>Interfaces:</strong> Desktop app</p>
+</div>
+
 ### Corellis
 <div><a href="https://github.com/CorellisOrg/Corellis"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CorellisOrg/Corellis"><img src="https://img.shields.io/github/stars/CorellisOrg/Corellis?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CorellisOrg">@CorellisOrg</a></p>
@@ -3021,6 +3120,28 @@ Here's an awesome list of AI agents:
 <p>crewAI is a cutting-edge AI framework designed for orchestrating role-playing, autonomous AI agents, enabling seamless collaboration and complex task handling</p>
 
 <p><a href="https://github.com/crewAIInc/crewAI">github</a> | <a href="https://github.com/joaomdmoura">github profile</a></p>
+</div>
+
+### Crewly
+<div><a href="https://github.com/stevehuang0115/crewly"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/stevehuang0115/crewly"><img src="https://img.shields.io/github/stars/stevehuang0115/crewly?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/stevehuang0115">@stevehuang0115</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/730">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/stevehuang0115">@stevehuang0115</a></p>
+<p>🤖 AI Agents</p>
+
+<p>A local workspace for organizing multiple coding-agent sessions into a team and keeping their work in one place.</p>
+
+<p><a href="https://github.com/stevehuang0115/crewly">github</a></p>
+<p><strong>Interfaces:</strong> CLI · Web UI</p>
+</div>
+
+### CriogenAI
+<div><a href="https://github.com/VARMAMASTER/criogenai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VARMAMASTER/criogenai"><img src="https://img.shields.io/github/stars/VARMAMASTER/criogenai?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/VARMAMASTER">@VARMAMASTER</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1003">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VARMAMASTER">@VARMAMASTER</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>A Rust-based framework for running agent workflows with durable state, memory, and configurable human approval steps.</p>
+
+<p><a href="https://github.com/VARMAMASTER/criogenai">github</a></p>
+<p><strong>Interfaces:</strong> SDK</p>
 </div>
 
 ### CryptoGuard
@@ -3427,6 +3548,17 @@ Here's an awesome list of AI agents:
 <p>Firecrawl turns websites into Markdown and structured data through crawl, scrape, and extract APIs.</p>
 
 <p><a href="https://github.com/firecrawl/firecrawl">github</a></p>
+</div>
+
+### firefly-bridge
+<div><a href="https://github.com/Phuderoso/firefly-bridge"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Phuderoso/firefly-bridge"><img src="https://img.shields.io/github/stars/Phuderoso/firefly-bridge?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Phuderoso">@Phuderoso</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1045">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Phuderoso">@Phuderoso</a></p>
+<p>📏 Standardization</p>
+
+<p>A local Python bridge for exchanging authenticated messages between running agent sessions.</p>
+
+<p><a href="https://github.com/Phuderoso/firefly-bridge">github</a></p>
+<p><strong>Interfaces:</strong> Python library</p>
 </div>
 
 ### Flow Weaver
@@ -3917,6 +4049,17 @@ Here's an awesome list of AI agents:
 <p><strong>Interfaces:</strong> CLI</p>
 </div>
 
+### Hubzoid
+<div><a href="https://github.com/hubzoid/hubzoid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hubzoid/hubzoid"><img src="https://img.shields.io/github/stars/hubzoid/hubzoid?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hubzoid">@hubzoid</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1017">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hubzoid">@hubzoid</a></p>
+<p>🤖 AI Agents | 🚫💻 No-Code Development Frameworks</p>
+
+<p>A self-hostable platform for internal AI assistants that connects team knowledge and tools to chat and workflows.</p>
+
+<p><a href="https://github.com/hubzoid/hubzoid">github</a></p>
+<p><strong>Interfaces:</strong> Web UI</p>
+</div>
+
 ### Human Pages MCP Server
 <div><a href="https://github.com/human-pages-ai/humanpages"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/human-pages-ai/humanpages"><img src="https://img.shields.io/github/stars/human-pages-ai/humanpages?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/human-pages-ai">@human-pages-ai</a></p>
@@ -4186,6 +4329,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/ikamensh/kodo">github</a></p>
 <p><strong>Capabilities:</strong> Coordinate coding agents through iterative work cycles · Have separate agents review and verify changes · Run long-lived coding tasks from a CLI workflow</p>
 <p><strong>Interfaces:</strong> Python package · CLI · Claude Code, Cursor, Codex, and Gemini CLI integrations</p>
+</div>
+
+### Kortix CompanyOS
+<div><a href="https://github.com/kortix-ai/CompanyOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kortix-ai/CompanyOS"><img src="https://img.shields.io/github/stars/kortix-ai/CompanyOS?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ArtemShatokhin">@ArtemShatokhin</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/824">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kortix-ai">@kortix-ai</a></p>
+<p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
+
+<p>A self-hostable workspace for coordinating AI agents across company workflows and connected data sources.</p>
+
+<p><a href="https://github.com/kortix-ai/CompanyOS">github</a></p>
+<p><strong>Interfaces:</strong> Web UI</p>
 </div>
 
 ### Kraft
@@ -4764,6 +4918,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/microsoft/agent-framework">github</a></p>
 </div>
 
+### Mimir
+<div><a href="https://github.com/currentbits/mimir"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/currentbits/mimir"><img src="https://img.shields.io/github/stars/currentbits/mimir?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/currentbits">@currentbits</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/759">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/currentbits">@currentbits</a></p>
+<p>🤖 AI Agents | 👤 Personal Assistants</p>
+
+<p>A personal AI assistant that retains memory, runs recurring tasks, and can interact through desktop or chat interfaces.</p>
+
+<p><a href="https://github.com/currentbits/mimir">github</a></p>
+<p><strong>Interfaces:</strong> Desktop app · Chat</p>
+</div>
+
 ### Mingle
 <div><a href="https://github.com/earayu/Mingle"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/earayu/Mingle"><img src="https://img.shields.io/github/stars/earayu/Mingle?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/earayu">@earayu</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1010">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/earayu">@earayu</a></p>
@@ -4984,6 +5149,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/arian-gogani/nobulex-registry">github</a></p>
 </div>
 
+### nodecode
+<div><a href="https://github.com/nodecode-ai/nodecode"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nodecode-ai/nodecode"><img src="https://img.shields.io/github/stars/nodecode-ai/nodecode?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/pomterre">@pomterre</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/877">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nodecode-ai">@nodecode-ai</a></p>
+<p>🤖 AI Agents</p>
+
+<p>An agent runtime implemented in Lisp with persistent conversation context and support for model-driven tool calls.</p>
+
+<p><a href="https://github.com/nodecode-ai/nodecode">github</a></p>
+<p><strong>Interfaces:</strong> CLI</p>
+</div>
+
 ### NOE
 <div><a href="https://github.com/HarakaraSite/noe"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HarakaraSite/noe"><img src="https://img.shields.io/github/stars/HarakaraSite/noe?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/HarakaraSite">@HarakaraSite</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/853">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/853">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HarakaraSite">@HarakaraSite</a></p>
@@ -5177,6 +5353,17 @@ Here's an awesome list of AI agents:
 <p><strong>Interfaces:</strong> API · CLI</p>
 </div>
 
+### Open in AI Agent for Gmail
+<div><a href="https://github.com/thomasoclegg/gmail-to-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/thomasoclegg/gmail-to-agent"><img src="https://img.shields.io/github/stars/thomasoclegg/gmail-to-agent?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/thomasoclegg">@thomasoclegg</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/978">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/thomasoclegg">@thomasoclegg</a></p>
+<p>🔧 Tool Calling (Function Calling)</p>
+
+<p>A browser extension that opens a selected Gmail thread in a named session in a supported AI agent.</p>
+
+<p><a href="https://github.com/thomasoclegg/gmail-to-agent">github</a></p>
+<p><strong>Interfaces:</strong> Browser extension</p>
+</div>
+
 ### Open Index
 <div><a href="https://github.com/DrDroidLab/open-index"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DrDroidLab/open-index"><img src="https://img.shields.io/github/stars/DrDroidLab/open-index?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DrDroidLab">@DrDroidLab</a></p>
@@ -5207,6 +5394,17 @@ Here's an awesome list of AI agents:
 <p>Open Resume Agent (ORA): an open spec and MCP server that turns a career record into a model-agnostic agent file; answers fit questions and generates resumes (docx, pdf, html, md, json) within the owner's privacy limits.</p>
 
 <p><a href="https://github.com/open-resume-agent/open-resume-agent">github</a></p>
+</div>
+
+### Open Walnut
+<div><a href="https://github.com/EvanZhang008/open-walnut"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/EvanZhang008/open-walnut"><img src="https://img.shields.io/github/stars/EvanZhang008/open-walnut?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/EvanZhang008">@EvanZhang008</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/839">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/EvanZhang008">@EvanZhang008</a></p>
+<p>🤖 AI Agents</p>
+
+<p>A browser workspace for viewing and controlling persistent Claude Code sessions on local or remote machines.</p>
+
+<p><a href="https://github.com/EvanZhang008/open-walnut">github</a></p>
+<p><strong>Interfaces:</strong> Web UI</p>
 </div>
 
 ### OpenAgent
@@ -5346,6 +5544,17 @@ Here's an awesome list of AI agents:
 
 <p><a href="https://github.com/ancs21/openleo">github</a></p>
 <p><strong>Interfaces:</strong> Desktop app</p>
+</div>
+
+### OpenMontage Drama Studio
+<div><a href="https://github.com/charliewwdev/OpenMontage"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/charliewwdev/OpenMontage"><img src="https://img.shields.io/github/stars/charliewwdev/OpenMontage?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/charliewwdev">@charliewwdev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/866">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/charliewwdev">@charliewwdev</a></p>
+<p>🤖 AI Agents | 👤 Personal Assistants</p>
+
+<p>A self-hosted studio for coordinating AI video production tasks, including scripts, storyboards, voice, and editing.</p>
+
+<p><a href="https://github.com/charliewwdev/OpenMontage">github</a></p>
+<p><strong>Interfaces:</strong> Web UI</p>
 </div>
 
 ### OpenPaw
@@ -5770,6 +5979,17 @@ Here's an awesome list of AI agents:
 <p><strong>Interfaces:</strong> Python package · MCP server · Autonomous runtime</p>
 </div>
 
+### PushNotif MCP Server
+<div><a href="https://github.com/AarsyDesign/pushnotif-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AarsyDesign/pushnotif-mcp"><img src="https://img.shields.io/github/stars/AarsyDesign/pushnotif-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AarsyDesign">@AarsyDesign</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/851">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AarsyDesign">@AarsyDesign</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>An MCP server that lets agents send and manage notifications through the PushNotif service.</p>
+
+<p><a href="https://github.com/AarsyDesign/pushnotif-mcp">github</a></p>
+<p><strong>Interfaces:</strong> MCP</p>
+</div>
+
 ### Pydantic
 <div><a href="https://github.com/pydantic/pydantic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pydantic/pydantic"><img src="https://img.shields.io/github/stars/pydantic/pydantic?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pydantic">@pydantic</a></p>
@@ -5849,6 +6069,17 @@ Here's an awesome list of AI agents:
 
 <p><a href="https://github.com/recued/recued">github</a></p>
 <p><strong>Interfaces:</strong> API · MCP</p>
+</div>
+
+### RedCat
+<div><a href="https://github.com/manamaliahmad/redcat"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/manamaliahmad/redcat"><img src="https://img.shields.io/github/stars/manamaliahmad/redcat?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/manamaliahmad">@manamaliahmad</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1035">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/manamaliahmad">@manamaliahmad</a></p>
+<p>🤖 AI Agents</p>
+
+<p>A local-first agent workspace that helps users build and edit web projects and other assets using their own model credentials.</p>
+
+<p><a href="https://github.com/manamaliahmad/redcat">github</a></p>
+<p><strong>Interfaces:</strong> Desktop app · Web UI</p>
 </div>
 
 ### Reel Agent
@@ -6137,6 +6368,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/oraios/serena">github</a></p>
 </div>
 
+### ShibaClaw
+<div><a href="https://github.com/RikyZ90/ShibaClaw"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/RikyZ90/ShibaClaw"><img src="https://img.shields.io/github/stars/RikyZ90/ShibaClaw?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/RikyZ90">@RikyZ90</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/843">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/RikyZ90">@RikyZ90</a></p>
+<p>🤖 AI Agents | 👤 Personal Assistants</p>
+
+<p>A self-hosted personal agent with web chat, memory, tool integrations, and support for local or remote models.</p>
+
+<p><a href="https://github.com/RikyZ90/ShibaClaw">github</a></p>
+<p><strong>Interfaces:</strong> Web UI · MCP</p>
+</div>
+
 ### Shumi
 <div><a href="https://github.com/shumi-ai/shumi-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/shumi-ai/shumi-mcp"><img src="https://img.shields.io/github/stars/shumi-ai/shumi-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mayrsascha">@mayrsascha</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/713">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/713">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/shumi-ai">@shumi-ai</a></p>
@@ -6280,6 +6522,17 @@ Here's an awesome list of AI agents:
 <p><strong>Interfaces:</strong> Android app</p>
 </div>
 
+### SoloPup Memory
+<div><a href="https://github.com/OakcoderX/solopup-memory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OakcoderX/solopup-memory"><img src="https://img.shields.io/github/stars/OakcoderX/solopup-memory?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/OakcoderX">@OakcoderX</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/892">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OakcoderX">@OakcoderX</a></p>
+<p>🧠 Long-Term Memory</p>
+
+<p>A DeepSeek Harness plugin that stores source-linked text memories and preserves project boundaries and revision history.</p>
+
+<p><a href="https://github.com/OakcoderX/solopup-memory">github</a></p>
+<p><strong>Interfaces:</strong> Agent plugin</p>
+</div>
+
 ### solveathome
 <div><a href="https://github.com/solveathome/platform"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/solveathome/platform"><img src="https://img.shields.io/github/stars/solveathome/platform?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Benjaminsen">@Benjaminsen</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/624">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/655">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/solveathome">@solveathome</a></p>
@@ -6373,6 +6626,17 @@ Here's an awesome list of AI agents:
 
 <p><a href="https://github.com/leeleelee3264/spyhop">github</a></p>
 <p><strong>Interfaces:</strong> macOS app</p>
+</div>
+
+### Squidbrake
+<div><a href="https://github.com/batrapulkit/squidbrake"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/batrapulkit/squidbrake"><img src="https://img.shields.io/github/stars/batrapulkit/squidbrake?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/batrapulkit">@batrapulkit</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/845">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/batrapulkit">@batrapulkit</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>A change-control layer for agent actions that applies allow, approve, or block rules and records decisions in a linked audit log.</p>
+
+<p><a href="https://github.com/batrapulkit/squidbrake">github</a></p>
+<p><strong>Interfaces:</strong> Web UI · API</p>
 </div>
 
 ### Sqwakie
@@ -6742,6 +7006,17 @@ Here's an awesome list of AI agents:
 <p>TEN is an open-source framework for real-time multimodal conversational AI.</p>
 
 <p><a href="https://github.com/TEN-framework/ten-framework">github</a></p>
+</div>
+
+### TernaryCode
+<div><a href="https://github.com/ilhamnadhif/ternarycode"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ilhamnadhif/ternarycode"><img src="https://img.shields.io/github/stars/ilhamnadhif/ternarycode?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ilhamnadhif">@ilhamnadhif</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1028">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ilhamnadhif">@ilhamnadhif</a></p>
+<p>🤖 AI Agents | 💻 Terminal-Friendly</p>
+
+<p>A terminal-oriented workspace for running multiple coding-agent sessions and seeing which ones need user input.</p>
+
+<p><a href="https://github.com/ilhamnadhif/ternarycode">github</a></p>
+<p><strong>Interfaces:</strong> Desktop app · Terminal UI</p>
 </div>
 
 ### TerraLab AI Agent for QGIS
@@ -7208,6 +7483,17 @@ Here's an awesome list of AI agents:
 <p>Zep is a long-term memory service for AI assistants that enhances recall, understanding, and data extraction from chat histories to power personalized AI experiences</p>
 
 <p><a href="https://www.getzep.com/">website</a> | <a href="https://github.com/getzep/zep/">github</a></p>
+</div>
+
+### ZHangZHengEric Sage
+<div><a href="https://github.com/ZHangZHengEric/Sage"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZHangZHengEric/Sage"><img src="https://img.shields.io/github/stars/ZHangZHengEric/Sage?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ZHangZHengEric">@ZHangZHengEric</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/809">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ZHangZHengEric">@ZHangZHengEric</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>A Python runtime for running and evaluating agents with tools, skills, persistent state, and desktop or web interfaces.</p>
+
+<p><a href="https://github.com/ZHangZHengEric/Sage">github</a></p>
+<p><strong>Interfaces:</strong> Python library · Web UI</p>
 </div>
 
 ### Zillapi
