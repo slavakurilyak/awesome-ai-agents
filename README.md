@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (118)</summary>
+<summary>🤖 AI Agents (119)</summary>
 <ul>
 <li><a href="#actlet">Actlet</a></li>
 <li><a href="#agent-007">Agent 007</a></li>
@@ -111,6 +111,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#orkas">Orkas</a></li>
 <li><a href="#overloop-cli">Overloop CLI</a></li>
 <li><a href="#polymind">PolyMind</a></li>
+<li><a href="#pontia">Pontia</a></li>
 <li><a href="#profitplay-starter">ProfitPlay Starter</a></li>
 <li><a href="#promptise-foundry">Promptise Foundry</a></li>
 <li><a href="#quorum">Quorum</a></li>
@@ -175,7 +176,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>⚙️ Development Frameworks (98)</summary>
+<summary>⚙️ Development Frameworks (99)</summary>
 <ul>
 <li><a href="#agboss">AGBoss</a></li>
 <li><a href="#agency-swarm-by-vrsen">Agency Swarm by VRSEN</a></li>
@@ -252,6 +253,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#openai-agents-sdk">OpenAI Agents SDK</a></li>
 <li><a href="#orbi">Orbi</a></li>
 <li><a href="#orch">ORCH</a></li>
+<li><a href="#pontia">Pontia</a></li>
 <li><a href="#praisonai">PraisonAI</a></li>
 <li><a href="#promptise-foundry">Promptise Foundry</a></li>
 <li><a href="#rust-norion">rust-norion</a></li>
@@ -3737,6 +3739,17 @@ Here's an awesome list of AI agents:
 <p>A web app that monitors Polymarket and Kalshi markets, detects configured price, volume, and wallet signals, and provides LLM analysis of alerts.</p>
 
 <p><a href="https://github.com/samirasadov28-code/PolyMind">github</a></p>
+</div>
+
+### Pontia
+<div><a href="https://github.com/anthod0/pontia"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anthod0/pontia"><img src="https://img.shields.io/github/stars/anthod0/pontia?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/anthod0">@anthod0</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1052">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1064">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/anthod0">@anthod0</a></p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks</p>
+
+<p>A self-hosted control plane for running and coordinating coding agents on your own computers from a desktop or mobile browser.</p>
+
+<p><a href="https://github.com/anthod0/pontia">github</a></p>
+<p><strong>Interfaces:</strong> Web UI</p>
 </div>
 
 ### PostEverywhere

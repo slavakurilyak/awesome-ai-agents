@@ -1421,6 +1421,20 @@
       ]
     },
     {
+      "project_id": "pontia-10e2aef3",
+      "submitted_by": [
+        {
+          "github_id": 91065936,
+          "login": "anthod0",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1052",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1064",
+          "at": "2026-11-27T10:34:01Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "posteverywhere-7eab3607",
       "submitted_by": [
         {
