@@ -1686,6 +1686,20 @@
       ]
     },
     {
+      "project_id": "sqwakie-4132b5bb",
+      "submitted_by": [
+        {
+          "github_id": 260803019,
+          "login": "alexcarney460-hue",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/798",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1073",
+          "at": "2026-10-17T05:48:49Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "strata-e385de7c",
       "submitted_by": [
         {
