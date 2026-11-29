@@ -88,6 +88,19 @@
       ]
     },
     {
+      "project_id": "agent-budget-simulator-59a62eea",
+      "submitted_by": [
+        {
+          "github_id": 195208139,
+          "login": "Retsumdk",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/738",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/743",
+          "at": "2026-10-10T12:04:38Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "agent-manager-ada1f469",
       "submitted_by": [
         {
