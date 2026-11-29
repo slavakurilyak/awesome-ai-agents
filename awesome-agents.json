@@ -9481,6 +9481,31 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "sqwakie-4132b5bb",
+      "project": "Sqwakie",
+      "project_description": "A coordination workspace for coding agents. It shows active agent sessions and lets agents and teammates exchange messages and task context through project boards and MCP.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/alexcarney460-hue/walkie",
+          "repository_owner": "alexcarney460-hue",
+          "repository_owner_url": "https://github.com/alexcarney460-hue",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:23:13Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
