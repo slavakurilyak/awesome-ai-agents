@@ -9481,6 +9481,29 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "xmcp-docs-4c8c5cc2",
+      "project": "xmcp Docs",
+      "project_description": "A documentation MCP server for the xmcp TypeScript framework. It lets agents search the docs, list pages, and retrieve individual pages.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/basementstudio/xmcp",
+          "repository_owner": "basementstudio",
+          "repository_owner_url": "https://github.com/basementstudio",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:21:51Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
