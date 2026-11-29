@@ -588,6 +588,19 @@
       ]
     },
     {
+      "project_id": "cowork-by-slashman413-f9699eb3",
+      "submitted_by": [
+        {
+          "github_id": 5370567,
+          "login": "slashman413",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/994",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/994",
+          "at": "2026-11-19T03:48:49Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "cycles-4b687a48",
       "maintained_by": [
         {

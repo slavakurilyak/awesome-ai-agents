@@ -9336,6 +9336,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "cowork-by-slashman413-f9699eb3",
+      "project": "Cowork by slashman413",
+      "project_description": "A self-hosted task queue and MCP control plane for coordinating coding agents. It tracks goals, workspaces, and assignments in a local web dashboard.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/slashman413/cowork",
+          "repository_owner": "slashman413",
+          "repository_owner_url": "https://github.com/slashman413",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:12:03Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

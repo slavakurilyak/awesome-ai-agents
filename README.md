@@ -173,7 +173,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>⚙️ Development Frameworks (97)</summary>
+<summary>⚙️ Development Frameworks (98)</summary>
 <ul>
 <li><a href="#agboss">AGBoss</a></li>
 <li><a href="#agency-swarm-by-vrsen">Agency Swarm by VRSEN</a></li>
@@ -206,6 +206,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#cognee">Cognee</a></li>
 <li><a href="#connectonion">ConnectOnion</a></li>
 <li><a href="#cortex">Cortex</a></li>
+<li><a href="#cowork-by-slashman413">Cowork by slashman413</a></li>
 <li><a href="#coworker-protocol">CoWorker Protocol</a></li>
 <li><a href="#crewai-by-joão-moura">crewAI by João Moura</a></li>
 <li><a href="#cuga">CUGA</a></li>
@@ -576,7 +577,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔌 MCP Servers (36)</summary>
+<summary>🔌 MCP Servers (37)</summary>
 <ul>
 <li><a href="#agentservices">AgentServices</a></li>
 <li><a href="#ai-for-database-mcp-server">AI for Database MCP Server</a></li>
@@ -587,6 +588,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#ceki-mcp-server">Ceki MCP Server</a></li>
 <li><a href="#context7">Context7</a></li>
 <li><a href="#court-rules">Court Rules</a></li>
+<li><a href="#cowork-by-slashman413">Cowork by slashman413</a></li>
 <li><a href="#dc-hub">DC Hub</a></li>
 <li><a href="#designos-studio">DESIGN:OS Studio</a></li>
 <li><a href="#fax-for-agents">Fax for Agents</a></li>
@@ -1931,6 +1933,16 @@ Here's an awesome list of AI agents:
 <p>A self-hosted platform for organizational AI agents with isolated sandboxes, per-agent credentials, backlogs and wake sources, human approvals, run logs, and cost tracking.</p>
 
 <p><a href="https://github.com/benjaminLedel/covey">github</a></p>
+</div>
+
+### Cowork by slashman413
+<div><a href="https://github.com/slashman413/cowork"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/slashman413/cowork"><img src="https://img.shields.io/github/stars/slashman413/cowork?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/slashman413">@slashman413</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/994">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/994">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/slashman413">@slashman413</a></p>
+<p>⚙️ Development Frameworks | 🔌 MCP Servers</p>
+
+<p>A self-hosted task queue and MCP control plane for coordinating coding agents. It tracks goals, workspaces, and assignments in a local web dashboard.</p>
+
+<p><a href="https://github.com/slashman413/cowork">github</a></p>
 </div>
 
 ### CoWorker Protocol
