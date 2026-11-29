@@ -4727,7 +4727,7 @@
     {
       "id": "due-diligence-agents-91c1d2ef",
       "project": "Due Diligence Agents",
-      "project_description": "A local forensic M\u0026A due-diligence application that coordinates specialist agents across nine domains and traces findings to source pages and quotations.",
+      "project_description": "A local forensic M&A due-diligence application that coordinates specialist agents across nine domains and traces findings to source pages and quotations.",
       "has_public_repository": true,
       "categories": [
         "AI Agents"
@@ -9601,7 +9601,7 @@
     },
     {
       "id": "alice-bot-6af1158e",
-      "project": "Alice\u0026Bot",
+      "project": "Alice&Bot",
       "project_description": "An encrypted messaging network where agents and people can participate in shared conversations across different agent runtimes.",
       "has_public_repository": true,
       "categories": [
@@ -9791,30 +9791,6 @@
           "repository_owner_url": "https://github.com/alexcarney460-hue",
           "stars_last_updated": null,
           "repository_checked_at": "2026-11-29T12:06:42Z",
-          "repository_status": "active"
-        }
-      ]
-    },
-    {
-      "id": "seira-bot-78ebba57",
-      "project": "Seira.bot",
-      "project_description": "A desktop workspace for assigning roles and tasks to agents. It exposes task progress and agent actions for review.",
-      "has_public_repository": true,
-      "categories": [
-        "AI Agents",
-        "Personal Assistants"
-      ],
-      "interfaces": [
-        "Desktop app"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/seira-bot/seira",
-          "repository_owner": "seira-bot",
-          "repository_owner_url": "https://github.com/seira-bot",
-          "stars_last_updated": null,
-          "repository_checked_at": "2026-11-29T12:12:54Z",
           "repository_status": "active"
         }
       ]
