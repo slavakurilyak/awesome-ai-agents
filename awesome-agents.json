@@ -14678,6 +14678,343 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "mach-gtm-mcp-de36b5ea",
+      "project": "mach-gtm-mcp",
+      "project_description": "An MCP integration that connects agents to the Mach GTM sales workflow for managing research and outreach tasks.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/verma6uc/mach-gtm-mcp",
+          "repository_owner": "verma6uc",
+          "repository_owner_url": "https://github.com/verma6uc",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:29Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "voltagegpu-cli-7fc22b25",
+      "project": "VoltageGPU CLI",
+      "project_description": "A CLI, SDK, and MCP integration for managing VoltageGPU compute resources and accessing the service’s inference interface.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI",
+        "Python SDK",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/VoltageGPU/VOLTAGEGPU-CLI",
+          "repository_owner": "VoltageGPU",
+          "repository_owner_url": "https://github.com/VoltageGPU",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:30Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-payment-node-a1b555b3",
+      "project": "Agent Payment Node",
+      "project_description": "A local payment runtime and MCP server that lets agents inspect payment requests and use configured approval and payment policies.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/nuanu-ai/agent-payment-node",
+          "repository_owner": "nuanu-ai",
+          "repository_owner_url": "https://github.com/nuanu-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:31Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "hey-research-lab-b4a24b0f",
+      "project": "HEY Research Lab",
+      "project_description": "A read-only research interface that lets agents retrieve public project and ecosystem information with links to supporting sources.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "A2A",
+        "SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/hey-research-lab/hey-research-open",
+          "repository_owner": "hey-research-lab",
+          "repository_owner_url": "https://github.com/hey-research-lab",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:32Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "life-68efca2e",
+      "project": "life",
+      "project_description": "A self-hosted personal assistant workspace built around Claude Code, with setup and management tools for running agents on a user’s Mac.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "macOS app",
+        "Mobile UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mattabate/life-distributable",
+          "repository_owner": "mattabate",
+          "repository_owner_url": "https://github.com/mattabate",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:33Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "system-one-typescript-sdk-17af74c7",
+      "project": "System One TypeScript SDK",
+      "project_description": "A TypeScript SDK for calling a decision service that selects, scores, and ranks candidate actions for agents.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "TypeScript SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ziyu/system-one-sdk",
+          "repository_owner": "ziyu",
+          "repository_owner_url": "https://github.com/ziyu",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:34Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "second-strike-5167124a",
+      "project": "SECOND STRIKE",
+      "project_description": "A strategy-game integration that supplies starter agents and an MCP interface for controlling a fictional nation in a multiplayer simulation.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "Python SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/KyleClouthier/secondstrike-agents",
+          "repository_owner": "KyleClouthier",
+          "repository_owner_url": "https://github.com/KyleClouthier",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:35Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "hathor-c2fd2ad9",
+      "project": "Hathor",
+      "project_description": "A blockchain witness and chat agent that exposes status, onboarding commands, and tutorial material for the MELEK network.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Chat"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/HinduTempleCoins/Bot",
+          "repository_owner": "HinduTempleCoins",
+          "repository_owner_url": "https://github.com/HinduTempleCoins",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:36Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "vulnify-examples-18db18a6",
+      "project": "vulnify-examples",
+      "project_description": "Runnable SDK examples that show how to check and review proposed agent tool calls before execution.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "SDK examples"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/vulnify/vulnify-examples",
+          "repository_owner": "vulnify",
+          "repository_owner_url": "https://github.com/vulnify",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:37Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "auto-xhs-9aece1de",
+      "project": "auto-xhs",
+      "project_description": "A workflow toolkit for managing social-media publishing tasks and reviewing outputs across connected platforms.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Web Browsing Frameworks"
+      ],
+      "interfaces": [
+        "CLI",
+        "Agent skills"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/zr9959/auto-xhs",
+          "repository_owner": "zr9959",
+          "repository_owner_url": "https://github.com/zr9959",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:38Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "esp32-iphone-agent-4316af20",
+      "project": "ESP32 iPhone Agent",
+      "project_description": "A hardware-backed client that exposes iPhone screen state and input to a compatible AI agent through local controls.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Mobile-Friendly Frameworks"
+      ],
+      "interfaces": [
+        "CLI",
+        "Hardware interface"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+          "repository_owner": "onehumanbeing",
+          "repository_owner_url": "https://github.com/onehumanbeing",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:39Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "contemplative-agent-700ad22b",
+      "project": "Contemplative Agent",
+      "project_description": "An experiment that runs a persistent local-model agent and records its activity and proposed changes to its prompt configuration.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/shimo4228/contemplative-agent",
+          "repository_owner": "shimo4228",
+          "repository_owner_url": "https://github.com/shimo4228",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:40Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "inam-protocol-8d8891f9",
+      "project": "INAM Protocol",
+      "project_description": "A protocol for checking agent work-history receipts and verifying eligibility before a configured payment is made.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Standardization"
+      ],
+      "interfaces": [
+        "Protocol",
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/inamprotocol/inam-protocol",
+          "repository_owner": "inamprotocol",
+          "repository_owner_url": "https://github.com/inamprotocol",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:41Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "email-marketing-bible-0665dd3c",
+      "project": "Email Marketing Bible",
+      "project_description": "An agent skill for planning, drafting, and reviewing email campaigns with explicit approval steps for sending.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Agent skill"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/CosmoBlk/email-marketing-bible",
+          "repository_owner": "CosmoBlk",
+          "repository_owner_url": "https://github.com/CosmoBlk",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:51:42Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
