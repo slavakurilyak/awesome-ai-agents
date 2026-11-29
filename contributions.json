@@ -1659,6 +1659,19 @@
       ]
     },
     {
+      "project_id": "wippaagent-f4f8077b",
+      "submitted_by": [
+        {
+          "github_id": 301074627,
+          "login": "wippa-studios",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/833",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/833",
+          "at": "2026-10-23T01:50:49Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "youtube-skills-for-ai-agents-4c99b1e9",
       "submitted_by": [
         {
