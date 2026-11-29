@@ -124,6 +124,19 @@
       ]
     },
     {
+      "project_id": "agent-money-bench-b445ebf1",
+      "submitted_by": [
+        {
+          "github_id": 238049946,
+          "login": "0xCheetah1",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/922",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/922",
+          "at": "2026-11-05T01:03:08Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "agent001-c2d1c3b8",
       "submitted_by": [
         {

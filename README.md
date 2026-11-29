@@ -279,9 +279,10 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>📊 Evaluation Frameworks (17)</summary>
+<summary>📊 Evaluation Frameworks (18)</summary>
 <ul>
 <li><a href="#agent-budget-simulator">Agent Budget Simulator</a></li>
+<li><a href="#agent-money-bench">Agent Money Bench</a></li>
 <li><a href="#agentdecisionharness">AgentDecisionHarness</a></li>
 <li><a href="#agentest">agentest</a></li>
 <li><a href="#agentfix-mini-scanner">agentfix-mini-scanner</a></li>
@@ -793,6 +794,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/agent-express-ai/agent-express">github</a></p>
 <p><strong>Capabilities:</strong> Compose retries, budget limits, validation, timeouts, and human approvals · Route models and compact agent memory across turns · Trace usage and connect MCP servers as tool sources</p>
 <p><strong>Interfaces:</strong> TypeScript package on npm · CLI · MCP integration</p>
+</div>
+
+### Agent Money Bench
+<div><a href="https://github.com/BlockRunAI/agent-money-bench"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/BlockRunAI/agent-money-bench"><img src="https://img.shields.io/github/stars/BlockRunAI/agent-money-bench?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/0xCheetah1">@0xCheetah1</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/922">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/922">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/BlockRunAI">@BlockRunAI</a></p>
+<p>⭐ 20 stars</p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>A benchmark for evaluating AI agents’ spending decisions. Its public materials include test queries, budgets, scoring methods, results, and example payment traces.</p>
+
+<p><a href="https://github.com/BlockRunAI/agent-money-bench">github</a></p>
 </div>
 
 ### Agent Platform
