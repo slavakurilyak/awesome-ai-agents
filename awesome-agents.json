@@ -9574,6 +9574,30 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "aegis-shellguard-fbf1a5aa",
+      "project": "Aegis Shellguard",
+      "project_description": "Shell policy hooks for coding agents that pause recognized destructive commands for approval and take a best-effort snapshot for rollback.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "CLI",
+        "Agent hooks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/IliasAlmerekov/aegis-shellguard",
+          "repository_owner": "IliasAlmerekov",
+          "repository_owner_url": "https://github.com/IliasAlmerekov",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:03:00Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
