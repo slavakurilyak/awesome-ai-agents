@@ -14131,6 +14131,553 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "redcat-d2e6507f",
+      "project": "RedCat",
+      "project_description": "A local-first agent workspace that helps users build and edit web projects and other assets using their own model credentials.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/manamaliahmad/redcat",
+          "repository_owner": "manamaliahmad",
+          "repository_owner_url": "https://github.com/manamaliahmad",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:48:46Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ternarycode-2b303cf8",
+      "project": "TernaryCode",
+      "project_description": "A terminal-oriented workspace for running multiple coding-agent sessions and seeing which ones need user input.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "Terminal UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ilhamnadhif/ternarycode",
+          "repository_owner": "ilhamnadhif",
+          "repository_owner_url": "https://github.com/ilhamnadhif",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:48:47Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "criogenai-6201ed73",
+      "project": "CriogenAI",
+      "project_description": "A Rust-based framework for running agent workflows with durable state, memory, and configurable human approval steps.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/VARMAMASTER/criogenai",
+          "repository_owner": "VARMAMASTER",
+          "repository_owner_url": "https://github.com/VARMAMASTER",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:48:48Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ailoy-20afb5da",
+      "project": "Ailoy",
+      "project_description": "An agent SDK that provides isolated virtual machines for running agent tasks and executing code.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/brekkylab/ailoy",
+          "repository_owner": "brekkylab",
+          "repository_owner_url": "https://github.com/brekkylab",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:48:49Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "open-in-ai-agent-for-gmail-0eb8f127",
+      "project": "Open in AI Agent for Gmail",
+      "project_description": "A browser extension that opens a selected Gmail thread in a named session in a supported AI agent.",
+      "has_public_repository": true,
+      "categories": [
+        "Tool Calling (Function Calling)"
+      ],
+      "interfaces": [
+        "Browser extension"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/thomasoclegg/gmail-to-agent",
+          "repository_owner": "thomasoclegg",
+          "repository_owner_url": "https://github.com/thomasoclegg",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:48:50Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cooprompt-88584389",
+      "project": "CooPrompt",
+      "project_description": "A desktop workspace for sharing agent conversations and synchronized project files across a team.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/LeonelMV/cooprompt",
+          "repository_owner": "LeonelMV",
+          "repository_owner_url": "https://github.com/LeonelMV",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:48:50Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "solopup-memory-ec2f595e",
+      "project": "SoloPup Memory",
+      "project_description": "A DeepSeek Harness plugin that stores source-linked text memories and preserves project boundaries and revision history.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "Agent plugin"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/OakcoderX/solopup-memory",
+          "repository_owner": "OakcoderX",
+          "repository_owner_url": "https://github.com/OakcoderX",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:48:51Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agentivity-3aa8b513",
+      "project": "Agentivity",
+      "project_description": "A self-hosted platform for defining teams of AI agents and coordinating them through a web interface.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Flow Engineering (Platform Engineering)",
+        "No-Code Development Frameworks"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/agentivity-labs/agentivity",
+          "repository_owner": "agentivity-labs",
+          "repository_owner_url": "https://github.com/agentivity-labs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:48:52Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "openmontage-drama-studio-9bb06bc9",
+      "project": "OpenMontage Drama Studio",
+      "project_description": "A self-hosted studio for coordinating AI video production tasks, including scripts, storyboards, voice, and editing.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/charliewwdev/OpenMontage",
+          "repository_owner": "charliewwdev",
+          "repository_owner_url": "https://github.com/charliewwdev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:48:54Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "pushnotif-mcp-server-cf43377a",
+      "project": "PushNotif MCP Server",
+      "project_description": "An MCP server that lets agents send and manage notifications through the PushNotif service.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AarsyDesign/pushnotif-mcp",
+          "repository_owner": "AarsyDesign",
+          "repository_owner_url": "https://github.com/AarsyDesign",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:48:55Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "shibaclaw-caae56aa",
+      "project": "ShibaClaw",
+      "project_description": "A self-hosted personal agent with web chat, memory, tool integrations, and support for local or remote models.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Web UI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/RikyZ90/ShibaClaw",
+          "repository_owner": "RikyZ90",
+          "repository_owner_url": "https://github.com/RikyZ90",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:08Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "open-walnut-7b02a24d",
+      "project": "Open Walnut",
+      "project_description": "A browser workspace for viewing and controlling persistent Claude Code sessions on local or remote machines.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/EvanZhang008/open-walnut",
+          "repository_owner": "EvanZhang008",
+          "repository_owner_url": "https://github.com/EvanZhang008",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:09Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "zhangzhengeric-sage-e4d2d603",
+      "project": "ZHangZHengEric Sage",
+      "project_description": "A Python runtime for running and evaluating agents with tools, skills, persistent state, and desktop or web interfaces.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "interfaces": [
+        "Python library",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ZHangZHengEric/Sage",
+          "repository_owner": "ZHangZHengEric",
+          "repository_owner_url": "https://github.com/ZHangZHengEric",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:10Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mimir-bf584739",
+      "project": "Mimir",
+      "project_description": "A personal AI assistant that retains memory, runs recurring tasks, and can interact through desktop or chat interfaces.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "Chat"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/currentbits/mimir",
+          "repository_owner": "currentbits",
+          "repository_owner_url": "https://github.com/currentbits",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:11Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "crewly-cc3741bb",
+      "project": "Crewly",
+      "project_description": "A local workspace for organizing multiple coding-agent sessions into a team and keeping their work in one place.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "CLI",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/stevehuang0115/crewly",
+          "repository_owner": "stevehuang0115",
+          "repository_owner_url": "https://github.com/stevehuang0115",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "5dive-a98256c5",
+      "project": "5dive",
+      "project_description": "A self-hosted agent workspace for assigning tasks and following coding-agent work from a phone or browser.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Mobile UI",
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/5dive-ai/5dive",
+          "repository_owner": "5dive-ai",
+          "repository_owner_url": "https://github.com/5dive-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "caprock-667e0a12",
+      "project": "Caprock",
+      "project_description": "A development workspace for running coding agents side by side and tracking the status and cost of their work.",
+      "has_public_repository": true,
+      "categories": [
+        "Observability Frameworks",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/dspv/caprock",
+          "repository_owner": "dspv",
+          "repository_owner_url": "https://github.com/dspv",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:14Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "firefly-bridge-02ba3841",
+      "project": "firefly-bridge",
+      "project_description": "A local Python bridge for exchanging authenticated messages between running agent sessions.",
+      "has_public_repository": true,
+      "categories": [
+        "Standardization"
+      ],
+      "interfaces": [
+        "Python library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Phuderoso/firefly-bridge",
+          "repository_owner": "Phuderoso",
+          "repository_owner_url": "https://github.com/Phuderoso",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:15Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "hubzoid-68c46417",
+      "project": "Hubzoid",
+      "project_description": "A self-hostable platform for internal AI assistants that connects team knowledge and tools to chat and workflows.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "No-Code Development Frameworks"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/hubzoid/hubzoid",
+          "repository_owner": "hubzoid",
+          "repository_owner_url": "https://github.com/hubzoid",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:16Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "nodecode-a00380b0",
+      "project": "nodecode",
+      "project_description": "An agent runtime implemented in Lisp with persistent conversation context and support for model-driven tool calls.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/nodecode-ai/nodecode",
+          "repository_owner": "nodecode-ai",
+          "repository_owner_url": "https://github.com/nodecode-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:17Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "squidbrake-320e1750",
+      "project": "Squidbrake",
+      "project_description": "A change-control layer for agent actions that applies allow, approve, or block rules and records decisions in a linked audit log.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "interfaces": [
+        "Web UI",
+        "API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/batrapulkit/squidbrake",
+          "repository_owner": "batrapulkit",
+          "repository_owner_url": "https://github.com/batrapulkit",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:18Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "kortix-companyos-b3357d71",
+      "project": "Kortix CompanyOS",
+      "project_description": "A self-hostable workspace for coordinating AI agents across company workflows and connected data sources.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/kortix-ai/CompanyOS",
+          "repository_owner": "kortix-ai",
+          "repository_owner_url": "https://github.com/kortix-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:19Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "carejobs-now-agent-skill-75c2711e",
+      "project": "CareJobs.Now Agent Skill",
+      "project_description": "A public agent skill for searching U.S. healthcare job listings and distinguishing advertised pay from typical employer pay estimates.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "interfaces": [
+        "Agent skill"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/yumaheymans/carejobs-mcp",
+          "repository_owner": "yumaheymans",
+          "repository_owner_url": "https://github.com/yumaheymans",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:49:20Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
