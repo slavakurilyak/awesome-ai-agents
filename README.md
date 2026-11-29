@@ -149,9 +149,10 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🧠 Long-Term Memory (25)</summary>
+<summary>🧠 Long-Term Memory (26)</summary>
 <ul>
 <li><a href="#agent-body">Agent-Body</a></li>
+<li><a href="#axonio-clawdb-engine">Axonio (ClawDB engine)</a></li>
 <li><a href="#contextstream">ContextStream</a></li>
 <li><a href="#corellis">Corellis</a></li>
 <li><a href="#cortex-memory">Cortex Memory</a></li>
@@ -1537,6 +1538,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/Necmttn/ax">github</a></p>
 <p><strong>Capabilities:</strong> Capture coding-agent session telemetry · Recall project-specific session context · Track costs and workflow outcomes · Propose reviewable workflow improvements</p>
 <p><strong>Interfaces:</strong> CLI · Local Studio UI · Claude Code integration · Codex integration</p>
+</div>
+
+### Axonio (ClawDB engine)
+<div><a href="https://github.com/hackcat29/ClawDB"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hackcat29/ClawDB"><img src="https://img.shields.io/github/stars/hackcat29/ClawDB?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hackcat29">@hackcat29</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/991">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1070">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hackcat29">@hackcat29</a></p>
+<p>🧠 Long-Term Memory</p>
+
+<p>The public ClawDB memory engine used by Axonio. It stores agent memories, supports vector and graph retrieval, and lets agents work with separate branches of memory.</p>
+
+<p><a href="https://github.com/hackcat29/ClawDB">github</a></p>
+<p><strong>Interfaces:</strong> CLI · MCP · HTTP API</p>
 </div>
 
 ### AxonX

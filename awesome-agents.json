@@ -9695,6 +9695,31 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "axonio-clawdb-engine-dbd2e881",
+      "project": "Axonio (ClawDB engine)",
+      "project_description": "The public ClawDB memory engine used by Axonio. It stores agent memories, supports vector and graph retrieval, and lets agents work with separate branches of memory.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP",
+        "HTTP API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/hackcat29/ClawDB",
+          "repository_owner": "hackcat29",
+          "repository_owner_url": "https://github.com/hackcat29",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T12:05:22Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

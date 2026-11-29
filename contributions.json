@@ -403,6 +403,20 @@
       ]
     },
     {
+      "project_id": "axonio-clawdb-engine-dbd2e881",
+      "submitted_by": [
+        {
+          "github_id": 171498080,
+          "login": "hackcat29",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/991",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1070",
+          "at": "2026-11-19T01:44:40Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "axonx-5c0f9cf4",
       "submitted_by": [
         {
