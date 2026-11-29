@@ -9418,6 +9418,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "kodama-45e28cb2",
+      "project": "Kodema",
+      "project_description": "An API-first platform for running coding agents and delivery pipelines on local containers or Kubernetes. It provides REST and MCP interfaces, human approvals, and multi-tenant controls.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/optimiware/kodema",
+          "repository_owner": "optimiware",
+          "repository_owner_url": "https://github.com/optimiware",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:14:10Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

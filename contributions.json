@@ -972,6 +972,20 @@
       ]
     },
     {
+      "project_id": "kodama-45e28cb2",
+      "submitted_by": [
+        {
+          "github_id": 80003,
+          "login": "mod",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/970",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/970",
+          "at": "2026-11-14T23:19:42Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "kubestellar-console-47599080",
       "maintained_by": [
         {
