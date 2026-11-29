@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (113)</summary>
+<summary>🤖 AI Agents (114)</summary>
 <ul>
 <li><a href="#actlet">Actlet</a></li>
 <li><a href="#agent-007">Agent 007</a></li>
@@ -36,6 +36,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#agent001">agent001</a></li>
 <li><a href="#agentbox">AgentBox</a></li>
 <li><a href="#agentfield">AgentField</a></li>
+<li><a href="#agentkai">AgentKai</a></li>
 <li><a href="#agx">AGX</a></li>
 <li><a href="#aider">Aider</a></li>
 <li><a href="#anus">ANUS</a></li>
@@ -971,6 +972,16 @@ Here's an awesome list of AI agents:
 <p>AgenticOS is a self-hosted, Apache-2.0 platform where a company builds, shares and governs AI agents in the browser, with skills, document search, MCP tools, schedules, per-agent budgets, approvals for sensitive tools and an audit log of runs; agents run on Pydantic AI with hosted or local models.</p>
 
 <p><a href="https://github.com/vstorm-co/agenticos">github</a></p>
+</div>
+
+### AgentKai
+<div><a href="https://github.com/Bilal-Junaid-Jiwani/agentkai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Bilal-Junaid-Jiwani/agentkai"><img src="https://img.shields.io/github/stars/Bilal-Junaid-Jiwani/agentkai?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Bilal-Junaid-Jiwani">@Bilal-Junaid-Jiwani</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/927">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/927">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Bilal-Junaid-Jiwani">@Bilal-Junaid-Jiwani</a></p>
+<p>🤖 AI Agents</p>
+
+<p>AgentKai is an open-source personal AI agent that runs on your own computer. It is model-agnostic - bring your own model (Claude, Gemini, GPT, a local Ollama model, GLM, or anything LiteLLM speaks) - and keeps the same tools, memory, scheduler, and local dashboard across models. Local-first: data stays on the user's machine.</p>
+
+<p><a href="https://github.com/Bilal-Junaid-Jiwani/agentkai">github</a></p>
 </div>
 
 ### AgentLeak

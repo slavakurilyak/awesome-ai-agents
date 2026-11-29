@@ -185,6 +185,19 @@
       ]
     },
     {
+      "project_id": "agentkai-29a625e6",
+      "submitted_by": [
+        {
+          "github_id": 134957611,
+          "login": "Bilal-Junaid-Jiwani",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/927",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/927",
+          "at": "2026-11-05T10:56:42Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "agentleak-e9d43163",
       "submitted_by": [
         {
