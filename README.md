@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (118)</summary>
+<summary>🤖 AI Agents (119)</summary>
 <ul>
 <li><a href="#actlet">Actlet</a></li>
 <li><a href="#agent-007">Agent 007</a></li>
@@ -136,6 +136,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#wdx">wdx</a></li>
 <li><a href="#winkterm">WinkTerm</a></li>
 <li><a href="#wippaagent">wippaAGENT</a></li>
+<li><a href="#worktable">Worktable</a></li>
 <li><a href="#xagent">XAgent</a></li>
 <li><a href="#xmacna-funcionario-digital-agentget-pack">XMACNA Funcionario Digital AgentGet Pack</a></li>
 <li><a href="#youtube-skills-for-ai-agents">YouTube Skills for AI Agents</a></li>
@@ -481,7 +482,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🖥️ UI Development (11)</summary>
+<summary>🖥️ UI Development (12)</summary>
 <ul>
 <li><a href="#ai-sdk-by-vercel">AI SDK by Vercel</a></li>
 <li><a href="#ai-artifacts">ai-artifacts</a></li>
@@ -493,6 +494,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#hagicode-desktop">HagiCode Desktop</a></li>
 <li><a href="#threews">three.ws</a></li>
 <li><a href="#uizze">UIZZE</a></li>
+<li><a href="#worktable">Worktable</a></li>
 <li><a href="#zooid">Zooid</a></li>
 </ul>
 </details>
@@ -4667,6 +4669,17 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/wippa-studios/wippaAGENT">github</a></p>
 <p><strong>Capabilities:</strong> Install once and point OpenCode's configuration at a primary agent that plans, delegates, and verifies each task · Route every change through audit and review passes, with specialists for research, code, quality, data, docs, and infrastructure · Bound every command the setup runs with timeouts, output caps, and typed failure reasons so verdicts cannot invert on large output</p>
 <p><strong>Interfaces:</strong> CLI · OpenCode</p>
+</div>
+
+### Worktable
+<div><a href="https://github.com/worktable/worktable-dev"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/worktable/worktable-dev"><img src="https://img.shields.io/github/stars/worktable/worktable-dev?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/obkaro">@obkaro</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/974">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1071">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/worktable">@worktable</a></p>
+<p>🤖 AI Agents | 🖥️ UI Development</p>
+
+<p>A local-first workspace where people and agents work with documents, interactive tools, and structured records stored in files.</p>
+
+<p><a href="https://github.com/worktable/worktable-dev">github</a></p>
+<p><strong>Interfaces:</strong> Desktop app · Web UI</p>
 </div>
 
 ### WritBase
