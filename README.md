@@ -519,10 +519,11 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔄 Flow Engineering (Platform Engineering) (7)</summary>
+<summary>🔄 Flow Engineering (Platform Engineering) (8)</summary>
 <ul>
 <li><a href="#covey">covey</a></li>
 <li><a href="#dspy">DSPY</a></li>
+<li><a href="#evalid">evalid</a></li>
 <li><a href="#kodema">Kodema</a></li>
 <li><a href="#maestro">Maestro</a></li>
 <li><a href="#o9-rd-mao-governance">O9-RD-MAO-Governance</a></li>
@@ -532,7 +533,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>💻 Terminal-Friendly (19)</summary>
+<summary>💻 Terminal-Friendly (20)</summary>
 <ul>
 <li><a href="#agent-manager">agent-manager</a></li>
 <li><a href="#agenttrace">AgentTrace</a></li>
@@ -540,6 +541,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#atomic-agent">Atomic Agent</a></li>
 <li><a href="#ax">ax</a></li>
 <li><a href="#coven">Coven</a></li>
+<li><a href="#evalid">evalid</a></li>
 <li><a href="#gptme">gptme</a></li>
 <li><a href="#hermes-agent">Hermes Agent</a></li>
 <li><a href="#lucinate">lucinate</a></li>
@@ -2191,6 +2193,16 @@ Here's an awesome list of AI agents:
 <p>An OpenCode-based runtime for scheduled, persistent subagents, each with an isolated workspace, plus fleet status, streaming logs, retries, and restart handling.</p>
 
 <p><a href="https://github.com/vakandi/EliaAgent">github</a></p>
+</div>
+
+### evalid
+<div><a href="https://github.com/surlymochan/evalid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/surlymochan/evalid"><img src="https://img.shields.io/github/stars/surlymochan/evalid?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/surlymochan">@surlymochan</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/875">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/875">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/surlymochan">@surlymochan</a></p>
+<p>🔄 Flow Engineering (Platform Engineering) | 💻 Terminal-Friendly</p>
+
+<p>A CLI for verifying coding-agent work. It records test runs and the workspace snapshot, replays tests from a clean copy, and compares the results with the original run.</p>
+
+<p><a href="https://github.com/surlymochan/evalid">github</a></p>
 </div>
 
 ### EVO-AI

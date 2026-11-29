@@ -9460,6 +9460,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "openflow-6ebdee92",
+      "project": "evalid",
+      "project_description": "A CLI for verifying coding-agent work. It records test runs and the workspace snapshot, replays tests from a clean copy, and compares the results with the original run.",
+      "has_public_repository": true,
+      "categories": [
+        "Flow Engineering (Platform Engineering)",
+        "Terminal-Friendly"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/surlymochan/evalid",
+          "repository_owner": "surlymochan",
+          "repository_owner_url": "https://github.com/surlymochan",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:15:44Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
