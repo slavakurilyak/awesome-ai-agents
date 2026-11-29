@@ -1656,6 +1656,19 @@
       ]
     },
     {
+      "project_id": "sol-next-95097cc8",
+      "submitted_by": [
+        {
+          "github_id": 267009198,
+          "login": "chongyangzhang92-hub",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1059",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1062",
+          "at": "2026-11-29T10:53:36Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "solveathome-d98c40e9",
       "submitted_by": [
         {
