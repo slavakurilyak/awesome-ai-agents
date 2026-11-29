@@ -8893,6 +8893,36 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "shumi-25f2443e",
+      "project": "Shumi",
+      "project_description": "Crypto market data for AI agents: a CLI with JSON output and an MCP server exposing prices, trends, funding rates, sentiment, narratives, market regime and pair / delta-neutral ideas. Requires a Shumi API key.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Terminal-Friendly"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/shumi-ai/shumi-mcp",
+          "repository_owner": "shumi-ai",
+          "repository_owner_url": "https://github.com/shumi-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T10:47:27Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "github",
+          "source_url": "https://github.com/shumi-ai/shumi-cli",
+          "repository_owner": "shumi-ai",
+          "repository_owner_url": "https://github.com/shumi-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-10-06T23:54:04Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
