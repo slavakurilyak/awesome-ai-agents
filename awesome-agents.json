@@ -9481,6 +9481,31 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "jiva-5fb9a5c6",
+      "project": "Jiva",
+      "project_description": "A terminal AI agent that supports multi-step tasks, a coding mode, skills, and MCP tools through OpenAI-compatible model providers.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/KarmaloopAI/Jiva",
+          "repository_owner": "KarmaloopAI",
+          "repository_owner_url": "https://github.com/KarmaloopAI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-11-29T11:21:26Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
