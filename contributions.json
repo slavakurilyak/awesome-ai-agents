@@ -600,6 +600,19 @@
       ]
     },
     {
+      "project_id": "design-os-studio-2020bc5b",
+      "submitted_by": [
+        {
+          "github_id": 6948894,
+          "login": "jangtrinh",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/864",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/864",
+          "at": "2026-10-27T02:12:18Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "edgrapi-abb250f1",
       "submitted_by": [
         {
