@@ -20,8 +20,9 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (103)</summary>
+<summary>🤖 AI Agents (104)</summary>
 <ul>
+<li><a href="#actlet">Actlet</a></li>
 <li><a href="#agent-007">Agent 007</a></li>
 <li><a href="#agent-argue">Agent Argue</a></li>
 <li><a href="#agent-by-stately-ai">Agent by Stately AI</a></li>
@@ -160,7 +161,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>⚙️ Development Frameworks (90)</summary>
+<summary>⚙️ Development Frameworks (91)</summary>
 <ul>
 <li><a href="#agency-swarm-by-vrsen">Agency Swarm by VRSEN</a></li>
 <li><a href="#agent-express">Agent Express</a></li>
@@ -244,6 +245,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#swarms">Swarms</a></li>
 <li><a href="#swe-agent">SWE-agent</a></li>
 <li><a href="#teamhero">TeamHero</a></li>
+<li><a href="#ten-framework">TEN Framework</a></li>
 <li><a href="#the-forge">The Forge</a></li>
 <li><a href="#titan">TITAN</a></li>
 <li><a href="#uagents-by-fetch-ai">uAgents by Fetch AI</a></li>
@@ -318,11 +320,12 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>⚡ Real-Time (3)</summary>
+<summary>⚡ Real-Time (4)</summary>
 <ul>
 <li><a href="#gradbot">Gradbot</a></li>
 <li><a href="#livekit-agents">LiveKit Agents</a></li>
 <li><a href="#sayna">Sayna</a></li>
+<li><a href="#ten-framework">TEN Framework</a></li>
 </ul>
 </details>
 
@@ -539,7 +542,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>🔌 MCP Servers (21)</summary>
+<summary>🔌 MCP Servers (22)</summary>
 <ul>
 <li><a href="#agentservices">AgentServices</a></li>
 <li><a href="#ai-for-database-mcp-server">AI for Database MCP Server</a></li>
@@ -562,6 +565,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#snaprender">SnapRender</a></li>
 <li><a href="#svrf">SVRF</a></li>
 <li><a href="#upload-post-mcp">Upload-Post MCP</a></li>
+<li><a href="#wa-mcp">WA MCP</a></li>
 </ul>
 </details>
 
@@ -641,6 +645,16 @@ Projects are ranked by stars gained in each window; the percentage shows growth 
 ## ✍️ All Projects
 
 Here's an awesome list of AI agents:
+
+### Actlet
+<div><a href="https://github.com/hydope/actlet"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hydope/actlet"><img src="https://img.shields.io/github/stars/hydope/actlet?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hydope">@hydope</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/826">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/826">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hydope">@hydope</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Actlet is a personal AI agent that remembers, schedules, browses, and learns. It is approval-gated and local-first, with a scheduler, a learning loop, Telegram and MCP integrations, and Gmail and calendar built in.</p>
+
+<p><a href="https://github.com/hydope/actlet">github</a></p>
+</div>
 
 ### Agency Swarm by VRSEN
 <div><a href="https://github.com/VRSEN/agency-swarm"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VRSEN/agency-swarm"><img src="https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social" alt="GitHub stars"></a></div>
@@ -4004,6 +4018,16 @@ Here's an awesome list of AI agents:
 <p><strong>Interfaces:</strong> Web dashboard · Integrated terminal · Claude Code</p>
 </div>
 
+### TEN Framework
+<div><a href="https://github.com/TEN-framework/ten-framework"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TEN-framework/ten-framework"><img src="https://img.shields.io/github/stars/TEN-framework/ten-framework?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/liqingxuan886">@liqingxuan886</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/998">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/998">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TEN-framework">@TEN-framework</a></p>
+<p>⚙️ Development Frameworks | ⚡ Real-Time</p>
+
+<p>TEN is an open-source framework for real-time multimodal conversational AI.</p>
+
+<p><a href="https://github.com/TEN-framework/ten-framework">github</a></p>
+</div>
+
 ### The Agentic Leaderboard
 <div><a href="https://github.com/ifyoubuildit/the-agentic-leaderboard-data"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ifyoubuildit/the-agentic-leaderboard-data"><img src="https://img.shields.io/github/stars/ifyoubuildit/the-agentic-leaderboard-data?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ifyoubuildit">@ifyoubuildit</a></p>
@@ -4170,6 +4194,16 @@ Here's an awesome list of AI agents:
 <p>Vetto is a daemon-less, rootless sandbox that applies kernel-enforced security policies to AI coding agents, with agent command shims and MCP tool isolation.</p>
 
 <p><a href="https://github.com/shleder/vetto">github</a></p>
+</div>
+
+### WA MCP
+<div><a href="https://github.com/tsahospital-beep/wa-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/tsahospital-beep/wa-mcp"><img src="https://img.shields.io/github/stars/tsahospital-beep/wa-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/tsahospital-beep">@tsahospital-beep</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1027">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1027">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/tsahospital-beep">@tsahospital-beep</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>WA MCP searches linked WhatsApp chats and voice transcripts through a local bridge. Sending is off by default.</p>
+
+<p><a href="https://github.com/tsahospital-beep/wa-mcp">github</a></p>
 </div>
 
 ### WinkTerm
