@@ -2448,7 +2448,7 @@ Here's an awesome list of AI agents:
 
 ### Bello
 <div><a href="https://github.com/Makson179/Bello"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Makson179/Bello"><img src="https://img.shields.io/github/stars/Makson179/Bello?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Makson179">@Makson179</a></p>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Makson179">@Makson179</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1091">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1091">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Makson179">@Makson179</a></p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.</p>
