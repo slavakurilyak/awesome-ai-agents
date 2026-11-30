@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
 
 <details>
-<summary>🤖 AI Agents (248)</summary>
+<summary>🤖 AI Agents (249)</summary>
 <ul>
 <li><a href="#5dive">5dive</a></li>
 <li><a href="#5dive-openagent">5dive OpenAgent</a></li>
@@ -76,6 +76,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#b2b-sdr-agent-template">B2B SDR Agent Template</a></li>
 <li><a href="#basedagents">BasedAgents</a></li>
 <li><a href="#baxy">BAXY</a></li>
+<li><a href="#bello">Bello</a></li>
 <li><a href="#bettertradingagents">BetterTradingAgents</a></li>
 <li><a href="#big-agentic-brain">Big Agentic Brain</a></li>
 <li><a href="#bivy">Bivy</a></li>
@@ -839,7 +840,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 </details>
 
 <details>
-<summary>💻 Terminal-Friendly (52)</summary>
+<summary>💻 Terminal-Friendly (53)</summary>
 <ul>
 <li><a href="#agenc-core">AgenC Core</a></li>
 <li><a href="#agency-runner">agency-runner</a></li>
@@ -853,6 +854,7 @@ Pick a category, open it, and choose a project to jump straight to its listing. 
 <li><a href="#atomic-agent">Atomic Agent</a></li>
 <li><a href="#atris">Atris</a></li>
 <li><a href="#ax">ax</a></li>
+<li><a href="#bello">Bello</a></li>
 <li><a href="#big-agentic-brain">Big Agentic Brain</a></li>
 <li><a href="#bivy">Bivy</a></li>
 <li><a href="#caprock">Caprock</a></li>
@@ -2442,6 +2444,18 @@ Here's an awesome list of AI agents:
 <p>Bazed Agent Framework, aimed at empowering developers to build autonomous agent swarms without requiring deep Python ML knowledge, is facilitating the creation of sophisticated systems through TypeScript for enhanced autonomy and reliability</p>
 
 <p><a href="https://github.com/sagentic-ai/sagentic-af">github</a> | <a href="https://bazed.ai/">website</a> | <a href="https://discord.gg/VmEEUrc7dg">discord</a></p>
+</div>
+
+### Bello
+<div><a href="https://github.com/Makson179/Bello"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Makson179/Bello"><img src="https://img.shields.io/github/stars/Makson179/Bello?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Makson179">@Makson179</a></p>
+<p>🤖 AI Agents | 💻 Terminal-Friendly</p>
+
+<p>Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.</p>
+
+<p><a href="https://github.com/Makson179/Bello">github</a></p>
+<p><strong>Capabilities:</strong> Let the coder, reviewer and adversary delegate to subagents with their own models, in parallel · Shorten tool output with a local fine-tuned ModernBERT log distiller that runs on CPU before the coder reads it · Run independent tool calls in parallel and keep going in goal mode until the reviewer accepts the objectives · Summarize older context for long runs</p>
+<p><strong>Interfaces:</strong> CLI · Python package · Codex plugin · Claude Code plugin</p>
 </div>
 
 ### bestax-mcp
