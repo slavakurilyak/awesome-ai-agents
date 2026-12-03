@@ -72,27 +72,32 @@ func disclosure(root string, args []string) error {
 		return errors.New("CHAOSS Disclosure returned invalid JSON")
 	}
 
-	dotFindings := make([]openAIDotFinding, 0)
+	findings := map[string][]agentDisclosure{
+		openAIDot:   {},
+		museCode:    {},
+		hermesAgent: {},
+	}
 	switch args[0] {
 	case "pr-body":
-		if evidence := openAIDotPRDisclosure(string(prBody)); evidence != "" {
-			dotFindings = append(dotFindings, openAIDotFinding{Signal: "pr_disclosure", Evidence: evidence})
-		}
+		collectPRDisclosures(string(prBody), findings)
 	case "scan":
-		dotFindings, err = openAIDotCommitFindings(args[2], output)
-		if err != nil {
+		if err := collectCommitDisclosures(args[2], output, findings); err != nil {
 			return err
 		}
 	}
 
 	return json.NewEncoder(os.Stdout).Encode(struct {
-		CHAOSS            json.RawMessage    `json:"chaoss"`
-		OpenAIDotFindings []openAIDotFinding `json:"openai_dot_findings"`
-		MatchedLogins     []string           `json:"matched_logins"`
+		CHAOSS              json.RawMessage   `json:"chaoss"`
+		OpenAIDotFindings   []agentDisclosure `json:"openai_dot_findings"`
+		MuseCodeFindings    []agentDisclosure `json:"muse_code_findings"`
+		HermesAgentFindings []agentDisclosure `json:"hermes_agent_findings"`
+		MatchedLogins       []string          `json:"matched_logins"`
 	}{
-		CHAOSS:            output,
-		OpenAIDotFindings: dotFindings,
-		MatchedLogins:     matchedDisclosureLogins(logins),
+		CHAOSS:              output,
+		OpenAIDotFindings:   findings[openAIDot],
+		MuseCodeFindings:    findings[museCode],
+		HermesAgentFindings: findings[hermesAgent],
+		MatchedLogins:       matchedDisclosureLogins(logins),
 	})
 }
 
