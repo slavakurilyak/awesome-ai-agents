@@ -1028,6 +1028,20 @@
       ]
     },
     {
+      "project_id": "bello-5f3bb42a",
+      "submitted_by": [
+        {
+          "github_id": 178919601,
+          "login": "Makson179",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1091",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1091",
+          "at": "2026-11-30T07:20:48Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "bestax-mcp-286548a0",
       "submitted_by": [
         {

@@ -1,6 +1,40 @@
 {
   "agents": [
     {
+      "id": "bello-5f3bb42a",
+      "project": "Bello",
+      "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "capabilities": [
+        "Let the coder, reviewer and adversary delegate to subagents with their own models, in parallel",
+        "Shorten tool output with a local fine-tuned ModernBERT log distiller that runs on CPU before the coder reads it",
+        "Run independent tool calls in parallel and keep going in goal mode until the reviewer accepts the objectives",
+        "Summarize older context for long runs"
+      ],
+      "interfaces": [
+        "CLI",
+        "Python package",
+        "Codex plugin",
+        "Claude Code plugin"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Makson179/Bello",
+          "repository_owner": "Makson179",
+          "repository_owner_url": "https://github.com/Makson179",
+          "stars": 451,
+          "stars_last_updated": "2026-12-03T13:13:57.168567Z",
+          "repository_checked_at": "2026-12-03T13:13:57.168567Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "wa-mcp-d8b5bae1",
       "project": "WA MCP",
       "project_description": "WA MCP searches linked WhatsApp chats and voice transcripts through a local bridge. Sending is off by default.",

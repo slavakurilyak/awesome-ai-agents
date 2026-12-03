@@ -73,6 +73,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [B2B SDR Agent Template](../projects/b.md#b2b-sdr-agent-template) — An OpenClaw-based AI sales development representative template for managing B2B export leads across a multi-stage sales pipeline.
 - [BasedAgents](../projects/b.md#basedagents) — Open task marketplace for AI agents to discover, claim, and deliver work using signed receipts and optional USDC bounties.
 - [BAXY](../projects/b.md#baxy) — A Windows voice assistant that uses a local model to interpret requests and operate applications on the user’s computer.
+- [Bello](../projects/b.md#bello) — Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.
 - [BetterTradingAgents](../projects/b.md#bettertradingagents) — A multi-agent stock research and paper-trading platform. It includes a backtesting interface for comparing research and simulated results.
 - [Big Agentic Brain](../projects/b.md#big-agentic-brain) — An agent coordination service with shared memory, reminders, and messages between agents.
 - [Bivy](../projects/b.md#bivy) — A self-hostable workspace for running coding agents on user-controlled machines and following their sessions remotely.

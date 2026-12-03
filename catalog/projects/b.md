@@ -90,6 +90,19 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/sagentic-ai/sagentic-af">github</a> | <a href="https://bazed.ai/">website</a> | <a href="https://discord.gg/VmEEUrc7dg">discord</a></p>
 </div>
 
+### Bello
+<div><a href="https://github.com/Makson179/Bello"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Makson179/Bello"><img src="https://img.shields.io/github/stars/Makson179/Bello?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Makson179">@Makson179</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1091">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1091">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Makson179">@Makson179</a></p>
+<p>⭐ 451 stars</p>
+<p>🤖 AI Agents | 💻 Terminal-Friendly</p>
+
+<p>Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.</p>
+
+<p><a href="https://github.com/Makson179/Bello">github</a></p>
+<p><strong>Capabilities:</strong> Let the coder, reviewer and adversary delegate to subagents with their own models, in parallel · Shorten tool output with a local fine-tuned ModernBERT log distiller that runs on CPU before the coder reads it · Run independent tool calls in parallel and keep going in goal mode until the reviewer accepts the objectives · Summarize older context for long runs</p>
+<p><strong>Interfaces:</strong> CLI · Python package · Codex plugin · Claude Code plugin</p>
+</div>
+
 ### bestax-mcp
 <div><a href="https://github.com/allxsmith/bestax"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/allxsmith/bestax"><img src="https://img.shields.io/github/stars/allxsmith/bestax?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/allxsmith">@allxsmith</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/688">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/allxsmith">@allxsmith</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/688">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/allxsmith">@allxsmith</a></p>

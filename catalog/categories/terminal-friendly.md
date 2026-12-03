@@ -31,6 +31,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Atomic Agent](../projects/a.md#atomic-agent) — Atomic Agent is a local-first terminal coding assistant that runs open-weight models through llama.cpp and keeps its control loop and state on the user’s machine. It can browse, work with files and Git, retain memory across sessions, and connect external tools over MCP.
 - [Atris](../projects/a.md#atris) — A workspace for coordinating agent teams and sharing their project context and memory.
 - [ax](../projects/a.md#ax) — A local agent-experience graph for coding agents that captures sessions, recalls project context, and turns recurring workflow friction into reviewable improvements.
+- [Bello](../projects/b.md#bello) — Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.
 - [Big Agentic Brain](../projects/b.md#big-agentic-brain) — An agent coordination service with shared memory, reminders, and messages between agents.
 - [Bivy](../projects/b.md#bivy) — A self-hostable workspace for running coding agents on user-controlled machines and following their sessions remotely.
 - [Caprock](../projects/c.md#caprock) — A development workspace for running coding agents side by side and tracking the status and cost of their work.
