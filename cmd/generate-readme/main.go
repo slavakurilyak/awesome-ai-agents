@@ -769,7 +769,11 @@ func validOwnerURL(raw, forge string) bool {
 func formatSources(s []projectdata.Source) string {
 	v := []string{}
 	for _, x := range s {
-		v = append(v, fmt.Sprintf("<a href=\"%s\">%s</a>", x.SourceURL, x.Source))
+		label := x.Source
+		if x.Label != "" {
+			label = x.Label
+		}
+		v = append(v, fmt.Sprintf("<a href=\"%s\">%s</a>", x.SourceURL, html.EscapeString(label)))
 	}
 	return strings.Join(v, " | ")
 }

@@ -97,7 +97,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>⭐ 55,608 stars</p>
 <p>⚙️ Development Frameworks</p>
 
-<p>Flowise simplifies the creation of applications leveraging large language models (LLMs) by providing a drag-and-drop interface for customizing AI workflows, offering easy installation, Docker support, development tools, and documentation for integrating various functionalities such as authentication, streaming, and custom tools to enhance AI agents' capabilities</p>
+<p>Historical (archived): Flowise was a visual builder for AI agents and LLM workflows. The project was archived after its maintainers announced end of life.</p>
 
 <p><a href="https://github.com/FlowiseAI/Flowise">github</a> | <a href="https://flowiseai.com/">website</a> | <a href="https://docs.flowiseai.com/">docs</a> | <a href="https://github.com/FlowiseAI">github profile</a></p>
 </div>

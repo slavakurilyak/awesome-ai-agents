@@ -19,6 +19,7 @@ import (
 
 type Source struct {
 	Source                 string  `json:"source" yaml:"source"`
+	Label                  string  `json:"label,omitempty" yaml:"label,omitempty"`
 	SourceURL              string  `json:"source_url" yaml:"source_url"`
 	RepositoryOwner        string  `json:"repository_owner,omitempty" yaml:"repository_owner,omitempty"`
 	RepositoryOwnerURL     string  `json:"repository_owner_url,omitempty" yaml:"repository_owner_url,omitempty"`

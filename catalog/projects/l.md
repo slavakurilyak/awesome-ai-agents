@@ -114,20 +114,20 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>⭐ 2,321 stars</p>
 <p>⚙️ Development Frameworks</p>
 
-<p>LangServe facilitates the deployment of LangChain runnables and chains as a REST API, providing features like automatic schema inference, efficient endpoints, and a playground page, with plans for a hosted version for one-click deployments</p>
+<p>Historical (archived): LangServe deployed LangChain runnables and chains as a REST API. The project is deprecated; its maintainers recommend LangGraph Platform for new projects.</p>
 
 <p><a href="https://github.com/langchain-ai/langserve">github</a></p>
 </div>
 
 ### LangSmith by LangChain
-<div><a href="https://github.com/langchain-ai/langsmith-sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langsmith-sdk"><img src="https://img.shields.io/github/stars/langchain-ai/langsmith-sdk?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/langchain-ai/langsmith-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langsmith-python"><img src="https://img.shields.io/github/stars/langchain-ai/langsmith-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 1,087 stars · Growth: today +1 stars (+0.1%)</p>
+<p>⭐ 30 stars</p>
 <p>👁️ Observability Frameworks</p>
 
-<p>LangSmith provides tools for debugging, testing, evaluating, and monitoring LLM applications, integrating seamlessly with LangChain for comprehensive AI agent observability</p>
+<p>LangSmith provides tools for debugging, testing, evaluating, and monitoring LLM applications. Its official Python and JavaScript client SDKs are maintained in separate repositories. The displayed star count is for the Python SDK.</p>
 
-<p><a href="https://github.com/langchain-ai/langsmith-sdk">github</a> | <a href="https://docs.smith.langchain.com">docs</a> | <a href="https://smith.langchain.com">website</a></p>
+<p><a href="https://github.com/langchain-ai/langsmith-python">GitHub (Python SDK)</a> | <a href="https://github.com/langchain-ai/langsmith-javascript">GitHub (JavaScript SDK)</a> | <a href="https://docs.smith.langchain.com">docs</a> | <a href="https://smith.langchain.com">website</a></p>
 </div>
 
 ### Lantern Works

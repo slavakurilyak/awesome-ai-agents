@@ -9,6 +9,19 @@ import (
 	"awesome-ai-agents/internal/projectdata"
 )
 
+func TestFormatSourcesDistinguishesSDKLinks(t *testing.T) {
+	got := formatSources([]projectdata.Source{
+		{Source: "github", Label: "GitHub (Python SDK)", SourceURL: "https://github.com/example/python"},
+		{Source: "github", Label: "GitHub (JavaScript SDK)", SourceURL: "https://github.com/example/javascript"},
+		{Source: "docs", SourceURL: "https://example.com/docs"},
+	})
+	for _, want := range []string{`href="https://github.com/example/python">GitHub (Python SDK)`, `href="https://github.com/example/javascript">GitHub (JavaScript SDK)`, `href="https://example.com/docs">docs`} {
+		if !strings.Contains(got, want) {
+			t.Errorf("source links missing %q: %s", want, got)
+		}
+	}
+}
+
 func TestRecordedBackfillSupportsRollingWindows(t *testing.T) {
 	p := projectdata.Project{Sources: []projectdata.Source{{
 		Source: "github", SourceURL: "https://github.com/example/agent",

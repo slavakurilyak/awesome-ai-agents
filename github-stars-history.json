@@ -5849,6 +5849,20 @@
       "status": "archived"
     },
     {
+      "repository": "langchain-ai/langsmith-javascript",
+      "date": "2026-12-03",
+      "stars": 22,
+      "status": "active",
+      "observed_at": "2026-12-03T11:59:12.244427Z"
+    },
+    {
+      "repository": "langchain-ai/langsmith-python",
+      "date": "2026-12-03",
+      "stars": 30,
+      "status": "active",
+      "observed_at": "2026-12-03T11:59:27.880862Z"
+    },
+    {
       "repository": "langchain-ai/langsmith-sdk",
       "date": "2026-09-25",
       "stars": 1063,

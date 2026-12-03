@@ -1182,7 +1182,7 @@
     {
       "id": "langserve-1238a1be",
       "project": "LangServe",
-      "project_description": "LangServe facilitates the deployment of LangChain runnables and chains as a REST API, providing features like automatic schema inference, efficient endpoints, and a playground page, with plans for a hosted version for one-click deployments",
+      "project_description": "Historical (archived): LangServe deployed LangChain runnables and chains as a REST API. The project is deprecated; its maintainers recommend LangGraph Platform for new projects.",
       "has_public_repository": true,
       "categories": [
         "Development Frameworks"
@@ -1203,7 +1203,7 @@
     {
       "id": "autogen-by-microsoft-afa2ef03",
       "project": "AutoGen by Microsoft",
-      "project_description": "AutoGen is a multi-agent conversation framework facilitating the development of next-gen LLM applications, highlighted by various accomplishments and offering enhanced LLM inferences, customizable agents, and comprehensive documentation",
+      "project_description": "Historical (archived): AutoGen is a multi-agent conversation framework. Microsoft no longer maintains the project and recommends Microsoft Agent Framework for new applications.",
       "has_public_repository": true,
       "categories": [
         "Development Frameworks"
@@ -1229,7 +1229,7 @@
     {
       "id": "autogen-studio-by-microsoft-7ce80c8d",
       "project": "AutoGen Studio by Microsoft",
-      "project_description": "AutoGen Studio 2.0 is Microsoft's advanced AI development tool, offering a user-friendly interface, powerful Python API, and comprehensive features for creating and controlling AI agents and workflows",
+      "project_description": "Historical (archived): AutoGen Studio is a graphical interface for building and controlling AutoGen agents and workflows. Its repository is no longer maintained by Microsoft.",
       "has_public_repository": true,
       "categories": [
         "Development Frameworks"
@@ -1551,7 +1551,7 @@
     {
       "id": "flowise-82c3a176",
       "project": "Flowise",
-      "project_description": "Flowise simplifies the creation of applications leveraging large language models (LLMs) by providing a drag-and-drop interface for customizing AI workflows, offering easy installation, Docker support, development tools, and documentation for integrating various functionalities such as authentication, streaming, and custom tools to enhance AI agents' capabilities",
+      "project_description": "Historical (archived): Flowise was a visual builder for AI agents and LLM workflows. The project was archived after its maintainers announced end of life.",
       "has_public_repository": true,
       "categories": [
         "Development Frameworks"
@@ -1752,7 +1752,7 @@
     {
       "id": "langsmith-by-langchain-e806e472",
       "project": "LangSmith by LangChain",
-      "project_description": "LangSmith provides tools for debugging, testing, evaluating, and monitoring LLM applications, integrating seamlessly with LangChain for comprehensive AI agent observability",
+      "project_description": "LangSmith provides tools for debugging, testing, evaluating, and monitoring LLM applications. Its official Python and JavaScript client SDKs are maintained in separate repositories. The displayed star count is for the Python SDK.",
       "has_public_repository": true,
       "categories": [
         "Observability Frameworks"
@@ -1760,13 +1760,25 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/langchain-ai/langsmith-sdk",
+          "label": "GitHub (Python SDK)",
+          "source_url": "https://github.com/langchain-ai/langsmith-python",
           "repository_owner": "langchain-ai",
           "repository_owner_url": "https://github.com/langchain-ai",
-          "stars": 1087,
-          "stars_last_updated": "2026-12-03T10:32:00Z",
-          "repository_checked_at": "2026-12-03T10:32:00Z",
-          "repository_status": "archived"
+          "stars": 30,
+          "stars_last_updated": "2026-12-03T11:59:27.880862Z",
+          "repository_checked_at": "2026-12-03T11:59:27.880862Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "github",
+          "label": "GitHub (JavaScript SDK)",
+          "source_url": "https://github.com/langchain-ai/langsmith-javascript",
+          "repository_owner": "langchain-ai",
+          "repository_owner_url": "https://github.com/langchain-ai",
+          "stars": 22,
+          "stars_last_updated": "2026-12-03T11:59:12.244427Z",
+          "repository_checked_at": "2026-12-03T11:59:12.244427Z",
+          "repository_status": "active"
         },
         {
           "source": "docs",

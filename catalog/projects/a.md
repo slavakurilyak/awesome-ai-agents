@@ -1212,7 +1212,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>⭐ 61,966 stars · Growth: today +6 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
-<p>AutoGen is a multi-agent conversation framework facilitating the development of next-gen LLM applications, highlighted by various accomplishments and offering enhanced LLM inferences, customizable agents, and comprehensive documentation</p>
+<p>Historical (archived): AutoGen is a multi-agent conversation framework. Microsoft no longer maintains the project and recommends Microsoft Agent Framework for new applications.</p>
 
 <p><a href="https://github.com/microsoft/autogen">github</a> | <a href="https://www.youtube.com/watch?v=DXhqhpHWRuM">video</a></p>
 </div>
@@ -1223,7 +1223,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>⭐ 61,966 stars · Growth: today +6 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
-<p>AutoGen Studio 2.0 is Microsoft's advanced AI development tool, offering a user-friendly interface, powerful Python API, and comprehensive features for creating and controlling AI agents and workflows</p>
+<p>Historical (archived): AutoGen Studio is a graphical interface for building and controlling AutoGen agents and workflows. Its repository is no longer maintained by Microsoft.</p>
 
 <p><a href="https://github.com/microsoft/autogen">github</a> | <a href="https://autogen-studio.com">website</a> | <a href="https://www.microsoft.com/en-us/research/project/autogen/">landing page</a> | <a href="https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/">research paper</a></p>
 </div>

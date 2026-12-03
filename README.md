@@ -84,7 +84,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### This Week (7 days)
 
-<p><em>Measured for 131 of 222 eligible projects.</em></p>
+<p><em>Measured for 131 of 221 eligible projects.</em></p>
 <ol>
 <li><a href="https://github.com/elie222/rakazo"><strong>Rakazo</strong></a> - 10,884 stars · 7d +1,082 stars (+11.0%)<br>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</li>
 <li><a href="https://github.com/onehumanbeing/esp32-iphone-agent"><strong>ESP32 iPhone Agent</strong></a> - 5,842 stars · 7d +481 stars (+9.0%)<br>A hardware-backed client that exposes iPhone screen state and input to a compatible AI agent through local controls.</li>
@@ -100,7 +100,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### This Month (30 days)
 
-<p><em>Measured for 103 of 222 eligible projects.</em></p>
+<p><em>Measured for 103 of 221 eligible projects.</em></p>
 <ol>
 <li><a href="https://github.com/elie222/rakazo"><strong>Rakazo</strong></a> - 10,884 stars · 30d +4,105 stars (+60.6%)<br>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</li>
 <li><a href="https://github.com/modelflare-ai/AnyModelBot"><strong>AnyModelBot</strong></a> - 5,332 stars · 30d +2,974 stars (+126.1%)<br>A local-first personal AI assistant with a desktop app and locally hosted web interface. It can run background tasks and carry persistent skills across conversations, with model access through the Modelflare API.</li>
