@@ -202,7 +202,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Agent by Stately AI
 <div><a href="https://github.com/statelyai/agent/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/statelyai/agent/"><img src="https://img.shields.io/github/stars/statelyai/agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/statelyai">@statelyai</a></p>
-<p>⭐ 511 stars</p>
+<p>⭐ 511 stars · Growth: 7d +3 stars (+0.6%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Stately Agent is a software for building intelligent agents that interact via chat and events, with examples including joke generation, tic-tac-toe, and weather querying, requiring installation and an OpenAI API key</p>
@@ -298,7 +298,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Agent QA
 <div><a href="https://github.com/vostride/agent-qa"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vostride/agent-qa"><img src="https://img.shields.io/github/stars/vostride/agent-qa?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vostride">@vostride</a></p>
-<p>⭐ 830 stars</p>
+<p>⭐ 830 stars · Growth: 7d +8 stars (+1.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Agent QA is a self-improving QA harness with memory for natural-language web and mobile tests; it adapts to UI changes and provides a dashboard, CLI, MCP server, and coding-agent skills.</p>
@@ -472,7 +472,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AgentBox
 <div><a href="https://github.com/madarco/agentbox"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/madarco/agentbox"><img src="https://img.shields.io/github/stars/madarco/agentbox?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/madarco">@madarco</a></p>
-<p>⭐ 590 stars</p>
+<p>⭐ 590 stars · Growth: 7d +4 stars (+0.7%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>Run multiple coding agents in parallel inside isolated local Docker containers or cloud virtual machines, with per-box browser and VS Code access.</p>
@@ -979,7 +979,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AnyModelBot
 <div><a href="https://github.com/modelflare-ai/AnyModelBot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/modelflare-ai/AnyModelBot"><img src="https://img.shields.io/github/stars/modelflare-ai/AnyModelBot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/magnus-minor">@magnus-minor</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/901">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/907">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/modelflare-ai">@modelflare-ai</a></p>
-<p>⭐ 5,332 stars · Growth: 7d +330 stars (+6.6%)</p>
+<p>⭐ 5,332 stars · Growth: 7d +330 stars (+6.6%) · 30d +2,974 stars (+126.1%)</p>
 <p>👤 Personal Assistants</p>
 
 <p>A local-first personal AI assistant with a desktop app and locally hosted web interface. It can run background tasks and carry persistent skills across conversations, with model access through the Modelflare API.</p>
@@ -1278,7 +1278,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Awesome OpenClaw Agents
 <div><a href="https://github.com/mergisi/awesome-openclaw-agents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mergisi/awesome-openclaw-agents"><img src="https://img.shields.io/github/stars/mergisi/awesome-openclaw-agents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mergisi">@mergisi</a></p>
-<p>⭐ 4,098 stars</p>
+<p>⭐ 4,098 stars · Growth: 7d +17 stars (+0.4%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A community-maintained collection of OpenClaw agent templates with personas, tool bindings, memory rules, and operating schedules.</p>

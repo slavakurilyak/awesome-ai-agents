@@ -34,7 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Maestro
 <div><a href="https://github.com/RunMaestro/Maestro"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/RunMaestro/Maestro"><img src="https://img.shields.io/github/stars/RunMaestro/Maestro?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/RunMaestro">@RunMaestro</a></p>
-<p>⭐ 3,652 stars</p>
+<p>⭐ 3,652 stars · Growth: 7d +23 stars (+0.6%) · 30d +120 stars (+3.4%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A desktop command center for running multiple AI coding agents in parallel, automating sessions with event cues and playbooks, and coordinating local and remote agents.</p>
@@ -83,7 +83,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Marvin
 <div><a href="https://github.com/PrefectHQ/marvin/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/PrefectHQ/marvin/"><img src="https://img.shields.io/github/stars/PrefectHQ/marvin?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/PrefectHQ">@PrefectHQ</a></p>
-<p>⭐ 6,207 stars</p>
+<p>⭐ 6,207 stars · Growth: 7d +3 stars (+0.0%) · 30d +1 stars (+0.0%)</p>
 <p>🏗️ Structured Outputs</p>
 
 <p>Marvin is an open-source AI toolkit designed for developers focused on enhancing AI agent capabilities, offering tools for natural language interfaces, image and audio generation, and entity extraction, scalable and easy to integrate into existing projects</p>
@@ -297,7 +297,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Mingle
 <div><a href="https://github.com/earayu/Mingle"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/earayu/Mingle"><img src="https://img.shields.io/github/stars/earayu/Mingle?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/earayu">@earayu</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1010">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/earayu">@earayu</a></p>
-<p>⭐ 215 stars</p>
+<p>⭐ 215 stars · Growth: 7d +30 stars (+16.2%)</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A local bridge that lets users interact with an agent through existing chat apps, including Discord and Feishu.</p>
@@ -380,7 +380,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### mu
 <div><a href="https://github.com/qybaihe/mu"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/qybaihe/mu"><img src="https://img.shields.io/github/stars/qybaihe/mu?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/qybaihe">@qybaihe</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/703">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/qybaihe">@qybaihe</a></p>
-<p>⭐ 627 stars</p>
+<p>⭐ 627 stars · Growth: 7d +8 stars (+1.3%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A decision service that routes common coding-agent choices to a smaller model and returns structured judgments.</p>

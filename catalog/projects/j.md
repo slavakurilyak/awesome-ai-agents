@@ -70,7 +70,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Jev Social
 <div><a href="https://github.com/socai-io/jev-social"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/socai-io/jev-social"><img src="https://img.shields.io/github/stars/socai-io/jev-social?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/IRONICBo">@IRONICBo</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/439">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/456">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/IRONICBo">@IRONICBo</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/439">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/socai-io">@socai-io</a></p>
-<p>⭐ 226 stars</p>
+<p>⭐ 226 stars · Growth: 7d +6 stars (+2.7%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A browser-grounded social research agent that lets Jev select bounded operations, uses the socai CLI in the user's Chrome session, and generates source-linked reports.</p>

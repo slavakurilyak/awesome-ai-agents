@@ -47,7 +47,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Giselle
 <div><a href="https://github.com/giselles-ai/giselle"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/giselles-ai/giselle"><img src="https://img.shields.io/github/stars/giselles-ai/giselle?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/giselles-ai">@giselles-ai</a></p>
-<p>⭐ 561 stars</p>
+<p>⭐ 561 stars · Growth: 7d +1 stars (+0.2%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Giselle is an open-source visual studio for building and running AI agent workflows that combine models, tools, and data sources to deliver products.</p>
@@ -140,7 +140,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### gptme
 <div><a href="https://github.com/gptme/gptme"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/gptme/gptme"><img src="https://img.shields.io/github/stars/gptme/gptme?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/gptme">@gptme</a></p>
-<p>⭐ 4,502 stars</p>
+<p>⭐ 4,502 stars · Growth: 7d +7 stars (+0.2%) · 30d +33 stars (+0.7%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 💻 Terminal-Friendly</p>
 
 <p>A provider-agnostic personal AI agent that runs in terminals from laptops and remote servers, with local tools for coding and general knowledge work.</p>
@@ -176,7 +176,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Guardrails
 <div><a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/guardrails-ai">@guardrails-ai</a></p>
-<p>⭐ 7,661 stars</p>
+<p>⭐ 7,661 stars · Growth: 7d +20 stars (+0.3%) · 30d +81 stars (+1.1%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Guardrails is a Python framework for building reliable AI applications, offering Input/Output Guards to detect and mitigate risks, along with structured data generation from large language models (LLMs)</p>

@@ -165,7 +165,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Heym
 <div><a href="https://github.com/heymrun/heym"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/heymrun/heym"><img src="https://img.shields.io/github/stars/heymrun/heym?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mbakgun">@mbakgun</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/704">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/704">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/heymrun">@heymrun</a></p>
-<p>⭐ 2,031 stars</p>
+<p>⭐ 2,031 stars · Growth: 7d +194 stars (+10.6%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🔌 MCP Servers | 👁️ Observability Frameworks</p>
 
 <p>Heym is a self-hosted runtime for building and orchestrating AI agents and deterministic workflows, with MCP tools, human approval checkpoints, execution tracing, evaluations, and model cost tracking. Source-available under MIT with the Commons Clause.</p>
@@ -217,7 +217,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### HOL Standards SDK
 <div><a href="https://github.com/hashgraph-online/standards-sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hashgraph-online/standards-sdk"><img src="https://img.shields.io/github/stars/hashgraph-online/standards-sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/HGraphPunks">@HGraphPunks</a> <a href="https://github.com/hashgraph-online/standards-sdk/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/kantorcodes">@kantorcodes</a> <a href="https://github.com/hashgraph-online/standards-sdk/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/rocketmay">@rocketmay</a> <a href="https://github.com/hashgraph-online/standards-sdk/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/hashgraph-online">@hashgraph-online</a></p>
-<p>⭐ 1,287 stars</p>
+<p>⭐ 1,287 stars · Growth: 7d +1 stars (+0.1%)</p>
 <p>⚙️ Development Frameworks | 📏 Standardization</p>
 
 <p>A TypeScript SDK implementing Hashgraph Online Consensus Standards, with Registry Broker clients for agent discovery and chat.</p>

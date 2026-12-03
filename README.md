@@ -61,7 +61,9 @@ According to [Andrew Ng (@andrewyng)](https://github.com/andrewyng):
 
 Projects are ranked by stars gained in each window; the percentage shows growth relative to the starting star count. “Today” ranks gains since the previous saved update; each entry labels the actual comparison interval when updates are more than a day apart. If no positive gains can be measured, it lists the current top projects by stars. Growth rankings exclude the top 10 projects by total stars and projects with fewer than 100 stars. The 7d and 30d rankings use rolling windows; unavailable windows show the recorded snapshot dates and the baseline needed for comparison.
 
-The November 3 and November 26, 2026 baselines use recorded GitHub star totals from [StarDay](https://github.day/methodology), [Tools Trends](https://toolstrends.com/research/open-source-star-growth), [Rising Repos Tracker](https://github.com/patrick-creates/rising-repos-tracker), [GStars](https://www.gstars.dev/methodology), [awesome/repos](https://joshi595.github.io/awesome-github-repos/about/), and [GitHub Trending Rank Radar](https://github.com/awesome-market/trending-rank-radar). Sources for individual observations are recorded in [the snapshot history](github-stars-history.json).
+The November 3 and November 26, 2026 baselines use recorded GitHub star totals. Each observation links to its source in [the snapshot history](github-stars-history.json).
+
+Sources include [StarDay](https://github.day/methodology), [Tools Trends](https://toolstrends.com/research/open-source-star-growth), [Rising Repos Tracker](https://github.com/patrick-creates/rising-repos-tracker), [GStars](https://www.gstars.dev/methodology), [awesome/repos](https://joshi595.github.io/awesome-github-repos/about/), [GitHub Trending Rank Radar](https://github.com/awesome-market/trending-rank-radar), [starwire](https://starwire.foo/how.html), and [OSS Radar](https://ossradar.net).
 
 ### Today
 
@@ -80,7 +82,7 @@ The November 3 and November 26, 2026 baselines use recorded GitHub star totals f
 
 ### This Week (7 days)
 
-<p><em>Measured for 89 of 222 eligible projects.</em></p>
+<p><em>Measured for 131 of 222 eligible projects.</em></p>
 <ol>
 <li><a href="https://github.com/elie222/rakazo"><strong>Rakazo</strong></a> - 10,884 stars · 7d +1,082 stars (+11.0%)<br>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</li>
 <li><a href="https://github.com/onehumanbeing/esp32-iphone-agent"><strong>ESP32 iPhone Agent</strong></a> - 5,842 stars · 7d +481 stars (+9.0%)<br>A hardware-backed client that exposes iPhone screen state and input to a compatible AI agent through local controls.</li>
@@ -96,18 +98,18 @@ The November 3 and November 26, 2026 baselines use recorded GitHub star totals f
 
 ### This Month (30 days)
 
-<p><em>Measured for 70 of 222 eligible projects.</em></p>
+<p><em>Measured for 91 of 222 eligible projects.</em></p>
 <ol>
 <li><a href="https://github.com/elie222/rakazo"><strong>Rakazo</strong></a> - 10,884 stars · 30d +4,105 stars (+60.6%)<br>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</li>
+<li><a href="https://github.com/modelflare-ai/AnyModelBot"><strong>AnyModelBot</strong></a> - 5,332 stars · 30d +2,974 stars (+126.1%)<br>A local-first personal AI assistant with a desktop app and locally hosted web interface. It can run background tasks and carry persistent skills across conversations, with model access through the Modelflare API.</li>
 <li><a href="https://github.com/lobehub/lobehub"><strong>Lobe Chat</strong></a> - 86,396 stars · 30d +2,630 stars (+3.1%)<br>Lobe Chat is an open-source UI framework for building ChatGPT/LLM-based chat applications, featuring modern design, speech synthesis, multi-modal support, extensible plugins, and free one-click deployment for various AI agents</li>
 <li><a href="https://github.com/BerriAI/litellm"><strong>LiteLLM</strong></a> - 64,392 stars · 30d +1,768 stars (+2.8%)<br>LiteLLM has added support for the OpenAI Assistants API, enabling seamless integration of stateful operations and automatic RAG pipelines into existing chatbots</li>
 <li><a href="https://github.com/upstash/context7"><strong>Context7</strong></a> - 65,815 stars · 30d +1,715 stars (+2.7%)<br>Context7 provides version-specific library documentation and code examples to agents through an MCP server.</li>
 <li><a href="https://github.com/mem0ai/mem0"><strong>mem0</strong></a> - 69,985 stars · 30d +1,693 stars (+2.5%)<br>Mem0 is an intelligent memory layer for Large Language Models that enhances personalized AI experiences by retaining and utilizing contextual information across various applications.</li>
 <li><a href="https://github.com/unclecode/crawl4ai"><strong>Crawl4AI</strong></a> - 88,431 stars · 30d +1,610 stars (+1.9%)<br>Crawl4AI is an open-source web crawler that produces Markdown and structured data for AI applications.</li>
+<li><a href="https://github.com/onehumanbeing/esp32-iphone-agent"><strong>ESP32 iPhone Agent</strong></a> - 5,842 stars · 30d +1,573 stars (+36.8%)<br>A hardware-backed client that exposes iPhone screen state and input to a compatible AI agent through local controls.</li>
 <li><a href="https://github.com/OrchestratorInc/agent-orchestrator"><strong>Orchestrator</strong></a> - 15,414 stars · 30d +1,369 stars (+9.7%)<br>A workspace for planning and supervising multiple coding agents, with task status and Git review through desktop and mobile interfaces.</li>
 <li><a href="https://github.com/langchain-ai/langgraph"><strong>LangGraph</strong></a> - 45,761 stars · 30d +1,354 stars (+3.0%)<br>LangGraph is a Python library facilitating the construction of stateful, multi-actor applications with LLMs, enabling cyclic coordination across multiple computation steps, particularly suited for agent-like behaviors, while also providing streaming support, and various guides and examples for implementation and usage</li>
-<li><a href="https://github.com/microsoft/playwright-mcp"><strong>Playwright MCP</strong></a> - 40,460 stars · 30d +1,339 stars (+3.4%)<br>Microsoft's Playwright MCP server gives agents structured, accessibility-tree-based control of a real browser.</li>
-<li><a href="https://github.com/langfuse/langfuse"><strong>LangFuse</strong></a> - 38,160 stars · 30d +1,215 stars (+3.3%)<br>Langfuse, an open-source LLM engineering platform, offers debugging, prompt management, metrics for LLM apps improvement, and won the #1 Golden Kitty in the AI Infra Category from Product Hunt</li>
 </ol>
 
 ## 🏆 Top 10 Projects by Total Stars

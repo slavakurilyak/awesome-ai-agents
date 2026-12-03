@@ -236,7 +236,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Browsentic
 <div><a href="https://github.com/imshaikot/browsentic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/imshaikot/browsentic"><img src="https://img.shields.io/github/stars/imshaikot/browsentic?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/imshaikot">@imshaikot</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/697">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/imshaikot">@imshaikot</a></p>
-<p>⭐ 323 stars</p>
+<p>⭐ 323 stars · Growth: 7d +8 stars (+2.5%)</p>
 <p>🤖 AI Agents | 🌐 Web Browsing Frameworks</p>
 
 <p>A browser extension that lets users connect an AI agent to an existing browser session and interact with pages from a side panel.</p>

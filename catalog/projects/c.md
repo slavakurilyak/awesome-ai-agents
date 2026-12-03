@@ -211,7 +211,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ClawBench
 <div><a href="https://github.com/TIGER-AI-Lab/ClawBench"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TIGER-AI-Lab/ClawBench"><img src="https://img.shields.io/github/stars/TIGER-AI-Lab/ClawBench?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TIGER-AI-Lab">@TIGER-AI-Lab</a></p>
-<p>⭐ 1,397 stars</p>
+<p>⭐ 1,397 stars · Growth: 7d +39 stars (+2.9%)</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>ClawBench is an open-source benchmark for browser agents, with everyday tasks across live websites, execution traces, and request-level outcome evaluation.</p>
@@ -235,7 +235,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ClickHouse Loom
 <div><a href="https://github.com/ClickHouse/loom"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ClickHouse/loom"><img src="https://img.shields.io/github/stars/ClickHouse/loom?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/zlareb1">@zlareb1</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/959">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ClickHouse">@ClickHouse</a></p>
-<p>⭐ 265 stars</p>
+<p>⭐ 265 stars · Growth: 7d +38 stars (+16.7%)</p>
 <p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
 
 <p>A shared memory and search service for coding agents that links memories and documentation to files and symbols.</p>
@@ -355,7 +355,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Concord
 <div><a href="https://github.com/Get-Concord-AI/concord-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Get-Concord-AI/concord-mcp"><img src="https://img.shields.io/github/stars/Get-Concord-AI/concord-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alexechoi">@alexechoi</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/792">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/792">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Get-Concord-AI">@Get-Concord-AI</a></p>
-<p>⭐ 1,775 stars</p>
+<p>⭐ 1,775 stars · Growth: 7d +197 stars (+12.5%)</p>
 <p>🤖 AI Agents | 🔌 MCP Servers</p>
 
 <p>Concord: local-first coordination layer (MCP server) that lets multiple coding agents share presence, claims, messages, handoffs and review packets.</p>
@@ -366,7 +366,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ConnectOnion
 <div><a href="https://github.com/openonion/connectonion"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openonion/connectonion"><img src="https://img.shields.io/github/stars/openonion/connectonion?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openonion">@openonion</a></p>
-<p>⭐ 1,568 stars</p>
+<p>⭐ 1,568 stars · Growth: 7d +1 stars (+0.1%)</p>
 <p>⚙️ Development Frameworks | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A Python CLI harness that lets coding agents access local tools such as Gmail, a browser, and files from their shell.</p>

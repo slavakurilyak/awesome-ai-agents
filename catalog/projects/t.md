@@ -250,7 +250,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### three.ws
 <div><a href="https://github.com/nirholas/three.ws"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nirholas/three.ws"><img src="https://img.shields.io/github/stars/nirholas/three.ws?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nirholas">@nirholas</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/740">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/740">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nirholas">@nirholas</a></p>
-<p>⭐ 289 stars</p>
+<p>⭐ 289 stars · Growth: 7d +3 stars (+1.0%)</p>
 <p>🤖 AI Agents | 🔌 MCP Servers | 🖥️ UI Development</p>
 
 <p>Open-source platform for 3D AI agents: rigged, animated GLB or VRM avatars with an LLM tool loop, memory and a Solana wallet, embeddable in any page through the agent-3d web component, plus an MCP server that exposes its tools to other agents.</p>
@@ -322,7 +322,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### TypeChat
 <div><a href="https://github.com/microsoft/TypeChat"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/TypeChat"><img src="https://img.shields.io/github/stars/microsoft/TypeChat?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
-<p>⭐ 8,695 stars</p>
+<p>⭐ 8,695 stars · Growth: 7d 0 stars (+0.0%) · 30d +2 stars (+0.0%)</p>
 <p> Function Calling</p>
 
 <p>TypeChat is a library that facilitates building natural language interfaces by using schema engineering as an alternative to traditional function calling in LLMs, avoiding JSON schema-based constraints</p>

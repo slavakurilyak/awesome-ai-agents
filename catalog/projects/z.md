@@ -48,7 +48,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Zep
 <div><a href="https://github.com/getzep/zep/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/getzep/zep/"><img src="https://img.shields.io/github/stars/getzep/zep?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/getzep">@getzep</a></p>
-<p>⭐ 5,033 stars</p>
+<p>⭐ 5,033 stars · Growth: 7d +14 stars (+0.3%) · 30d +46 stars (+0.9%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>Zep is a long-term memory service for AI assistants that enhances recall, understanding, and data extraction from chat histories to power personalized AI experiences</p>
@@ -59,7 +59,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ZHangZHengEric Sage
 <div><a href="https://github.com/ZHangZHengEric/Sage"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZHangZHengEric/Sage"><img src="https://img.shields.io/github/stars/ZHangZHengEric/Sage?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ZHangZHengEric">@ZHangZHengEric</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/809">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ZHangZHengEric">@ZHangZHengEric</a></p>
-<p>⭐ 1,228 stars</p>
+<p>⭐ 1,228 stars · Growth: 7d +5 stars (+0.4%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A Python runtime for running and evaluating agents with tools, skills, persistent state, and desktop or web interfaces.</p>

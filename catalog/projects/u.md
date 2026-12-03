@@ -72,7 +72,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Upsonic
 <div><a href="https://github.com/Upsonic/Upsonic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Upsonic/Upsonic"><img src="https://img.shields.io/github/stars/Upsonic/Upsonic?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Upsonic">@Upsonic</a></p>
-<p>⭐ 7,971 stars</p>
+<p>⭐ 7,971 stars · Growth: 7d +2 stars (+0.0%) · 30d +1 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Upsonic is a Python framework for building autonomous AI agents, with tools for workflows, MCP, and agent evaluation.</p>

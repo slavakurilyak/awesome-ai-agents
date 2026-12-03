@@ -80,7 +80,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### deja-vu
 <div><a href="https://github.com/vshulcz/deja-vu"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vshulcz/deja-vu"><img src="https://img.shields.io/github/stars/vshulcz/deja-vu?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/vshulcz">@vshulcz</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/936">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vshulcz">@vshulcz</a></p>
-<p>⭐ 1,727 stars</p>
+<p>⭐ 1,727 stars · Growth: 7d +50 stars (+3.0%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>A local memory and session-history tool that lets coding agents search past work and carry context into a handoff.</p>
@@ -126,7 +126,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DevOpsGPT
 <div><a href="https://github.com/kuafuai/DevOpsGPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kuafuai/DevOpsGPT"><img src="https://img.shields.io/github/stars/kuafuai/DevOpsGPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kuafuai">@kuafuai</a></p>
-<p>⭐ 5,971 stars · Growth: 7d +1 stars (+0.0%)</p>
+<p>⭐ 5,971 stars · Growth: 7d +1 stars (+0.0%) · 30d -2 stars (-0.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>DevOpsGPT is an AI-driven software development automation solution that combines large language models with DevOps tools to convert natural language requirements into working software, enhancing development efficiency, shortening cycles, and reducing communication costs</p>
@@ -137,7 +137,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Dex
 <div><a href="https://github.com/exmergo/dex"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/exmergo/dex"><img src="https://img.shields.io/github/stars/exmergo/dex?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/marcociav-exmergo">@marcociav-exmergo</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/837">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/exmergo">@exmergo</a></p>
-<p>⭐ 162 stars</p>
+<p>⭐ 162 stars · Growth: 7d +18 stars (+12.5%) · 30d +55 stars (+51.4%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A set of coding-agent skills for exploring, maintaining, and transforming analytics projects.</p>

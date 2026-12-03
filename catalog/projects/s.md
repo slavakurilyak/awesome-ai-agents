@@ -433,7 +433,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### SourceWeft
 <div><a href="https://github.com/SourceWeft/SourceWeft"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/SourceWeft/SourceWeft"><img src="https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/QThans">@QThans</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1006">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/SourceWeft">@SourceWeft</a></p>
-<p>⭐ 658 stars</p>
+<p>⭐ 658 stars · Growth: 7d +85 stars (+14.8%)</p>
 <p>🤖 AI Agents | 🧠 Long-Term Memory</p>
 
 <p>A self-hostable AI workspace that connects agents, skills, and MCP tools to knowledge sources with citations.</p>
@@ -542,7 +542,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Steel Browser
 <div><a href="https://github.com/steel-dev/steel-browser"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/steel-dev/steel-browser"><img src="https://img.shields.io/github/stars/steel-dev/steel-browser?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/steel-dev">@steel-dev</a></p>
-<p>⭐ 8,053 stars</p>
+<p>⭐ 8,053 stars · Growth: 7d +38 stars (+0.5%) · 30d +140 stars (+1.8%)</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>An open-source browser API and sandbox that provides managed browser sessions for AI agents and web automation.</p>
@@ -616,7 +616,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Strands Agents
 <div><a href="https://github.com/strands-agents/harness-sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/strands-agents/harness-sdk"><img src="https://img.shields.io/github/stars/strands-agents/harness-sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/strands-agents">@strands-agents</a></p>
-<p>⭐ 9,372 stars · Growth: 30d +340 stars (+3.8%)</p>
+<p>⭐ 9,372 stars · Growth: 7d +80 stars (+0.9%) · 30d +340 stars (+3.8%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>AWS's model-driven SDK for building agents that use tools through a model-directed loop.</p>
@@ -699,7 +699,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Superagent
 <div><a href="https://github.com/superagent-ai/superagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/superagent-ai/superagent"><img src="https://img.shields.io/github/stars/superagent-ai/superagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/superagent-ai">@superagent-ai</a></p>
-<p>⭐ 6,899 stars</p>
+<p>⭐ 6,899 stars · Growth: 7d +12 stars (+0.2%) · 30d +93 stars (+1.4%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Superagent is an open-source AI assistant framework backed by Y Combinator, facilitating the integration of large language models (LLM) and generative AI into applications, supporting various use cases such as question answering, chatbots, and content generation</p>
@@ -734,7 +734,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Swarms
 <div><a href="https://github.com/kyegomez/swarms/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kyegomez/swarms/"><img src="https://img.shields.io/github/stars/kyegomez/swarms?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kyegomez">@kyegomez</a></p>
-<p>⭐ 7,415 stars · Growth: 30d +71 stars (+1.0%)</p>
+<p>⭐ 7,415 stars · Growth: 7d +15 stars (+0.2%) · 30d +71 stars (+1.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Swarms orchestrates multi-agent collaboration for production-grade applications, solving issues like short memory and high costs, with customizable tools for specific needs, currently used by RBC, John Deere, and AI startups</p>

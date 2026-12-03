@@ -127,7 +127,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ESP32 iPhone Agent
 <div><a href="https://github.com/onehumanbeing/esp32-iphone-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/onehumanbeing/esp32-iphone-agent"><img src="https://img.shields.io/github/stars/onehumanbeing/esp32-iphone-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/onehumanbeing">@onehumanbeing</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/764">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/onehumanbeing">@onehumanbeing</a></p>
-<p>⭐ 5,842 stars · Growth: 7d +481 stars (+9.0%)</p>
+<p>⭐ 5,842 stars · Growth: 7d +481 stars (+9.0%) · 30d +1,573 stars (+36.8%)</p>
 <p>🤖 AI Agents | 📱 Mobile-Friendly Frameworks</p>
 
 <p>A hardware-backed client that exposes iPhone screen state and input to a compatible AI agent through local controls.</p>

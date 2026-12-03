@@ -35,7 +35,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Nanocoder
 <div><a href="https://github.com/Nano-Collective/nanocoder"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Nano-Collective/nanocoder"><img src="https://img.shields.io/github/stars/Nano-Collective/nanocoder?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Nano-Collective">@Nano-Collective</a></p>
-<p>⭐ 2,594 stars</p>
+<p>⭐ 2,594 stars · Growth: 7d +6 stars (+0.2%)</p>
 <p>🤖 AI Agents | 💻 Local Inference | 💻 Terminal-Friendly</p>
 
 <p>A local-first terminal coding agent that connects to user-selected models and supports tool calling, MCP, and custom commands.</p>
@@ -73,7 +73,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### NeMo Guardrails
 <div><a href="https://github.com/NVIDIA-NeMo/Guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NVIDIA-NeMo/Guardrails"><img src="https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/NVIDIA-NeMo">@NVIDIA-NeMo</a></p>
-<p>⭐ 7,629 stars</p>
+<p>⭐ 7,629 stars · Growth: 7d +48 stars (+0.6%) · 30d +210 stars (+2.8%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>NeMo Guardrails is an open-source toolkit facilitating the integration of programmable guardrails, essential for steering and safeguarding AI agents' conversational outputs, into large language model-based applications</p>
@@ -177,7 +177,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### NotFair
 <div><a href="https://github.com/nowork-studio/notfair-plugin"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nowork-studio/notfair-plugin"><img src="https://img.shields.io/github/stars/nowork-studio/notfair-plugin?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nowork-studio">@nowork-studio</a></p>
-<p>⭐ 4,363 stars</p>
+<p>⭐ 4,363 stars · Growth: 7d +52 stars (+1.2%) · 30d +267 stars (+6.5%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads, with integrations that read live account and analytics data.</p>

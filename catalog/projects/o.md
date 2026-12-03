@@ -46,7 +46,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Octomind
 <div><a href="https://github.com/Muvon/octomind"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Muvon/octomind"><img src="https://img.shields.io/github/stars/Muvon/octomind?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/donhardman">@donhardman</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/234">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/471">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Muvon">@Muvon</a></p>
-<p>⭐ 658 stars</p>
+<p>⭐ 658 stars · Growth: 7d +2 stars (+0.3%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>A Rust CLI-first AI agent runtime that uses model providers and MCP tools to work with files, code, and shell, with interactive, piped, daemon, WebSocket, and ACP modes.</p>
@@ -57,7 +57,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Oh My Hermes
 <div><a href="https://github.com/rlaope/oh-my-hermes"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rlaope/oh-my-hermes"><img src="https://img.shields.io/github/stars/rlaope/oh-my-hermes?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/frirenai">@frirenai</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/830">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rlaope">@rlaope</a></p>
-<p>⭐ 6,266 stars · Growth: 7d +203 stars (+3.3%)</p>
+<p>⭐ 6,266 stars · Growth: 7d +203 stars (+3.3%) · 30d +1,197 stars (+23.6%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A desktop workbench for running Hermes agent sessions, coordinating concurrent work, and restoring terminal sessions.</p>
@@ -164,7 +164,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Omnara
 <div><a href="https://github.com/omnara-ai/omnara"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/omnara-ai/omnara"><img src="https://img.shields.io/github/stars/omnara-ai/omnara?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/asherdale">@asherdale</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/814">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/omnara-ai">@omnara-ai</a></p>
-<p>⭐ 3,474 stars</p>
+<p>⭐ 3,474 stars · Growth: 7d +23 stars (+0.7%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A self-hostable platform for running and managing agent sessions, with a worker and an API for application integrations.</p>
@@ -255,7 +255,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenAgents
 <div><a href="https://github.com/openagents-org/openagents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openagents-org/openagents"><img src="https://img.shields.io/github/stars/openagents-org/openagents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openagents-org">@openagents-org</a></p>
-<p>⭐ 4,500 stars</p>
+<p>⭐ 4,500 stars · Growth: 7d +45 stars (+1.0%) · 30d +190 stars (+4.4%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>OpenAgents is an open-source workspace where AI agents connect and collaborate, with an agent launcher, shared workspace, and support for agent protocols and SDKs.</p>
@@ -330,7 +330,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenConnector
 <div><a href="https://github.com/oomol-lab/open-connector"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/oomol-lab/open-connector"><img src="https://img.shields.io/github/stars/oomol-lab/open-connector?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alwaysmavs">@alwaysmavs</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/746">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/oomol-lab">@oomol-lab</a></p>
-<p>⭐ 6,333 stars</p>
+<p>⭐ 6,333 stars · Growth: 7d +32 stars (+0.5%) · 30d +166 stars (+2.7%)</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p>A gateway that gives agents authorized access to SaaS actions through an SDK, command line, HTTP, and MCP.</p>

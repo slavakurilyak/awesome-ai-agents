@@ -158,7 +158,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LazyMind
 <div><a href="https://github.com/LazyAGI/LazyMind"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LazyAGI/LazyMind"><img src="https://img.shields.io/github/stars/LazyAGI/LazyMind?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/NicoYang1984">@NicoYang1984</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/915">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/LazyAGI">@LazyAGI</a></p>
-<p>⭐ 977 stars</p>
+<p>⭐ 977 stars · Growth: 7d +95 stars (+10.8%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A runtime for organizing and running reusable AI skills, with a chat interface for inspecting and directing the work.</p>
