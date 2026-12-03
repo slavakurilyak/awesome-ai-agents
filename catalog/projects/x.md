@@ -46,7 +46,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### xmcp Docs
 <div><a href="https://github.com/basementstudio/xmcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/basementstudio/xmcp"><img src="https://img.shields.io/github/stars/basementstudio/xmcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ragojose">@ragojose</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1005">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1069">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/basementstudio">@basementstudio</a></p>
-<p>⭐ 1,357 stars</p>
+<p>⭐ 1,357 stars · Growth: 7d +2 stars (+0.1%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>A documentation MCP server for the xmcp TypeScript framework. It lets agents search the docs, list pages, and retrieve individual pages.</p>

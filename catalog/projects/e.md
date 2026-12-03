@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### E2B
 <div><a href="https://github.com/e2b-dev/E2B"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/e2b-dev/E2B"><img src="https://img.shields.io/github/stars/e2b-dev/E2B?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/e2b-dev">@e2b-dev</a></p>
-<p>⭐ 15,112 stars</p>
+<p>⭐ 15,112 stars · Growth: 7d +91 stars (+0.6%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>E2B Sandbox offers secure cloud environments tailored for AI agents and apps, facilitating long-running sessions with various tools and can be integrated with any large language model</p>

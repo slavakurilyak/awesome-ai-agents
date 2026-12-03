@@ -311,7 +311,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Agent Reach
 <div><a href="https://github.com/Panniantong/Agent-Reach"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Panniantong/Agent-Reach"><img src="https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Panniantong">@Panniantong</a></p>
-<p>⭐ 116,838 stars</p>
+<p>⭐ 116,838 stars · Growth: 7d +1,887 stars (+1.6%) · 30d +8,564 stars (+7.9%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Agent Reach installs and checks internet access tools for AI agents, routing search and platform access through supported CLIs and services.</p>
@@ -386,7 +386,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Agent Teams
 <div><a href="https://github.com/777genius/agent-teams-ai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/777genius/agent-teams-ai"><img src="https://img.shields.io/github/stars/777genius/agent-teams-ai?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/777genius">@777genius</a></p>
-<p>⭐ 2,605 stars</p>
+<p>⭐ 2,605 stars · Growth: 7d +43 stars (+1.7%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A desktop app for directing autonomous coding-agent teams through Kanban tasks, shared messaging, code review, and approvals.</p>
@@ -507,7 +507,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AgentField
 <div><a href="https://github.com/Agent-Field/agentfield"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Agent-Field/agentfield"><img src="https://img.shields.io/github/stars/Agent-Field/agentfield?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Agent-Field">@Agent-Field</a></p>
-<p>⭐ 2,686 stars</p>
+<p>⭐ 2,686 stars · Growth: 7d +17 stars (+0.6%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 👁️ Observability Frameworks</p>
 
 <p>An open-source control plane for building and operating AI agents as callable services, with routing, coordination, asynchronous execution, memory, and observability.</p>
@@ -588,7 +588,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AgentOps
 <div><a href="https://github.com/AgentOps-AI/agentops"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AgentOps-AI/agentops"><img src="https://img.shields.io/github/stars/AgentOps-AI/agentops?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AgentOps-AI">@AgentOps-AI</a></p>
-<p>⭐ 5,984 stars</p>
+<p>⭐ 5,984 stars · Growth: 7d +10 stars (+0.2%)</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>AgentOps aims to improve AI agent development with tools for observability, evaluations, and replay analytics, offering a streamlined process for testing and debugging compliant AI agents through a user-friendly interface and comprehensive documentation</p>
@@ -708,7 +708,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Agno
 <div><a href="https://github.com/agno-agi/agno"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agno-agi/agno"><img src="https://img.shields.io/github/stars/agno-agi/agno?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/agno-agi">@agno-agi</a></p>
-<p>⭐ 43,372 stars</p>
+<p>⭐ 43,372 stars · Growth: 7d +56 stars (+0.1%) · 30d +331 stars (+0.8%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Agno is a model-agnostic framework for building multi-agent systems with memory, knowledge, and reasoning.</p>
@@ -719,7 +719,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AGNT
 <div><a href="https://github.com/agnt-gg/agnt"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agnt-gg/agnt"><img src="https://img.shields.io/github/stars/agnt-gg/agnt?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/agnt-gg">@agnt-gg</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/918">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/agnt-gg">@agnt-gg</a></p>
-<p>⭐ 596 stars</p>
+<p>⭐ 596 stars · Growth: 7d +9 stars (+1.5%)</p>
 <p>🤖 AI Agents | 🚫💻 No-Code Development Frameworks</p>
 
 <p>A desktop platform for building and running agents and connecting their tools through visual workflows.</p>
@@ -791,7 +791,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ai-artifacts
 <div><a href="https://github.com/e2b-dev/fragments"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/e2b-dev/fragments"><img src="https://img.shields.io/github/stars/e2b-dev/fragments?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/e2b-dev">@e2b-dev</a></p>
-<p>⭐ 6,418 stars</p>
+<p>⭐ 6,418 stars · Growth: 7d +3 stars (+0.0%) · 30d +11 stars (+0.2%)</p>
 <p>🖥️ UI Development</p>
 
 <p>This project implements Anthropic's Artifacts UI, using E2B's Code Interpreter SDK for secure AI code execution and Claude Sonnet 3.5 for code generation</p>
@@ -813,7 +813,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Aider
 <div><a href="https://github.com/Aider-AI/aider"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Aider-AI/aider"><img src="https://img.shields.io/github/stars/Aider-AI/aider?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Aider-AI">@Aider-AI</a></p>
-<p>⭐ 50,344 stars</p>
+<p>⭐ 50,344 stars · Growth: 7d +85 stars (+0.2%) · 30d +425 stars (+0.9%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Aider is a command-line tool for AI-assisted pair programming, allowing code editing in local git repositories with GPT-3.5/GPT-4, featuring direct file edits, automatic git commits, and support for most popular programming languages</p>
@@ -847,7 +847,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AIOS
 <div><a href="https://github.com/agiresearch/AIOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agiresearch/AIOS"><img src="https://img.shields.io/github/stars/agiresearch/AIOS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/agiresearch">@agiresearch</a></p>
-<p>⭐ 6,595 stars</p>
+<p>⭐ 6,595 stars · Growth: 7d +19 stars (+0.3%) · 30d +56 stars (+0.9%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>AIOS by AGI Research is an LLM Agent Operating System which enables an operating system 'with soul' -- an important step towards AGI</p>
@@ -966,7 +966,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ANUS
 <div><a href="https://github.com/anus-dev/anus"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anus-dev/anus"><img src="https://img.shields.io/github/stars/anus-dev/anus?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/eugeneshilow">@eugeneshilow</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/672">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/eugeneshilow">@eugeneshilow</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/672">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/janus-sh">@janus-sh</a></p>
-<p>⭐ 6,559 stars</p>
+<p>⭐ 6,559 stars · Growth: 7d 0 stars (+0.0%) · 30d +3 stars (+0.0%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>ANUS is an open-source terminal coding agent that reads code, edits files, runs commands, routes requests to available free models, and retries when a provider is rate-limited.</p>
@@ -990,7 +990,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ApeRAG
 <div><a href="https://github.com/apecloud/ApeRAG"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/apecloud/ApeRAG"><img src="https://img.shields.io/github/stars/apecloud/ApeRAG?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/earayu">@earayu</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1021">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1022">related submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/apecloud">@apecloud</a></p>
-<p>⭐ 1,322 stars</p>
+<p>⭐ 1,322 stars · Growth: 7d +1 stars (+0.1%)</p>
 <p>⚙️ Development Frameworks | 🧠 Long-Term Memory</p>
 
 <p>A GraphRAG framework that indexes documents and other media, retrieves context, and exposes retrieval to agents through MCP.</p>
@@ -1039,7 +1039,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### apowerb
 <div><a href="https://github.com/apowerb/apowerb"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/apowerb/apowerb"><img src="https://img.shields.io/github/stars/apowerb/apowerb?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dgnaglo">@dgnaglo</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/716">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/apowerb">@apowerb</a></p>
-<p>⭐ 151 stars</p>
+<p>⭐ 151 stars · Growth: 7d +1 stars (+0.7%)</p>
 <p>⚙️ Development Frameworks | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A Python framework for building agent workflows, combining tools, and coordinating execution across agents.</p>
@@ -1113,7 +1113,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Arize Phoenix
 <div><a href="https://github.com/Arize-ai/phoenix"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Arize-ai/phoenix"><img src="https://img.shields.io/github/stars/Arize-ai/phoenix?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lclark0308">@lclark0308</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/627">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/661">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Arize-ai">@Arize-ai</a></p>
-<p>⭐ 12,526 stars</p>
+<p>⭐ 12,526 stars · Growth: 7d +100 stars (+0.8%)</p>
 <p>📊 Evaluation Frameworks | 👁️ Observability Frameworks</p>
 
 <p>Arize Phoenix is a source-available AI observability and evaluation platform, built on OpenTelemetry and OpenInference, for tracing, evaluating and debugging AI applications and agents in your own environment.</p>
@@ -1148,7 +1148,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Atomic Agent
 <div><a href="https://github.com/AtomicBot-ai/atomic-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AtomicBot-ai/atomic-agent"><img src="https://img.shields.io/github/stars/AtomicBot-ai/atomic-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AtomicBot-ai">@AtomicBot-ai</a></p>
-<p>⭐ 3,617 stars</p>
+<p>⭐ 3,617 stars · Growth: 7d +27 stars (+0.8%) · 30d +125 stars (+3.6%)</p>
 <p>🤖 AI Agents | 💻 Local Inference | 💻 Terminal-Friendly</p>
 
 <p>Atomic Agent is a local-first terminal coding assistant that runs open-weight models through llama.cpp and keeps its control loop and state on the user’s machine. It can browse, work with files and Git, retain memory across sessions, and connect external tools over MCP.</p>
@@ -1231,7 +1231,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AutoGPT
 <div><a href="https://github.com/Significant-Gravitas/AutoGPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Significant-Gravitas/AutoGPT"><img src="https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Significant-Gravitas">@Significant-Gravitas</a></p>
-<p>⭐ 188,255 stars</p>
+<p>⭐ 188,255 stars · Growth: 7d +55 stars (+0.0%) · 30d +369 stars (+0.2%)</p>
 <p>🤖 AI Agents</p>
 
 <p>AutoGPT provides accessible AI tools for building and using AI agents, offering a comprehensive framework including Forge for agent creation, agbenchmark for performance evaluation, a leaderboard for competition, a user-friendly UI, and CLI for seamless integration and management</p>

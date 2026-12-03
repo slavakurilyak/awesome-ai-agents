@@ -58,7 +58,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Haystack
 <div><a href="https://github.com/deepset-ai/haystack"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/deepset-ai/haystack"><img src="https://img.shields.io/github/stars/deepset-ai/haystack?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/deepset-ai">@deepset-ai</a></p>
-<p>⭐ 27,159 stars</p>
+<p>⭐ 27,159 stars · Growth: 7d +47 stars (+0.2%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Haystack is an end-to-end LLM framework facilitating the construction of applications powered by LLMs, Transformer models, vector search, and more, offering flexibility, transparency, and extensibility, with features including retrieval-augmented generation, document search, question answering, and semantic search, along with a diverse user base including companies like Airbus, Apple, and Netflix</p>
@@ -69,7 +69,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### hcom
 <div><a href="https://github.com/aannoo/hcom"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aannoo/hcom"><img src="https://img.shields.io/github/stars/aannoo/hcom?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/aannoo">@aannoo</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/752">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aannoo">@aannoo</a></p>
-<p>⭐ 687 stars</p>
+<p>⭐ 687 stars · Growth: 7d +13 stars (+1.9%) · 30d +63 stars (+10.1%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering) | 💻 Terminal-Friendly</p>
 
 <p>A terminal coordination tool that lets coding-agent sessions exchange messages and track one another’s activity.</p>
@@ -104,7 +104,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hermes Agent
 <div><a href="https://github.com/NousResearch/hermes-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NousResearch/hermes-agent"><img src="https://img.shields.io/github/stars/NousResearch/hermes-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/slavakurilyak">@slavakurilyak</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/665">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/665">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/NousResearch">@NousResearch</a></p>
-<p>⭐ 267,926 stars</p>
+<p>⭐ 267,926 stars · Growth: 7d +1,635 stars (+0.6%) · 30d +7,847 stars (+3.0%)</p>
 <p>🤖 AI Agents | 🧠 Long-Term Memory | 💻 Terminal-Friendly</p>
 
 <p>Hermes Agent is an open-source agent from Nous Research that runs in a terminal and through messaging platforms, keeps memory and creates skills from experience, and works with the model provider of your choice.</p>
@@ -178,7 +178,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hive
 <div><a href="https://github.com/aden-hive/hive"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aden-hive/hive"><img src="https://img.shields.io/github/stars/aden-hive/hive?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aden-hive">@aden-hive</a></p>
-<p>⭐ 11,201 stars</p>
+<p>⭐ 11,201 stars · Growth: 7d +21 stars (+0.2%) · 30d +60 stars (+0.5%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A model-agnostic runtime for production AI agent teams, with dynamic worker colonies, shared task state, and human oversight.</p>

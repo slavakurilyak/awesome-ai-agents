@@ -34,7 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DB-GPT
 <div><a href="https://github.com/eosphoros-ai/DB-GPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/eosphoros-ai/DB-GPT"><img src="https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/eosphoros-ai">@eosphoros-ai</a></p>
-<p>⭐ 20,360 stars</p>
+<p>⭐ 20,360 stars · Growth: 7d +21 stars (+0.1%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>DB-GPT revolutionizes database interactions using private LLM technology, enabling streamlined AI-native data app development with multi-model management, Text2SQL optimization, and fine-tuning, facilitating enterprises and developers to create bespoke applications in the Data 3.0 era</p>
@@ -149,7 +149,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Dorothy
 <div><a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/github/stars/Charlie85270/Dorothy?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Charlie85270">@Charlie85270</a></p>
-<p>⭐ 358 stars</p>
+<p>⭐ 358 stars · Growth: 7d +1 stars (+0.3%) · 30d +1 stars (+0.3%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>A desktop workspace for orchestrating, monitoring, and automating multiple AI coding agents.</p>

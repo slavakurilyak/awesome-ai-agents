@@ -46,7 +46,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Perplexity-Inspired LLM Answer Engine
 <div><a href="https://github.com/developersdigest/llm-answer-engine"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/developersdigest/llm-answer-engine"><img src="https://img.shields.io/github/stars/developersdigest/llm-answer-engine?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/developersdigest">@developersdigest</a></p>
-<p>⭐ 5,042 stars</p>
+<p>⭐ 5,042 stars · Growth: 7d +1 stars (+0.0%) · 30d +5 stars (+0.1%)</p>
 <p>🏗️ Structured Outputs</p>
 
 <p>A versatile answer engine leveraging Groq, Mistral AI, Langchain.JS, Brave Search, Serper API, and OpenAI to deliver efficient and sophisticated responses with reduced hallucination through RAG for citation-backed search queries</p>

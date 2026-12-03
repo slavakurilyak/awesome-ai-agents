@@ -337,7 +337,7 @@ func loadHistory(path string) map[string][]projectdata.HistoryRow {
 	}
 	m := map[string][]projectdata.HistoryRow{}
 	for _, r := range h.Snapshots {
-		if r.Stars != nil && r.Status == "active" {
+		if r.Stars != nil && (r.Status == "active" || (r.Status == "" && r.SourceURL != "")) {
 			k := strings.ToLower(r.Repository)
 			m[k] = append(m[k], r)
 		}
@@ -375,10 +375,14 @@ func projectGrowth(p projectdata.Project, h map[string][]projectdata.HistoryRow,
 		return nil
 	}
 	rows := h[repoKey(s.SourceURL)]
-	if len(rows) < 2 {
+	end := len(rows) - 1
+	for end >= 0 && rows[end].SourceURL != "" {
+		end--
+	}
+	if end < 1 {
 		return nil
 	}
-	latest, e := time.Parse("2006-01-02", rows[len(rows)-1].Date)
+	latest, e := time.Parse("2006-01-02", rows[end].Date)
 	if e != nil {
 		return nil
 	}
@@ -388,7 +392,10 @@ func projectGrowth(p projectdata.Project, h map[string][]projectdata.HistoryRow,
 	}
 	target := latest.AddDate(0, 0, -lookback)
 	base := -1
-	for i := 0; i < len(rows)-1; i++ {
+	for i := 0; i < end; i++ {
+		if (days == latestGrowthWindow || days == 1) && rows[i].SourceURL != "" {
+			continue
+		}
 		d, e := time.Parse("2006-01-02", rows[i].Date)
 		if e == nil && !d.After(target) {
 			base = i
@@ -415,7 +422,7 @@ func projectGrowth(p projectdata.Project, h map[string][]projectdata.HistoryRow,
 	if elapsed < 1 {
 		return nil
 	}
-	delta := *rows[len(rows)-1].Stars - *rows[base].Stars
+	delta := *rows[end].Stars - *rows[base].Stars
 	relative := 0.0
 	if *rows[base].Stars != 0 {
 		relative = float64(delta) / float64(*rows[base].Stars) * 100
@@ -439,18 +446,23 @@ func topProjects(d projectdata.Data) ([]item, map[string]bool) {
 	}
 	return all, exclude
 }
-func risingProjects(d projectdata.Data, exclude map[string]bool, h map[string][]projectdata.HistoryRow, days int) []item {
+func risingProjects(d projectdata.Data, exclude map[string]bool, h map[string][]projectdata.HistoryRow, days int) (items []item, measured, eligible int) {
 	all := []item{}
 	for _, p := range d.Agents {
 		if exclude[strings.ToLower(p.Project)] || stars(p) < 100 {
 			continue
 		}
+		eligible++
 		window := days
 		if days == 1 {
 			window = latestGrowthWindow
 		}
 		g := projectGrowth(p, h, window)
-		if g != nil && g.Delta > 0 {
+		if g == nil {
+			continue
+		}
+		measured++
+		if g.Delta > 0 {
 			all = append(all, item{p, g})
 		}
 	}
@@ -464,7 +476,7 @@ func risingProjects(d projectdata.Data, exclude map[string]bool, h map[string][]
 	if len(all) > 10 {
 		all = all[:10]
 	}
-	return all
+	return all, measured, eligible
 }
 func renderList(items []item, history map[string][]projectdata.HistoryRow) string {
 	if len(items) == 0 {
@@ -522,8 +534,11 @@ func renderGrowthList(data projectdata.Data, top []item, history map[string][]pr
 	for _, project := range top {
 		excluded[strings.ToLower(project.Project.Project)] = true
 	}
-	items := risingProjects(data, excluded, history, days)
+	items, measured, eligible := risingProjects(data, excluded, history, days)
 	if len(items) > 0 {
+		if days > 1 && measured < eligible {
+			return fmt.Sprintf("<p><em>Measured for %d of %d eligible projects.</em></p>\n", measured, eligible) + renderList(items, history)
+		}
 		return renderList(items, history)
 	}
 	if days == 1 {

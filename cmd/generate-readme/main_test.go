@@ -1,12 +1,40 @@
 package main
 
 import (
+	"path/filepath"
 	"strings"
 	"testing"
 
 	"awesome-ai-agents/internal/contributions"
 	"awesome-ai-agents/internal/projectdata"
 )
+
+func TestRecordedBackfillSupportsRollingWindows(t *testing.T) {
+	p := projectdata.Project{Sources: []projectdata.Source{{
+		Source: "github", SourceURL: "https://github.com/example/agent",
+	}}}
+	october, monthly, weekly, december := 100, 150, 175, 200
+	path := filepath.Join(t.TempDir(), "history.json")
+	err := projectdata.WriteJSON(path, projectdata.History{Snapshots: []projectdata.HistoryRow{
+		{Repository: "example/agent", Date: "2026-10-05", Stars: &october, Status: "active"},
+		{Repository: "example/agent", Date: "2026-11-03", Stars: &monthly, SourceURL: "https://example.org/snapshots"},
+		{Repository: "example/agent", Date: "2026-11-26", Stars: &weekly, SourceURL: "https://example.org/snapshots"},
+		{Repository: "example/agent", Date: "2026-12-03", Stars: &december, Status: "active"},
+		{Repository: "example/agent", Date: "2026-12-04", Stars: &december, SourceURL: "https://example.org/snapshots"},
+	}}, true)
+	if err != nil {
+		t.Fatal(err)
+	}
+	history := loadHistory(path)
+	for _, test := range []struct{ window, days, gain int }{
+		{latestGrowthWindow, 59, 100}, {7, 7, 25}, {30, 30, 50},
+	} {
+		got := projectGrowth(p, history, test.window)
+		if got == nil || got.Days != test.days || got.Delta != test.gain {
+			t.Errorf("window %d: got %#v, want %d stars over %d days", test.window, got, test.gain, test.days)
+		}
+	}
+}
 
 func TestRenderProvenanceShowsRolesOwnerAndEscapedEvidence(t *testing.T) {
 	project := projectdata.Project{

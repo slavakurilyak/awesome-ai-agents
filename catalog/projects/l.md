@@ -34,7 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangChain
 <div><a href="https://github.com/langchain-ai/langchain"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchain"><img src="https://img.shields.io/github/stars/langchain-ai/langchain?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 150,337 stars</p>
+<p>⭐ 150,337 stars · Growth: 7d +316 stars (+0.2%) · 30d +1,397 stars (+0.9%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangChain is a framework enabling context-aware reasoning applications with integrated libraries, templates, and developer tools</p>
@@ -67,7 +67,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangChain Tools
 <div><a href="https://github.com/langchain-ai/langchain/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchain/"><img src="https://img.shields.io/github/stars/langchain-ai/langchain?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 150,337 stars</p>
+<p>⭐ 150,337 stars · Growth: 7d +316 stars (+0.2%) · 30d +1,397 stars (+0.9%)</p>
 <p> Function Calling</p>
 
 <p>Langchain integrates various providers like Anthropic, AWS, and OpenAI, and offers tools for components such as LLMs, chat models, and data analysis, supporting functionalities from Alpha Vantage to YouTube</p>
@@ -89,7 +89,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangGraph
 <div><a href="https://github.com/langchain-ai/langgraph"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langgraph"><img src="https://img.shields.io/github/stars/langchain-ai/langgraph?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 45,761 stars</p>
+<p>⭐ 45,761 stars · Growth: 7d +288 stars (+0.6%) · 30d +1,354 stars (+3.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangGraph is a Python library facilitating the construction of stateful, multi-actor applications with LLMs, enabling cyclic coordination across multiple computation steps, particularly suited for agent-like behaviors, while also providing streaming support, and various guides and examples for implementation and usage</p>
@@ -206,7 +206,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LiteLLM
 <div><a href="https://github.com/BerriAI/litellm"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/BerriAI/litellm"><img src="https://img.shields.io/github/stars/BerriAI/litellm?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/BerriAI">@BerriAI</a></p>
-<p>⭐ 64,392 stars</p>
+<p>⭐ 64,392 stars · Growth: 7d +476 stars (+0.7%) · 30d +1,768 stars (+2.8%)</p>
 <p>🤖 Assistants API</p>
 
 <p>LiteLLM has added support for the OpenAI Assistants API, enabling seamless integration of stateful operations and automatic RAG pipelines into existing chatbots</p>
@@ -217,7 +217,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LiveKit Agents
 <div><a href="https://github.com/livekit/agents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/livekit/agents"><img src="https://img.shields.io/github/stars/livekit/agents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/livekit">@livekit</a></p>
-<p>⭐ 15,453 stars</p>
+<p>⭐ 15,453 stars · Growth: 7d +107 stars (+0.7%)</p>
 <p>⚡ Real-Time</p>
 
 <p>An open-source framework for building real-time, programmable participants that run on servers, enabling easy integration with LiveKit WebRTC sessions for processing or generating audio, video, and data streams</p>
@@ -274,7 +274,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Lobe Chat
 <div><a href="https://github.com/lobehub/lobehub"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lobehub/lobehub"><img src="https://img.shields.io/github/stars/lobehub/lobehub?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/arvinxx">@arvinxx</a> <a href="https://github.com/lobehub/lobehub/blob/canary/README.md">evidence</a>, <a href="https://github.com/canisminor1990">@canisminor1990</a> <a href="https://github.com/lobehub/lobehub/blob/canary/README.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/lobehub">@lobehub</a></p>
-<p>⭐ 86,396 stars</p>
+<p>⭐ 86,396 stars · Growth: 7d +217 stars (+0.3%) · 30d +2,630 stars (+3.1%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Lobe Chat is an open-source UI framework for building ChatGPT/LLM-based chat applications, featuring modern design, speech synthesis, multi-modal support, extensible plugins, and free one-click deployment for various AI agents</p>

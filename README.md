@@ -61,6 +61,8 @@ According to [Andrew Ng (@andrewyng)](https://github.com/andrewyng):
 
 Projects are ranked by stars gained in each window; the percentage shows growth relative to the starting star count. “Today” ranks gains since the previous saved update; each entry labels the actual comparison interval when updates are more than a day apart. If no positive gains can be measured, it lists the current top projects by stars. Growth rankings exclude the top 10 projects by total stars and projects with fewer than 100 stars. The 7d and 30d rankings use rolling windows; unavailable windows show the recorded snapshot dates and the baseline needed for comparison.
 
+The November 3 and November 26, 2026 baselines use recorded GitHub star totals from [StarDay](https://github.day/methodology), [Tools Trends](https://toolstrends.com/research/open-source-star-growth), [Rising Repos Tracker](https://github.com/patrick-creates/rising-repos-tracker), and [GStars](https://www.gstars.dev/methodology). Sources for individual observations are recorded in [the snapshot history](github-stars-history.json).
+
 ### Today
 
 <ol>
@@ -78,25 +80,49 @@ Projects are ranked by stars gained in each window; the percentage shows growth 
 
 ### This Week (7 days)
 
-<p><em>No 7-day comparison is available. Recorded snapshots span 2026-09-24 to 2026-12-03; a comparison ending 2026-12-03 needs a baseline snapshot between 2026-11-24 and 2026-11-26.</em></p>
+<p><em>Measured for 57 of 223 eligible projects.</em></p>
+<ol>
+<li><a href="https://github.com/elie222/rakazo"><strong>Rakazo</strong></a> - 10,884 stars · 7d +1,082 stars (+11.0%)<br>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</li>
+<li><a href="https://github.com/BerriAI/litellm"><strong>LiteLLM</strong></a> - 64,392 stars · 7d +476 stars (+0.7%)<br>LiteLLM has added support for the OpenAI Assistants API, enabling seamless integration of stateful operations and automatic RAG pipelines into existing chatbots</li>
+<li><a href="https://github.com/langchain-ai/langgraph"><strong>LangGraph</strong></a> - 45,761 stars · 7d +288 stars (+0.6%)<br>LangGraph is a Python library facilitating the construction of stateful, multi-actor applications with LLMs, enabling cyclic coordination across multiple computation steps, particularly suited for agent-like behaviors, while also providing streaming support, and various guides and examples for implementation and usage</li>
+<li><a href="https://github.com/oraios/serena"><strong>Serena</strong></a> - 31,929 stars · 7d +224 stars (+0.7%)<br>Serena is a coding-agent toolkit exposed as an MCP server, providing semantic code retrieval and editing through language-server-powered tools.</li>
+<li><a href="https://github.com/lobehub/lobehub"><strong>Lobe Chat</strong></a> - 86,396 stars · 7d +217 stars (+0.3%)<br>Lobe Chat is an open-source UI framework for building ChatGPT/LLM-based chat applications, featuring modern design, speech synthesis, multi-modal support, extensible plugins, and free one-click deployment for various AI agents</li>
+<li><a href="https://github.com/janhq/jan"><strong>Jan</strong></a> - 46,356 stars · 7d +209 stars (+0.5%)<br>Jan is an open-source, development-stage ChatGPT alternative that operates fully offline on diverse hardware platforms, supporting universal architectures from PCs to multi-GPU clusters</li>
+<li><a href="https://github.com/topoteretes/cognee"><strong>Cognee</strong></a> - 33,819 stars · 7d +200 stars (+0.6%)<br>Cognee is an open-source framework aimed at simplifying data processing for large language models (LLMs) by creating knowledge graphs and data models, offering tools for information addition, knowledge creation, and similarity-based search</li>
+<li><a href="https://github.com/crewAIInc/crewAI"><strong>crewAI by João Moura</strong></a> - 61,462 stars · 7d +157 stars (+0.3%)<br>crewAI is a cutting-edge AI framework designed for orchestrating role-playing, autonomous AI agents, enabling seamless collaboration and complex task handling</li>
+<li><a href="https://github.com/mastra-ai/mastra"><strong>Mastra</strong></a> - 29,985 stars · 7d +145 stars (+0.5%)<br>Mastra is a TypeScript framework for building AI agents, workflows, RAG applications, and evaluations.</li>
+<li><a href="https://github.com/cline/cline"><strong>Cline</strong></a> - 72,045 stars · 7d +142 stars (+0.2%)<br>Cline is an open-source coding agent available in IDEs, terminals, and desktop, where it can plan and carry out software development tasks with user control.</li>
+</ol>
 
 ### This Month (30 days)
 
-<p><em>No 30-day comparison is available. Recorded snapshots span 2026-09-24 to 2026-12-03; a comparison ending 2026-12-03 needs a baseline snapshot between 2026-11-01 and 2026-11-03.</em></p>
+<p><em>Measured for 32 of 223 eligible projects.</em></p>
+<ol>
+<li><a href="https://github.com/elie222/rakazo"><strong>Rakazo</strong></a> - 10,884 stars · 30d +4,105 stars (+60.6%)<br>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</li>
+<li><a href="https://github.com/lobehub/lobehub"><strong>Lobe Chat</strong></a> - 86,396 stars · 30d +2,630 stars (+3.1%)<br>Lobe Chat is an open-source UI framework for building ChatGPT/LLM-based chat applications, featuring modern design, speech synthesis, multi-modal support, extensible plugins, and free one-click deployment for various AI agents</li>
+<li><a href="https://github.com/BerriAI/litellm"><strong>LiteLLM</strong></a> - 64,392 stars · 30d +1,768 stars (+2.8%)<br>LiteLLM has added support for the OpenAI Assistants API, enabling seamless integration of stateful operations and automatic RAG pipelines into existing chatbots</li>
+<li><a href="https://github.com/upstash/context7"><strong>Context7</strong></a> - 65,815 stars · 30d +1,715 stars (+2.7%)<br>Context7 provides version-specific library documentation and code examples to agents through an MCP server.</li>
+<li><a href="https://github.com/mem0ai/mem0"><strong>mem0</strong></a> - 69,985 stars · 30d +1,693 stars (+2.5%)<br>Mem0 is an intelligent memory layer for Large Language Models that enhances personalized AI experiences by retaining and utilizing contextual information across various applications.</li>
+<li><a href="https://github.com/langchain-ai/langgraph"><strong>LangGraph</strong></a> - 45,761 stars · 30d +1,354 stars (+3.0%)<br>LangGraph is a Python library facilitating the construction of stateful, multi-actor applications with LLMs, enabling cyclic coordination across multiple computation steps, particularly suited for agent-like behaviors, while also providing streaming support, and various guides and examples for implementation and usage</li>
+<li><a href="https://github.com/crewAIInc/crewAI"><strong>crewAI by João Moura</strong></a> - 61,462 stars · 30d +1,006 stars (+1.7%)<br>crewAI is a cutting-edge AI framework designed for orchestrating role-playing, autonomous AI agents, enabling seamless collaboration and complex task handling</li>
+<li><a href="https://github.com/cline/cline"><strong>Cline</strong></a> - 72,045 stars · 30d +816 stars (+1.1%)<br>Cline is an open-source coding agent available in IDEs, terminals, and desktop, where it can plan and carry out software development tasks with user control.</li>
+<li><a href="https://github.com/mastra-ai/mastra"><strong>Mastra</strong></a> - 29,985 stars · 30d +671 stars (+2.3%)<br>Mastra is a TypeScript framework for building AI agents, workflows, RAG applications, and evaluations.</li>
+<li><a href="https://github.com/openai/openai-agents-python"><strong>OpenAI Agents SDK</strong></a> - 31,008 stars · 30d +529 stars (+1.7%)<br>OpenAI's framework for building agent workflows with tools, handoffs, guardrails, sessions, and tracing.</li>
+</ol>
 
 ## 🏆 Top 10 Projects by Total Stars
 
 <ol>
-<li><a href="https://github.com/openclaw/openclaw"><strong>OpenClaw</strong></a> - 395,600 stars<br>OpenClaw is a personal AI assistant that runs on your own devices and connects to messaging channels, tools, skills, scheduled tasks, and memory.</li>
-<li><a href="https://github.com/NousResearch/hermes-agent"><strong>Hermes Agent</strong></a> - 267,926 stars<br>Hermes Agent is an open-source agent from Nous Research that runs in a terminal and through messaging platforms, keeps memory and creates skills from experience, and works with the model provider of your choice.</li>
-<li><a href="https://github.com/firecrawl/firecrawl"><strong>Firecrawl</strong></a> - 215,805 stars<br>Firecrawl turns websites into Markdown and structured data through crawl, scrape, and extract APIs.</li>
-<li><a href="https://github.com/ollama/ollama"><strong>Ollama</strong></a> - 188,963 stars<br>Ollama is a tool for running large language models locally, offering easy setup for macOS, Windows, Linux, and Docker, along with a library of models and quickstart guides for customization and integration</li>
-<li><a href="https://github.com/Significant-Gravitas/AutoGPT"><strong>AutoGPT</strong></a> - 188,255 stars<br>AutoGPT provides accessible AI tools for building and using AI agents, offering a comprehensive framework including Forge for agent creation, agbenchmark for performance evaluation, a leaderboard for competition, a user-friendly UI, and CLI for seamless integration and management</li>
-<li><a href="https://github.com/langchain-ai/langchain"><strong>LangChain</strong></a> - 150,337 stars<br>LangChain is a framework enabling context-aware reasoning applications with integrated libraries, templates, and developer tools</li>
-<li><a href="https://github.com/langchain-ai/langchain/"><strong>LangChain Tools</strong></a> - 150,337 stars<br>Langchain integrates various providers like Anthropic, AWS, and OpenAI, and offers tools for components such as LLMs, chat models, and data analysis, supporting functionalities from Alpha Vantage to YouTube</li>
-<li><a href="https://github.com/browser-use/browser-use"><strong>browser-use</strong></a> - 122,649 stars<br>browser-use lets AI agents interact with websites through a browser using page structure and vision.</li>
-<li><a href="https://github.com/Panniantong/Agent-Reach"><strong>Agent Reach</strong></a> - 116,838 stars<br>Agent Reach installs and checks internet access tools for AI agents, routing search and platform access through supported CLIs and services.</li>
-<li><a href="https://github.com/OpenHands/OpenHands"><strong>OpenHands (formerly OpenDevin)</strong></a> - 94,803 stars<br>OpenHands is an open-source software development agent platform that can edit code, run commands, and interact with tools.</li>
+<li><a href="https://github.com/openclaw/openclaw"><strong>OpenClaw</strong></a> - 395,600 stars · 7d +370 stars (+0.1%) · 30d +1,809 stars (+0.5%)<br>OpenClaw is a personal AI assistant that runs on your own devices and connects to messaging channels, tools, skills, scheduled tasks, and memory.</li>
+<li><a href="https://github.com/NousResearch/hermes-agent"><strong>Hermes Agent</strong></a> - 267,926 stars · 7d +1,635 stars (+0.6%) · 30d +7,847 stars (+3.0%)<br>Hermes Agent is an open-source agent from Nous Research that runs in a terminal and through messaging platforms, keeps memory and creates skills from experience, and works with the model provider of your choice.</li>
+<li><a href="https://github.com/firecrawl/firecrawl"><strong>Firecrawl</strong></a> - 215,805 stars · 7d +5,670 stars (+2.7%)<br>Firecrawl turns websites into Markdown and structured data through crawl, scrape, and extract APIs.</li>
+<li><a href="https://github.com/ollama/ollama"><strong>Ollama</strong></a> - 188,963 stars · 7d +738 stars (+0.4%) · 30d +3,157 stars (+1.7%)<br>Ollama is a tool for running large language models locally, offering easy setup for macOS, Windows, Linux, and Docker, along with a library of models and quickstart guides for customization and integration</li>
+<li><a href="https://github.com/Significant-Gravitas/AutoGPT"><strong>AutoGPT</strong></a> - 188,255 stars · 7d +55 stars (+0.0%) · 30d +369 stars (+0.2%)<br>AutoGPT provides accessible AI tools for building and using AI agents, offering a comprehensive framework including Forge for agent creation, agbenchmark for performance evaluation, a leaderboard for competition, a user-friendly UI, and CLI for seamless integration and management</li>
+<li><a href="https://github.com/langchain-ai/langchain"><strong>LangChain</strong></a> - 150,337 stars · 7d +316 stars (+0.2%) · 30d +1,397 stars (+0.9%)<br>LangChain is a framework enabling context-aware reasoning applications with integrated libraries, templates, and developer tools</li>
+<li><a href="https://github.com/langchain-ai/langchain/"><strong>LangChain Tools</strong></a> - 150,337 stars · 7d +316 stars (+0.2%) · 30d +1,397 stars (+0.9%)<br>Langchain integrates various providers like Anthropic, AWS, and OpenAI, and offers tools for components such as LLMs, chat models, and data analysis, supporting functionalities from Alpha Vantage to YouTube</li>
+<li><a href="https://github.com/browser-use/browser-use"><strong>browser-use</strong></a> - 122,649 stars · 7d +572 stars (+0.5%)<br>browser-use lets AI agents interact with websites through a browser using page structure and vision.</li>
+<li><a href="https://github.com/Panniantong/Agent-Reach"><strong>Agent Reach</strong></a> - 116,838 stars · 7d +1,887 stars (+1.6%) · 30d +8,564 stars (+7.9%)<br>Agent Reach installs and checks internet access tools for AI agents, routing search and platform access through supported CLIs and services.</li>
+<li><a href="https://github.com/OpenHands/OpenHands"><strong>OpenHands (formerly OpenDevin)</strong></a> - 94,803 stars · 7d +405 stars (+0.4%) · 30d +2,240 stars (+2.4%)<br>OpenHands is an open-source software development agent platform that can edit code, run commands, and interact with tools.</li>
 </ol>
 
 ## ✍️ All Projects

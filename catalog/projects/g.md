@@ -95,7 +95,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Google ADK
 <div><a href="https://github.com/google/adk-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/google/adk-python"><img src="https://img.shields.io/github/stars/google/adk-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/google">@google</a></p>
-<p>⭐ 22,503 stars</p>
+<p>⭐ 22,503 stars · Growth: 7d +139 stars (+0.6%) · 30d +408 stars (+1.8%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Google's open-source Agent Development Kit for building, evaluating, and deploying multi-agent systems.</p>
@@ -129,7 +129,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### GPT Researcher by Tavily
 <div><a href="https://github.com/assafelovic/gpt-researcher"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/assafelovic/gpt-researcher"><img src="https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/assafelovic">@assafelovic</a></p>
-<p>⭐ 31,047 stars</p>
+<p>⭐ 31,047 stars · Growth: 7d +139 stars (+0.4%)</p>
 <p>🤖 AI Agents</p>
 
 <p>GPT Researcher is an AI-powered autonomous agent designed for efficient and unbiased online research, generating detailed reports by leveraging recent advancements in AI and web scraping, with a focus on speed, reliability, and cost-effectiveness</p>

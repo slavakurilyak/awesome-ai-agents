@@ -110,6 +110,20 @@
     },
     {
       "repository": "567-labs/instructor",
+      "date": "2026-11-03",
+      "stars": 14092,
+      "source_url": "https://github.day/resources/instructor",
+      "observed_at": "2026-11-03T08:26:00Z"
+    },
+    {
+      "repository": "567-labs/instructor",
+      "date": "2026-11-26",
+      "stars": 14144,
+      "source_url": "https://github.day/resources/instructor",
+      "observed_at": "2026-11-26T02:19:00Z"
+    },
+    {
+      "repository": "567-labs/instructor",
       "date": "2026-12-03",
       "stars": 14168,
       "status": "active"
@@ -158,6 +172,13 @@
     },
     {
       "repository": "777genius/agent-teams-ai",
+      "date": "2026-11-26",
+      "stars": 2562,
+      "source_url": "https://github.day/resources/agent-teams-ai",
+      "observed_at": "2026-11-26T02:04:00Z"
+    },
+    {
+      "repository": "777genius/agent-teams-ai",
       "date": "2026-12-03",
       "stars": 2605,
       "status": "active"
@@ -167,6 +188,20 @@
       "date": "2026-12-03",
       "stars": 116,
       "status": "active"
+    },
+    {
+      "repository": "aannoo/hcom",
+      "date": "2026-11-03",
+      "stars": 624,
+      "source_url": "https://github.day/resources/hcom",
+      "observed_at": "2026-11-03T08:23:00Z"
+    },
+    {
+      "repository": "aannoo/hcom",
+      "date": "2026-11-26",
+      "stars": 674,
+      "source_url": "https://github.day/resources/hcom",
+      "observed_at": "2026-11-26T00:38:00Z"
     },
     {
       "repository": "aannoo/hcom",
@@ -260,6 +295,19 @@
     },
     {
       "repository": "aden-hive/hive",
+      "date": "2026-11-03",
+      "stars": 11141,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/aden-hive/hive/history.json"
+    },
+    {
+      "repository": "aden-hive/hive",
+      "date": "2026-11-26",
+      "stars": 11180,
+      "source_url": "https://github.day/resources/hive",
+      "observed_at": "2026-11-26T00:22:00Z"
+    },
+    {
+      "repository": "aden-hive/hive",
       "date": "2026-12-03",
       "stars": 11201,
       "status": "active"
@@ -326,9 +374,29 @@
     },
     {
       "repository": "agent-field/agentfield",
+      "date": "2026-11-26",
+      "stars": 2669,
+      "source_url": "https://github.day/resources/agentfield",
+      "observed_at": "2026-11-26T02:07:00Z"
+    },
+    {
+      "repository": "agent-field/agentfield",
       "date": "2026-12-03",
       "stars": 2686,
       "status": "active"
+    },
+    {
+      "repository": "agent-field/codeaf",
+      "date": "2026-11-03",
+      "stars": 620,
+      "source_url": "https://www.gstars.dev/api/repo?owner=agent-field\u0026name=codeaf\u0026include_history=true"
+    },
+    {
+      "repository": "agent-field/codeaf",
+      "date": "2026-11-26",
+      "stars": 840,
+      "source_url": "https://github.day/resources/codeaf",
+      "observed_at": "2026-11-26T02:40:00Z"
     },
     {
       "repository": "agent-field/codeaf",
@@ -413,6 +481,13 @@
       "date": "2026-10-05",
       "stars": 5885,
       "status": "active"
+    },
+    {
+      "repository": "agentops-ai/agentops",
+      "date": "2026-11-26",
+      "stars": 5974,
+      "source_url": "https://github.day/resources/agentops",
+      "observed_at": "2026-11-26T04:08:00Z"
     },
     {
       "repository": "agentops-ai/agentops",
@@ -548,6 +623,20 @@
     },
     {
       "repository": "agiresearch/aios",
+      "date": "2026-11-03",
+      "stars": 6539,
+      "source_url": "https://github.day/resources/aios",
+      "observed_at": "2026-11-03T08:25:00Z"
+    },
+    {
+      "repository": "agiresearch/aios",
+      "date": "2026-11-26",
+      "stars": 6576,
+      "source_url": "https://github.day/resources/aios",
+      "observed_at": "2026-11-26T00:34:00Z"
+    },
+    {
+      "repository": "agiresearch/aios",
       "date": "2026-12-03",
       "stars": 6595,
       "status": "active"
@@ -584,6 +673,18 @@
     },
     {
       "repository": "agno-agi/agno",
+      "date": "2026-11-03",
+      "stars": 43041,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "agno-agi/agno",
+      "date": "2026-11-26",
+      "stars": 43316,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "agno-agi/agno",
       "date": "2026-12-03",
       "stars": 43372,
       "status": "active"
@@ -593,6 +694,13 @@
       "date": "2026-12-03",
       "stars": 5,
       "status": "active"
+    },
+    {
+      "repository": "agnt-gg/agnt",
+      "date": "2026-11-26",
+      "stars": 587,
+      "source_url": "https://github.day/resources/agnt",
+      "observed_at": "2026-11-26T02:55:00Z"
     },
     {
       "repository": "agnt-gg/agnt",
@@ -647,6 +755,19 @@
       "date": "2026-10-05",
       "stars": 49376,
       "status": "active"
+    },
+    {
+      "repository": "aider-ai/aider",
+      "date": "2026-11-03",
+      "stars": 49919,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/Aider-AI/aider/history.json"
+    },
+    {
+      "repository": "aider-ai/aider",
+      "date": "2026-11-26",
+      "stars": 50259,
+      "source_url": "https://github.day/resources/aider",
+      "observed_at": "2026-11-26T00:34:00Z"
     },
     {
       "repository": "aider-ai/aider",
@@ -872,6 +993,20 @@
     },
     {
       "repository": "anthropics/claude-agent-sdk-python",
+      "date": "2026-11-03",
+      "stars": 8416,
+      "source_url": "https://github.day/resources/claude-agent-sdk-python",
+      "observed_at": "2026-11-03T08:28:00Z"
+    },
+    {
+      "repository": "anthropics/claude-agent-sdk-python",
+      "date": "2026-11-26",
+      "stars": 8644,
+      "source_url": "https://github.day/resources/claude-agent-sdk-python",
+      "observed_at": "2026-11-26T00:19:00Z"
+    },
+    {
+      "repository": "anthropics/claude-agent-sdk-python",
       "date": "2026-12-03",
       "stars": 8697,
       "status": "active"
@@ -890,6 +1025,20 @@
     },
     {
       "repository": "anus-dev/anus",
+      "date": "2026-11-03",
+      "stars": 6556,
+      "source_url": "https://github.day/resources/anus",
+      "observed_at": "2026-11-03T08:25:00Z"
+    },
+    {
+      "repository": "anus-dev/anus",
+      "date": "2026-11-26",
+      "stars": 6559,
+      "source_url": "https://github.day/resources/anus",
+      "observed_at": "2026-11-26T04:15:00Z"
+    },
+    {
+      "repository": "anus-dev/anus",
       "date": "2026-12-03",
       "stars": 6559,
       "status": "active"
@@ -899,6 +1048,13 @@
       "date": "2026-09-24",
       "stars": 2853,
       "status": "active"
+    },
+    {
+      "repository": "apecloud/aperag",
+      "date": "2026-11-26",
+      "stars": 1321,
+      "source_url": "https://github.day/resources/aperag",
+      "observed_at": "2026-11-26T03:58:00Z"
     },
     {
       "repository": "apecloud/aperag",
@@ -950,6 +1106,13 @@
     },
     {
       "repository": "apowerb/apowerb",
+      "date": "2026-11-26",
+      "stars": 150,
+      "source_url": "https://github.day/resources/apowerb",
+      "observed_at": "2026-11-26T04:21:00Z"
+    },
+    {
+      "repository": "apowerb/apowerb",
       "date": "2026-12-03",
       "stars": 151,
       "status": "active"
@@ -989,6 +1152,20 @@
       "date": "2026-10-05",
       "stars": 7389,
       "status": "active"
+    },
+    {
+      "repository": "arcee-ai/mergekit",
+      "date": "2026-11-03",
+      "stars": 7430,
+      "source_url": "https://github.day/resources/mergekit",
+      "observed_at": "2026-11-03T08:25:00Z"
+    },
+    {
+      "repository": "arcee-ai/mergekit",
+      "date": "2026-11-26",
+      "stars": 7493,
+      "source_url": "https://github.day/resources/mergekit",
+      "observed_at": "2026-11-26T00:11:00Z"
     },
     {
       "repository": "arcee-ai/mergekit",
@@ -1052,6 +1229,13 @@
     },
     {
       "repository": "arize-ai/phoenix",
+      "date": "2026-11-26",
+      "stars": 12426,
+      "source_url": "https://github.day/resources/phoenix",
+      "observed_at": "2026-11-26T01:14:00Z"
+    },
+    {
+      "repository": "arize-ai/phoenix",
       "date": "2026-12-03",
       "stars": 12526,
       "status": "active"
@@ -1085,6 +1269,13 @@
       "date": "2026-10-05",
       "stars": 29919,
       "status": "active"
+    },
+    {
+      "repository": "assafelovic/gpt-researcher",
+      "date": "2026-11-26",
+      "stars": 30908,
+      "source_url": "https://github.day/resources/gpt-researcher",
+      "observed_at": "2026-11-26T02:11:00Z"
     },
     {
       "repository": "assafelovic/gpt-researcher",
@@ -1133,6 +1324,20 @@
       "date": "2026-10-05",
       "stars": 2771,
       "status": "active"
+    },
+    {
+      "repository": "atomicbot-ai/atomic-agent",
+      "date": "2026-11-03",
+      "stars": 3492,
+      "source_url": "https://github.day/resources/atomic-agent",
+      "observed_at": "2026-11-03T09:41:00Z"
+    },
+    {
+      "repository": "atomicbot-ai/atomic-agent",
+      "date": "2026-11-26",
+      "stars": 3590,
+      "source_url": "https://github.day/resources/atomic-agent",
+      "observed_at": "2026-11-26T01:38:00Z"
     },
     {
       "repository": "atomicbot-ai/atomic-agent",
@@ -1256,6 +1461,13 @@
     },
     {
       "repository": "basementstudio/xmcp",
+      "date": "2026-11-26",
+      "stars": 1355,
+      "source_url": "https://github.day/resources/xmcp-basementstudio",
+      "observed_at": "2026-11-26T04:11:00Z"
+    },
+    {
+      "repository": "basementstudio/xmcp",
       "date": "2026-12-03",
       "stars": 1357,
       "status": "active"
@@ -1355,6 +1567,19 @@
       "date": "2026-10-05",
       "stars": 60142,
       "status": "active"
+    },
+    {
+      "repository": "berriai/litellm",
+      "date": "2026-11-03",
+      "stars": 62624,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/BerriAI/litellm/history.json"
+    },
+    {
+      "repository": "berriai/litellm",
+      "date": "2026-11-26",
+      "stars": 63916,
+      "source_url": "https://github.day/resources/litellm",
+      "observed_at": "2026-11-26T01:03:00Z"
     },
     {
       "repository": "berriai/litellm",
@@ -1568,6 +1793,20 @@
     },
     {
       "repository": "boundaryml/baml",
+      "date": "2026-11-03",
+      "stars": 9473,
+      "source_url": "https://github.day/resources/baml",
+      "observed_at": "2026-11-03T08:28:00Z"
+    },
+    {
+      "repository": "boundaryml/baml",
+      "date": "2026-11-26",
+      "stars": 9587,
+      "source_url": "https://github.day/resources/baml",
+      "observed_at": "2026-11-26T03:45:00Z"
+    },
+    {
+      "repository": "boundaryml/baml",
       "date": "2026-12-03",
       "stars": 9615,
       "status": "active"
@@ -1610,6 +1849,13 @@
     },
     {
       "repository": "browser-use/browser-use",
+      "date": "2026-11-26",
+      "stars": 122077,
+      "source_url": "https://github.day/resources/browser-use",
+      "observed_at": "2026-11-26T01:08:00Z"
+    },
+    {
+      "repository": "browser-use/browser-use",
       "date": "2026-12-03",
       "stars": 122649,
       "status": "active"
@@ -1640,6 +1886,13 @@
     },
     {
       "repository": "browserbase/stagehand",
+      "date": "2026-11-26",
+      "stars": 26151,
+      "source_url": "https://github.day/resources/stagehand",
+      "observed_at": "2026-11-26T04:21:00Z"
+    },
+    {
+      "repository": "browserbase/stagehand",
       "date": "2026-12-03",
       "stars": 26235,
       "status": "active"
@@ -1667,6 +1920,13 @@
       "date": "2026-10-05",
       "stars": 338,
       "status": "active"
+    },
+    {
+      "repository": "busabase/busabase",
+      "date": "2026-11-26",
+      "stars": 932,
+      "source_url": "https://github.day/resources/busabase",
+      "observed_at": "2026-11-26T00:57:00Z"
     },
     {
       "repository": "busabase/busabase",
@@ -1768,6 +2028,13 @@
       "date": "2026-10-05",
       "stars": 17808,
       "status": "active"
+    },
+    {
+      "repository": "camel-ai/camel",
+      "date": "2026-11-26",
+      "stars": 18065,
+      "source_url": "https://github.day/resources/camel-camel-ai",
+      "observed_at": "2026-11-26T00:00:00Z"
     },
     {
       "repository": "camel-ai/camel",
@@ -1975,6 +2242,20 @@
     },
     {
       "repository": "charlie85270/dorothy",
+      "date": "2026-11-03",
+      "stars": 357,
+      "source_url": "https://github.day/resources/dorothy",
+      "observed_at": "2026-11-03T08:23:00Z"
+    },
+    {
+      "repository": "charlie85270/dorothy",
+      "date": "2026-11-26",
+      "stars": 357,
+      "source_url": "https://github.day/resources/dorothy",
+      "observed_at": "2026-11-26T03:48:00Z"
+    },
+    {
+      "repository": "charlie85270/dorothy",
       "date": "2026-12-03",
       "stars": 358,
       "status": "active"
@@ -2020,6 +2301,19 @@
       "date": "2026-10-05",
       "stars": 69873,
       "status": "active"
+    },
+    {
+      "repository": "cline/cline",
+      "date": "2026-11-03",
+      "stars": 71229,
+      "source_url": "https://www.gstars.dev/api/repo?owner=cline\u0026name=cline\u0026include_history=true"
+    },
+    {
+      "repository": "cline/cline",
+      "date": "2026-11-26",
+      "stars": 71903,
+      "source_url": "https://github.day/resources/cline",
+      "observed_at": "2026-11-26T04:22:00Z"
     },
     {
       "repository": "cline/cline",
@@ -2095,6 +2389,13 @@
     },
     {
       "repository": "comet-ml/opik",
+      "date": "2026-11-26",
+      "stars": 23518,
+      "source_url": "https://github.day/resources/opik",
+      "observed_at": "2026-11-26T03:59:00Z"
+    },
+    {
+      "repository": "comet-ml/opik",
       "date": "2026-12-03",
       "stars": 23557,
       "status": "active"
@@ -2167,6 +2468,13 @@
     },
     {
       "repository": "continuedev/continue",
+      "date": "2026-11-26",
+      "stars": 36566,
+      "source_url": "https://github.day/resources/continue",
+      "observed_at": "2026-11-26T00:33:00Z"
+    },
+    {
+      "repository": "continuedev/continue",
       "date": "2026-12-03",
       "stars": 36611,
       "status": "active"
@@ -2188,6 +2496,13 @@
       "date": "2026-10-05",
       "stars": 279,
       "status": "active"
+    },
+    {
+      "repository": "continuum-ai-corp/orcareplay",
+      "date": "2026-11-26",
+      "stars": 1218,
+      "source_url": "https://github.day/resources/orcareplay",
+      "observed_at": "2026-11-26T01:25:00Z"
     },
     {
       "repository": "continuum-ai-corp/orcareplay",
@@ -2305,6 +2620,18 @@
     },
     {
       "repository": "crewaiinc/crewai",
+      "date": "2026-11-03",
+      "stars": 60456,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "crewaiinc/crewai",
+      "date": "2026-11-26",
+      "stars": 61305,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "crewaiinc/crewai",
       "date": "2026-12-03",
       "stars": 61462,
       "status": "active"
@@ -2332,6 +2659,13 @@
       "date": "2026-10-05",
       "stars": 887,
       "status": "active"
+    },
+    {
+      "repository": "cuga-project/cuga-agent",
+      "date": "2026-11-26",
+      "stars": 1199,
+      "source_url": "https://github.day/resources/cuga-agent",
+      "observed_at": "2026-11-26T02:33:00Z"
     },
     {
       "repository": "cuga-project/cuga-agent",
@@ -2532,6 +2866,13 @@
     },
     {
       "repository": "deepmyst/mysti",
+      "date": "2026-11-26",
+      "stars": 1161,
+      "source_url": "https://github.day/resources/mysti",
+      "observed_at": "2026-11-26T00:21:00Z"
+    },
+    {
+      "repository": "deepmyst/mysti",
       "date": "2026-12-03",
       "stars": 1163,
       "status": "active"
@@ -2565,6 +2906,13 @@
       "date": "2026-10-05",
       "stars": 26648,
       "status": "active"
+    },
+    {
+      "repository": "deepset-ai/haystack",
+      "date": "2026-11-26",
+      "stars": 27112,
+      "source_url": "https://github.day/resources/haystack",
+      "observed_at": "2026-11-26T00:23:00Z"
     },
     {
       "repository": "deepset-ai/haystack",
@@ -2664,6 +3012,20 @@
     },
     {
       "repository": "developersdigest/llm-answer-engine",
+      "date": "2026-11-03",
+      "stars": 5037,
+      "source_url": "https://github.day/resources/llm-answer-engine",
+      "observed_at": "2026-11-03T09:36:00Z"
+    },
+    {
+      "repository": "developersdigest/llm-answer-engine",
+      "date": "2026-11-26",
+      "stars": 5041,
+      "source_url": "https://github.day/resources/llm-answer-engine",
+      "observed_at": "2026-11-26T01:04:00Z"
+    },
+    {
+      "repository": "developersdigest/llm-answer-engine",
       "date": "2026-12-03",
       "stars": 5042,
       "status": "active"
@@ -2757,6 +3119,13 @@
       "date": "2026-10-05",
       "stars": 15898,
       "status": "active"
+    },
+    {
+      "repository": "dottxt-ai/outlines",
+      "date": "2026-11-26",
+      "stars": 16024,
+      "source_url": "https://github.day/resources/outlines",
+      "observed_at": "2026-11-26T01:49:00Z"
     },
     {
       "repository": "dottxt-ai/outlines",
@@ -2898,6 +3267,13 @@
     },
     {
       "repository": "e2b-dev/e2b",
+      "date": "2026-11-26",
+      "stars": 15021,
+      "source_url": "https://github.day/resources/e2b",
+      "observed_at": "2026-11-26T03:54:00Z"
+    },
+    {
+      "repository": "e2b-dev/e2b",
       "date": "2026-12-03",
       "stars": 15112,
       "status": "active"
@@ -2925,6 +3301,20 @@
       "date": "2026-10-05",
       "stars": 6380,
       "status": "active"
+    },
+    {
+      "repository": "e2b-dev/fragments",
+      "date": "2026-11-03",
+      "stars": 6407,
+      "source_url": "https://github.day/resources/fragments",
+      "observed_at": "2026-11-03T08:28:00Z"
+    },
+    {
+      "repository": "e2b-dev/fragments",
+      "date": "2026-11-26",
+      "stars": 6415,
+      "source_url": "https://github.day/resources/fragments",
+      "observed_at": "2026-11-26T00:13:00Z"
     },
     {
       "repository": "e2b-dev/fragments",
@@ -2985,6 +3375,20 @@
       "date": "2026-12-03",
       "stars": 11,
       "status": "active"
+    },
+    {
+      "repository": "elie222/rakazo",
+      "date": "2026-11-03",
+      "stars": 6779,
+      "source_url": "https://github.day/resources/rakazo",
+      "observed_at": "2026-11-03T08:27:00Z"
+    },
+    {
+      "repository": "elie222/rakazo",
+      "date": "2026-11-26",
+      "stars": 9802,
+      "source_url": "https://github.day/resources/rakazo",
+      "observed_at": "2026-11-26T03:37:00Z"
     },
     {
       "repository": "elie222/rakazo",
@@ -3060,6 +3464,13 @@
     },
     {
       "repository": "eosphoros-ai/db-gpt",
+      "date": "2026-11-26",
+      "stars": 20339,
+      "source_url": "https://github.day/resources/db-gpt",
+      "observed_at": "2026-11-26T02:58:00Z"
+    },
+    {
+      "repository": "eosphoros-ai/db-gpt",
       "date": "2026-12-03",
       "stars": 20360,
       "status": "active"
@@ -3111,6 +3522,20 @@
       "date": "2026-10-05",
       "stars": 5180,
       "status": "active"
+    },
+    {
+      "repository": "evermind-ai/raven",
+      "date": "2026-11-03",
+      "stars": 6007,
+      "source_url": "https://github.day/resources/raven",
+      "observed_at": "2026-11-03T08:24:00Z"
+    },
+    {
+      "repository": "evermind-ai/raven",
+      "date": "2026-11-26",
+      "stars": 6325,
+      "source_url": "https://github.day/resources/raven",
+      "observed_at": "2026-11-26T02:29:00Z"
     },
     {
       "repository": "evermind-ai/raven",
@@ -3177,6 +3602,13 @@
       "date": "2026-12-03",
       "stars": 0,
       "status": "active"
+    },
+    {
+      "repository": "federicodeponte/opendraft",
+      "date": "2026-11-26",
+      "stars": 542,
+      "source_url": "https://github.day/resources/opendraft",
+      "observed_at": "2026-11-26T00:02:00Z"
     },
     {
       "repository": "federicodeponte/opendraft",
@@ -3252,6 +3684,13 @@
     },
     {
       "repository": "fetchai/uagents",
+      "date": "2026-11-26",
+      "stars": 1643,
+      "source_url": "https://github.day/resources/uagents",
+      "observed_at": "2026-11-26T00:58:00Z"
+    },
+    {
+      "repository": "fetchai/uagents",
       "date": "2026-12-03",
       "stars": 1647,
       "status": "active"
@@ -3279,6 +3718,13 @@
       "date": "2026-10-05",
       "stars": 188721,
       "status": "active"
+    },
+    {
+      "repository": "firecrawl/firecrawl",
+      "date": "2026-11-26",
+      "stars": 210135,
+      "source_url": "https://github.day/resources/firecrawl",
+      "observed_at": "2026-11-26T02:59:00Z"
     },
     {
       "repository": "firecrawl/firecrawl",
@@ -3680,6 +4126,18 @@
       "date": "2026-10-05",
       "stars": 21705,
       "status": "active"
+    },
+    {
+      "repository": "google/adk-python",
+      "date": "2026-11-03",
+      "stars": 22095,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "google/adk-python",
+      "date": "2026-11-26",
+      "stars": 22364,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
     },
     {
       "repository": "google/adk-python",
@@ -4127,6 +4585,18 @@
     },
     {
       "repository": "huggingface/smolagents",
+      "date": "2026-11-03",
+      "stars": 30200,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "huggingface/smolagents",
+      "date": "2026-11-26",
+      "stars": 30551,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "huggingface/smolagents",
       "date": "2026-12-03",
       "stars": 30644,
       "status": "active"
@@ -4448,6 +4918,12 @@
       "date": "2026-10-05",
       "stars": 44800,
       "status": "active"
+    },
+    {
+      "repository": "janhq/jan",
+      "date": "2026-11-26",
+      "stars": 46147,
+      "source_url": "https://www.gstars.dev/api/repo?owner=janhq\u0026name=jan\u0026include_history=true"
     },
     {
       "repository": "janhq/jan",
@@ -4829,6 +5305,12 @@
     },
     {
       "repository": "kyegomez/swarms",
+      "date": "2026-11-03",
+      "stars": 7344,
+      "source_url": "https://www.gstars.dev/api/repo?owner=kyegomez\u0026name=swarms\u0026include_history=true"
+    },
+    {
+      "repository": "kyegomez/swarms",
       "date": "2026-12-03",
       "stars": 7415,
       "status": "active"
@@ -4913,6 +5395,18 @@
     },
     {
       "repository": "langchain-ai/langchain",
+      "date": "2026-11-03",
+      "stars": 148940,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/langchain-ai/langchain/history.json"
+    },
+    {
+      "repository": "langchain-ai/langchain",
+      "date": "2026-11-26",
+      "stars": 150021,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/langchain-ai/langchain/history.json"
+    },
+    {
+      "repository": "langchain-ai/langchain",
       "date": "2026-12-03",
       "stars": 150337,
       "status": "active"
@@ -4970,6 +5464,18 @@
       "date": "2026-10-05",
       "stars": 42726,
       "status": "active"
+    },
+    {
+      "repository": "langchain-ai/langgraph",
+      "date": "2026-11-03",
+      "stars": 44407,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "langchain-ai/langgraph",
+      "date": "2026-11-26",
+      "stars": 45473,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
     },
     {
       "repository": "langchain-ai/langgraph",
@@ -5195,6 +5701,12 @@
     },
     {
       "repository": "livekit/agents",
+      "date": "2026-11-26",
+      "stars": 15346,
+      "source_url": "https://www.gstars.dev/api/repo?owner=livekit\u0026name=agents\u0026include_history=true"
+    },
+    {
+      "repository": "livekit/agents",
       "date": "2026-12-03",
       "stars": 15453,
       "status": "active"
@@ -5228,6 +5740,18 @@
       "date": "2026-10-05",
       "stars": 82987,
       "status": "active"
+    },
+    {
+      "repository": "lobehub/lobehub",
+      "date": "2026-11-03",
+      "stars": 83766,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/lobehub/lobehub/history.json"
+    },
+    {
+      "repository": "lobehub/lobehub",
+      "date": "2026-11-26",
+      "stars": 86179,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/lobehub/lobehub/history.json"
     },
     {
       "repository": "lobehub/lobehub",
@@ -5513,6 +6037,18 @@
     },
     {
       "repository": "mastra-ai/mastra",
+      "date": "2026-11-03",
+      "stars": 29314,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "mastra-ai/mastra",
+      "date": "2026-11-26",
+      "stars": 29840,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "mastra-ai/mastra",
       "date": "2026-12-03",
       "stars": 29985,
       "status": "active"
@@ -5636,6 +6172,12 @@
       "date": "2026-10-05",
       "stars": 66584,
       "status": "active"
+    },
+    {
+      "repository": "mem0ai/mem0",
+      "date": "2026-11-03",
+      "stars": 68292,
+      "source_url": "https://www.gstars.dev/api/repo?owner=mem0ai\u0026name=mem0\u0026include_history=true"
     },
     {
       "repository": "mem0ai/mem0",
@@ -5972,6 +6514,12 @@
       "date": "2026-10-05",
       "stars": 9383,
       "status": "active"
+    },
+    {
+      "repository": "modelcontextprotocol/modelcontextprotocol",
+      "date": "2026-11-26",
+      "stars": 9768,
+      "source_url": "https://www.gstars.dev/api/repo?owner=modelcontextprotocol\u0026name=modelcontextprotocol\u0026include_history=true"
     },
     {
       "repository": "modelcontextprotocol/modelcontextprotocol",
@@ -6449,6 +6997,18 @@
     },
     {
       "repository": "nousresearch/hermes-agent",
+      "date": "2026-11-03",
+      "stars": 260079,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/NousResearch/hermes-agent/history.json"
+    },
+    {
+      "repository": "nousresearch/hermes-agent",
+      "date": "2026-11-26",
+      "stars": 266291,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/NousResearch/hermes-agent/history.json"
+    },
+    {
+      "repository": "nousresearch/hermes-agent",
       "date": "2026-12-03",
       "stars": 267926,
       "status": "active"
@@ -6641,6 +7201,18 @@
     },
     {
       "repository": "ollama/ollama",
+      "date": "2026-11-03",
+      "stars": 185806,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "ollama/ollama",
+      "date": "2026-11-26",
+      "stars": 188225,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "ollama/ollama",
       "date": "2026-12-03",
       "stars": 188963,
       "status": "active"
@@ -6791,6 +7363,18 @@
     },
     {
       "repository": "openai/openai-agents-python",
+      "date": "2026-11-03",
+      "stars": 30479,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "openai/openai-agents-python",
+      "date": "2026-11-26",
+      "stars": 30890,
+      "source_url": "https://toolstrends.com/research/open-source-star-growth"
+    },
+    {
+      "repository": "openai/openai-agents-python",
       "date": "2026-12-03",
       "stars": 31008,
       "status": "active"
@@ -6887,6 +7471,20 @@
     },
     {
       "repository": "openclaw/openclaw",
+      "date": "2026-11-03",
+      "stars": 393791,
+      "source_url": "https://github.day/resources/openclaw",
+      "observed_at": "2026-11-03T08:23:00Z"
+    },
+    {
+      "repository": "openclaw/openclaw",
+      "date": "2026-11-26",
+      "stars": 395230,
+      "source_url": "https://github.day/resources/openclaw",
+      "observed_at": "2026-11-26T00:57:00Z"
+    },
+    {
+      "repository": "openclaw/openclaw",
       "date": "2026-12-03",
       "stars": 395600,
       "status": "active"
@@ -6938,6 +7536,18 @@
       "date": "2026-10-05",
       "stars": 90011,
       "status": "active"
+    },
+    {
+      "repository": "openhands/openhands",
+      "date": "2026-11-03",
+      "stars": 92563,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/OpenHands/OpenHands/history.json"
+    },
+    {
+      "repository": "openhands/openhands",
+      "date": "2026-11-26",
+      "stars": 94398,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/OpenHands/OpenHands/history.json"
     },
     {
       "repository": "openhands/openhands",
@@ -7067,6 +7677,12 @@
     },
     {
       "repository": "oraios/serena",
+      "date": "2026-11-26",
+      "stars": 31705,
+      "source_url": "https://www.gstars.dev/api/repo?owner=oraios\u0026name=serena\u0026include_history=true"
+    },
+    {
+      "repository": "oraios/serena",
       "date": "2026-12-03",
       "stars": 31929,
       "status": "active"
@@ -7124,6 +7740,18 @@
       "date": "2026-10-05",
       "stars": 2153,
       "status": "active"
+    },
+    {
+      "repository": "orkas-ai/orkas",
+      "date": "2026-11-03",
+      "stars": 7706,
+      "source_url": "https://www.gstars.dev/api/repo?owner=orkas-ai\u0026name=orkas\u0026include_history=true"
+    },
+    {
+      "repository": "orkas-ai/orkas",
+      "date": "2026-11-26",
+      "stars": 9607,
+      "source_url": "https://www.gstars.dev/api/repo?owner=orkas-ai\u0026name=orkas\u0026include_history=true"
     },
     {
       "repository": "orkas-ai/orkas",
@@ -7202,6 +7830,18 @@
       "date": "2026-10-05",
       "stars": 91300,
       "status": "active"
+    },
+    {
+      "repository": "panniantong/agent-reach",
+      "date": "2026-11-03",
+      "stars": 108274,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/Panniantong/Agent-Reach/history.json"
+    },
+    {
+      "repository": "panniantong/agent-reach",
+      "date": "2026-11-26",
+      "stars": 114951,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/Panniantong/Agent-Reach/history.json"
     },
     {
       "repository": "panniantong/agent-reach",
@@ -7877,6 +8517,18 @@
     },
     {
       "repository": "rocketride-org/rocketride-server",
+      "date": "2026-11-03",
+      "stars": 19712,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/rocketride-org/rocketride-server/history.json"
+    },
+    {
+      "repository": "rocketride-org/rocketride-server",
+      "date": "2026-11-26",
+      "stars": 19977,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/rocketride-org/rocketride-server/history.json"
+    },
+    {
+      "repository": "rocketride-org/rocketride-server",
       "date": "2026-12-03",
       "stars": 19945,
       "status": "active"
@@ -8440,6 +9092,18 @@
     },
     {
       "repository": "significant-gravitas/autogpt",
+      "date": "2026-11-03",
+      "stars": 187886,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/Significant-Gravitas/AutoGPT/history.json"
+    },
+    {
+      "repository": "significant-gravitas/autogpt",
+      "date": "2026-11-26",
+      "stars": 188200,
+      "source_url": "https://github.com/patrick-creates/rising-repos-tracker/blob/13e57671efdcb7b118c7fc7edc76a2aa4725580f/data/Significant-Gravitas/AutoGPT/history.json"
+    },
+    {
+      "repository": "significant-gravitas/autogpt",
       "date": "2026-12-03",
       "stars": 188255,
       "status": "active"
@@ -8569,6 +9233,12 @@
       "date": "2026-10-05",
       "stars": 23134,
       "status": "active"
+    },
+    {
+      "repository": "skyvern-ai/skyvern",
+      "date": "2026-11-26",
+      "stars": 23541,
+      "source_url": "https://www.gstars.dev/api/repo?owner=skyvern-ai\u0026name=skyvern\u0026include_history=true"
     },
     {
       "repository": "skyvern-ai/skyvern",
@@ -9007,6 +9677,12 @@
       "date": "2026-10-05",
       "stars": 8669,
       "status": "active"
+    },
+    {
+      "repository": "strands-agents/harness-sdk",
+      "date": "2026-11-03",
+      "stars": 9032,
+      "source_url": "https://www.gstars.dev/api/repo?owner=strands-agents\u0026name=harness-sdk\u0026include_history=true"
     },
     {
       "repository": "strands-agents/harness-sdk",
@@ -9514,6 +10190,12 @@
     },
     {
       "repository": "topoteretes/cognee",
+      "date": "2026-11-26",
+      "stars": 33619,
+      "source_url": "https://www.gstars.dev/api/repo?owner=topoteretes\u0026name=cognee\u0026include_history=true"
+    },
+    {
+      "repository": "topoteretes/cognee",
       "date": "2026-12-03",
       "stars": 33819,
       "status": "active"
@@ -9721,6 +10403,12 @@
       "date": "2026-10-05",
       "stars": 62696,
       "status": "active"
+    },
+    {
+      "repository": "upstash/context7",
+      "date": "2026-11-03",
+      "stars": 64100,
+      "source_url": "https://www.gstars.dev/api/repo?owner=upstash\u0026name=context7\u0026include_history=true"
     },
     {
       "repository": "upstash/context7",

@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Rakazo
 <div><a href="https://github.com/elie222/rakazo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/elie222/rakazo"><img src="https://img.shields.io/github/stars/elie222/rakazo?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/elie222">@elie222</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1013">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/elie222">@elie222</a></p>
-<p>⭐ 10,884 stars</p>
+<p>⭐ 10,884 stars · Growth: 7d +1,082 stars (+11.0%) · 30d +4,105 stars (+60.6%)</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</p>
@@ -34,7 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Raven
 <div><a href="https://github.com/EverMind-AI/Raven"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/EverMind-AI/Raven"><img src="https://img.shields.io/github/stars/EverMind-AI/Raven?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/LivXue">@LivXue</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/635">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/635">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/EverMind-AI">@EverMind-AI</a></p>
-<p>⭐ 6,406 stars</p>
+<p>⭐ 6,406 stars · Growth: 7d +81 stars (+1.3%) · 30d +399 stars (+6.6%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Raven is an open-source host agent that plans complex tasks as DAGs and orchestrates built-in research, coding, design, and on-call agents plus third-party agents such as Claude Code, Codex, OpenClaw, and Hermes Agent over ACP, CLI, or OpenAI-compatible APIs.</p>
@@ -156,7 +156,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### RocketRide
 <div><a href="https://github.com/rocketride-org/rocketride-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rocketride-org/rocketride-server"><img src="https://img.shields.io/github/stars/rocketride-org/rocketride-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mithileshgau">@mithileshgau</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1030">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rocketride-org">@rocketride-org</a></p>
-<p>⭐ 19,945 stars</p>
+<p>⭐ 19,945 stars · Growth: 7d -32 stars (-0.2%) · 30d +233 stars (+1.2%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A runtime for building and deploying agent workflows, with tooling to configure pipelines and inspect their execution.</p>

@@ -201,7 +201,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Serena
 <div><a href="https://github.com/oraios/serena"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/oraios/serena"><img src="https://img.shields.io/github/stars/oraios/serena?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/oraios">@oraios</a></p>
-<p>⭐ 31,929 stars</p>
+<p>⭐ 31,929 stars · Growth: 7d +224 stars (+0.7%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>Serena is a coding-agent toolkit exposed as an MCP server, providing semantic code retrieval and editing through language-server-powered tools.</p>
@@ -298,7 +298,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Skyvern
 <div><a href="https://github.com/Skyvern-AI/skyvern"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Skyvern-AI/skyvern"><img src="https://img.shields.io/github/stars/Skyvern-AI/skyvern?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/suchintan">@suchintan</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/681">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/suchintan">@suchintan</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/681">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/Skyvern-AI">@Skyvern-AI</a></p>
-<p>⭐ 23,601 stars</p>
+<p>⭐ 23,601 stars · Growth: 7d +60 stars (+0.3%)</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>Skyvern automates browser workflows with language models and computer vision, including logging into portals, filling forms, downloading user-requested files, and extracting structured data.</p>
@@ -324,7 +324,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### smolagents
 <div><a href="https://github.com/huggingface/smolagents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/huggingface/smolagents"><img src="https://img.shields.io/github/stars/huggingface/smolagents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/huggingface">@huggingface</a></p>
-<p>⭐ 30,644 stars</p>
+<p>⭐ 30,644 stars · Growth: 7d +93 stars (+0.3%) · 30d +444 stars (+1.5%)</p>
 <p>⚙️ Development Frameworks | 💻 Terminal-Friendly</p>
 
 <p>Hugging Face's lightweight agent framework, including code agents that write and execute Python actions.</p>
@@ -519,7 +519,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Stagehand
 <div><a href="https://github.com/browserbase/stagehand"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/browserbase/stagehand"><img src="https://img.shields.io/github/stars/browserbase/stagehand?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/browserbase">@browserbase</a></p>
-<p>⭐ 26,235 stars</p>
+<p>⭐ 26,235 stars · Growth: 7d +84 stars (+0.3%)</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>Stagehand adds natural-language act, extract, and observe APIs to Playwright for browser automation.</p>
@@ -616,7 +616,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Strands Agents
 <div><a href="https://github.com/strands-agents/harness-sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/strands-agents/harness-sdk"><img src="https://img.shields.io/github/stars/strands-agents/harness-sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/strands-agents">@strands-agents</a></p>
-<p>⭐ 9,372 stars</p>
+<p>⭐ 9,372 stars · Growth: 30d +340 stars (+3.8%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>AWS's model-driven SDK for building agents that use tools through a model-directed loop.</p>
@@ -734,7 +734,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Swarms
 <div><a href="https://github.com/kyegomez/swarms/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kyegomez/swarms/"><img src="https://img.shields.io/github/stars/kyegomez/swarms?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kyegomez">@kyegomez</a></p>
-<p>⭐ 7,415 stars</p>
+<p>⭐ 7,415 stars · Growth: 30d +71 stars (+1.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Swarms orchestrates multi-agent collaboration for production-grade applications, solving issues like short memory and high costs, with customizable tools for specific needs, currently used by RBC, John Deere, and AI startups</p>

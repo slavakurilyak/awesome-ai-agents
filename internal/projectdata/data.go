@@ -104,6 +104,8 @@ type HistoryRow struct {
 	Date       string `json:"date"`
 	Stars      *int   `json:"stars,omitempty"`
 	Status     string `json:"status,omitempty"`
+	SourceURL  string `json:"source_url,omitempty"`
+	ObservedAt string `json:"observed_at,omitempty"`
 }
 type History struct {
 	Snapshots []HistoryRow `json:"snapshots"`

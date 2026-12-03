@@ -58,7 +58,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### CAMEL
 <div><a href="https://github.com/camel-ai/camel"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/camel-ai/camel"><img src="https://img.shields.io/github/stars/camel-ai/camel?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/camel-ai">@camel-ai</a></p>
-<p>⭐ 18,086 stars</p>
+<p>⭐ 18,086 stars · Growth: 7d +21 stars (+0.1%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>CAMEL (Communicative Agents for Mind Exploration of Large Language Model Society) is an open-source library designed for studying autonomous and communicative agents, facilitating research in understanding their behaviors, capabilities, and potential risks through scalable techniques and cooperative frameworks, including role-playing, with extensive documentation, examples, and datasets, while also supporting integration with open-source models as backends for diverse applications</p>
@@ -188,7 +188,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Claude Agent SDK
 <div><a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/github/stars/anthropics/claude-agent-sdk-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/anthropics">@anthropics</a></p>
-<p>⭐ 8,697 stars</p>
+<p>⭐ 8,697 stars · Growth: 7d +53 stars (+0.6%) · 30d +281 stars (+3.3%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Anthropic's Python SDK for building agents with Claude using the Claude Code harness.</p>
@@ -247,7 +247,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Cline
 <div><a href="https://github.com/cline/cline"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cline/cline"><img src="https://img.shields.io/github/stars/cline/cline?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cline">@cline</a></p>
-<p>⭐ 72,045 stars</p>
+<p>⭐ 72,045 stars · Growth: 7d +142 stars (+0.2%) · 30d +816 stars (+1.1%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Cline is an open-source coding agent available in IDEs, terminals, and desktop, where it can plan and carry out software development tasks with user control.</p>
@@ -285,7 +285,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### CodeAF
 <div><a href="https://github.com/Agent-Field/CodeAF"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Agent-Field/CodeAF"><img src="https://img.shields.io/github/stars/Agent-Field/CodeAF?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AbirAbbas">@AbirAbbas</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/888">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Agent-Field">@Agent-Field</a></p>
-<p>⭐ 886 stars</p>
+<p>⭐ 886 stars · Growth: 7d +46 stars (+5.5%) · 30d +266 stars (+42.9%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A coding workflow for coordinating agent work and reviewing software changes using open-model providers.</p>
@@ -332,7 +332,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Cognee
 <div><a href="https://github.com/topoteretes/cognee"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/topoteretes/cognee"><img src="https://img.shields.io/github/stars/topoteretes/cognee?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/topoteretes">@topoteretes</a></p>
-<p>⭐ 33,819 stars</p>
+<p>⭐ 33,819 stars · Growth: 7d +200 stars (+0.6%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Cognee is an open-source framework aimed at simplifying data processing for large language models (LLMs) by creating knowledge graphs and data models, offering tools for information addition, knowledge creation, and similarity-based search</p>
@@ -391,7 +391,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Context7
 <div><a href="https://github.com/upstash/context7"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/upstash/context7"><img src="https://img.shields.io/github/stars/upstash/context7?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/upstash">@upstash</a></p>
-<p>⭐ 65,815 stars</p>
+<p>⭐ 65,815 stars · Growth: 30d +1,715 stars (+2.7%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>Context7 provides version-specific library documentation and code examples to agents through an MCP server.</p>
@@ -413,7 +413,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Continue
 <div><a href="https://github.com/continuedev/continue"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/continuedev/continue"><img src="https://img.shields.io/github/stars/continuedev/continue?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/continuedev">@continuedev</a></p>
-<p>⭐ 36,611 stars</p>
+<p>⭐ 36,611 stars · Growth: 7d +45 stars (+0.1%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Continue is an open-source autopilot plugin for VS Code and JetBrains, enhancing coding with LLMs through features like task and tab autocomplete, natural language edits, file generation, and customization options, available under the Apache 2.0 license</p>
@@ -570,7 +570,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### crewAI by João Moura
 <div><a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/crewAIInc">@crewAIInc</a></p>
-<p>⭐ 61,462 stars</p>
+<p>⭐ 61,462 stars · Growth: 7d +157 stars (+0.3%) · 30d +1,006 stars (+1.7%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>crewAI is a cutting-edge AI framework designed for orchestrating role-playing, autonomous AI agents, enabling seamless collaboration and complex task handling</p>
@@ -630,7 +630,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### CUGA
 <div><a href="https://github.com/cuga-project/cuga-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cuga-project/cuga-agent"><img src="https://img.shields.io/github/stars/cuga-project/cuga-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cuga-project">@cuga-project</a></p>
-<p>⭐ 1,204 stars</p>
+<p>⭐ 1,204 stars · Growth: 7d +5 stars (+0.4%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>CUGA is an enterprise agent harness for configuring and deploying generalist agents across API and web workflows, with tool orchestration, safety policies, and evaluation.</p>

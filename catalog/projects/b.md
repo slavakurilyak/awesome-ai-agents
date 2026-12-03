@@ -46,7 +46,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### BAML
 <div><a href="https://github.com/BoundaryML/baml"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/BoundaryML/baml"><img src="https://img.shields.io/github/stars/BoundaryML/baml?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/BoundaryML">@BoundaryML</a></p>
-<p>⭐ 9,615 stars</p>
+<p>⭐ 9,615 stars · Growth: 7d +28 stars (+0.3%) · 30d +142 stars (+1.5%)</p>
 <p>🏗️ Structured Outputs</p>
 
 <p>BAML is a domain-specific language for building typed LLM functions with structured outputs and streaming.</p>
@@ -260,7 +260,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### browser-use
 <div><a href="https://github.com/browser-use/browser-use"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/browser-use/browser-use"><img src="https://img.shields.io/github/stars/browser-use/browser-use?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/browser-use">@browser-use</a></p>
-<p>⭐ 122,649 stars</p>
+<p>⭐ 122,649 stars · Growth: 7d +572 stars (+0.5%)</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>browser-use lets AI agents interact with websites through a browser using page structure and vision.</p>
@@ -316,7 +316,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Busabase
 <div><a href="https://github.com/busabase/busabase"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/busabase/busabase"><img src="https://img.shields.io/github/stars/busabase/busabase?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ranglang">@ranglang</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/632">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/663">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/busabase">@busabase</a></p>
-<p>⭐ 939 stars</p>
+<p>⭐ 939 stars · Growth: 7d +7 stars (+0.8%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>Busabase is an open-source local first database and workspace that exposes structured records, documents, skills and workspace operations to external AI agents through MCP, OpenAPI and a CLI, with every write carried as a reviewable change request.</p>
