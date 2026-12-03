@@ -50,6 +50,24 @@ body:
       description: Link to docs, demo, or code showing what it can do and how people interact with it.
     validations:
       required: true
+  - type: dropdown
+    id: ai_disclosure
+    attributes:
+      label: AI disclosure
+      description: >-
+        Did you use AI to prepare this submission? We ask for AI disclosure so the
+        community can understand how submissions were prepared. Projects are evaluated
+        by the same criteria regardless of whether AI helped prepare the submission.
+      options:
+        - AI was used
+        - AI was not used
+    validations:
+      required: true
+  - type: textarea
+    id: ai_disclosure_details
+    attributes:
+      label: AI disclosure details
+      description: If you used AI, list the tools and explain how you used them to prepare this submission.
   - type: input
     id: categories
     attributes:

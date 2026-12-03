@@ -1,5 +1,5 @@
-// Command triage fetches incremental open GitHub issues and pull requests for
-// the Codex classification workflow. It never writes to GitHub.
+// Command triage supports maintainer review of open GitHub issues and pull
+// requests. It never writes to GitHub.
 package main
 
 import (
@@ -40,11 +40,13 @@ func main() {
 	var err error
 	root := projectdata.Root()
 	if len(os.Args) < 2 {
-		err = errors.New("usage: go run ./cmd/triage {fetch|ack RFC3339-cursor}")
+		err = errors.New("usage: go run ./cmd/triage {fetch|disclosure|ack RFC3339-cursor}")
 	} else {
 		switch os.Args[1] {
 		case "fetch":
 			err = fetch(root)
+		case "disclosure":
+			err = disclosure(root, os.Args[2:])
 		case "ack":
 			if len(os.Args) != 3 {
 				err = errors.New("ack requires the next_cursor returned by fetch")
@@ -52,7 +54,7 @@ func main() {
 				err = acknowledge(root, os.Args[2])
 			}
 		default:
-			err = fmt.Errorf("unknown command %q; expected fetch or ack", os.Args[1])
+			err = fmt.Errorf("unknown command %q; expected fetch, disclosure, or ack", os.Args[1])
 		}
 	}
 	if err != nil {

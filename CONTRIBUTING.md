@@ -2,6 +2,12 @@
 
 Thanks for helping people discover useful open-source AI agent projects. Projects are eligible only when a public repository on GitHub, GitLab.com, or Codeberg can be verified and its default branch has at least one substantive, non-automated commit within the six months before review. No particular license or minimum star count is required. Hosted products without their own qualifying repository are not eligible.
 
+## AI disclosure
+
+We ask for AI disclosure so the community can understand how submissions were prepared. Projects are evaluated by the same criteria regardless of whether AI helped prepare the submission.
+
+Every project submission issue and pull request requires an explicit answer about whether you used AI to prepare the contribution. Select one answer. If you used AI, name the tools and describe how you used them.
+
 ## Recommend a project
 
 Open a [project submission issue](https://github.com/slavakurilyak/awesome-ai-agents/issues/new?template=project-submission.yml). Issues are the preferred path for founders because they let the maintainer review the project before changing the dataset. Include:

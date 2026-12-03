@@ -13,6 +13,17 @@ Using the skill is encouraged but not required. Contributions that follow `CONTR
 
 Describe the change and link any related issue.
 
+## AI disclosure (required)
+
+We ask for AI disclosure so the community can understand how submissions were prepared. Projects are evaluated by the same criteria regardless of whether AI helped prepare the submission.
+
+Select exactly one option. If you used AI to prepare this pull request, list the tools and explain how you used them.
+
+- [ ] AI was used
+- [ ] AI was not used
+
+<!-- If you used AI, describe the tools and how you used them here. -->
+
 ## Evidence
 
 For project submissions, link the project's direct public repository on GitHub, GitLab.com, or Codeberg, plus evidence supporting the entry and how readers can try or inspect it. Maintainers verify only the submitted project's forge metadata and recent default-branch commit activity; profile updates, stars, and bot-only dependency or metadata changes do not count as project maintenance. Full-catalog live checks are separate audits, not a per-PR requirement.
