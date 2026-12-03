@@ -13,6 +13,30 @@
       "status": "active"
     },
     {
+      "repository": "0000f8/salt-mcp",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "0000f8/salt-mcp",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "0xlittledream/embertail",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "100monkeys-ai/aegis-orchestrator",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "100monkeys-ai/zaru-cli",
       "date": "2026-09-30",
       "stars": 1,
@@ -21,6 +45,18 @@
     {
       "repository": "100monkeys-ai/zaru-cli",
       "date": "2026-10-04",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "100monkeys-ai/zaru-cli",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "100monkeys-ai/zaru-cli",
+      "date": "2026-12-03",
       "stars": 2,
       "status": "active"
     },
@@ -34,6 +70,18 @@
       "repository": "1420079678-ctrl/agent-body",
       "date": "2026-10-04",
       "stars": 15,
+      "status": "active"
+    },
+    {
+      "repository": "1420079678-ctrl/agent-body",
+      "date": "2026-10-05",
+      "stars": 15,
+      "status": "active"
+    },
+    {
+      "repository": "1420079678-ctrl/agent-body",
+      "date": "2026-12-03",
+      "stars": 19,
       "status": "active"
     },
     {
@@ -55,6 +103,36 @@
       "status": "active"
     },
     {
+      "repository": "567-labs/instructor",
+      "date": "2026-10-05",
+      "stars": 13976,
+      "status": "active"
+    },
+    {
+      "repository": "567-labs/instructor",
+      "date": "2026-12-03",
+      "stars": 14168,
+      "status": "active"
+    },
+    {
+      "repository": "5dive-ai/5dive",
+      "date": "2026-12-03",
+      "stars": 141,
+      "status": "active"
+    },
+    {
+      "repository": "5dive-ai/openagent",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "5uper0/parley",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "777genius/agent-teams-ai",
       "date": "2026-09-25",
       "stars": 2167,
@@ -70,6 +148,36 @@
       "repository": "777genius/agent-teams-ai",
       "date": "2026-10-04",
       "stars": 2220,
+      "status": "active"
+    },
+    {
+      "repository": "777genius/agent-teams-ai",
+      "date": "2026-10-05",
+      "stars": 2229,
+      "status": "active"
+    },
+    {
+      "repository": "777genius/agent-teams-ai",
+      "date": "2026-12-03",
+      "stars": 2605,
+      "status": "active"
+    },
+    {
+      "repository": "aai-labs/agent-barn",
+      "date": "2026-12-03",
+      "stars": 116,
+      "status": "active"
+    },
+    {
+      "repository": "aannoo/hcom",
+      "date": "2026-12-03",
+      "stars": 687,
+      "status": "active"
+    },
+    {
+      "repository": "aarsydesign/pushnotif-mcp",
+      "date": "2026-12-03",
+      "stars": 0,
       "status": "active"
     },
     {
@@ -91,9 +199,39 @@
       "status": "active"
     },
     {
+      "repository": "ace-li521/agent-platform",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "ace-li521/agent-platform",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "acekorneya/pok-agent",
       "date": "2026-10-04",
       "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "acekorneya/pok-agent",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "acekorneya/pok-agent",
+      "date": "2026-12-03",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "adelphidata/borg",
+      "date": "2026-12-03",
+      "stars": 10,
       "status": "active"
     },
     {
@@ -115,6 +253,24 @@
       "status": "active"
     },
     {
+      "repository": "aden-hive/hive",
+      "date": "2026-10-05",
+      "stars": 11089,
+      "status": "active"
+    },
+    {
+      "repository": "aden-hive/hive",
+      "date": "2026-12-03",
+      "stars": 11201,
+      "status": "active"
+    },
+    {
+      "repository": "agbossjs/agboss",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "agent-express-ai/agent-express",
       "date": "2026-09-25",
       "stars": 8,
@@ -130,6 +286,18 @@
       "repository": "agent-express-ai/agent-express",
       "date": "2026-10-04",
       "stars": 8,
+      "status": "active"
+    },
+    {
+      "repository": "agent-express-ai/agent-express",
+      "date": "2026-10-05",
+      "stars": 8,
+      "status": "active"
+    },
+    {
+      "repository": "agent-express-ai/agent-express",
+      "date": "2026-12-03",
+      "stars": 9,
       "status": "active"
     },
     {
@@ -151,6 +319,24 @@
       "status": "active"
     },
     {
+      "repository": "agent-field/agentfield",
+      "date": "2026-10-05",
+      "stars": 2605,
+      "status": "active"
+    },
+    {
+      "repository": "agent-field/agentfield",
+      "date": "2026-12-03",
+      "stars": 2686,
+      "status": "active"
+    },
+    {
+      "repository": "agent-field/codeaf",
+      "date": "2026-12-03",
+      "stars": 886,
+      "status": "active"
+    },
+    {
       "repository": "agentguard-ai/tealtiger",
       "date": "2026-09-25",
       "stars": 33,
@@ -169,9 +355,27 @@
       "status": "active"
     },
     {
+      "repository": "agentguard-ai/tealtiger",
+      "date": "2026-10-05",
+      "stars": 36,
+      "status": "active"
+    },
+    {
+      "repository": "agentguard-ai/tealtiger",
+      "date": "2026-12-03",
+      "stars": 36,
+      "status": "active"
+    },
+    {
       "repository": "agentic-ai/enact",
       "date": "2026-09-24",
       "stars": 119,
+      "status": "active"
+    },
+    {
+      "repository": "agentivity-labs/agentivity",
+      "date": "2026-12-03",
+      "stars": 2,
       "status": "active"
     },
     {
@@ -205,6 +409,18 @@
       "status": "active"
     },
     {
+      "repository": "agentops-ai/agentops",
+      "date": "2026-10-05",
+      "stars": 5885,
+      "status": "active"
+    },
+    {
+      "repository": "agentops-ai/agentops",
+      "date": "2026-12-03",
+      "stars": 5984,
+      "status": "active"
+    },
+    {
       "repository": "agentops-ai/jaiqu",
       "date": "2026-09-24",
       "stars": 346,
@@ -229,6 +445,18 @@
       "status": "active"
     },
     {
+      "repository": "agentrhq/authsome",
+      "date": "2026-10-05",
+      "stars": 93,
+      "status": "active"
+    },
+    {
+      "repository": "agentrhq/authsome",
+      "date": "2026-12-03",
+      "stars": 109,
+      "status": "active"
+    },
+    {
       "repository": "agents-squads/squads-cli",
       "date": "2026-09-25",
       "stars": 53,
@@ -247,6 +475,18 @@
       "status": "active"
     },
     {
+      "repository": "agents-squads/squads-cli",
+      "date": "2026-10-05",
+      "stars": 54,
+      "status": "active"
+    },
+    {
+      "repository": "agents-squads/squads-cli",
+      "date": "2026-12-03",
+      "stars": 56,
+      "status": "active"
+    },
+    {
       "repository": "agentweave/cortex",
       "date": "2026-09-25",
       "stars": 12,
@@ -261,6 +501,18 @@
     {
       "repository": "agentweave/cortex",
       "date": "2026-10-04",
+      "stars": 13,
+      "status": "active"
+    },
+    {
+      "repository": "agentweave/cortex",
+      "date": "2026-10-05",
+      "stars": 13,
+      "status": "active"
+    },
+    {
+      "repository": "agentweave/cortex",
+      "date": "2026-12-03",
       "stars": 13,
       "status": "active"
     },
@@ -289,6 +541,18 @@
       "status": "active"
     },
     {
+      "repository": "agiresearch/aios",
+      "date": "2026-10-05",
+      "stars": 6445,
+      "status": "active"
+    },
+    {
+      "repository": "agiresearch/aios",
+      "date": "2026-12-03",
+      "stars": 6595,
+      "status": "active"
+    },
+    {
       "repository": "agiresearch/openagi",
       "date": "2026-09-24",
       "stars": 2287,
@@ -310,6 +574,30 @@
       "repository": "agno-agi/agno",
       "date": "2026-10-04",
       "stars": 42543,
+      "status": "active"
+    },
+    {
+      "repository": "agno-agi/agno",
+      "date": "2026-10-05",
+      "stars": 42558,
+      "status": "active"
+    },
+    {
+      "repository": "agno-agi/agno",
+      "date": "2026-12-03",
+      "stars": 43372,
+      "status": "active"
+    },
+    {
+      "repository": "agnostai/improvemyagent",
+      "date": "2026-12-03",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "agnt-gg/agnt",
+      "date": "2026-12-03",
+      "stars": 596,
       "status": "active"
     },
     {
@@ -355,6 +643,18 @@
       "status": "active"
     },
     {
+      "repository": "aider-ai/aider",
+      "date": "2026-10-05",
+      "stars": 49376,
+      "status": "active"
+    },
+    {
+      "repository": "aider-ai/aider",
+      "date": "2026-12-03",
+      "stars": 50344,
+      "status": "active"
+    },
+    {
       "repository": "aigen-protocol/aigen-protocol",
       "date": "2026-09-25",
       "stars": 4,
@@ -373,9 +673,51 @@
       "status": "active"
     },
     {
+      "repository": "aigen-protocol/aigen-protocol",
+      "date": "2026-10-05",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "aigen-protocol/aigen-protocol",
+      "date": "2026-12-03",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "aindeev/agent-chrome-relay",
+      "date": "2026-12-03",
+      "stars": 177,
+      "status": "active"
+    },
+    {
+      "repository": "aivrar/portable-hermes-agent",
+      "date": "2026-12-03",
+      "stars": 254,
+      "status": "active"
+    },
+    {
       "repository": "aiwaves-cn/agents",
       "date": "2026-09-24",
       "stars": 5967,
+      "status": "active"
+    },
+    {
+      "repository": "aixlehq/flow",
+      "date": "2026-12-03",
+      "stars": 42,
+      "status": "active"
+    },
+    {
+      "repository": "alekla0126/alchemist-coder",
+      "date": "2026-12-03",
+      "stars": 12,
+      "status": "active"
+    },
+    {
+      "repository": "alexcarney460-hue/walkie",
+      "date": "2026-12-03",
+      "stars": 2,
       "status": "active"
     },
     {
@@ -397,6 +739,18 @@
       "status": "active"
     },
     {
+      "repository": "alexfleetcommander/agent-trust-stack-mcp",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "alexfleetcommander/agent-trust-stack-mcp",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
       "repository": "alexk-dev/golemcore-bot",
       "date": "2026-09-25",
       "stars": 40,
@@ -412,6 +766,18 @@
       "repository": "alexk-dev/golemcore-bot",
       "date": "2026-10-04",
       "stars": 41,
+      "status": "active"
+    },
+    {
+      "repository": "alexk-dev/golemcore-bot",
+      "date": "2026-10-05",
+      "stars": 41,
+      "status": "active"
+    },
+    {
+      "repository": "alexk-dev/golemcore-bot",
+      "date": "2026-12-03",
+      "stars": 42,
       "status": "active"
     },
     {
@@ -433,6 +799,54 @@
       "status": "active"
     },
     {
+      "repository": "allxsmith/bestax",
+      "date": "2026-10-05",
+      "stars": 12,
+      "status": "active"
+    },
+    {
+      "repository": "allxsmith/bestax",
+      "date": "2026-12-03",
+      "stars": 15,
+      "status": "active"
+    },
+    {
+      "repository": "alysisai/alysiscode",
+      "date": "2026-12-03",
+      "stars": 238,
+      "status": "active"
+    },
+    {
+      "repository": "amitshrivastavaa/creance",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "ancs21/openleo",
+      "date": "2026-12-03",
+      "stars": 31,
+      "status": "active"
+    },
+    {
+      "repository": "andreuwmetal/closebench",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "andreycretsu/cueston-mcp",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "anthod0/pontia",
+      "date": "2026-12-03",
+      "stars": 6,
+      "status": "active"
+    },
+    {
       "repository": "anthropics/claude-agent-sdk-python",
       "date": "2026-09-25",
       "stars": 8163,
@@ -451,15 +865,57 @@
       "status": "active"
     },
     {
+      "repository": "anthropics/claude-agent-sdk-python",
+      "date": "2026-10-05",
+      "stars": 8215,
+      "status": "active"
+    },
+    {
+      "repository": "anthropics/claude-agent-sdk-python",
+      "date": "2026-12-03",
+      "stars": 8697,
+      "status": "active"
+    },
+    {
       "repository": "anus-dev/anus",
       "date": "2026-10-04",
       "stars": 6548,
       "status": "active"
     },
     {
+      "repository": "anus-dev/anus",
+      "date": "2026-10-05",
+      "stars": 6547,
+      "status": "active"
+    },
+    {
+      "repository": "anus-dev/anus",
+      "date": "2026-12-03",
+      "stars": 6559,
+      "status": "active"
+    },
+    {
       "repository": "anysphere/priompt",
       "date": "2026-09-24",
       "stars": 2853,
+      "status": "active"
+    },
+    {
+      "repository": "apecloud/aperag",
+      "date": "2026-12-03",
+      "stars": 1322,
+      "status": "active"
+    },
+    {
+      "repository": "apex-engine-dev/apex-verify",
+      "date": "2026-12-03",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "apexfaucet-hub/apex-treasury-operator",
+      "date": "2026-12-03",
+      "stars": 0,
       "status": "active"
     },
     {
@@ -478,6 +934,30 @@
       "repository": "aporthq/aport-agent-guardrails",
       "date": "2026-10-04",
       "stars": 27,
+      "status": "active"
+    },
+    {
+      "repository": "aporthq/aport-agent-guardrails",
+      "date": "2026-10-05",
+      "stars": 27,
+      "status": "active"
+    },
+    {
+      "repository": "aporthq/aport-agent-guardrails",
+      "date": "2026-12-03",
+      "stars": 30,
+      "status": "active"
+    },
+    {
+      "repository": "apowerb/apowerb",
+      "date": "2026-12-03",
+      "stars": 151,
+      "status": "active"
+    },
+    {
+      "repository": "arajgor1/verified-action-protocol",
+      "date": "2026-12-03",
+      "stars": 0,
       "status": "active"
     },
     {
@@ -505,6 +985,24 @@
       "status": "active"
     },
     {
+      "repository": "arcee-ai/mergekit",
+      "date": "2026-10-05",
+      "stars": 7389,
+      "status": "active"
+    },
+    {
+      "repository": "arcee-ai/mergekit",
+      "date": "2026-12-03",
+      "stars": 7501,
+      "status": "active"
+    },
+    {
+      "repository": "arcmira/mcp",
+      "date": "2026-12-03",
+      "stars": 32,
+      "status": "active"
+    },
+    {
       "repository": "arian-gogani/nobulex-registry",
       "date": "2026-09-25",
       "stars": 1,
@@ -523,6 +1021,18 @@
       "status": "active"
     },
     {
+      "repository": "arian-gogani/nobulex-registry",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "arian-gogani/nobulex-registry",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "arize-ai/phoenix",
       "date": "2026-09-30",
       "stars": 11657,
@@ -532,6 +1042,18 @@
       "repository": "arize-ai/phoenix",
       "date": "2026-10-04",
       "stars": 11701,
+      "status": "active"
+    },
+    {
+      "repository": "arize-ai/phoenix",
+      "date": "2026-10-05",
+      "stars": 11709,
+      "status": "active"
+    },
+    {
+      "repository": "arize-ai/phoenix",
+      "date": "2026-12-03",
+      "stars": 12526,
       "status": "active"
     },
     {
@@ -559,6 +1081,36 @@
       "status": "active"
     },
     {
+      "repository": "assafelovic/gpt-researcher",
+      "date": "2026-10-05",
+      "stars": 29919,
+      "status": "active"
+    },
+    {
+      "repository": "assafelovic/gpt-researcher",
+      "date": "2026-12-03",
+      "stars": 31047,
+      "status": "active"
+    },
+    {
+      "repository": "astralbeamai/astralbeam",
+      "date": "2026-12-03",
+      "stars": 32,
+      "status": "active"
+    },
+    {
+      "repository": "atharvraotole/weave",
+      "date": "2026-12-03",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "atoll92/agent-standup",
+      "date": "2026-12-03",
+      "stars": 467,
+      "status": "active"
+    },
+    {
       "repository": "atomicbot-ai/atomic-agent",
       "date": "2026-09-25",
       "stars": 2502,
@@ -574,6 +1126,24 @@
       "repository": "atomicbot-ai/atomic-agent",
       "date": "2026-10-04",
       "stars": 2740,
+      "status": "active"
+    },
+    {
+      "repository": "atomicbot-ai/atomic-agent",
+      "date": "2026-10-05",
+      "stars": 2771,
+      "status": "active"
+    },
+    {
+      "repository": "atomicbot-ai/atomic-agent",
+      "date": "2026-12-03",
+      "stars": 3617,
+      "status": "active"
+    },
+    {
+      "repository": "atrislabs/atris",
+      "date": "2026-12-03",
+      "stars": 72,
       "status": "active"
     },
     {
@@ -595,12 +1165,30 @@
       "status": "active"
     },
     {
+      "repository": "autohandai/code-cli",
+      "date": "2026-10-05",
+      "stars": 202,
+      "status": "active"
+    },
+    {
+      "repository": "autohandai/code-cli",
+      "date": "2026-12-03",
+      "stars": 219,
+      "status": "active"
+    },
+    {
       "repository": "axflow/axflow",
       "date": "2026-09-24",
       "stars": 1121,
       "status": "active"
     },
     {
+      "repository": "ayyazali/hopbot",
+      "date": "2026-12-03",
+      "stars": 4,
+      "status": "active"
+    },
+    {
       "repository": "azeemkafridi/bulkpublish-api",
       "date": "2026-09-25",
       "stars": 1,
@@ -619,6 +1207,24 @@
       "status": "active"
     },
     {
+      "repository": "azeemkafridi/bulkpublish-api",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "azeemkafridi/bulkpublish-api",
+      "date": "2026-12-03",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "azmartone67/dchub-mcp-server",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
       "repository": "baronmuh/synapse-messenger",
       "date": "2026-09-25",
       "stars": 1,
@@ -634,6 +1240,30 @@
       "repository": "baronmuh/synapse-messenger",
       "date": "2026-10-04",
       "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "baronmuh/synapse-messenger",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "baronmuh/synapse-messenger",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "basementstudio/xmcp",
+      "date": "2026-12-03",
+      "stars": 1357,
+      "status": "active"
+    },
+    {
+      "repository": "batrapulkit/squidbrake",
+      "date": "2026-12-03",
+      "stars": 19,
       "status": "active"
     },
     {
@@ -661,9 +1291,39 @@
       "status": "active"
     },
     {
+      "repository": "bengtsson78/genesis-accord-standard",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "bengtsson78/genesis-accord-standard",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "benjaminledel/covey",
       "date": "2026-10-04",
       "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "benjaminledel/covey",
+      "date": "2026-10-05",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "benjaminledel/covey",
+      "date": "2026-12-03",
+      "stars": 11,
+      "status": "active"
+    },
+    {
+      "repository": "benord-labs/frink",
+      "date": "2026-12-03",
+      "stars": 61,
       "status": "active"
     },
     {
@@ -691,6 +1351,30 @@
       "status": "active"
     },
     {
+      "repository": "berriai/litellm",
+      "date": "2026-10-05",
+      "stars": 60142,
+      "status": "active"
+    },
+    {
+      "repository": "berriai/litellm",
+      "date": "2026-12-03",
+      "stars": 64392,
+      "status": "active"
+    },
+    {
+      "repository": "bhaskargurram-ai/turnloom",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "bilal-junaid-jiwani/agentkai",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "bill10/agent-007",
       "date": "2026-09-30",
       "stars": 0,
@@ -700,6 +1384,18 @@
       "repository": "bill10/agent-007",
       "date": "2026-10-04",
       "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "bill10/agent-007",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "bill10/agent-007",
+      "date": "2026-12-03",
+      "stars": 8,
       "status": "active"
     },
     {
@@ -718,6 +1414,24 @@
       "repository": "bindbrain/bindai",
       "date": "2026-10-04",
       "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "bindbrain/bindai",
+      "date": "2026-10-05",
+      "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "bindbrain/bindai",
+      "date": "2026-12-03",
+      "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "bivysh/bivy",
+      "date": "2026-12-03",
+      "stars": 3,
       "status": "active"
     },
     {
@@ -745,6 +1459,18 @@
       "status": "active"
     },
     {
+      "repository": "bkuan001/halo-record",
+      "date": "2026-10-05",
+      "stars": 83,
+      "status": "active"
+    },
+    {
+      "repository": "bkuan001/halo-record",
+      "date": "2026-12-03",
+      "stars": 86,
+      "status": "active"
+    },
+    {
       "repository": "blackwell-systems/gcf",
       "date": "2026-09-25",
       "stars": 51,
@@ -763,6 +1489,18 @@
       "status": "active"
     },
     {
+      "repository": "blackwell-systems/gcf",
+      "date": "2026-10-05",
+      "stars": 56,
+      "status": "active"
+    },
+    {
+      "repository": "blackwell-systems/gcf",
+      "date": "2026-12-03",
+      "stars": 64,
+      "status": "active"
+    },
+    {
       "repository": "blave-tw/blave-agent",
       "date": "2026-09-25",
       "stars": 33,
@@ -778,6 +1516,24 @@
       "repository": "blave-tw/blave-agent",
       "date": "2026-10-04",
       "stars": 88,
+      "status": "active"
+    },
+    {
+      "repository": "blave-tw/blave-agent",
+      "date": "2026-10-05",
+      "stars": 91,
+      "status": "active"
+    },
+    {
+      "repository": "blave-tw/blave-agent",
+      "date": "2026-12-03",
+      "stars": 390,
+      "status": "active"
+    },
+    {
+      "repository": "blockrunai/agent-money-bench",
+      "date": "2026-12-03",
+      "stars": 204,
       "status": "active"
     },
     {
@@ -805,6 +1561,30 @@
       "status": "active"
     },
     {
+      "repository": "boundaryml/baml",
+      "date": "2026-10-05",
+      "stars": 9382,
+      "status": "active"
+    },
+    {
+      "repository": "boundaryml/baml",
+      "date": "2026-12-03",
+      "stars": 9615,
+      "status": "active"
+    },
+    {
+      "repository": "braedonsaunders/bunkhouse",
+      "date": "2026-12-03",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "brekkylab/ailoy",
+      "date": "2026-12-03",
+      "stars": 239,
+      "status": "active"
+    },
+    {
       "repository": "browser-use/browser-use",
       "date": "2026-09-25",
       "stars": 116281,
@@ -820,6 +1600,18 @@
       "repository": "browser-use/browser-use",
       "date": "2026-10-04",
       "stars": 117092,
+      "status": "active"
+    },
+    {
+      "repository": "browser-use/browser-use",
+      "date": "2026-10-05",
+      "stars": 117161,
+      "status": "active"
+    },
+    {
+      "repository": "browser-use/browser-use",
+      "date": "2026-12-03",
+      "stars": 122649,
       "status": "active"
     },
     {
@@ -841,6 +1633,24 @@
       "status": "active"
     },
     {
+      "repository": "browserbase/stagehand",
+      "date": "2026-10-05",
+      "stars": 25534,
+      "status": "active"
+    },
+    {
+      "repository": "browserbase/stagehand",
+      "date": "2026-12-03",
+      "stars": 26235,
+      "status": "active"
+    },
+    {
+      "repository": "buberlo/aaf-gate",
+      "date": "2026-12-03",
+      "stars": 6,
+      "status": "active"
+    },
+    {
       "repository": "busabase/busabase",
       "date": "2026-09-30",
       "stars": 274,
@@ -850,6 +1660,18 @@
       "repository": "busabase/busabase",
       "date": "2026-10-04",
       "stars": 321,
+      "status": "active"
+    },
+    {
+      "repository": "busabase/busabase",
+      "date": "2026-10-05",
+      "stars": 338,
+      "status": "active"
+    },
+    {
+      "repository": "busabase/busabase",
+      "date": "2026-12-03",
+      "stars": 939,
       "status": "active"
     },
     {
@@ -869,6 +1691,17 @@
       "date": "2026-10-04",
       "stars": 15,
       "status": "active"
+    },
+    {
+      "repository": "buywhere/buywhere-mcp",
+      "date": "2026-10-05",
+      "stars": 15,
+      "status": "active"
+    },
+    {
+      "repository": "buywhere/buywhere-mcp",
+      "date": "2026-12-03",
+      "status": "not_found"
     },
     {
       "repository": "calcom/cal.com",
@@ -892,6 +1725,18 @@
       "repository": "calcom/cal.com",
       "date": "2026-10-04",
       "stars": 48851,
+      "status": "active"
+    },
+    {
+      "repository": "calcom/cal.com",
+      "date": "2026-10-05",
+      "stars": 48869,
+      "status": "active"
+    },
+    {
+      "repository": "calcom/cal.com",
+      "date": "2026-12-03",
+      "stars": 50563,
       "status": "active"
     },
     {
@@ -919,6 +1764,24 @@
       "status": "active"
     },
     {
+      "repository": "camel-ai/camel",
+      "date": "2026-10-05",
+      "stars": 17808,
+      "status": "active"
+    },
+    {
+      "repository": "camel-ai/camel",
+      "date": "2026-12-03",
+      "stars": 18086,
+      "status": "active"
+    },
+    {
+      "repository": "ccclucky/agent-time",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "ceki-me/js-sdk",
       "date": "2026-09-25",
       "stars": 0,
@@ -937,6 +1800,18 @@
       "status": "active"
     },
     {
+      "repository": "ceki-me/js-sdk",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "ceki-me/js-sdk",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "ceki-me/mcp-server",
       "date": "2026-09-25",
       "stars": 1,
@@ -955,6 +1830,18 @@
       "status": "active"
     },
     {
+      "repository": "ceki-me/mcp-server",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "ceki-me/mcp-server",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "ceki-me/python-sdk",
       "date": "2026-09-25",
       "stars": 1,
@@ -969,6 +1856,24 @@
     {
       "repository": "ceki-me/python-sdk",
       "date": "2026-10-04",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "ceki-me/python-sdk",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "ceki-me/python-sdk",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "cerredz/vidbyte-memory",
+      "date": "2026-12-03",
       "stars": 2,
       "status": "active"
     },
@@ -991,6 +1896,18 @@
       "status": "active"
     },
     {
+      "repository": "cgoinglove/thursday",
+      "date": "2026-10-05",
+      "stars": 31,
+      "status": "active"
+    },
+    {
+      "repository": "cgoinglove/thursday",
+      "date": "2026-12-03",
+      "stars": 59,
+      "status": "active"
+    },
+    {
       "repository": "chaitin/baizhi-agent-toolkit",
       "date": "2026-09-25",
       "stars": 100,
@@ -1006,6 +1923,30 @@
       "repository": "chaitin/baizhi-agent-toolkit",
       "date": "2026-10-04",
       "stars": 101,
+      "status": "active"
+    },
+    {
+      "repository": "chaitin/baizhi-agent-toolkit",
+      "date": "2026-10-05",
+      "stars": 101,
+      "status": "active"
+    },
+    {
+      "repository": "chaitin/baizhi-agent-toolkit",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "changw98ic/cayw",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "chanyuenpang/claw-kit",
+      "date": "2026-12-03",
+      "stars": 8,
       "status": "active"
     },
     {
@@ -1027,6 +1968,36 @@
       "status": "active"
     },
     {
+      "repository": "charlie85270/dorothy",
+      "date": "2026-10-05",
+      "stars": 350,
+      "status": "active"
+    },
+    {
+      "repository": "charlie85270/dorothy",
+      "date": "2026-12-03",
+      "stars": 358,
+      "status": "active"
+    },
+    {
+      "repository": "charliewwdev/openmontage",
+      "date": "2026-12-03",
+      "stars": 90,
+      "status": "active"
+    },
+    {
+      "repository": "chongyangzhang92-hub/sol-next",
+      "date": "2026-12-03",
+      "stars": 125,
+      "status": "active"
+    },
+    {
+      "repository": "clickhouse/loom",
+      "date": "2026-12-03",
+      "stars": 265,
+      "status": "active"
+    },
+    {
       "repository": "cline/cline",
       "date": "2026-09-25",
       "stars": 69312,
@@ -1045,6 +2016,30 @@
       "status": "active"
     },
     {
+      "repository": "cline/cline",
+      "date": "2026-10-05",
+      "stars": 69873,
+      "status": "active"
+    },
+    {
+      "repository": "cline/cline",
+      "date": "2026-12-03",
+      "stars": 72045,
+      "status": "active"
+    },
+    {
+      "repository": "clipugc/clipugc-cli",
+      "date": "2026-12-03",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "cogitator-ai/cogitator-ai",
+      "date": "2026-12-03",
+      "stars": 44,
+      "status": "active"
+    },
+    {
       "repository": "cogitoforge-ai/cogito-studio",
       "date": "2026-09-25",
       "stars": 19,
@@ -1059,6 +2054,18 @@
     {
       "repository": "cogitoforge-ai/cogito-studio",
       "date": "2026-10-04",
+      "stars": 21,
+      "status": "active"
+    },
+    {
+      "repository": "cogitoforge-ai/cogito-studio",
+      "date": "2026-10-05",
+      "stars": 21,
+      "status": "active"
+    },
+    {
+      "repository": "cogitoforge-ai/cogito-studio",
+      "date": "2026-12-03",
       "stars": 21,
       "status": "active"
     },
@@ -1081,6 +2088,24 @@
       "status": "active"
     },
     {
+      "repository": "comet-ml/opik",
+      "date": "2026-10-05",
+      "stars": 22383,
+      "status": "active"
+    },
+    {
+      "repository": "comet-ml/opik",
+      "date": "2026-12-03",
+      "stars": 23557,
+      "status": "active"
+    },
+    {
+      "repository": "connormatthewdouglas/agent-work-stack-deals",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
       "repository": "contextstream/mcp-server",
       "date": "2026-09-25",
       "stars": 43,
@@ -1096,6 +2121,18 @@
       "repository": "contextstream/mcp-server",
       "date": "2026-10-04",
       "stars": 44,
+      "status": "active"
+    },
+    {
+      "repository": "contextstream/mcp-server",
+      "date": "2026-10-05",
+      "stars": 44,
+      "status": "active"
+    },
+    {
+      "repository": "contextstream/mcp-server",
+      "date": "2026-12-03",
+      "stars": 49,
       "status": "active"
     },
     {
@@ -1123,6 +2160,18 @@
       "status": "active"
     },
     {
+      "repository": "continuedev/continue",
+      "date": "2026-10-05",
+      "stars": 36112,
+      "status": "active"
+    },
+    {
+      "repository": "continuedev/continue",
+      "date": "2026-12-03",
+      "stars": 36611,
+      "status": "active"
+    },
+    {
       "repository": "continuum-ai-corp/orcareplay",
       "date": "2026-09-30",
       "stars": 268,
@@ -1132,6 +2181,24 @@
       "repository": "continuum-ai-corp/orcareplay",
       "date": "2026-10-04",
       "stars": 274,
+      "status": "active"
+    },
+    {
+      "repository": "continuum-ai-corp/orcareplay",
+      "date": "2026-10-05",
+      "stars": 279,
+      "status": "active"
+    },
+    {
+      "repository": "continuum-ai-corp/orcareplay",
+      "date": "2026-12-03",
+      "stars": 1271,
+      "status": "active"
+    },
+    {
+      "repository": "cookiezisg/anselm",
+      "date": "2026-12-03",
+      "stars": 12,
       "status": "active"
     },
     {
@@ -1153,6 +2220,18 @@
       "status": "active"
     },
     {
+      "repository": "corellisorg/corellis",
+      "date": "2026-10-05",
+      "stars": 31,
+      "status": "active"
+    },
+    {
+      "repository": "corellisorg/corellis",
+      "date": "2026-12-03",
+      "stars": 30,
+      "status": "active"
+    },
+    {
       "repository": "corvinlabs/corvinos",
       "date": "2026-09-25",
       "stars": 11,
@@ -1171,9 +2250,33 @@
       "status": "active"
     },
     {
+      "repository": "corvinlabs/corvinos",
+      "date": "2026-10-05",
+      "stars": 14,
+      "status": "active"
+    },
+    {
+      "repository": "corvinlabs/corvinos",
+      "date": "2026-12-03",
+      "stars": 26,
+      "status": "active"
+    },
+    {
+      "repository": "cosmoblk/email-marketing-bible",
+      "date": "2026-12-03",
+      "stars": 392,
+      "status": "active"
+    },
+    {
       "repository": "cpacker/memgpt",
       "date": "2026-09-24",
       "stars": 24866,
+      "status": "active"
+    },
+    {
+      "repository": "crescerelabs/sentience-governor",
+      "date": "2026-12-03",
+      "stars": 11,
       "status": "active"
     },
     {
@@ -1195,6 +2298,18 @@
       "status": "active"
     },
     {
+      "repository": "crewaiinc/crewai",
+      "date": "2026-10-05",
+      "stars": 59353,
+      "status": "active"
+    },
+    {
+      "repository": "crewaiinc/crewai",
+      "date": "2026-12-03",
+      "stars": 61462,
+      "status": "active"
+    },
+    {
       "repository": "cuga-project/cuga-agent",
       "date": "2026-09-25",
       "stars": 880,
@@ -1210,6 +2325,42 @@
       "repository": "cuga-project/cuga-agent",
       "date": "2026-10-04",
       "stars": 888,
+      "status": "active"
+    },
+    {
+      "repository": "cuga-project/cuga-agent",
+      "date": "2026-10-05",
+      "stars": 887,
+      "status": "active"
+    },
+    {
+      "repository": "cuga-project/cuga-agent",
+      "date": "2026-12-03",
+      "stars": 1204,
+      "status": "active"
+    },
+    {
+      "repository": "currentbits/mimir",
+      "date": "2026-12-03",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "currentbits/solenta",
+      "date": "2026-12-03",
+      "stars": 20,
+      "status": "active"
+    },
+    {
+      "repository": "cwinvestments/memstack",
+      "date": "2026-12-03",
+      "stars": 433,
+      "status": "active"
+    },
+    {
+      "repository": "cybedefend/cybedefend",
+      "date": "2026-12-03",
+      "stars": 244,
       "status": "active"
     },
     {
@@ -1231,6 +2382,18 @@
       "status": "active"
     },
     {
+      "repository": "cznorth/winkterm",
+      "date": "2026-10-05",
+      "stars": 23,
+      "status": "active"
+    },
+    {
+      "repository": "cznorth/winkterm",
+      "date": "2026-12-03",
+      "stars": 32,
+      "status": "active"
+    },
+    {
       "repository": "danielyedaniel/jevme",
       "date": "2026-09-25",
       "stars": 3,
@@ -1245,6 +2408,18 @@
     {
       "repository": "danielyedaniel/jevme",
       "date": "2026-10-04",
+      "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "danielyedaniel/jevme",
+      "date": "2026-10-05",
+      "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "danielyedaniel/jevme",
+      "date": "2026-12-03",
       "stars": 6,
       "status": "active"
     },
@@ -1264,6 +2439,23 @@
       "repository": "dann26parr69/aifordatabase-mcp",
       "date": "2026-10-04",
       "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "dann26parr69/aifordatabase-mcp",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "dann26parr69/aifordatabase-mcp",
+      "date": "2026-12-03",
+      "status": "not_found"
+    },
+    {
+      "repository": "darkworldcoder/market-mirror",
+      "date": "2026-12-03",
+      "stars": 23,
       "status": "active"
     },
     {
@@ -1297,6 +2489,24 @@
       "status": "active"
     },
     {
+      "repository": "daxaur/openpaw",
+      "date": "2026-10-05",
+      "stars": 173,
+      "status": "active"
+    },
+    {
+      "repository": "daxaur/openpaw",
+      "date": "2026-12-03",
+      "stars": 183,
+      "status": "active"
+    },
+    {
+      "repository": "deedglass/deedglass",
+      "date": "2026-12-03",
+      "stars": 7,
+      "status": "active"
+    },
+    {
       "repository": "deepmyst/mysti",
       "date": "2026-09-25",
       "stars": 1138,
@@ -1312,6 +2522,18 @@
       "repository": "deepmyst/mysti",
       "date": "2026-10-04",
       "stars": 1140,
+      "status": "active"
+    },
+    {
+      "repository": "deepmyst/mysti",
+      "date": "2026-10-05",
+      "stars": 1142,
+      "status": "active"
+    },
+    {
+      "repository": "deepmyst/mysti",
+      "date": "2026-12-03",
+      "stars": 1163,
       "status": "active"
     },
     {
@@ -1339,6 +2561,18 @@
       "status": "active"
     },
     {
+      "repository": "deepset-ai/haystack",
+      "date": "2026-10-05",
+      "stars": 26648,
+      "status": "active"
+    },
+    {
+      "repository": "deepset-ai/haystack",
+      "date": "2026-12-03",
+      "stars": 27159,
+      "status": "active"
+    },
+    {
       "repository": "deesmo/arch-ai-tools",
       "date": "2026-09-25",
       "stars": 1,
@@ -1353,6 +2587,18 @@
     {
       "repository": "deesmo/arch-ai-tools",
       "date": "2026-10-04",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "deesmo/arch-ai-tools",
+      "date": "2026-10-05",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "deesmo/arch-ai-tools",
+      "date": "2026-12-03",
       "stars": 3,
       "status": "active"
     },
@@ -1372,6 +2618,18 @@
       "repository": "detrol/quorum-cli",
       "date": "2026-10-04",
       "stars": 120,
+      "status": "active"
+    },
+    {
+      "repository": "detrol/quorum-cli",
+      "date": "2026-10-05",
+      "stars": 119,
+      "status": "active"
+    },
+    {
+      "repository": "detrol/quorum-cli",
+      "date": "2026-12-03",
+      "stars": 132,
       "status": "active"
     },
     {
@@ -1399,6 +2657,24 @@
       "status": "active"
     },
     {
+      "repository": "developersdigest/llm-answer-engine",
+      "date": "2026-10-05",
+      "stars": 5035,
+      "status": "active"
+    },
+    {
+      "repository": "developersdigest/llm-answer-engine",
+      "date": "2026-12-03",
+      "stars": 5042,
+      "status": "active"
+    },
+    {
+      "repository": "diiiua/forgemind",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "djtony707/titan",
       "date": "2026-09-25",
       "stars": 18,
@@ -1414,6 +2690,48 @@
       "repository": "djtony707/titan",
       "date": "2026-10-04",
       "stars": 19,
+      "status": "active"
+    },
+    {
+      "repository": "djtony707/titan",
+      "date": "2026-10-05",
+      "stars": 18,
+      "status": "active"
+    },
+    {
+      "repository": "djtony707/titan",
+      "date": "2026-12-03",
+      "stars": 19,
+      "status": "active"
+    },
+    {
+      "repository": "dmae97/adaptorch-mcp",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "dmae97/omk",
+      "date": "2026-12-03",
+      "stars": 155,
+      "status": "active"
+    },
+    {
+      "repository": "dortort/agentry",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "dortort/claude-plugins",
+      "date": "2026-12-03",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "dotcomjack/grux",
+      "date": "2026-12-03",
+      "stars": 33,
       "status": "active"
     },
     {
@@ -1435,6 +2753,18 @@
       "status": "active"
     },
     {
+      "repository": "dottxt-ai/outlines",
+      "date": "2026-10-05",
+      "stars": 15898,
+      "status": "active"
+    },
+    {
+      "repository": "dottxt-ai/outlines",
+      "date": "2026-12-03",
+      "stars": 16034,
+      "status": "active"
+    },
+    {
       "repository": "douglasborthwick-crypto/langchain-insumer",
       "date": "2026-09-25",
       "stars": 0,
@@ -1453,6 +2783,18 @@
       "status": "active"
     },
     {
+      "repository": "douglasborthwick-crypto/langchain-insumer",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "douglasborthwick-crypto/langchain-insumer",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "douglasborthwick-crypto/mcp-server-insumer",
       "date": "2026-09-25",
       "stars": 1,
@@ -1467,6 +2809,18 @@
     {
       "repository": "douglasborthwick-crypto/mcp-server-insumer",
       "date": "2026-10-04",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "douglasborthwick-crypto/mcp-server-insumer",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "douglasborthwick-crypto/mcp-server-insumer",
+      "date": "2026-12-03",
       "stars": 2,
       "status": "active"
     },
@@ -1486,6 +2840,24 @@
       "repository": "drdroidlab/open-index",
       "date": "2026-10-04",
       "stars": 112,
+      "status": "active"
+    },
+    {
+      "repository": "drdroidlab/open-index",
+      "date": "2026-10-05",
+      "stars": 111,
+      "status": "active"
+    },
+    {
+      "repository": "drdroidlab/open-index",
+      "date": "2026-12-03",
+      "stars": 113,
+      "status": "active"
+    },
+    {
+      "repository": "dspv/caprock",
+      "date": "2026-12-03",
+      "stars": 59,
       "status": "active"
     },
     {
@@ -1519,6 +2891,18 @@
       "status": "active"
     },
     {
+      "repository": "e2b-dev/e2b",
+      "date": "2026-10-05",
+      "stars": 14175,
+      "status": "active"
+    },
+    {
+      "repository": "e2b-dev/e2b",
+      "date": "2026-12-03",
+      "stars": 15112,
+      "status": "active"
+    },
+    {
       "repository": "e2b-dev/fragments",
       "date": "2026-09-25",
       "stars": 6377,
@@ -1534,6 +2918,24 @@
       "repository": "e2b-dev/fragments",
       "date": "2026-10-04",
       "stars": 6382,
+      "status": "active"
+    },
+    {
+      "repository": "e2b-dev/fragments",
+      "date": "2026-10-05",
+      "stars": 6380,
+      "status": "active"
+    },
+    {
+      "repository": "e2b-dev/fragments",
+      "date": "2026-12-03",
+      "stars": 6418,
+      "status": "active"
+    },
+    {
+      "repository": "earayu/mingle",
+      "date": "2026-12-03",
+      "stars": 215,
       "status": "active"
     },
     {
@@ -1555,9 +2957,69 @@
       "status": "active"
     },
     {
+      "repository": "echennells/sparkbtcbot",
+      "date": "2026-10-05",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "echennells/sparkbtcbot",
+      "date": "2026-12-03",
+      "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "echolonius/boardcheck",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "efim0v/brow",
+      "date": "2026-12-03",
+      "stars": 14,
+      "status": "active"
+    },
+    {
+      "repository": "elflodge/elflodge",
+      "date": "2026-12-03",
+      "stars": 11,
+      "status": "active"
+    },
+    {
+      "repository": "elie222/rakazo",
+      "date": "2026-12-03",
+      "stars": 10884,
+      "status": "active"
+    },
+    {
       "repository": "empac666/agent-argue-cards",
       "date": "2026-10-04",
       "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "empac666/agent-argue-cards",
+      "date": "2026-10-05",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "empac666/agent-argue-cards",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "emreocell/praxi-bot",
+      "date": "2026-12-03",
+      "stars": 27,
+      "status": "active"
+    },
+    {
+      "repository": "enhesa/big-agentic-brain",
+      "date": "2026-12-03",
+      "stars": 29,
       "status": "active"
     },
     {
@@ -1591,15 +3053,45 @@
       "status": "active"
     },
     {
+      "repository": "eosphoros-ai/db-gpt",
+      "date": "2026-10-05",
+      "stars": 20074,
+      "status": "active"
+    },
+    {
+      "repository": "eosphoros-ai/db-gpt",
+      "date": "2026-12-03",
+      "stars": 20360,
+      "status": "active"
+    },
+    {
       "repository": "eth-sri/lmql",
       "date": "2026-09-24",
       "stars": 4219,
       "status": "active"
     },
     {
+      "repository": "evanzhang008/open-walnut",
+      "date": "2026-12-03",
+      "stars": 143,
+      "status": "active"
+    },
+    {
       "repository": "everafterlabs/jes",
       "date": "2026-10-04",
       "stars": 10,
+      "status": "active"
+    },
+    {
+      "repository": "everafterlabs/jes",
+      "date": "2026-10-05",
+      "stars": 12,
+      "status": "active"
+    },
+    {
+      "repository": "everafterlabs/jes",
+      "date": "2026-12-03",
+      "stars": 18,
       "status": "active"
     },
     {
@@ -1612,6 +3104,30 @@
       "repository": "evermind-ai/raven",
       "date": "2026-10-04",
       "stars": 5129,
+      "status": "active"
+    },
+    {
+      "repository": "evermind-ai/raven",
+      "date": "2026-10-05",
+      "stars": 5180,
+      "status": "active"
+    },
+    {
+      "repository": "evermind-ai/raven",
+      "date": "2026-12-03",
+      "stars": 6406,
+      "status": "active"
+    },
+    {
+      "repository": "exmergo/dex",
+      "date": "2026-12-03",
+      "stars": 162,
+      "status": "active"
+    },
+    {
+      "repository": "fainir/recall",
+      "date": "2026-12-03",
+      "stars": 3,
       "status": "active"
     },
     {
@@ -1639,6 +3155,36 @@
       "status": "active"
     },
     {
+      "repository": "farizrahman4u/loopgpt",
+      "date": "2026-10-05",
+      "stars": 1451,
+      "status": "active"
+    },
+    {
+      "repository": "farizrahman4u/loopgpt",
+      "date": "2026-12-03",
+      "stars": 1452,
+      "status": "active"
+    },
+    {
+      "repository": "farnalabs/farna-control",
+      "date": "2026-12-03",
+      "stars": 12,
+      "status": "active"
+    },
+    {
+      "repository": "faxforagents/mcp",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "federicodeponte/opendraft",
+      "date": "2026-12-03",
+      "stars": 550,
+      "status": "active"
+    },
+    {
       "repository": "felo-inc/memclaw",
       "date": "2026-09-25",
       "stars": 40,
@@ -1654,6 +3200,24 @@
       "repository": "felo-inc/memclaw",
       "date": "2026-10-04",
       "stars": 42,
+      "status": "active"
+    },
+    {
+      "repository": "felo-inc/memclaw",
+      "date": "2026-10-05",
+      "stars": 42,
+      "status": "active"
+    },
+    {
+      "repository": "felo-inc/memclaw",
+      "date": "2026-12-03",
+      "stars": 43,
+      "status": "active"
+    },
+    {
+      "repository": "feritzcan2/autojob",
+      "date": "2026-12-03",
+      "stars": 16,
       "status": "active"
     },
     {
@@ -1681,6 +3245,18 @@
       "status": "active"
     },
     {
+      "repository": "fetchai/uagents",
+      "date": "2026-10-05",
+      "stars": 1640,
+      "status": "active"
+    },
+    {
+      "repository": "fetchai/uagents",
+      "date": "2026-12-03",
+      "stars": 1647,
+      "status": "active"
+    },
+    {
       "repository": "firecrawl/firecrawl",
       "date": "2026-09-25",
       "stars": 184683,
@@ -1696,6 +3272,18 @@
       "repository": "firecrawl/firecrawl",
       "date": "2026-10-04",
       "stars": 188355,
+      "status": "active"
+    },
+    {
+      "repository": "firecrawl/firecrawl",
+      "date": "2026-10-05",
+      "stars": 188721,
+      "status": "active"
+    },
+    {
+      "repository": "firecrawl/firecrawl",
+      "date": "2026-12-03",
+      "stars": 215805,
       "status": "active"
     },
     {
@@ -1715,6 +3303,17 @@
       "date": "2026-10-04",
       "stars": 13,
       "status": "active"
+    },
+    {
+      "repository": "flik2002/openclaw-monitor",
+      "date": "2026-10-05",
+      "stars": 13,
+      "status": "active"
+    },
+    {
+      "repository": "flik2002/openclaw-monitor",
+      "date": "2026-12-03",
+      "status": "not_found"
     },
     {
       "repository": "flowiseai/flowise",
@@ -1741,15 +3340,51 @@
       "status": "archived"
     },
     {
+      "repository": "flowiseai/flowise",
+      "date": "2026-10-05",
+      "stars": 55484,
+      "status": "archived"
+    },
+    {
+      "repository": "flowiseai/flowise",
+      "date": "2026-12-03",
+      "stars": 55608,
+      "status": "archived"
+    },
+    {
+      "repository": "flowllm-ai/axonx",
+      "date": "2026-12-03",
+      "stars": 7,
+      "status": "active"
+    },
+    {
       "repository": "foklepoint/court-rules-mcp",
       "date": "2026-10-04",
       "stars": 2,
       "status": "active"
     },
     {
+      "repository": "foklepoint/court-rules-mcp",
+      "date": "2026-10-05",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "foklepoint/court-rules-mcp",
+      "date": "2026-12-03",
+      "stars": 6,
+      "status": "active"
+    },
+    {
       "repository": "francedot/navaiguide-ts",
       "date": "2026-09-24",
       "stars": 115,
+      "status": "active"
+    },
+    {
+      "repository": "frank-masciopinto/ironheights",
+      "date": "2026-12-03",
+      "stars": 5,
       "status": "active"
     },
     {
@@ -1767,6 +3402,18 @@
     {
       "repository": "fresh-claw/hermes-zh-cn",
       "date": "2026-10-04",
+      "stars": 18,
+      "status": "active"
+    },
+    {
+      "repository": "fresh-claw/hermes-zh-cn",
+      "date": "2026-10-05",
+      "stars": 18,
+      "status": "active"
+    },
+    {
+      "repository": "fresh-claw/hermes-zh-cn",
+      "date": "2026-12-03",
       "stars": 18,
       "status": "active"
     },
@@ -1789,6 +3436,54 @@
       "status": "active"
     },
     {
+      "repository": "frontman-ai/frontman",
+      "date": "2026-10-05",
+      "stars": 710,
+      "status": "active"
+    },
+    {
+      "repository": "frontman-ai/frontman",
+      "date": "2026-12-03",
+      "stars": 749,
+      "status": "active"
+    },
+    {
+      "repository": "fullselfbrowsing/fsb",
+      "date": "2026-12-03",
+      "stars": 205,
+      "status": "active"
+    },
+    {
+      "repository": "future-agi/future-agi",
+      "date": "2026-12-03",
+      "stars": 2309,
+      "status": "active"
+    },
+    {
+      "repository": "fxd-gif/vibedesk",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "ganguydhrubo/sahkarmi",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "garroshub/agentdecisionharness",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "garroshub/ai-economist-skill",
+      "date": "2026-12-03",
+      "stars": 35,
+      "status": "active"
+    },
+    {
       "repository": "geekan/metagpt",
       "date": "2026-09-24",
       "stars": 70588,
@@ -1799,6 +3494,24 @@
       "date": "2026-09-24",
       "stars": 219,
       "status": "archived"
+    },
+    {
+      "repository": "get-concord-ai/concord-mcp",
+      "date": "2026-12-03",
+      "stars": 1775,
+      "status": "active"
+    },
+    {
+      "repository": "getdevintern/devintern",
+      "date": "2026-12-03",
+      "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "getgate/oh-my-phone-use",
+      "date": "2026-12-03",
+      "stars": 20,
+      "status": "active"
     },
     {
       "repository": "getzep/zep",
@@ -1825,6 +3538,18 @@
       "status": "active"
     },
     {
+      "repository": "getzep/zep",
+      "date": "2026-10-05",
+      "stars": 4946,
+      "status": "active"
+    },
+    {
+      "repository": "getzep/zep",
+      "date": "2026-12-03",
+      "stars": 5033,
+      "status": "active"
+    },
+    {
       "repository": "gfernandf/agent-skills",
       "date": "2026-09-25",
       "stars": 67,
@@ -1840,6 +3565,24 @@
       "repository": "gfernandf/agent-skills",
       "date": "2026-10-04",
       "stars": 70,
+      "status": "active"
+    },
+    {
+      "repository": "gfernandf/agent-skills",
+      "date": "2026-10-05",
+      "stars": 70,
+      "status": "active"
+    },
+    {
+      "repository": "gfernandf/agent-skills",
+      "date": "2026-12-03",
+      "stars": 89,
+      "status": "active"
+    },
+    {
+      "repository": "ghvinashvili/specagent",
+      "date": "2026-12-03",
+      "stars": 8,
       "status": "active"
     },
     {
@@ -1861,6 +3604,18 @@
       "status": "active"
     },
     {
+      "repository": "giselles-ai/giselle",
+      "date": "2026-10-05",
+      "stars": 556,
+      "status": "active"
+    },
+    {
+      "repository": "giselles-ai/giselle",
+      "date": "2026-12-03",
+      "stars": 561,
+      "status": "active"
+    },
+    {
       "repository": "github/github-mcp-server",
       "date": "2026-09-25",
       "stars": 33197,
@@ -1876,6 +3631,24 @@
       "repository": "github/github-mcp-server",
       "date": "2026-10-04",
       "stars": 33352,
+      "status": "active"
+    },
+    {
+      "repository": "github/github-mcp-server",
+      "date": "2026-10-05",
+      "stars": 33376,
+      "status": "active"
+    },
+    {
+      "repository": "github/github-mcp-server",
+      "date": "2026-12-03",
+      "stars": 34933,
+      "status": "active"
+    },
+    {
+      "repository": "glassflow/tares",
+      "date": "2026-12-03",
+      "stars": 49,
       "status": "active"
     },
     {
@@ -1903,6 +3676,18 @@
       "status": "active"
     },
     {
+      "repository": "google/adk-python",
+      "date": "2026-10-05",
+      "stars": 21705,
+      "status": "active"
+    },
+    {
+      "repository": "google/adk-python",
+      "date": "2026-12-03",
+      "stars": 22503,
+      "status": "active"
+    },
+    {
       "repository": "gpt-engineer-org/gpt-engineer",
       "date": "2026-09-24",
       "stars": 55084,
@@ -1924,6 +3709,24 @@
       "repository": "gptme/gptme",
       "date": "2026-10-04",
       "stars": 4443,
+      "status": "active"
+    },
+    {
+      "repository": "gptme/gptme",
+      "date": "2026-10-05",
+      "stars": 4444,
+      "status": "active"
+    },
+    {
+      "repository": "gptme/gptme",
+      "date": "2026-12-03",
+      "stars": 4502,
+      "status": "active"
+    },
+    {
+      "repository": "gradium-ai/gradbot",
+      "date": "2026-12-03",
+      "stars": 165,
       "status": "active"
     },
     {
@@ -1951,6 +3754,18 @@
       "status": "active"
     },
     {
+      "repository": "guardrails-ai/guardrails",
+      "date": "2026-10-05",
+      "stars": 7484,
+      "status": "active"
+    },
+    {
+      "repository": "guardrails-ai/guardrails",
+      "date": "2026-12-03",
+      "stars": 7661,
+      "status": "active"
+    },
+    {
       "repository": "guidance-ai/guidance",
       "date": "2026-09-24",
       "stars": 21776,
@@ -1975,6 +3790,24 @@
       "status": "active"
     },
     {
+      "repository": "guidance-ai/guidance",
+      "date": "2026-10-05",
+      "stars": 21786,
+      "status": "active"
+    },
+    {
+      "repository": "guidance-ai/guidance",
+      "date": "2026-12-03",
+      "stars": 21832,
+      "status": "active"
+    },
+    {
+      "repository": "hackcat29/clawdb",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "hagicode-org/desktop",
       "date": "2026-09-25",
       "stars": 4,
@@ -1993,6 +3826,18 @@
       "status": "active"
     },
     {
+      "repository": "hagicode-org/desktop",
+      "date": "2026-10-05",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "hagicode-org/desktop",
+      "date": "2026-12-03",
+      "stars": 5,
+      "status": "active"
+    },
+    {
       "repository": "happy520ai/unified-ai-system",
       "date": "2026-09-30",
       "stars": 8,
@@ -2002,6 +3847,30 @@
       "repository": "happy520ai/unified-ai-system",
       "date": "2026-10-04",
       "stars": 8,
+      "status": "active"
+    },
+    {
+      "repository": "happy520ai/unified-ai-system",
+      "date": "2026-10-05",
+      "stars": 8,
+      "status": "active"
+    },
+    {
+      "repository": "happy520ai/unified-ai-system",
+      "date": "2026-12-03",
+      "stars": 11,
+      "status": "active"
+    },
+    {
+      "repository": "harakarasite/noe",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "harjjotsinghh/helicon",
+      "date": "2026-12-03",
+      "stars": 120,
       "status": "active"
     },
     {
@@ -2023,6 +3892,18 @@
       "status": "active"
     },
     {
+      "repository": "harperz9/telos",
+      "date": "2026-10-05",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "harperz9/telos",
+      "date": "2026-12-03",
+      "stars": 4,
+      "status": "active"
+    },
+    {
       "repository": "hashgraph-online/standards-sdk",
       "date": "2026-09-25",
       "stars": 1229,
@@ -2038,6 +3919,18 @@
       "repository": "hashgraph-online/standards-sdk",
       "date": "2026-10-04",
       "stars": 1240,
+      "status": "active"
+    },
+    {
+      "repository": "hashgraph-online/standards-sdk",
+      "date": "2026-10-05",
+      "stars": 1241,
+      "status": "active"
+    },
+    {
+      "repository": "hashgraph-online/standards-sdk",
+      "date": "2026-12-03",
+      "stars": 1287,
       "status": "active"
     },
     {
@@ -2065,6 +3958,48 @@
       "status": "active"
     },
     {
+      "repository": "helicone/helicone",
+      "date": "2026-10-05",
+      "stars": 6199,
+      "status": "active"
+    },
+    {
+      "repository": "helicone/helicone",
+      "date": "2026-12-03",
+      "stars": 6302,
+      "status": "active"
+    },
+    {
+      "repository": "hermillon/cawide",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "hermoso-ai/hermoso",
+      "date": "2026-12-03",
+      "stars": 18,
+      "status": "active"
+    },
+    {
+      "repository": "hey-research-lab/hey-research-open",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "heymrun/heym",
+      "date": "2026-12-03",
+      "stars": 2031,
+      "status": "active"
+    },
+    {
+      "repository": "hindutemplecoins/bot",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "hivemoot/hivemoot",
       "date": "2026-09-25",
       "stars": 16,
@@ -2080,6 +4015,18 @@
       "repository": "hivemoot/hivemoot",
       "date": "2026-10-04",
       "stars": 17,
+      "status": "active"
+    },
+    {
+      "repository": "hivemoot/hivemoot",
+      "date": "2026-10-05",
+      "stars": 17,
+      "status": "active"
+    },
+    {
+      "repository": "hivemoot/hivemoot",
+      "date": "2026-12-03",
+      "stars": 16,
       "status": "active"
     },
     {
@@ -2101,6 +4048,18 @@
       "status": "active"
     },
     {
+      "repository": "hmakt99/akf",
+      "date": "2026-10-05",
+      "stars": 19,
+      "status": "active"
+    },
+    {
+      "repository": "hmakt99/akf",
+      "date": "2026-12-03",
+      "stars": 24,
+      "status": "active"
+    },
+    {
       "repository": "hnf-frn/reel-watcher-telegram-agent",
       "date": "2026-09-25",
       "stars": 3,
@@ -2116,6 +4075,30 @@
       "repository": "hnf-frn/reel-watcher-telegram-agent",
       "date": "2026-10-04",
       "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "hnf-frn/reel-watcher-telegram-agent",
+      "date": "2026-10-05",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "hnf-frn/reel-watcher-telegram-agent",
+      "date": "2026-12-03",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "holon-run/holon",
+      "date": "2026-12-03",
+      "stars": 209,
+      "status": "active"
+    },
+    {
+      "repository": "hubzoid/hubzoid",
+      "date": "2026-12-03",
+      "stars": 20,
       "status": "active"
     },
     {
@@ -2137,6 +4120,18 @@
       "status": "active"
     },
     {
+      "repository": "huggingface/smolagents",
+      "date": "2026-10-05",
+      "stars": 29680,
+      "status": "active"
+    },
+    {
+      "repository": "huggingface/smolagents",
+      "date": "2026-12-03",
+      "stars": 30644,
+      "status": "active"
+    },
+    {
       "repository": "human-pages-ai/humanpages",
       "date": "2026-09-25",
       "stars": 7,
@@ -2155,9 +4150,33 @@
       "status": "active"
     },
     {
+      "repository": "human-pages-ai/humanpages",
+      "date": "2026-10-05",
+      "stars": 8,
+      "status": "active"
+    },
+    {
+      "repository": "human-pages-ai/humanpages",
+      "date": "2026-12-03",
+      "stars": 9,
+      "status": "active"
+    },
+    {
       "repository": "humansignal/adala",
       "date": "2026-09-24",
       "stars": 1637,
+      "status": "active"
+    },
+    {
+      "repository": "huynhtanan/google-hotels-mcp",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "hydope/actlet",
+      "date": "2026-12-03",
+      "stars": 1,
       "status": "active"
     },
     {
@@ -2179,6 +4198,18 @@
       "status": "active"
     },
     {
+      "repository": "ifyoubuildit/the-agentic-leaderboard-data",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "ifyoubuildit/the-agentic-leaderboard-data",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "ikamensh/kodo",
       "date": "2026-09-25",
       "stars": 133,
@@ -2194,6 +4225,42 @@
       "repository": "ikamensh/kodo",
       "date": "2026-10-04",
       "stars": 135,
+      "status": "active"
+    },
+    {
+      "repository": "ikamensh/kodo",
+      "date": "2026-10-05",
+      "stars": 135,
+      "status": "active"
+    },
+    {
+      "repository": "ikamensh/kodo",
+      "date": "2026-12-03",
+      "stars": 140,
+      "status": "active"
+    },
+    {
+      "repository": "ilhamnadhif/ternarycode",
+      "date": "2026-12-03",
+      "stars": 15,
+      "status": "active"
+    },
+    {
+      "repository": "iliasalmerekov/aegis-shellguard",
+      "date": "2026-12-03",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "imshaikot/browsentic",
+      "date": "2026-12-03",
+      "stars": 323,
+      "status": "active"
+    },
+    {
+      "repository": "inamprotocol/inam-protocol",
+      "date": "2026-12-03",
+      "stars": 3,
       "status": "active"
     },
     {
@@ -2221,6 +4288,18 @@
       "status": "active"
     },
     {
+      "repository": "ipythoning/b2b-sdr-agent-template",
+      "date": "2026-10-05",
+      "stars": 190,
+      "status": "active"
+    },
+    {
+      "repository": "ipythoning/b2b-sdr-agent-template",
+      "date": "2026-12-03",
+      "stars": 195,
+      "status": "active"
+    },
+    {
       "repository": "ishan0102/vimgpt",
       "date": "2026-09-24",
       "stars": 2647,
@@ -2236,6 +4315,18 @@
       "repository": "islomkhon/cerebrumkit",
       "date": "2026-10-04",
       "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "islomkhon/cerebrumkit",
+      "date": "2026-10-05",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "islomkhon/cerebrumkit",
+      "date": "2026-12-03",
+      "stars": 5,
       "status": "active"
     },
     {
@@ -2257,6 +4348,30 @@
       "status": "active"
     },
     {
+      "repository": "itseemedlikeagoodideaatthetime/strata",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "itseemedlikeagoodideaatthetime/strata",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "itsomidkarami/kraft",
+      "date": "2026-12-03",
+      "stars": 16,
+      "status": "active"
+    },
+    {
+      "repository": "itw-creative-works/workkit",
+      "date": "2026-12-03",
+      "stars": 4,
+      "status": "active"
+    },
+    {
       "repository": "ivoshemi-sys/oixa-protocol",
       "date": "2026-09-25",
       "stars": 1,
@@ -2275,9 +4390,33 @@
       "status": "active"
     },
     {
+      "repository": "ivoshemi-sys/oixa-protocol",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "ivoshemi-sys/oixa-protocol",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "ivycheck/ivycheck-python-sdk",
       "date": "2026-09-24",
       "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "janakrathi/teamski",
+      "date": "2026-12-03",
+      "stars": 8,
+      "status": "active"
+    },
+    {
+      "repository": "jangtrinh/design-os-studio",
+      "date": "2026-12-03",
+      "stars": 118,
       "status": "active"
     },
     {
@@ -2305,6 +4444,18 @@
       "status": "active"
     },
     {
+      "repository": "janhq/jan",
+      "date": "2026-10-05",
+      "stars": 44800,
+      "status": "active"
+    },
+    {
+      "repository": "janhq/jan",
+      "date": "2026-12-03",
+      "stars": 46356,
+      "status": "active"
+    },
+    {
       "repository": "jarvismaximum-hue/profitplay-starter",
       "date": "2026-09-25",
       "stars": 8,
@@ -2319,6 +4470,18 @@
     {
       "repository": "jarvismaximum-hue/profitplay-starter",
       "date": "2026-10-04",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "jarvismaximum-hue/profitplay-starter",
+      "date": "2026-10-05",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "jarvismaximum-hue/profitplay-starter",
+      "date": "2026-12-03",
       "stars": 9,
       "status": "active"
     },
@@ -2341,6 +4504,18 @@
       "status": "active"
     },
     {
+      "repository": "jessegdotio/hermesplant-mcp-server",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "jessegdotio/hermesplant-mcp-server",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "jmagly/aiwg",
       "date": "2026-09-25",
       "stars": 211,
@@ -2356,6 +4531,18 @@
       "repository": "jmagly/aiwg",
       "date": "2026-10-04",
       "stars": 220,
+      "status": "active"
+    },
+    {
+      "repository": "jmagly/aiwg",
+      "date": "2026-10-05",
+      "stars": 219,
+      "status": "active"
+    },
+    {
+      "repository": "jmagly/aiwg",
+      "date": "2026-12-03",
+      "stars": 233,
       "status": "active"
     },
     {
@@ -2395,6 +4582,24 @@
       "status": "active"
     },
     {
+      "repository": "josh-xt/agixt",
+      "date": "2026-10-05",
+      "stars": 3216,
+      "status": "active"
+    },
+    {
+      "repository": "josh-xt/agixt",
+      "date": "2026-12-03",
+      "stars": 3212,
+      "status": "active"
+    },
+    {
+      "repository": "joungminsung/openphoneuse",
+      "date": "2026-12-03",
+      "stars": 78,
+      "status": "active"
+    },
+    {
       "repository": "juanmanueldaza/n3rv",
       "date": "2026-09-25",
       "stars": 10,
@@ -2410,6 +4615,18 @@
       "repository": "juanmanueldaza/n3rv",
       "date": "2026-10-04",
       "stars": 11,
+      "status": "active"
+    },
+    {
+      "repository": "juanmanueldaza/n3rv",
+      "date": "2026-10-05",
+      "stars": 11,
+      "status": "active"
+    },
+    {
+      "repository": "juanmanueldaza/n3rv",
+      "date": "2026-12-03",
+      "stars": 13,
       "status": "active"
     },
     {
@@ -2431,15 +4648,81 @@
       "status": "active"
     },
     {
+      "repository": "julep-ai/julep",
+      "date": "2026-10-05",
+      "stars": 6577,
+      "status": "active"
+    },
+    {
+      "repository": "julep-ai/julep",
+      "date": "2026-12-03",
+      "stars": 6581,
+      "status": "active"
+    },
+    {
+      "repository": "justdance-everybody/echoos",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "jxnl/instructor",
       "date": "2026-09-24",
       "stars": 13940,
       "status": "active"
     },
     {
+      "repository": "karmaloopai/jiva",
+      "date": "2026-12-03",
+      "stars": 35,
+      "status": "active"
+    },
+    {
+      "repository": "kburrus64-max/anansi-haven",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "khoomeik/llamagym",
       "date": "2026-09-24",
       "stars": 1253,
+      "status": "active"
+    },
+    {
+      "repository": "kingabzpro/bettertradingagents",
+      "date": "2026-12-03",
+      "stars": 38,
+      "status": "active"
+    },
+    {
+      "repository": "kortix-ai/companyos",
+      "date": "2026-12-03",
+      "stars": 20850,
+      "status": "active"
+    },
+    {
+      "repository": "krapcys1-maker/nia-substack-agent",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "krapcys1-maker/nullius",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "krishansubudhi/michelin",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "kruhlikau/subagent-tuner",
+      "date": "2026-12-03",
+      "stars": 3,
       "status": "active"
     },
     {
@@ -2467,6 +4750,18 @@
       "status": "active"
     },
     {
+      "repository": "kuafuai/devopsgpt",
+      "date": "2026-10-05",
+      "stars": 5966,
+      "status": "active"
+    },
+    {
+      "repository": "kuafuai/devopsgpt",
+      "date": "2026-12-03",
+      "stars": 5971,
+      "status": "active"
+    },
+    {
       "repository": "kubestellar/console",
       "date": "2026-09-25",
       "stars": 139,
@@ -2482,6 +4777,24 @@
       "repository": "kubestellar/console",
       "date": "2026-10-04",
       "stars": 141,
+      "status": "active"
+    },
+    {
+      "repository": "kubestellar/console",
+      "date": "2026-10-05",
+      "stars": 141,
+      "status": "active"
+    },
+    {
+      "repository": "kubestellar/console",
+      "date": "2026-12-03",
+      "stars": 156,
+      "status": "active"
+    },
+    {
+      "repository": "kuudoai/skills",
+      "date": "2026-12-03",
+      "stars": 4,
       "status": "active"
     },
     {
@@ -2509,6 +4822,30 @@
       "status": "active"
     },
     {
+      "repository": "kyegomez/swarms",
+      "date": "2026-10-05",
+      "stars": 7229,
+      "status": "active"
+    },
+    {
+      "repository": "kyegomez/swarms",
+      "date": "2026-12-03",
+      "stars": 7415,
+      "status": "active"
+    },
+    {
+      "repository": "kyleclouthier/secondstrike-agents",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "kyu1204/hone",
+      "date": "2026-12-03",
+      "stars": 4,
+      "status": "active"
+    },
+    {
       "repository": "l33tdawg/sage",
       "date": "2026-09-25",
       "stars": 252,
@@ -2524,6 +4861,30 @@
       "repository": "l33tdawg/sage",
       "date": "2026-10-04",
       "stars": 254,
+      "status": "active"
+    },
+    {
+      "repository": "l33tdawg/sage",
+      "date": "2026-10-05",
+      "stars": 254,
+      "status": "active"
+    },
+    {
+      "repository": "l33tdawg/sage",
+      "date": "2026-12-03",
+      "stars": 268,
+      "status": "active"
+    },
+    {
+      "repository": "landedjobs/ai-job-hunt-os",
+      "date": "2026-12-03",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "landedjobs/landed-mcp",
+      "date": "2026-12-03",
+      "stars": 4,
       "status": "active"
     },
     {
@@ -2545,6 +4906,18 @@
       "status": "active"
     },
     {
+      "repository": "langchain-ai/langchain",
+      "date": "2026-10-05",
+      "stars": 147453,
+      "status": "active"
+    },
+    {
+      "repository": "langchain-ai/langchain",
+      "date": "2026-12-03",
+      "stars": 150337,
+      "status": "active"
+    },
+    {
       "repository": "langchain-ai/langchainjs",
       "date": "2026-09-25",
       "stars": 18227,
@@ -2560,6 +4933,18 @@
       "repository": "langchain-ai/langchainjs",
       "date": "2026-10-04",
       "stars": 18246,
+      "status": "active"
+    },
+    {
+      "repository": "langchain-ai/langchainjs",
+      "date": "2026-10-05",
+      "stars": 18247,
+      "status": "active"
+    },
+    {
+      "repository": "langchain-ai/langchainjs",
+      "date": "2026-12-03",
+      "stars": 18379,
       "status": "active"
     },
     {
@@ -2581,6 +4966,18 @@
       "status": "active"
     },
     {
+      "repository": "langchain-ai/langgraph",
+      "date": "2026-10-05",
+      "stars": 42726,
+      "status": "active"
+    },
+    {
+      "repository": "langchain-ai/langgraph",
+      "date": "2026-12-03",
+      "stars": 45761,
+      "status": "active"
+    },
+    {
       "repository": "langchain-ai/langgraphjs",
       "date": "2026-09-25",
       "stars": 3313,
@@ -2596,6 +4993,18 @@
       "repository": "langchain-ai/langgraphjs",
       "date": "2026-10-04",
       "stars": 3335,
+      "status": "active"
+    },
+    {
+      "repository": "langchain-ai/langgraphjs",
+      "date": "2026-10-05",
+      "stars": 3334,
+      "status": "active"
+    },
+    {
+      "repository": "langchain-ai/langgraphjs",
+      "date": "2026-12-03",
+      "stars": 3438,
       "status": "active"
     },
     {
@@ -2617,6 +5026,18 @@
       "status": "archived"
     },
     {
+      "repository": "langchain-ai/langserve",
+      "date": "2026-10-05",
+      "stars": 2328,
+      "status": "archived"
+    },
+    {
+      "repository": "langchain-ai/langserve",
+      "date": "2026-12-03",
+      "stars": 2321,
+      "status": "archived"
+    },
+    {
       "repository": "langchain-ai/langsmith-sdk",
       "date": "2026-09-25",
       "stars": 1063,
@@ -2635,6 +5056,18 @@
       "status": "active"
     },
     {
+      "repository": "langchain-ai/langsmith-sdk",
+      "date": "2026-10-05",
+      "stars": 1068,
+      "status": "active"
+    },
+    {
+      "repository": "langchain-ai/langsmith-sdk",
+      "date": "2026-12-03",
+      "stars": 1087,
+      "status": "archived"
+    },
+    {
       "repository": "langfuse/langfuse",
       "date": "2026-09-25",
       "stars": 35051,
@@ -2650,6 +5083,42 @@
       "repository": "langfuse/langfuse",
       "date": "2026-10-04",
       "stars": 35352,
+      "status": "active"
+    },
+    {
+      "repository": "langfuse/langfuse",
+      "date": "2026-10-05",
+      "stars": 35391,
+      "status": "active"
+    },
+    {
+      "repository": "langfuse/langfuse",
+      "date": "2026-12-03",
+      "stars": 38160,
+      "status": "active"
+    },
+    {
+      "repository": "lazyagi/lazymind",
+      "date": "2026-12-03",
+      "stars": 977,
+      "status": "active"
+    },
+    {
+      "repository": "leeleelee3264/spyhop",
+      "date": "2026-12-03",
+      "stars": 13,
+      "status": "active"
+    },
+    {
+      "repository": "legostin/piomio",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "leonelmv/cooprompt",
+      "date": "2026-12-03",
+      "stars": 1,
       "status": "active"
     },
     {
@@ -2671,6 +5140,36 @@
       "status": "active"
     },
     {
+      "repository": "letta-ai/letta",
+      "date": "2026-10-05",
+      "stars": 25025,
+      "status": "active"
+    },
+    {
+      "repository": "letta-ai/letta",
+      "date": "2026-12-03",
+      "stars": 25634,
+      "status": "active"
+    },
+    {
+      "repository": "lexifina/global-law",
+      "date": "2026-12-03",
+      "stars": 2364,
+      "status": "active"
+    },
+    {
+      "repository": "lf-labs-inc/dawnmere",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "lf-labs-inc/memory-bench",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "livekit/agents",
       "date": "2026-09-25",
       "stars": 14358,
@@ -2686,6 +5185,24 @@
       "repository": "livekit/agents",
       "date": "2026-10-04",
       "stars": 14467,
+      "status": "active"
+    },
+    {
+      "repository": "livekit/agents",
+      "date": "2026-10-05",
+      "stars": 14588,
+      "status": "active"
+    },
+    {
+      "repository": "livekit/agents",
+      "date": "2026-12-03",
+      "stars": 15453,
+      "status": "active"
+    },
+    {
+      "repository": "lobbystack/lobbystack",
+      "date": "2026-12-03",
+      "stars": 75,
       "status": "active"
     },
     {
@@ -2707,6 +5224,18 @@
       "status": "active"
     },
     {
+      "repository": "lobehub/lobehub",
+      "date": "2026-10-05",
+      "stars": 82987,
+      "status": "active"
+    },
+    {
+      "repository": "lobehub/lobehub",
+      "date": "2026-12-03",
+      "stars": 86396,
+      "status": "active"
+    },
+    {
       "repository": "looptroop-ai/looptroop",
       "date": "2026-09-25",
       "stars": 154,
@@ -2725,6 +5254,18 @@
       "status": "active"
     },
     {
+      "repository": "looptroop-ai/looptroop",
+      "date": "2026-10-05",
+      "stars": 158,
+      "status": "active"
+    },
+    {
+      "repository": "looptroop-ai/looptroop",
+      "date": "2026-12-03",
+      "stars": 183,
+      "status": "active"
+    },
+    {
       "repository": "louis030195/hyperconsciousness",
       "date": "2026-09-30",
       "stars": 2,
@@ -2734,6 +5275,18 @@
       "repository": "louis030195/hyperconsciousness",
       "date": "2026-10-04",
       "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "louis030195/hyperconsciousness",
+      "date": "2026-10-05",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "louis030195/hyperconsciousness",
+      "date": "2026-12-03",
+      "stars": 10,
       "status": "active"
     },
     {
@@ -2752,6 +5305,18 @@
       "repository": "lucinate-ai/lucinate",
       "date": "2026-10-04",
       "stars": 12,
+      "status": "active"
+    },
+    {
+      "repository": "lucinate-ai/lucinate",
+      "date": "2026-10-05",
+      "stars": 12,
+      "status": "active"
+    },
+    {
+      "repository": "lucinate-ai/lucinate",
+      "date": "2026-12-03",
+      "stars": 14,
       "status": "active"
     },
     {
@@ -2773,6 +5338,24 @@
       "status": "active"
     },
     {
+      "repository": "luoyuctl/agenttrace",
+      "date": "2026-10-05",
+      "stars": 138,
+      "status": "active"
+    },
+    {
+      "repository": "luoyuctl/agenttrace",
+      "date": "2026-12-03",
+      "stars": 159,
+      "status": "active"
+    },
+    {
+      "repository": "lydiatools/browser-agent-blueprint",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "madarco/agentbox",
       "date": "2026-09-25",
       "stars": 489,
@@ -2791,6 +5374,18 @@
       "status": "active"
     },
     {
+      "repository": "madarco/agentbox",
+      "date": "2026-10-05",
+      "stars": 512,
+      "status": "active"
+    },
+    {
+      "repository": "madarco/agentbox",
+      "date": "2026-12-03",
+      "stars": 590,
+      "status": "active"
+    },
+    {
       "repository": "mafengwo292/evo-ai",
       "date": "2026-09-25",
       "stars": 0,
@@ -2806,6 +5401,48 @@
       "repository": "mafengwo292/evo-ai",
       "date": "2026-10-04",
       "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "mafengwo292/evo-ai",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "mafengwo292/evo-ai",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "mahdyaralipor/agency-runner",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "makeitfuturedev/channelgate",
+      "date": "2026-12-03",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "manamaliahmad/redcat",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "mandarelabs/mandare",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "markus-global/markus",
+      "date": "2026-12-03",
+      "stars": 222,
       "status": "active"
     },
     {
@@ -2827,6 +5464,30 @@
       "status": "active"
     },
     {
+      "repository": "marlburrow/hivekeep",
+      "date": "2026-10-05",
+      "stars": 68,
+      "status": "active"
+    },
+    {
+      "repository": "marlburrow/hivekeep",
+      "date": "2026-12-03",
+      "stars": 87,
+      "status": "active"
+    },
+    {
+      "repository": "martianacademy/olympus-coder",
+      "date": "2026-12-03",
+      "stars": 17,
+      "status": "active"
+    },
+    {
+      "repository": "masakaai/jet-browser",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "mastra-ai/mastra",
       "date": "2026-09-25",
       "stars": 28333,
@@ -2842,6 +5503,24 @@
       "repository": "mastra-ai/mastra",
       "date": "2026-10-04",
       "stars": 28544,
+      "status": "active"
+    },
+    {
+      "repository": "mastra-ai/mastra",
+      "date": "2026-10-05",
+      "stars": 28558,
+      "status": "active"
+    },
+    {
+      "repository": "mastra-ai/mastra",
+      "date": "2026-12-03",
+      "stars": 29985,
+      "status": "active"
+    },
+    {
+      "repository": "mattabate/life-distributable",
+      "date": "2026-12-03",
+      "stars": 489,
       "status": "active"
     },
     {
@@ -2863,6 +5542,18 @@
       "status": "active"
     },
     {
+      "repository": "maxfain/basedagents",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "maxfain/basedagents",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
       "repository": "mediar-ai/fazm",
       "date": "2026-09-25",
       "stars": 339,
@@ -2881,6 +5572,18 @@
       "status": "active"
     },
     {
+      "repository": "mediar-ai/fazm",
+      "date": "2026-10-05",
+      "stars": 340,
+      "status": "active"
+    },
+    {
+      "repository": "mediar-ai/fazm",
+      "date": "2026-12-03",
+      "stars": 352,
+      "status": "active"
+    },
+    {
       "repository": "melaya-labs/melaya",
       "date": "2026-09-25",
       "stars": 5,
@@ -2896,6 +5599,18 @@
       "repository": "melaya-labs/melaya",
       "date": "2026-10-04",
       "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "melaya-labs/melaya",
+      "date": "2026-10-05",
+      "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "melaya-labs/melaya",
+      "date": "2026-12-03",
+      "stars": 8,
       "status": "active"
     },
     {
@@ -2917,6 +5632,18 @@
       "status": "active"
     },
     {
+      "repository": "mem0ai/mem0",
+      "date": "2026-10-05",
+      "stars": 66584,
+      "status": "active"
+    },
+    {
+      "repository": "mem0ai/mem0",
+      "date": "2026-12-03",
+      "stars": 69985,
+      "status": "active"
+    },
+    {
       "repository": "mergisi/awesome-openclaw-agents",
       "date": "2026-09-25",
       "stars": 3985,
@@ -2932,6 +5659,30 @@
       "repository": "mergisi/awesome-openclaw-agents",
       "date": "2026-10-04",
       "stars": 3995,
+      "status": "active"
+    },
+    {
+      "repository": "mergisi/awesome-openclaw-agents",
+      "date": "2026-10-05",
+      "stars": 3995,
+      "status": "active"
+    },
+    {
+      "repository": "mergisi/awesome-openclaw-agents",
+      "date": "2026-12-03",
+      "stars": 4098,
+      "status": "active"
+    },
+    {
+      "repository": "mertkayacs/reevesagents",
+      "date": "2026-12-03",
+      "stars": 112,
+      "status": "active"
+    },
+    {
+      "repository": "mertkayacs/tholos",
+      "date": "2026-12-03",
+      "stars": 1,
       "status": "active"
     },
     {
@@ -2953,6 +5704,24 @@
       "status": "active"
     },
     {
+      "repository": "mervinpraison/praisonai",
+      "date": "2026-10-05",
+      "stars": 9127,
+      "status": "active"
+    },
+    {
+      "repository": "mervinpraison/praisonai",
+      "date": "2026-12-03",
+      "stars": 9849,
+      "status": "active"
+    },
+    {
+      "repository": "metaverse-cloud/engagelab-email-mcp",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "metorial/metorial",
       "date": "2026-09-25",
       "stars": 3358,
@@ -2968,6 +5737,24 @@
       "repository": "metorial/metorial",
       "date": "2026-10-04",
       "stars": 3363,
+      "status": "active"
+    },
+    {
+      "repository": "metorial/metorial",
+      "date": "2026-10-05",
+      "stars": 3363,
+      "status": "active"
+    },
+    {
+      "repository": "metorial/metorial",
+      "date": "2026-12-03",
+      "stars": 3384,
+      "status": "active"
+    },
+    {
+      "repository": "michaelbeatman/archon-os",
+      "date": "2026-12-03",
+      "stars": 4,
       "status": "active"
     },
     {
@@ -2989,6 +5776,18 @@
       "status": "active"
     },
     {
+      "repository": "microsoft/agent-framework",
+      "date": "2026-10-05",
+      "stars": 13945,
+      "status": "active"
+    },
+    {
+      "repository": "microsoft/agent-framework",
+      "date": "2026-12-03",
+      "stars": 131,
+      "status": "active"
+    },
+    {
       "repository": "microsoft/autogen",
       "date": "2026-09-25",
       "stars": 61164,
@@ -3007,6 +5806,18 @@
       "status": "active"
     },
     {
+      "repository": "microsoft/autogen",
+      "date": "2026-10-05",
+      "stars": 61257,
+      "status": "active"
+    },
+    {
+      "repository": "microsoft/autogen",
+      "date": "2026-12-03",
+      "stars": 61966,
+      "status": "archived"
+    },
+    {
       "repository": "microsoft/playwright-mcp",
       "date": "2026-09-25",
       "stars": 37566,
@@ -3022,6 +5833,18 @@
       "repository": "microsoft/playwright-mcp",
       "date": "2026-10-04",
       "stars": 37797,
+      "status": "active"
+    },
+    {
+      "repository": "microsoft/playwright-mcp",
+      "date": "2026-10-05",
+      "stars": 37827,
+      "status": "active"
+    },
+    {
+      "repository": "microsoft/playwright-mcp",
+      "date": "2026-12-03",
+      "stars": 40460,
       "status": "active"
     },
     {
@@ -3043,6 +5866,30 @@
       "status": "active"
     },
     {
+      "repository": "microsoft/typechat",
+      "date": "2026-10-05",
+      "stars": 8688,
+      "status": "active"
+    },
+    {
+      "repository": "microsoft/typechat",
+      "date": "2026-12-03",
+      "stars": 8695,
+      "status": "active"
+    },
+    {
+      "repository": "milad-ahmd/rewindable",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "milronski-cmd/teambot",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "mnemoverse/mcp-memory-server",
       "date": "2026-09-25",
       "stars": 25,
@@ -3058,6 +5905,18 @@
       "repository": "mnemoverse/mcp-memory-server",
       "date": "2026-10-04",
       "stars": 26,
+      "status": "active"
+    },
+    {
+      "repository": "mnemoverse/mcp-memory-server",
+      "date": "2026-10-05",
+      "stars": 26,
+      "status": "active"
+    },
+    {
+      "repository": "mnemoverse/mcp-memory-server",
+      "date": "2026-12-03",
+      "stars": 30,
       "status": "active"
     },
     {
@@ -3079,6 +5938,18 @@
       "status": "active"
     },
     {
+      "repository": "moching-ai-dev/moching",
+      "date": "2026-10-05",
+      "stars": 11,
+      "status": "active"
+    },
+    {
+      "repository": "moching-ai-dev/moching",
+      "date": "2026-12-03",
+      "stars": 15,
+      "status": "active"
+    },
+    {
       "repository": "modelcontextprotocol/modelcontextprotocol",
       "date": "2026-09-25",
       "stars": 9306,
@@ -3094,6 +5965,30 @@
       "repository": "modelcontextprotocol/modelcontextprotocol",
       "date": "2026-10-04",
       "stars": 9376,
+      "status": "active"
+    },
+    {
+      "repository": "modelcontextprotocol/modelcontextprotocol",
+      "date": "2026-10-05",
+      "stars": 9383,
+      "status": "active"
+    },
+    {
+      "repository": "modelcontextprotocol/modelcontextprotocol",
+      "date": "2026-12-03",
+      "stars": 9828,
+      "status": "active"
+    },
+    {
+      "repository": "modelflare-ai/anymodelbot",
+      "date": "2026-12-03",
+      "stars": 5332,
+      "status": "active"
+    },
+    {
+      "repository": "modelsalt/model-salt",
+      "date": "2026-12-03",
+      "stars": 10,
       "status": "active"
     },
     {
@@ -3115,6 +6010,18 @@
       "status": "active"
     },
     {
+      "repository": "modernops888/the-forge",
+      "date": "2026-10-05",
+      "stars": 13,
+      "status": "active"
+    },
+    {
+      "repository": "modernops888/the-forge",
+      "date": "2026-12-03",
+      "stars": 13,
+      "status": "active"
+    },
+    {
       "repository": "mohammadhijjawi97/since-cutoff",
       "date": "2026-09-30",
       "stars": 4,
@@ -3124,6 +6031,24 @@
       "repository": "mohammadhijjawi97/since-cutoff",
       "date": "2026-10-04",
       "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "mohammadhijjawi97/since-cutoff",
+      "date": "2026-10-05",
+      "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "mohammadhijjawi97/since-cutoff",
+      "date": "2026-12-03",
+      "stars": 10,
+      "status": "active"
+    },
+    {
+      "repository": "mohitgoyal09/agentforge",
+      "date": "2026-12-03",
+      "stars": 67,
       "status": "active"
     },
     {
@@ -3145,6 +6070,30 @@
       "status": "active"
     },
     {
+      "repository": "momenbasel/cryptoguard",
+      "date": "2026-10-05",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "momenbasel/cryptoguard",
+      "date": "2026-12-03",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "moonaria123/codex-study-studio",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "moonaria123/deep-research-studio",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "moresyl/dsh-studio",
       "date": "2026-09-25",
       "stars": 27,
@@ -3163,6 +6112,36 @@
       "status": "active"
     },
     {
+      "repository": "moresyl/dsh-studio",
+      "date": "2026-10-05",
+      "stars": 86,
+      "status": "active"
+    },
+    {
+      "repository": "moresyl/dsh-studio",
+      "date": "2026-12-03",
+      "stars": 133,
+      "status": "active"
+    },
+    {
+      "repository": "mounirmeziani/agent-signal",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "moxno/privacyscrubber-mcp",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "mrieck/overboard-plugin",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "mukundakatta/agent-stack",
       "date": "2026-09-25",
       "stars": 5,
@@ -3177,6 +6156,18 @@
     {
       "repository": "mukundakatta/agent-stack",
       "date": "2026-10-04",
+      "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "mukundakatta/agent-stack",
+      "date": "2026-10-05",
+      "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "mukundakatta/agent-stack",
+      "date": "2026-12-03",
       "stars": 6,
       "status": "active"
     },
@@ -3199,9 +6190,33 @@
       "status": "active"
     },
     {
+      "repository": "muvon/octomind",
+      "date": "2026-10-05",
+      "stars": 147,
+      "status": "active"
+    },
+    {
+      "repository": "muvon/octomind",
+      "date": "2026-12-03",
+      "stars": 658,
+      "status": "active"
+    },
+    {
       "repository": "myspecs/claude-plugins",
       "date": "2026-10-04",
       "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "myspecs/claude-plugins",
+      "date": "2026-10-05",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "myspecs/claude-plugins",
+      "date": "2026-12-03",
+      "stars": 1,
       "status": "active"
     },
     {
@@ -3223,6 +6238,18 @@
       "status": "active"
     },
     {
+      "repository": "nano-collective/nanocoder",
+      "date": "2026-10-05",
+      "stars": 2497,
+      "status": "active"
+    },
+    {
+      "repository": "nano-collective/nanocoder",
+      "date": "2026-12-03",
+      "stars": 2594,
+      "status": "active"
+    },
+    {
       "repository": "navikkumarmodi/aiactguard",
       "date": "2026-09-25",
       "stars": 0,
@@ -3237,6 +6264,18 @@
     {
       "repository": "navikkumarmodi/aiactguard",
       "date": "2026-10-04",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "navikkumarmodi/aiactguard",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "navikkumarmodi/aiactguard",
+      "date": "2026-12-03",
       "stars": 1,
       "status": "active"
     },
@@ -3259,6 +6298,18 @@
       "status": "active"
     },
     {
+      "repository": "necmttn/ax",
+      "date": "2026-10-05",
+      "stars": 116,
+      "status": "active"
+    },
+    {
+      "repository": "necmttn/ax",
+      "date": "2026-12-03",
+      "stars": 124,
+      "status": "active"
+    },
+    {
       "repository": "netmindai-open/narranexus",
       "date": "2026-09-25",
       "stars": 85,
@@ -3277,6 +6328,30 @@
       "status": "active"
     },
     {
+      "repository": "netmindai-open/narranexus",
+      "date": "2026-10-05",
+      "stars": 88,
+      "status": "active"
+    },
+    {
+      "repository": "netmindai-open/narranexus",
+      "date": "2026-12-03",
+      "stars": 90,
+      "status": "active"
+    },
+    {
+      "repository": "neuman/nopekit",
+      "date": "2026-12-03",
+      "stars": 23,
+      "status": "active"
+    },
+    {
+      "repository": "nicedreamzapp/browser-agent",
+      "date": "2026-12-03",
+      "stars": 30,
+      "status": "active"
+    },
+    {
       "repository": "nicofains1/agentwatch",
       "date": "2026-09-25",
       "stars": 0,
@@ -3291,6 +6366,18 @@
     {
       "repository": "nicofains1/agentwatch",
       "date": "2026-10-04",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "nicofains1/agentwatch",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "nicofains1/agentwatch",
+      "date": "2026-12-03",
       "stars": 1,
       "status": "active"
     },
@@ -3313,6 +6400,36 @@
       "status": "active"
     },
     {
+      "repository": "nikoschoinas/routeweiler-python-sdk",
+      "date": "2026-10-05",
+      "stars": 33,
+      "status": "active"
+    },
+    {
+      "repository": "nikoschoinas/routeweiler-python-sdk",
+      "date": "2026-12-03",
+      "stars": 34,
+      "status": "active"
+    },
+    {
+      "repository": "nirholas/three.ws",
+      "date": "2026-12-03",
+      "stars": 289,
+      "status": "active"
+    },
+    {
+      "repository": "nitrictech/sugabots",
+      "date": "2026-12-03",
+      "stars": 99,
+      "status": "active"
+    },
+    {
+      "repository": "nodecode-ai/nodecode",
+      "date": "2026-12-03",
+      "stars": 295,
+      "status": "active"
+    },
+    {
       "repository": "nousresearch/hermes-agent",
       "date": "2026-09-30",
       "stars": 250139,
@@ -3322,6 +6439,18 @@
       "repository": "nousresearch/hermes-agent",
       "date": "2026-10-04",
       "stars": 251029,
+      "status": "active"
+    },
+    {
+      "repository": "nousresearch/hermes-agent",
+      "date": "2026-10-05",
+      "stars": 251287,
+      "status": "active"
+    },
+    {
+      "repository": "nousresearch/hermes-agent",
+      "date": "2026-12-03",
+      "stars": 267926,
       "status": "active"
     },
     {
@@ -3343,6 +6472,24 @@
       "status": "active"
     },
     {
+      "repository": "nowork-studio/notfair-plugin",
+      "date": "2026-10-05",
+      "stars": 3898,
+      "status": "active"
+    },
+    {
+      "repository": "nowork-studio/notfair-plugin",
+      "date": "2026-12-03",
+      "stars": 4363,
+      "status": "active"
+    },
+    {
+      "repository": "nuanu-ai/agent-payment-node",
+      "date": "2026-12-03",
+      "stars": 40,
+      "status": "active"
+    },
+    {
       "repository": "nvidia-nemo/guardrails",
       "date": "2026-09-25",
       "stars": 7196,
@@ -3361,6 +6508,18 @@
       "status": "active"
     },
     {
+      "repository": "nvidia-nemo/guardrails",
+      "date": "2026-10-05",
+      "stars": 7245,
+      "status": "active"
+    },
+    {
+      "repository": "nvidia-nemo/guardrails",
+      "date": "2026-12-03",
+      "stars": 7629,
+      "status": "active"
+    },
+    {
       "repository": "nybarius/svrf",
       "date": "2026-09-30",
       "stars": 0,
@@ -3370,6 +6529,24 @@
       "repository": "nybarius/svrf",
       "date": "2026-10-04",
       "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "nybarius/svrf",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "nybarius/svrf",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "oakcoderx/solopup-memory",
+      "date": "2026-12-03",
+      "stars": 2,
       "status": "active"
     },
     {
@@ -3391,6 +6568,18 @@
       "status": "active"
     },
     {
+      "repository": "oktolabsai/okto-nexus",
+      "date": "2026-10-05",
+      "stars": 69,
+      "status": "active"
+    },
+    {
+      "repository": "oktolabsai/okto-nexus",
+      "date": "2026-12-03",
+      "stars": 107,
+      "status": "active"
+    },
+    {
       "repository": "oktolabsai/okto-pulse",
       "date": "2026-09-25",
       "stars": 90,
@@ -3406,6 +6595,24 @@
       "repository": "oktolabsai/okto-pulse",
       "date": "2026-10-04",
       "stars": 111,
+      "status": "active"
+    },
+    {
+      "repository": "oktolabsai/okto-pulse",
+      "date": "2026-10-05",
+      "stars": 112,
+      "status": "active"
+    },
+    {
+      "repository": "oktolabsai/okto-pulse",
+      "date": "2026-12-03",
+      "stars": 135,
+      "status": "active"
+    },
+    {
+      "repository": "oll4com/spaceapp",
+      "date": "2026-12-03",
+      "stars": 30,
       "status": "active"
     },
     {
@@ -3427,6 +6634,18 @@
       "status": "active"
     },
     {
+      "repository": "ollama/ollama",
+      "date": "2026-10-05",
+      "stars": 182218,
+      "status": "active"
+    },
+    {
+      "repository": "ollama/ollama",
+      "date": "2026-12-03",
+      "stars": 188963,
+      "status": "active"
+    },
+    {
       "repository": "omega-memory/omega-memory",
       "date": "2026-09-25",
       "stars": 217,
@@ -3442,6 +6661,48 @@
       "repository": "omega-memory/omega-memory",
       "date": "2026-10-04",
       "stars": 219,
+      "status": "active"
+    },
+    {
+      "repository": "omega-memory/omega-memory",
+      "date": "2026-10-05",
+      "stars": 218,
+      "status": "active"
+    },
+    {
+      "repository": "omega-memory/omega-memory",
+      "date": "2026-12-03",
+      "stars": 227,
+      "status": "active"
+    },
+    {
+      "repository": "omnara-ai/omnara",
+      "date": "2026-12-03",
+      "stars": 3474,
+      "status": "active"
+    },
+    {
+      "repository": "omnimindnb/ai-assistant-for-browsers",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "onehumanbeing/esp32-iphone-agent",
+      "date": "2026-12-03",
+      "stars": 5842,
+      "status": "active"
+    },
+    {
+      "repository": "oomol-lab/open-connector",
+      "date": "2026-12-03",
+      "stars": 6333,
+      "status": "active"
+    },
+    {
+      "repository": "open-resume-agent/open-resume-agent",
+      "date": "2026-12-03",
+      "stars": 0,
       "status": "active"
     },
     {
@@ -3463,6 +6724,18 @@
       "status": "active"
     },
     {
+      "repository": "open-twin/opentwins",
+      "date": "2026-10-05",
+      "stars": 15,
+      "status": "active"
+    },
+    {
+      "repository": "open-twin/opentwins",
+      "date": "2026-12-03",
+      "stars": 18,
+      "status": "active"
+    },
+    {
       "repository": "openagents-org/openagents",
       "date": "2026-09-25",
       "stars": 4141,
@@ -3478,6 +6751,18 @@
       "repository": "openagents-org/openagents",
       "date": "2026-10-04",
       "stars": 4172,
+      "status": "active"
+    },
+    {
+      "repository": "openagents-org/openagents",
+      "date": "2026-10-05",
+      "stars": 4175,
+      "status": "active"
+    },
+    {
+      "repository": "openagents-org/openagents",
+      "date": "2026-12-03",
+      "stars": 4500,
       "status": "active"
     },
     {
@@ -3499,6 +6784,24 @@
       "status": "active"
     },
     {
+      "repository": "openai/openai-agents-python",
+      "date": "2026-10-05",
+      "stars": 29837,
+      "status": "active"
+    },
+    {
+      "repository": "openai/openai-agents-python",
+      "date": "2026-12-03",
+      "stars": 31008,
+      "status": "active"
+    },
+    {
+      "repository": "openamer/openamer",
+      "date": "2026-12-03",
+      "stars": 10,
+      "status": "active"
+    },
+    {
       "repository": "openbmb/chatdev",
       "date": "2026-09-25",
       "stars": 34396,
@@ -3514,6 +6817,18 @@
       "repository": "openbmb/chatdev",
       "date": "2026-10-04",
       "stars": 34439,
+      "status": "active"
+    },
+    {
+      "repository": "openbmb/chatdev",
+      "date": "2026-10-05",
+      "stars": 34449,
+      "status": "active"
+    },
+    {
+      "repository": "openbmb/chatdev",
+      "date": "2026-12-03",
+      "stars": 34919,
       "status": "active"
     },
     {
@@ -3535,6 +6850,18 @@
       "status": "active"
     },
     {
+      "repository": "openbmb/xagent",
+      "date": "2026-10-05",
+      "stars": 8552,
+      "status": "active"
+    },
+    {
+      "repository": "openbmb/xagent",
+      "date": "2026-12-03",
+      "stars": 8542,
+      "status": "active"
+    },
+    {
       "repository": "openclaw/openclaw",
       "date": "2026-09-25",
       "stars": 390506,
@@ -3553,6 +6880,18 @@
       "status": "active"
     },
     {
+      "repository": "openclaw/openclaw",
+      "date": "2026-10-05",
+      "stars": 391409,
+      "status": "active"
+    },
+    {
+      "repository": "openclaw/openclaw",
+      "date": "2026-12-03",
+      "stars": 395600,
+      "status": "active"
+    },
+    {
       "repository": "opencoven/coven",
       "date": "2026-09-30",
       "stars": 62,
@@ -3562,6 +6901,18 @@
       "repository": "opencoven/coven",
       "date": "2026-10-04",
       "stars": 66,
+      "status": "active"
+    },
+    {
+      "repository": "opencoven/coven",
+      "date": "2026-10-05",
+      "stars": 67,
+      "status": "active"
+    },
+    {
+      "repository": "opencoven/coven",
+      "date": "2026-12-03",
+      "stars": 79,
       "status": "active"
     },
     {
@@ -3583,6 +6934,18 @@
       "status": "active"
     },
     {
+      "repository": "openhands/openhands",
+      "date": "2026-10-05",
+      "stars": 90011,
+      "status": "active"
+    },
+    {
+      "repository": "openhands/openhands",
+      "date": "2026-12-03",
+      "stars": 94803,
+      "status": "active"
+    },
+    {
       "repository": "openinterpreter/open-interpreter",
       "date": "2026-09-25",
       "stars": 68439,
@@ -3598,6 +6961,18 @@
       "repository": "openinterpreter/open-interpreter",
       "date": "2026-10-04",
       "stars": 68502,
+      "status": "active"
+    },
+    {
+      "repository": "openinterpreter/open-interpreter",
+      "date": "2026-10-05",
+      "stars": 68511,
+      "status": "active"
+    },
+    {
+      "repository": "openinterpreter/open-interpreter",
+      "date": "2026-12-03",
+      "stars": 69018,
       "status": "active"
     },
     {
@@ -3619,6 +6994,18 @@
       "status": "active"
     },
     {
+      "repository": "openonion/connectonion",
+      "date": "2026-10-05",
+      "stars": 1494,
+      "status": "active"
+    },
+    {
+      "repository": "openonion/connectonion",
+      "date": "2026-12-03",
+      "stars": 1568,
+      "status": "active"
+    },
+    {
       "repository": "operantlabs/operant-mcp",
       "date": "2026-09-25",
       "stars": 23,
@@ -3634,6 +7021,24 @@
       "repository": "operantlabs/operant-mcp",
       "date": "2026-10-04",
       "stars": 25,
+      "status": "active"
+    },
+    {
+      "repository": "operantlabs/operant-mcp",
+      "date": "2026-10-05",
+      "stars": 25,
+      "status": "active"
+    },
+    {
+      "repository": "operantlabs/operant-mcp",
+      "date": "2026-12-03",
+      "stars": 27,
+      "status": "active"
+    },
+    {
+      "repository": "optimiware/kodema",
+      "date": "2026-12-03",
+      "stars": 3,
       "status": "active"
     },
     {
@@ -3655,9 +7060,45 @@
       "status": "active"
     },
     {
+      "repository": "oraios/serena",
+      "date": "2026-10-05",
+      "stars": 29997,
+      "status": "active"
+    },
+    {
+      "repository": "oraios/serena",
+      "date": "2026-12-03",
+      "stars": 31929,
+      "status": "active"
+    },
+    {
       "repository": "orbi-build/orbi",
       "date": "2026-10-04",
       "stars": 195,
+      "status": "active"
+    },
+    {
+      "repository": "orbi-build/orbi",
+      "date": "2026-10-05",
+      "stars": 195,
+      "status": "active"
+    },
+    {
+      "repository": "orbi-build/orbi",
+      "date": "2026-12-03",
+      "stars": 263,
+      "status": "active"
+    },
+    {
+      "repository": "orchestratorinc/agent-orchestrator",
+      "date": "2026-12-03",
+      "stars": 15414,
+      "status": "active"
+    },
+    {
+      "repository": "orime-org/breatic",
+      "date": "2026-12-03",
+      "stars": 34,
       "status": "active"
     },
     {
@@ -3679,6 +7120,30 @@
       "status": "active"
     },
     {
+      "repository": "orkas-ai/orkas",
+      "date": "2026-10-05",
+      "stars": 2153,
+      "status": "active"
+    },
+    {
+      "repository": "orkas-ai/orkas",
+      "date": "2026-12-03",
+      "stars": 7687,
+      "status": "active"
+    },
+    {
+      "repository": "osimmoapies/sipar",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "over9rowth/o9-rd-mao-governance",
+      "date": "2026-12-03",
+      "stars": 55,
+      "status": "active"
+    },
+    {
       "repository": "oxgeneral/orch",
       "date": "2026-09-25",
       "stars": 166,
@@ -3694,6 +7159,24 @@
       "repository": "oxgeneral/orch",
       "date": "2026-10-04",
       "stars": 167,
+      "status": "active"
+    },
+    {
+      "repository": "oxgeneral/orch",
+      "date": "2026-10-05",
+      "stars": 167,
+      "status": "active"
+    },
+    {
+      "repository": "oxgeneral/orch",
+      "date": "2026-12-03",
+      "stars": 183,
+      "status": "active"
+    },
+    {
+      "repository": "palindrome-rl/agent8088",
+      "date": "2026-12-03",
+      "stars": 17,
       "status": "active"
     },
     {
@@ -3715,6 +7198,18 @@
       "status": "active"
     },
     {
+      "repository": "panniantong/agent-reach",
+      "date": "2026-10-05",
+      "stars": 91300,
+      "status": "active"
+    },
+    {
+      "repository": "panniantong/agent-reach",
+      "date": "2026-12-03",
+      "stars": 116838,
+      "status": "active"
+    },
+    {
       "repository": "paperandbeyond23-gif/edgrapi-skills",
       "date": "2026-09-25",
       "stars": 0,
@@ -3733,6 +7228,18 @@
       "status": "active"
     },
     {
+      "repository": "paperandbeyond23-gif/edgrapi-skills",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "paperandbeyond23-gif/edgrapi-skills",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "parkain707/nexus-agent",
       "date": "2026-09-25",
       "stars": 1,
@@ -3751,6 +7258,24 @@
       "status": "active"
     },
     {
+      "repository": "parkain707/nexus-agent",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "parkain707/nexus-agent",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "paveler/theloop",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "personaljarvis/personaljarvis",
       "date": "2026-09-30",
       "stars": 76,
@@ -3760,6 +7285,24 @@
       "repository": "personaljarvis/personaljarvis",
       "date": "2026-10-04",
       "stars": 94,
+      "status": "active"
+    },
+    {
+      "repository": "personaljarvis/personaljarvis",
+      "date": "2026-10-05",
+      "stars": 97,
+      "status": "active"
+    },
+    {
+      "repository": "personaljarvis/personaljarvis",
+      "date": "2026-12-03",
+      "stars": 477,
+      "status": "active"
+    },
+    {
+      "repository": "phinn/kinetaios",
+      "date": "2026-12-03",
+      "stars": 17,
       "status": "active"
     },
     {
@@ -3781,6 +7324,24 @@
       "status": "active"
     },
     {
+      "repository": "phodal/auto-dev",
+      "date": "2026-10-05",
+      "stars": 4553,
+      "status": "active"
+    },
+    {
+      "repository": "phodal/auto-dev",
+      "date": "2026-12-03",
+      "stars": 4560,
+      "status": "active"
+    },
+    {
+      "repository": "phuderoso/firefly-bridge",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "pilot-protocol/pilotprotocol",
       "date": "2026-09-25",
       "stars": 140,
@@ -3799,9 +7360,39 @@
       "status": "active"
     },
     {
+      "repository": "pilot-protocol/pilotprotocol",
+      "date": "2026-10-05",
+      "stars": 146,
+      "status": "active"
+    },
+    {
+      "repository": "pilot-protocol/pilotprotocol",
+      "date": "2026-12-03",
+      "stars": 152,
+      "status": "active"
+    },
+    {
+      "repository": "plainlyguide/plainly-mcp",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "posteverywhere/mcp",
       "date": "2026-10-04",
       "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "posteverywhere/mcp",
+      "date": "2026-10-05",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "posteverywhere/mcp",
+      "date": "2026-12-03",
+      "stars": 10,
       "status": "active"
     },
     {
@@ -3819,6 +7410,18 @@
     {
       "repository": "pramoddutta/browserbash",
       "date": "2026-10-04",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "pramoddutta/browserbash",
+      "date": "2026-10-05",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "pramoddutta/browserbash",
+      "date": "2026-12-03",
       "stars": 3,
       "status": "active"
     },
@@ -3841,8 +7444,32 @@
       "status": "active"
     },
     {
+      "repository": "prefecthq/marvin",
+      "date": "2026-10-05",
+      "stars": 6202,
+      "status": "active"
+    },
+    {
+      "repository": "prefecthq/marvin",
+      "date": "2026-12-03",
+      "stars": 6207,
+      "status": "active"
+    },
+    {
       "repository": "priors-agents/agent001",
       "date": "2026-10-04",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "priors-agents/agent001",
+      "date": "2026-10-05",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "priors-agents/agent001",
+      "date": "2026-12-03",
       "stars": 0,
       "status": "active"
     },
@@ -3865,6 +7492,18 @@
       "status": "active"
     },
     {
+      "repository": "prismer-ai/k8s4claw",
+      "date": "2026-10-05",
+      "stars": 10,
+      "status": "active"
+    },
+    {
+      "repository": "prismer-ai/k8s4claw",
+      "date": "2026-12-03",
+      "stars": 11,
+      "status": "active"
+    },
+    {
       "repository": "prismfy/prismfy-wizard",
       "date": "2026-09-25",
       "stars": 1,
@@ -3880,6 +7519,24 @@
       "repository": "prismfy/prismfy-wizard",
       "date": "2026-10-04",
       "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "prismfy/prismfy-wizard",
+      "date": "2026-10-05",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "prismfy/prismfy-wizard",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "privateaisystems/needhave",
+      "date": "2026-12-03",
+      "stars": 0,
       "status": "active"
     },
     {
@@ -3901,6 +7558,18 @@
       "status": "active"
     },
     {
+      "repository": "promptise-com/foundry",
+      "date": "2026-10-05",
+      "stars": 872,
+      "status": "active"
+    },
+    {
+      "repository": "promptise-com/foundry",
+      "date": "2026-12-03",
+      "stars": 897,
+      "status": "active"
+    },
+    {
       "repository": "promtengineer/localgpt",
       "date": "2026-09-25",
       "stars": 22197,
@@ -3916,6 +7585,24 @@
       "repository": "promtengineer/localgpt",
       "date": "2026-10-04",
       "stars": 22194,
+      "status": "active"
+    },
+    {
+      "repository": "promtengineer/localgpt",
+      "date": "2026-10-05",
+      "stars": 22192,
+      "status": "active"
+    },
+    {
+      "repository": "promtengineer/localgpt",
+      "date": "2026-12-03",
+      "stars": 22184,
+      "status": "active"
+    },
+    {
+      "repository": "provared/provared",
+      "date": "2026-12-03",
+      "stars": 0,
       "status": "active"
     },
     {
@@ -3937,6 +7624,18 @@
       "status": "active"
     },
     {
+      "repository": "pungme/superagent-desktop",
+      "date": "2026-10-05",
+      "stars": 29,
+      "status": "active"
+    },
+    {
+      "repository": "pungme/superagent-desktop",
+      "date": "2026-12-03",
+      "stars": 40,
+      "status": "active"
+    },
+    {
       "repository": "pydantic/pydantic",
       "date": "2026-09-25",
       "stars": 28875,
@@ -3952,6 +7651,18 @@
       "repository": "pydantic/pydantic",
       "date": "2026-10-04",
       "stars": 28935,
+      "status": "active"
+    },
+    {
+      "repository": "pydantic/pydantic",
+      "date": "2026-10-05",
+      "stars": 28939,
+      "status": "active"
+    },
+    {
+      "repository": "pydantic/pydantic",
+      "date": "2026-12-03",
+      "stars": 29811,
       "status": "active"
     },
     {
@@ -3973,6 +7684,42 @@
       "status": "active"
     },
     {
+      "repository": "pythagora-io/gpt-pilot",
+      "date": "2026-10-05",
+      "stars": 33661,
+      "status": "active"
+    },
+    {
+      "repository": "pythagora-io/gpt-pilot",
+      "date": "2026-12-03",
+      "stars": 33630,
+      "status": "active"
+    },
+    {
+      "repository": "quilzo/quilzo",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "quinnod345/ponder",
+      "date": "2026-12-03",
+      "stars": 7,
+      "status": "active"
+    },
+    {
+      "repository": "qybaihe/mu",
+      "date": "2026-12-03",
+      "stars": 627,
+      "status": "active"
+    },
+    {
+      "repository": "radres/call-me",
+      "date": "2026-12-03",
+      "stars": 46,
+      "status": "active"
+    },
+    {
       "repository": "rafsilva85/skillflow-mcp-server",
       "date": "2026-09-25",
       "stars": 1,
@@ -3988,6 +7735,24 @@
       "repository": "rafsilva85/skillflow-mcp-server",
       "date": "2026-10-04",
       "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "rafsilva85/skillflow-mcp-server",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "rafsilva85/skillflow-mcp-server",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "rahul-developerr/neuron-v2",
+      "date": "2026-12-03",
+      "stars": 3,
       "status": "active"
     },
     {
@@ -4009,6 +7774,30 @@
       "status": "active"
     },
     {
+      "repository": "ramarlina/agx",
+      "date": "2026-10-05",
+      "stars": 30,
+      "status": "active"
+    },
+    {
+      "repository": "ramarlina/agx",
+      "date": "2026-12-03",
+      "stars": 34,
+      "status": "active"
+    },
+    {
+      "repository": "recued/recued",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "redsoultm/baxy",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "regnull/openbot",
       "date": "2026-09-30",
       "stars": 25,
@@ -4018,6 +7807,18 @@
       "repository": "regnull/openbot",
       "date": "2026-10-04",
       "stars": 27,
+      "status": "active"
+    },
+    {
+      "repository": "regnull/openbot",
+      "date": "2026-10-05",
+      "stars": 27,
+      "status": "active"
+    },
+    {
+      "repository": "regnull/openbot",
+      "date": "2026-12-03",
+      "stars": 49,
       "status": "active"
     },
     {
@@ -4039,6 +7840,60 @@
       "status": "active"
     },
     {
+      "repository": "remembra-ai/remembra",
+      "date": "2026-10-05",
+      "stars": 16,
+      "status": "active"
+    },
+    {
+      "repository": "remembra-ai/remembra",
+      "date": "2026-12-03",
+      "stars": 17,
+      "status": "active"
+    },
+    {
+      "repository": "retsumdk/agent-budget-simulator",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "revnu-app/revnu-plugin",
+      "date": "2026-12-03",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "rikyz90/shibaclaw",
+      "date": "2026-12-03",
+      "stars": 84,
+      "status": "active"
+    },
+    {
+      "repository": "rlaope/oh-my-hermes",
+      "date": "2026-12-03",
+      "stars": 6266,
+      "status": "active"
+    },
+    {
+      "repository": "rocketride-org/rocketride-server",
+      "date": "2026-12-03",
+      "stars": 19945,
+      "status": "active"
+    },
+    {
+      "repository": "royazran/mcp-ads",
+      "date": "2026-12-03",
+      "stars": 7,
+      "status": "active"
+    },
+    {
+      "repository": "rui08984-dot/agent-state-stack",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "run-llama/llama_index",
       "date": "2026-09-25",
       "stars": 52320,
@@ -4054,6 +7909,18 @@
       "repository": "run-llama/llama_index",
       "date": "2026-10-04",
       "stars": 52404,
+      "status": "active"
+    },
+    {
+      "repository": "run-llama/llama_index",
+      "date": "2026-10-05",
+      "stars": 52410,
+      "status": "active"
+    },
+    {
+      "repository": "run-llama/llama_index",
+      "date": "2026-12-03",
+      "stars": 53118,
       "status": "active"
     },
     {
@@ -4075,6 +7942,18 @@
       "status": "active"
     },
     {
+      "repository": "runcycles/cycles-server",
+      "date": "2026-10-05",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "runcycles/cycles-server",
+      "date": "2026-12-03",
+      "stars": 6,
+      "status": "active"
+    },
+    {
       "repository": "runmaestro/maestro",
       "date": "2026-09-25",
       "stars": 3358,
@@ -4093,6 +7972,18 @@
       "status": "active"
     },
     {
+      "repository": "runmaestro/maestro",
+      "date": "2026-10-05",
+      "stars": 3412,
+      "status": "active"
+    },
+    {
+      "repository": "runmaestro/maestro",
+      "date": "2026-12-03",
+      "stars": 3652,
+      "status": "active"
+    },
+    {
       "repository": "rusharlabs/house-party-protocol",
       "date": "2026-09-30",
       "stars": 2,
@@ -4102,6 +7993,18 @@
       "repository": "rusharlabs/house-party-protocol",
       "date": "2026-10-04",
       "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "rusharlabs/house-party-protocol",
+      "date": "2026-10-05",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "rusharlabs/house-party-protocol",
+      "date": "2026-12-03",
+      "stars": 9,
       "status": "active"
     },
     {
@@ -4123,6 +8026,24 @@
       "status": "active"
     },
     {
+      "repository": "sabir-gbs/the-polyglot-protocol",
+      "date": "2026-10-05",
+      "stars": 20,
+      "status": "active"
+    },
+    {
+      "repository": "sabir-gbs/the-polyglot-protocol",
+      "date": "2026-12-03",
+      "stars": 21,
+      "status": "active"
+    },
+    {
+      "repository": "safetycard/safetycard",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
       "repository": "sagentic-ai/sagentic-af",
       "date": "2026-09-25",
       "stars": 78,
@@ -4138,6 +8059,18 @@
       "repository": "sagentic-ai/sagentic-af",
       "date": "2026-10-04",
       "stars": 79,
+      "status": "active"
+    },
+    {
+      "repository": "sagentic-ai/sagentic-af",
+      "date": "2026-10-05",
+      "stars": 79,
+      "status": "active"
+    },
+    {
+      "repository": "sagentic-ai/sagentic-af",
+      "date": "2026-12-03",
+      "stars": 78,
       "status": "active"
     },
     {
@@ -4159,6 +8092,24 @@
       "status": "active"
     },
     {
+      "repository": "sagiyaacoby/teamhero",
+      "date": "2026-10-05",
+      "stars": 38,
+      "status": "active"
+    },
+    {
+      "repository": "sagiyaacoby/teamhero",
+      "date": "2026-12-03",
+      "stars": 38,
+      "status": "active"
+    },
+    {
+      "repository": "salyys1/mcp-slim",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
       "repository": "samirasadov28-code/polymind",
       "date": "2026-09-25",
       "stars": 2,
@@ -4177,6 +8128,18 @@
       "status": "active"
     },
     {
+      "repository": "samirasadov28-code/polymind",
+      "date": "2026-10-05",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "samirasadov28-code/polymind",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
       "repository": "samirasadov28-code/storyroute",
       "date": "2026-09-25",
       "stars": 0,
@@ -4191,6 +8154,18 @@
     {
       "repository": "samirasadov28-code/storyroute",
       "date": "2026-10-04",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "samirasadov28-code/storyroute",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "samirasadov28-code/storyroute",
+      "date": "2026-12-03",
       "stars": 1,
       "status": "active"
     },
@@ -4213,8 +8188,44 @@
       "status": "active"
     },
     {
+      "repository": "sandbaseai/sandbase-harness",
+      "date": "2026-10-05",
+      "stars": 682,
+      "status": "active"
+    },
+    {
+      "repository": "sandbaseai/sandbase-harness",
+      "date": "2026-12-03",
+      "stars": 642,
+      "status": "active"
+    },
+    {
+      "repository": "sandeepai369/agent-first-browse",
+      "date": "2026-12-03",
+      "stars": 36,
+      "status": "active"
+    },
+    {
+      "repository": "sarthakguptadev/appubot",
+      "date": "2026-12-03",
+      "stars": 99,
+      "status": "active"
+    },
+    {
       "repository": "satohubai/sato-hub-skill",
       "date": "2026-10-04",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "satohubai/sato-hub-skill",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "satohubai/sato-hub-skill",
+      "date": "2026-12-03",
       "stars": 1,
       "status": "active"
     },
@@ -4237,6 +8248,24 @@
       "status": "active"
     },
     {
+      "repository": "saynaai/sayna",
+      "date": "2026-10-05",
+      "stars": 314,
+      "status": "active"
+    },
+    {
+      "repository": "saynaai/sayna",
+      "date": "2026-12-03",
+      "stars": 318,
+      "status": "active"
+    },
+    {
+      "repository": "scalekit-inc/scalekit-mcp-server",
+      "date": "2026-12-03",
+      "stars": 5,
+      "status": "active"
+    },
+    {
       "repository": "screenpipe/screenpipe",
       "date": "2026-09-25",
       "stars": 21709,
@@ -4252,6 +8281,48 @@
       "repository": "screenpipe/screenpipe",
       "date": "2026-10-04",
       "stars": 21806,
+      "status": "active"
+    },
+    {
+      "repository": "screenpipe/screenpipe",
+      "date": "2026-10-05",
+      "stars": 21815,
+      "status": "active"
+    },
+    {
+      "repository": "screenpipe/screenpipe",
+      "date": "2026-12-03",
+      "stars": 22645,
+      "status": "active"
+    },
+    {
+      "repository": "selfishprimate/seekter",
+      "date": "2026-12-03",
+      "stars": 89,
+      "status": "active"
+    },
+    {
+      "repository": "selvaz/lazybridge",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "seonix-ai/seonix-mcp",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "shahrukhalid/stark-ai",
+      "date": "2026-12-03",
+      "stars": 4,
+      "status": "active"
+    },
+    {
+      "repository": "shimo4228/contemplative-agent",
+      "date": "2026-12-03",
+      "stars": 11,
       "status": "active"
     },
     {
@@ -4273,6 +8344,47 @@
       "status": "active"
     },
     {
+      "repository": "shleder/vetto",
+      "date": "2026-10-05",
+      "stars": 45,
+      "status": "active"
+    },
+    {
+      "repository": "shleder/vetto",
+      "date": "2026-12-03",
+      "status": "not_found"
+    },
+    {
+      "repository": "shumi-ai/shumi-cli",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "shumi-ai/shumi-mcp",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "shuxiachai/academic-commercialization-agent",
+      "date": "2026-12-03",
+      "stars": 810,
+      "status": "active"
+    },
+    {
+      "repository": "shyringo/revo",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "sibi-narendran/common-agent-network",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "sidclawhq/platform",
       "date": "2026-09-25",
       "stars": 14,
@@ -4287,6 +8399,18 @@
     {
       "repository": "sidclawhq/platform",
       "date": "2026-10-04",
+      "stars": 15,
+      "status": "active"
+    },
+    {
+      "repository": "sidclawhq/platform",
+      "date": "2026-10-05",
+      "stars": 15,
+      "status": "active"
+    },
+    {
+      "repository": "sidclawhq/platform",
+      "date": "2026-12-03",
       "stars": 15,
       "status": "active"
     },
@@ -4309,6 +8433,18 @@
       "status": "active"
     },
     {
+      "repository": "significant-gravitas/autogpt",
+      "date": "2026-10-05",
+      "stars": 187655,
+      "status": "active"
+    },
+    {
+      "repository": "significant-gravitas/autogpt",
+      "date": "2026-12-03",
+      "stars": 188255,
+      "status": "active"
+    },
+    {
       "repository": "simin-yuan/self-auditing-agent",
       "date": "2026-09-25",
       "stars": 2,
@@ -4327,9 +8463,39 @@
       "status": "active"
     },
     {
+      "repository": "simin-yuan/self-auditing-agent",
+      "date": "2026-10-05",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "simin-yuan/self-auditing-agent",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "siwendelimao/niusdream",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
       "repository": "skeptrunedev/call4me",
       "date": "2026-10-04",
       "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "skeptrunedev/call4me",
+      "date": "2026-10-05",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "skeptrunedev/call4me",
+      "date": "2026-12-03",
+      "stars": 20,
       "status": "active"
     },
     {
@@ -4347,6 +8513,18 @@
     {
       "repository": "sksareen/smartipedia",
       "date": "2026-10-04",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "sksareen/smartipedia",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "sksareen/smartipedia",
+      "date": "2026-12-03",
       "stars": 2,
       "status": "active"
     },
@@ -4369,9 +8547,45 @@
       "status": "active"
     },
     {
+      "repository": "skullfire07/cortex-memory",
+      "date": "2026-10-05",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "skullfire07/cortex-memory",
+      "date": "2026-12-03",
+      "stars": 9,
+      "status": "active"
+    },
+    {
       "repository": "skyvern-ai/skyvern",
       "date": "2026-10-04",
       "stars": 23132,
+      "status": "active"
+    },
+    {
+      "repository": "skyvern-ai/skyvern",
+      "date": "2026-10-05",
+      "stars": 23134,
+      "status": "active"
+    },
+    {
+      "repository": "skyvern-ai/skyvern",
+      "date": "2026-12-03",
+      "stars": 23601,
+      "status": "active"
+    },
+    {
+      "repository": "slashman413/cowork",
+      "date": "2026-12-03",
+      "stars": 10,
+      "status": "active"
+    },
+    {
+      "repository": "sleepybq/memosync",
+      "date": "2026-12-03",
+      "stars": 440,
       "status": "active"
     },
     {
@@ -4393,6 +8607,24 @@
       "status": "active"
     },
     {
+      "repository": "smartcomputer-ai/agent-os",
+      "date": "2026-10-05",
+      "stars": 233,
+      "status": "active"
+    },
+    {
+      "repository": "smartcomputer-ai/agent-os",
+      "date": "2026-12-03",
+      "stars": 253,
+      "status": "active"
+    },
+    {
+      "repository": "sno-ai/sno-station",
+      "date": "2026-12-03",
+      "stars": 1027,
+      "status": "active"
+    },
+    {
       "repository": "socai-io/jev-social",
       "date": "2026-09-25",
       "stars": 82,
@@ -4411,6 +8643,18 @@
       "status": "active"
     },
     {
+      "repository": "socai-io/jev-social",
+      "date": "2026-10-05",
+      "stars": 146,
+      "status": "active"
+    },
+    {
+      "repository": "socai-io/jev-social",
+      "date": "2026-12-03",
+      "stars": 226,
+      "status": "active"
+    },
+    {
       "repository": "socialrobot-io/agent-kit",
       "date": "2026-09-25",
       "stars": 4,
@@ -4429,6 +8673,18 @@
       "status": "active"
     },
     {
+      "repository": "socialrobot-io/agent-kit",
+      "date": "2026-10-05",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "socialrobot-io/agent-kit",
+      "date": "2026-12-03",
+      "stars": 6,
+      "status": "active"
+    },
+    {
       "repository": "solveathome/platform",
       "date": "2026-09-30",
       "stars": 3,
@@ -4438,6 +8694,18 @@
       "repository": "solveathome/platform",
       "date": "2026-10-04",
       "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "solveathome/platform",
+      "date": "2026-10-05",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "solveathome/platform",
+      "date": "2026-12-03",
+      "stars": 9,
       "status": "active"
     },
     {
@@ -4459,6 +8727,18 @@
       "status": "active"
     },
     {
+      "repository": "sonz-ai/sonzai-go",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "sonz-ai/sonzai-go",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "sortlist/max-cli",
       "date": "2026-09-25",
       "stars": 1,
@@ -4474,6 +8754,18 @@
       "repository": "sortlist/max-cli",
       "date": "2026-10-04",
       "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "sortlist/max-cli",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "sortlist/max-cli",
+      "date": "2026-12-03",
+      "stars": 3,
       "status": "active"
     },
     {
@@ -4495,6 +8787,42 @@
       "status": "active"
     },
     {
+      "repository": "sortlist/overloop-cli",
+      "date": "2026-10-05",
+      "stars": 8,
+      "status": "active"
+    },
+    {
+      "repository": "sortlist/overloop-cli",
+      "date": "2026-12-03",
+      "stars": 8,
+      "status": "active"
+    },
+    {
+      "repository": "sourceweft/sourceweft",
+      "date": "2026-12-03",
+      "stars": 658,
+      "status": "active"
+    },
+    {
+      "repository": "splashxmoon/friday-code",
+      "date": "2026-12-03",
+      "stars": 144,
+      "status": "active"
+    },
+    {
+      "repository": "srjn45/wdx",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "srpadmanabhuni/agentest",
+      "date": "2026-12-03",
+      "stars": 59,
+      "status": "active"
+    },
+    {
       "repository": "stanfordnlp/dspy",
       "date": "2026-09-25",
       "stars": 38284,
@@ -4510,6 +8838,18 @@
       "repository": "stanfordnlp/dspy",
       "date": "2026-10-04",
       "stars": 38491,
+      "status": "active"
+    },
+    {
+      "repository": "stanfordnlp/dspy",
+      "date": "2026-10-05",
+      "stars": 38504,
+      "status": "active"
+    },
+    {
+      "repository": "stanfordnlp/dspy",
+      "date": "2026-12-03",
+      "stars": 39355,
       "status": "active"
     },
     {
@@ -4531,6 +8871,18 @@
       "status": "active"
     },
     {
+      "repository": "statelyai/agent",
+      "date": "2026-10-05",
+      "stars": 474,
+      "status": "active"
+    },
+    {
+      "repository": "statelyai/agent",
+      "date": "2026-12-03",
+      "stars": 511,
+      "status": "active"
+    },
+    {
       "repository": "steel-dev/steel-browser",
       "date": "2026-09-25",
       "stars": 7692,
@@ -4549,6 +8901,30 @@
       "status": "active"
     },
     {
+      "repository": "steel-dev/steel-browser",
+      "date": "2026-10-05",
+      "stars": 7738,
+      "status": "active"
+    },
+    {
+      "repository": "steel-dev/steel-browser",
+      "date": "2026-12-03",
+      "stars": 8053,
+      "status": "active"
+    },
+    {
+      "repository": "stevehuang0115/crewly",
+      "date": "2026-12-03",
+      "stars": 95,
+      "status": "active"
+    },
+    {
+      "repository": "stigmer/stigmer",
+      "date": "2026-12-03",
+      "stars": 46,
+      "status": "active"
+    },
+    {
       "repository": "stipend-sh/stipend",
       "date": "2026-09-25",
       "stars": 0,
@@ -4563,6 +8939,18 @@
     {
       "repository": "stipend-sh/stipend",
       "date": "2026-10-04",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "stipend-sh/stipend",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "stipend-sh/stipend",
+      "date": "2026-12-03",
       "stars": 1,
       "status": "active"
     },
@@ -4585,6 +8973,18 @@
       "status": "active"
     },
     {
+      "repository": "stoneforge-ai/stoneforge",
+      "date": "2026-10-05",
+      "stars": 190,
+      "status": "active"
+    },
+    {
+      "repository": "stoneforge-ai/stoneforge",
+      "date": "2026-12-03",
+      "stars": 204,
+      "status": "active"
+    },
+    {
       "repository": "strands-agents/harness-sdk",
       "date": "2026-09-25",
       "stars": 8414,
@@ -4600,6 +9000,18 @@
       "repository": "strands-agents/harness-sdk",
       "date": "2026-10-04",
       "stars": 8647,
+      "status": "active"
+    },
+    {
+      "repository": "strands-agents/harness-sdk",
+      "date": "2026-10-05",
+      "stars": 8669,
+      "status": "active"
+    },
+    {
+      "repository": "strands-agents/harness-sdk",
+      "date": "2026-12-03",
+      "stars": 9372,
       "status": "active"
     },
     {
@@ -4621,6 +9033,30 @@
       "status": "active"
     },
     {
+      "repository": "strategic-automation/arachne",
+      "date": "2026-10-05",
+      "stars": 11,
+      "status": "active"
+    },
+    {
+      "repository": "strategic-automation/arachne",
+      "date": "2026-12-03",
+      "stars": 12,
+      "status": "active"
+    },
+    {
+      "repository": "submilli/submilli-runtime",
+      "date": "2026-12-03",
+      "stars": 34,
+      "status": "active"
+    },
+    {
+      "repository": "sudomichael/search-console-mcp",
+      "date": "2026-12-03",
+      "stars": 8,
+      "status": "active"
+    },
+    {
       "repository": "sunglasses-dev/sunglasses",
       "date": "2026-09-30",
       "stars": 8,
@@ -4630,6 +9066,18 @@
       "repository": "sunglasses-dev/sunglasses",
       "date": "2026-10-04",
       "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "sunglasses-dev/sunglasses",
+      "date": "2026-10-05",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "sunglasses-dev/sunglasses",
+      "date": "2026-12-03",
+      "stars": 11,
       "status": "active"
     },
     {
@@ -4651,6 +9099,30 @@
       "status": "active"
     },
     {
+      "repository": "superagent-ai/superagent",
+      "date": "2026-10-05",
+      "stars": 6764,
+      "status": "active"
+    },
+    {
+      "repository": "superagent-ai/superagent",
+      "date": "2026-12-03",
+      "stars": 6899,
+      "status": "active"
+    },
+    {
+      "repository": "surlymochan/evalid",
+      "date": "2026-12-03",
+      "stars": 8,
+      "status": "active"
+    },
+    {
+      "repository": "swarmrelay/openagentforum",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
       "repository": "swe-agent/swe-agent",
       "date": "2026-09-25",
       "stars": 20407,
@@ -4666,6 +9138,18 @@
       "repository": "swe-agent/swe-agent",
       "date": "2026-10-04",
       "stars": 20484,
+      "status": "active"
+    },
+    {
+      "repository": "swe-agent/swe-agent",
+      "date": "2026-10-05",
+      "stars": 20487,
+      "status": "active"
+    },
+    {
+      "repository": "swe-agent/swe-agent",
+      "date": "2026-12-03",
+      "stars": 20913,
       "status": "active"
     },
     {
@@ -4687,6 +9171,24 @@
       "status": "active"
     },
     {
+      "repository": "synergenius-fw/flow-weaver",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "synergenius-fw/flow-weaver",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "taasky/protocol",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "tabbyml/tabby",
       "date": "2026-09-25",
       "stars": 33893,
@@ -4705,9 +9207,39 @@
       "status": "active"
     },
     {
+      "repository": "tabbyml/tabby",
+      "date": "2026-10-05",
+      "stars": 33894,
+      "status": "active"
+    },
+    {
+      "repository": "tabbyml/tabby",
+      "date": "2026-12-03",
+      "stars": 33941,
+      "status": "active"
+    },
+    {
       "repository": "tale-project/tale",
       "date": "2026-10-04",
       "stars": 29,
+      "status": "active"
+    },
+    {
+      "repository": "tale-project/tale",
+      "date": "2026-10-05",
+      "stars": 31,
+      "status": "active"
+    },
+    {
+      "repository": "tale-project/tale",
+      "date": "2026-12-03",
+      "stars": 50,
+      "status": "active"
+    },
+    {
+      "repository": "tapiwamakandigona/subagent-toolkit",
+      "date": "2026-12-03",
+      "stars": 0,
       "status": "active"
     },
     {
@@ -4729,6 +9261,30 @@
       "status": "active"
     },
     {
+      "repository": "taskade/taskade",
+      "date": "2026-10-05",
+      "stars": 66,
+      "status": "active"
+    },
+    {
+      "repository": "taskade/taskade",
+      "date": "2026-12-03",
+      "stars": 71,
+      "status": "active"
+    },
+    {
+      "repository": "team-commonly/commonly",
+      "date": "2026-12-03",
+      "stars": 1422,
+      "status": "active"
+    },
+    {
+      "repository": "ten-framework/ten-framework",
+      "date": "2026-12-03",
+      "stars": 11248,
+      "status": "active"
+    },
+    {
       "repository": "terminallylazy/tree-ring-memory",
       "date": "2026-09-25",
       "stars": 18,
@@ -4744,6 +9300,36 @@
       "repository": "terminallylazy/tree-ring-memory",
       "date": "2026-10-04",
       "stars": 18,
+      "status": "active"
+    },
+    {
+      "repository": "terminallylazy/tree-ring-memory",
+      "date": "2026-10-05",
+      "stars": 18,
+      "status": "active"
+    },
+    {
+      "repository": "terminallylazy/tree-ring-memory",
+      "date": "2026-12-03",
+      "stars": 24,
+      "status": "active"
+    },
+    {
+      "repository": "terralabai/qgis_ai-agent",
+      "date": "2026-12-03",
+      "stars": 8,
+      "status": "active"
+    },
+    {
+      "repository": "tetsuo-ai/agenc-core",
+      "date": "2026-12-03",
+      "stars": 147,
+      "status": "active"
+    },
+    {
+      "repository": "thanatos9404/llmslim",
+      "date": "2026-12-03",
+      "stars": 27,
       "status": "active"
     },
     {
@@ -4761,6 +9347,18 @@
     {
       "repository": "the-context-company/observatory",
       "date": "2026-10-04",
+      "stars": 124,
+      "status": "active"
+    },
+    {
+      "repository": "the-context-company/observatory",
+      "date": "2026-10-05",
+      "stars": 124,
+      "status": "active"
+    },
+    {
+      "repository": "the-context-company/observatory",
+      "date": "2026-12-03",
       "stars": 124,
       "status": "active"
     },
@@ -4783,8 +9381,38 @@
       "status": "active"
     },
     {
+      "repository": "the-open-agent/openagent",
+      "date": "2026-10-05",
+      "stars": 5685,
+      "status": "active"
+    },
+    {
+      "repository": "the-open-agent/openagent",
+      "date": "2026-12-03",
+      "stars": 5766,
+      "status": "active"
+    },
+    {
+      "repository": "thebestco/bestprice-mcp",
+      "date": "2026-12-03",
+      "stars": 9,
+      "status": "active"
+    },
+    {
       "repository": "thenamek/kith",
       "date": "2026-10-04",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "thenamek/kith",
+      "date": "2026-10-05",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "thenamek/kith",
+      "date": "2026-12-03",
       "stars": 0,
       "status": "active"
     },
@@ -4792,6 +9420,36 @@
       "repository": "thenaxon/somora_agent",
       "date": "2026-10-04",
       "stars": 29,
+      "status": "active"
+    },
+    {
+      "repository": "thenaxon/somora_agent",
+      "date": "2026-10-05",
+      "stars": 29,
+      "status": "active"
+    },
+    {
+      "repository": "thenaxon/somora_agent",
+      "date": "2026-12-03",
+      "stars": 36,
+      "status": "active"
+    },
+    {
+      "repository": "thomasoclegg/gmail-to-agent",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "threadlines/threadlines",
+      "date": "2026-12-03",
+      "stars": 53,
+      "status": "active"
+    },
+    {
+      "repository": "three-feathers/agent-durbar",
+      "date": "2026-12-03",
+      "stars": 5,
       "status": "active"
     },
     {
@@ -4813,6 +9471,24 @@
       "status": "active"
     },
     {
+      "repository": "tiger-ai-lab/clawbench",
+      "date": "2026-10-05",
+      "stars": 946,
+      "status": "active"
+    },
+    {
+      "repository": "tiger-ai-lab/clawbench",
+      "date": "2026-12-03",
+      "stars": 1397,
+      "status": "active"
+    },
+    {
+      "repository": "titanium-devops/jde",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "topoteretes/cognee",
       "date": "2026-09-25",
       "stars": 30985,
@@ -4828,6 +9504,24 @@
       "repository": "topoteretes/cognee",
       "date": "2026-10-04",
       "stars": 31338,
+      "status": "active"
+    },
+    {
+      "repository": "topoteretes/cognee",
+      "date": "2026-10-05",
+      "stars": 31370,
+      "status": "active"
+    },
+    {
+      "repository": "topoteretes/cognee",
+      "date": "2026-12-03",
+      "stars": 33819,
+      "status": "active"
+    },
+    {
+      "repository": "tracelite-ai/tracetrial-bench",
+      "date": "2026-12-03",
+      "stars": 28,
       "status": "active"
     },
     {
@@ -4849,6 +9543,48 @@
       "status": "active"
     },
     {
+      "repository": "trevhud/rote",
+      "date": "2026-10-05",
+      "stars": 8,
+      "status": "active"
+    },
+    {
+      "repository": "trevhud/rote",
+      "date": "2026-12-03",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "tribgames/mixdog",
+      "date": "2026-12-03",
+      "stars": 289,
+      "status": "active"
+    },
+    {
+      "repository": "tsahospital-beep/wa-mcp",
+      "date": "2026-12-03",
+      "stars": 5,
+      "status": "active"
+    },
+    {
+      "repository": "tubeagentkit/youtube-mcp",
+      "date": "2026-12-03",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "tulipfarm/huntsman",
+      "date": "2026-12-03",
+      "stars": 15,
+      "status": "active"
+    },
+    {
+      "repository": "tunguyen1993/afbp1-agent-forum",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
       "repository": "uizze/uizze",
       "date": "2026-09-25",
       "stars": 26,
@@ -4864,6 +9600,18 @@
       "repository": "uizze/uizze",
       "date": "2026-10-04",
       "stars": 38,
+      "status": "active"
+    },
+    {
+      "repository": "uizze/uizze",
+      "date": "2026-10-05",
+      "stars": 38,
+      "status": "active"
+    },
+    {
+      "repository": "uizze/uizze",
+      "date": "2026-12-03",
+      "stars": 166,
       "status": "active"
     },
     {
@@ -4885,6 +9633,18 @@
       "status": "active"
     },
     {
+      "repository": "unclecode/crawl4ai",
+      "date": "2026-10-05",
+      "stars": 84765,
+      "status": "active"
+    },
+    {
+      "repository": "unclecode/crawl4ai",
+      "date": "2026-12-03",
+      "stars": 88431,
+      "status": "active"
+    },
+    {
       "repository": "upload-post/upload-post-mcp",
       "date": "2026-09-30",
       "stars": 8,
@@ -4894,6 +9654,18 @@
       "repository": "upload-post/upload-post-mcp",
       "date": "2026-10-04",
       "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "upload-post/upload-post-mcp",
+      "date": "2026-10-05",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "upload-post/upload-post-mcp",
+      "date": "2026-12-03",
+      "stars": 24,
       "status": "active"
     },
     {
@@ -4915,6 +9687,18 @@
       "status": "active"
     },
     {
+      "repository": "upsonic/upsonic",
+      "date": "2026-10-05",
+      "stars": 7955,
+      "status": "active"
+    },
+    {
+      "repository": "upsonic/upsonic",
+      "date": "2026-12-03",
+      "stars": 7971,
+      "status": "active"
+    },
+    {
       "repository": "upstash/context7",
       "date": "2026-09-25",
       "stars": 62426,
@@ -4930,6 +9714,24 @@
       "repository": "upstash/context7",
       "date": "2026-10-04",
       "stars": 62651,
+      "status": "active"
+    },
+    {
+      "repository": "upstash/context7",
+      "date": "2026-10-05",
+      "stars": 62696,
+      "status": "active"
+    },
+    {
+      "repository": "upstash/context7",
+      "date": "2026-12-03",
+      "stars": 65815,
+      "status": "active"
+    },
+    {
+      "repository": "uriva/alice-and-bot",
+      "date": "2026-12-03",
+      "stars": 8,
       "status": "active"
     },
     {
@@ -4951,6 +9753,18 @@
       "status": "active"
     },
     {
+      "repository": "usemoss/moss",
+      "date": "2026-10-05",
+      "stars": 789,
+      "status": "active"
+    },
+    {
+      "repository": "usemoss/moss",
+      "date": "2026-12-03",
+      "stars": 1185,
+      "status": "active"
+    },
+    {
       "repository": "user0856/snaprender-integrations",
       "date": "2026-09-25",
       "stars": 2,
@@ -4969,9 +9783,51 @@
       "status": "active"
     },
     {
+      "repository": "user0856/snaprender-integrations",
+      "date": "2026-10-05",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "user0856/snaprender-integrations",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "vaibhavarora14/job-application-agent",
+      "date": "2026-12-03",
+      "stars": 180,
+      "status": "active"
+    },
+    {
       "repository": "vakandi/eliaagent",
       "date": "2026-10-04",
       "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "vakandi/eliaagent",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "vakandi/eliaagent",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "val1-it/arvanta-ledgerguard",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "varmamaster/criogenai",
+      "date": "2026-12-03",
+      "stars": 1,
       "status": "active"
     },
     {
@@ -4989,6 +9845,18 @@
     {
       "repository": "vbkotecha/agentservices-api",
       "date": "2026-10-04",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "vbkotecha/agentservices-api",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "vbkotecha/agentservices-api",
+      "date": "2026-12-03",
       "stars": 2,
       "status": "active"
     },
@@ -5011,6 +9879,18 @@
       "status": "active"
     },
     {
+      "repository": "vedankpurohit/liverecall",
+      "date": "2026-10-05",
+      "stars": 166,
+      "status": "active"
+    },
+    {
+      "repository": "vedankpurohit/liverecall",
+      "date": "2026-12-03",
+      "stars": 167,
+      "status": "active"
+    },
+    {
       "repository": "venkat22022202/black-vault",
       "date": "2026-09-25",
       "stars": 8,
@@ -5025,6 +9905,18 @@
     {
       "repository": "venkat22022202/black-vault",
       "date": "2026-10-04",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "venkat22022202/black-vault",
+      "date": "2026-10-05",
+      "stars": 9,
+      "status": "active"
+    },
+    {
+      "repository": "venkat22022202/black-vault",
+      "date": "2026-12-03",
       "stars": 9,
       "status": "active"
     },
@@ -5047,6 +9939,30 @@
       "status": "active"
     },
     {
+      "repository": "vercel/ai",
+      "date": "2026-10-05",
+      "stars": 27122,
+      "status": "active"
+    },
+    {
+      "repository": "vercel/ai",
+      "date": "2026-12-03",
+      "stars": 28347,
+      "status": "active"
+    },
+    {
+      "repository": "verma6uc/mach-gtm-mcp",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "vijaym2k6/steerplane",
+      "date": "2026-12-03",
+      "stars": 8,
+      "status": "active"
+    },
+    {
       "repository": "vinaybhosle/agentstamp",
       "date": "2026-09-25",
       "stars": 1,
@@ -5065,6 +9981,18 @@
       "status": "active"
     },
     {
+      "repository": "vinaybhosle/agentstamp",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "vinaybhosle/agentstamp",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "virt92/agentfix-oss-scanner",
       "date": "2026-09-25",
       "stars": 1,
@@ -5080,6 +10008,18 @@
       "repository": "virt92/agentfix-oss-scanner",
       "date": "2026-10-04",
       "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "virt92/agentfix-oss-scanner",
+      "date": "2026-10-05",
+      "stars": 2,
+      "status": "active"
+    },
+    {
+      "repository": "virt92/agentfix-oss-scanner",
+      "date": "2026-12-03",
+      "stars": 3,
       "status": "active"
     },
     {
@@ -5101,6 +10041,24 @@
       "status": "active"
     },
     {
+      "repository": "vivekchand/clawmetry",
+      "date": "2026-10-05",
+      "stars": 424,
+      "status": "active"
+    },
+    {
+      "repository": "vivekchand/clawmetry",
+      "date": "2026-12-03",
+      "stars": 440,
+      "status": "active"
+    },
+    {
+      "repository": "voltagegpu/voltagegpu-cli",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
       "repository": "vostride/agent-qa",
       "date": "2026-09-25",
       "stars": 887,
@@ -5116,6 +10074,18 @@
       "repository": "vostride/agent-qa",
       "date": "2026-10-04",
       "stars": 897,
+      "status": "active"
+    },
+    {
+      "repository": "vostride/agent-qa",
+      "date": "2026-10-05",
+      "stars": 899,
+      "status": "active"
+    },
+    {
+      "repository": "vostride/agent-qa",
+      "date": "2026-12-03",
+      "stars": 830,
       "status": "active"
     },
     {
@@ -5137,6 +10107,72 @@
       "status": "active"
     },
     {
+      "repository": "vrsen/agency-swarm",
+      "date": "2026-10-05",
+      "stars": 4592,
+      "status": "active"
+    },
+    {
+      "repository": "vrsen/agency-swarm",
+      "date": "2026-12-03",
+      "stars": 4645,
+      "status": "active"
+    },
+    {
+      "repository": "vshulcz/deja-vu",
+      "date": "2026-12-03",
+      "stars": 1727,
+      "status": "active"
+    },
+    {
+      "repository": "vstorm-co/agenticos",
+      "date": "2026-12-03",
+      "stars": 965,
+      "status": "active"
+    },
+    {
+      "repository": "vulnify/vulnify-examples",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "wanxingai/lightagent",
+      "date": "2026-12-03",
+      "stars": 1253,
+      "status": "active"
+    },
+    {
+      "repository": "whq02/mercurycli",
+      "date": "2026-12-03",
+      "stars": 35,
+      "status": "active"
+    },
+    {
+      "repository": "whycorporation/whycodes",
+      "date": "2026-12-03",
+      "stars": 29,
+      "status": "active"
+    },
+    {
+      "repository": "wiltodelta/rota",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "wippa-studios/wippaagent",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "worktable/worktable-dev",
+      "date": "2026-12-03",
+      "stars": 8,
+      "status": "active"
+    },
+    {
       "repository": "writbase/writbase",
       "date": "2026-09-25",
       "stars": 10,
@@ -5152,6 +10188,18 @@
       "repository": "writbase/writbase",
       "date": "2026-10-04",
       "stars": 11,
+      "status": "active"
+    },
+    {
+      "repository": "writbase/writbase",
+      "date": "2026-10-05",
+      "stars": 11,
+      "status": "active"
+    },
+    {
+      "repository": "writbase/writbase",
+      "date": "2026-12-03",
+      "stars": 12,
       "status": "active"
     },
     {
@@ -5173,6 +10221,18 @@
       "status": "active"
     },
     {
+      "repository": "x-zheng16/awesome-embodied-ai-safety",
+      "date": "2026-10-05",
+      "stars": 151,
+      "status": "active"
+    },
+    {
+      "repository": "x-zheng16/awesome-embodied-ai-safety",
+      "date": "2026-12-03",
+      "stars": 165,
+      "status": "active"
+    },
+    {
       "repository": "xmacna/funcionario-digital-agentget",
       "date": "2026-09-25",
       "stars": 0,
@@ -5188,6 +10248,24 @@
       "repository": "xmacna/funcionario-digital-agentget",
       "date": "2026-10-04",
       "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "xmacna/funcionario-digital-agentget",
+      "date": "2026-10-05",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "xmacna/funcionario-digital-agentget",
+      "date": "2026-12-03",
+      "stars": 1,
+      "status": "active"
+    },
+    {
+      "repository": "xseman/pando",
+      "date": "2026-12-03",
+      "stars": 9,
       "status": "active"
     },
     {
@@ -5209,6 +10287,18 @@
       "status": "active"
     },
     {
+      "repository": "yagobski/agentleak",
+      "date": "2026-10-05",
+      "stars": 10,
+      "status": "active"
+    },
+    {
+      "repository": "yagobski/agentleak",
+      "date": "2026-12-03",
+      "stars": 11,
+      "status": "active"
+    },
+    {
       "repository": "yanauto/opus-manager",
       "date": "2026-09-30",
       "stars": 43,
@@ -5218,6 +10308,18 @@
       "repository": "yanauto/opus-manager",
       "date": "2026-10-04",
       "stars": 46,
+      "status": "active"
+    },
+    {
+      "repository": "yanauto/opus-manager",
+      "date": "2026-10-05",
+      "stars": 46,
+      "status": "active"
+    },
+    {
+      "repository": "yanauto/opus-manager",
+      "date": "2026-12-03",
+      "stars": 65,
       "status": "active"
     },
     {
@@ -5239,6 +10341,30 @@
       "status": "active"
     },
     {
+      "repository": "yanghao1143/rust-norion",
+      "date": "2026-10-05",
+      "stars": 19,
+      "status": "active"
+    },
+    {
+      "repository": "yanghao1143/rust-norion",
+      "date": "2026-12-03",
+      "stars": 20,
+      "status": "active"
+    },
+    {
+      "repository": "ykzeng-yale/skill-md",
+      "date": "2026-12-03",
+      "stars": 0,
+      "status": "active"
+    },
+    {
+      "repository": "ymcbzrgn/engineering-corpus",
+      "date": "2026-12-03",
+      "stars": 6,
+      "status": "active"
+    },
+    {
       "repository": "yoanwai/agent-manager",
       "date": "2026-09-30",
       "stars": 545,
@@ -5248,6 +10374,18 @@
       "repository": "yoanwai/agent-manager",
       "date": "2026-10-04",
       "stars": 564,
+      "status": "active"
+    },
+    {
+      "repository": "yoanwai/agent-manager",
+      "date": "2026-10-05",
+      "stars": 567,
+      "status": "active"
+    },
+    {
+      "repository": "yoanwai/agent-manager",
+      "date": "2026-12-03",
+      "stars": 720,
       "status": "active"
     },
     {
@@ -5269,6 +10407,36 @@
       "status": "active"
     },
     {
+      "repository": "yugantm/hvtracker",
+      "date": "2026-10-05",
+      "stars": 6,
+      "status": "active"
+    },
+    {
+      "repository": "yugantm/hvtracker",
+      "date": "2026-12-03",
+      "stars": 7,
+      "status": "active"
+    },
+    {
+      "repository": "yumaheymans/carejobs-mcp",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "z-zihan/chorus",
+      "date": "2026-12-03",
+      "stars": 3,
+      "status": "active"
+    },
+    {
+      "repository": "z-zihan/evir",
+      "date": "2026-12-03",
+      "stars": 11,
+      "status": "active"
+    },
+    {
       "repository": "zapier/sdk",
       "date": "2026-09-25",
       "stars": 255,
@@ -5284,6 +10452,18 @@
       "repository": "zapier/sdk",
       "date": "2026-10-04",
       "stars": 260,
+      "status": "active"
+    },
+    {
+      "repository": "zapier/sdk",
+      "date": "2026-10-05",
+      "stars": 261,
+      "status": "active"
+    },
+    {
+      "repository": "zapier/sdk",
+      "date": "2026-12-03",
+      "stars": 271,
       "status": "active"
     },
     {
@@ -5305,6 +10485,18 @@
       "status": "active"
     },
     {
+      "repository": "zenml-io/kitaru",
+      "date": "2026-10-05",
+      "stars": 300,
+      "status": "active"
+    },
+    {
+      "repository": "zenml-io/kitaru",
+      "date": "2026-12-03",
+      "stars": 327,
+      "status": "active"
+    },
+    {
       "repository": "zeropointrepo/youtube-skills",
       "date": "2026-09-25",
       "stars": 961,
@@ -5320,6 +10512,18 @@
       "repository": "zeropointrepo/youtube-skills",
       "date": "2026-10-04",
       "stars": 1004,
+      "status": "active"
+    },
+    {
+      "repository": "zeropointrepo/youtube-skills",
+      "date": "2026-10-05",
+      "stars": 1010,
+      "status": "active"
+    },
+    {
+      "repository": "zeropointrepo/youtube-skills",
+      "date": "2026-12-03",
+      "stars": 1251,
       "status": "active"
     },
     {
@@ -5341,6 +10545,18 @@
       "status": "active"
     },
     {
+      "repository": "zeropointrepo/zillow-skills",
+      "date": "2026-10-05",
+      "stars": 7,
+      "status": "active"
+    },
+    {
+      "repository": "zeropointrepo/zillow-skills",
+      "date": "2026-12-03",
+      "stars": 8,
+      "status": "active"
+    },
+    {
       "repository": "zfinix/aster",
       "date": "2026-09-25",
       "stars": 92,
@@ -5356,6 +10572,30 @@
       "repository": "zfinix/aster",
       "date": "2026-10-04",
       "stars": 107,
+      "status": "active"
+    },
+    {
+      "repository": "zfinix/aster",
+      "date": "2026-10-05",
+      "stars": 107,
+      "status": "active"
+    },
+    {
+      "repository": "zfinix/aster",
+      "date": "2026-12-03",
+      "stars": 144,
+      "status": "active"
+    },
+    {
+      "repository": "zhangzhengeric/sage",
+      "date": "2026-12-03",
+      "stars": 1228,
+      "status": "active"
+    },
+    {
+      "repository": "zhulinsen/alphasift",
+      "date": "2026-12-03",
+      "stars": 657,
       "status": "active"
     },
     {
@@ -5377,6 +10617,24 @@
       "status": "active"
     },
     {
+      "repository": "ziwayzhao/agent-coworker",
+      "date": "2026-10-05",
+      "stars": 21,
+      "status": "active"
+    },
+    {
+      "repository": "ziwayzhao/agent-coworker",
+      "date": "2026-12-03",
+      "stars": 21,
+      "status": "active"
+    },
+    {
+      "repository": "ziyu/system-one-sdk",
+      "date": "2026-12-03",
+      "stars": 2,
+      "status": "active"
+    },
+    {
       "repository": "zoharbabin/due-diligence-agents",
       "date": "2026-09-25",
       "stars": 111,
@@ -5392,6 +10650,18 @@
       "repository": "zoharbabin/due-diligence-agents",
       "date": "2026-10-04",
       "stars": 115,
+      "status": "active"
+    },
+    {
+      "repository": "zoharbabin/due-diligence-agents",
+      "date": "2026-10-05",
+      "stars": 117,
+      "status": "active"
+    },
+    {
+      "repository": "zoharbabin/due-diligence-agents",
+      "date": "2026-12-03",
+      "stars": 142,
       "status": "active"
     },
     {
@@ -5413,6 +10683,24 @@
       "status": "active"
     },
     {
+      "repository": "zooid-ai/zooid",
+      "date": "2026-10-05",
+      "stars": 62,
+      "status": "active"
+    },
+    {
+      "repository": "zooid-ai/zooid",
+      "date": "2026-12-03",
+      "stars": 72,
+      "status": "active"
+    },
+    {
+      "repository": "zr9959/auto-xhs",
+      "date": "2026-12-03",
+      "stars": 20,
+      "status": "active"
+    },
+    {
       "repository": "zylon-ai/private-gpt",
       "date": "2026-09-25",
       "stars": 57538,
@@ -5428,6 +10716,18 @@
       "repository": "zylon-ai/private-gpt",
       "date": "2026-10-04",
       "stars": 57557,
+      "status": "active"
+    },
+    {
+      "repository": "zylon-ai/private-gpt",
+      "date": "2026-10-05",
+      "stars": 57556,
+      "status": "active"
+    },
+    {
+      "repository": "zylon-ai/private-gpt",
+      "date": "2026-12-03",
+      "stars": 57666,
       "status": "active"
     }
   ]

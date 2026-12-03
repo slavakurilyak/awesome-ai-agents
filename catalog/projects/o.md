@@ -22,6 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### O9-RD-MAO-Governance
 <div><a href="https://github.com/Over9rowth/O9-RD-MAO-Governance"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Over9rowth/O9-RD-MAO-Governance"><img src="https://img.shields.io/github/stars/Over9rowth/O9-RD-MAO-Governance?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Over9rowth">@Over9rowth</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/910">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/910">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Over9rowth">@Over9rowth</a></p>
+<p>⭐ 55 stars</p>
 <p>🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A CLI and workflow specification for coordinating software engineering agents. It checks stage transitions, validates baseline hashes, and guides review and quality assurance.</p>
@@ -32,7 +33,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Observatory by The Context Company
 <div><a href="https://github.com/The-Context-Company/observatory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/The-Context-Company/observatory"><img src="https://img.shields.io/github/stars/The-Context-Company/observatory?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/The-Context-Company">@The-Context-Company</a></p>
-<p>⭐ 124 stars · Growth: 9d +1 stars (+0.8%)</p>
+<p>⭐ 124 stars</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>Observatory provides TypeScript and Python OpenTelemetry packages for instrumenting LLM and agent frameworks, plus a local widget for viewing traces. Integrations include Vercel AI SDK, Claude Agent SDK, LangChain, Mastra, OpenClaw, CrewAI, Agno, and LiteLLM.</p>
@@ -45,7 +46,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Octomind
 <div><a href="https://github.com/Muvon/octomind"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Muvon/octomind"><img src="https://img.shields.io/github/stars/Muvon/octomind?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/donhardman">@donhardman</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/234">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/471">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Muvon">@Muvon</a></p>
-<p>⭐ 148 stars · Growth: 9d +4 stars (+2.8%)</p>
+<p>⭐ 658 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>A Rust CLI-first AI agent runtime that uses model providers and MCP tools to work with files, code, and shell, with interactive, piped, daemon, WebSocket, and ACP modes.</p>
@@ -56,6 +57,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Oh My Hermes
 <div><a href="https://github.com/rlaope/oh-my-hermes"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rlaope/oh-my-hermes"><img src="https://img.shields.io/github/stars/rlaope/oh-my-hermes?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/frirenai">@frirenai</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/830">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rlaope">@rlaope</a></p>
+<p>⭐ 6,266 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A desktop workbench for running Hermes agent sessions, coordinating concurrent work, and restoring terminal sessions.</p>
@@ -67,6 +69,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Oh My Phone Use
 <div><a href="https://github.com/getGate/oh-my-phone-use"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/getGate/oh-my-phone-use"><img src="https://img.shields.io/github/stars/getGate/oh-my-phone-use?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/1021ju">@1021ju</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/761">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/getGate">@getGate</a></p>
+<p>⭐ 20 stars</p>
 <p>🔌 MCP Servers | 📱 Mobile-Friendly Frameworks</p>
 
 <p>A hardware-backed tool that lets agents operate an iPhone and inspect screen state through a local control server.</p>
@@ -78,7 +81,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OIXA Protocol
 <div><a href="https://github.com/ivoshemi-sys/oixa-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ivoshemi-sys/oixa-protocol"><img src="https://img.shields.io/github/stars/ivoshemi-sys/oixa-protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ivoshemi-sys">@ivoshemi-sys</a></p>
-<p>⭐ 2 stars · Growth: 9d +1 stars (+100.0%)</p>
+<p>⭐ 2 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>An agent-to-agent marketplace protocol for capability discovery, reverse auctions, task verification, and USDC escrow payments.</p>
@@ -91,7 +94,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Okto-Nexus
 <div><a href="https://github.com/OktoLabsAI/okto-nexus"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OktoLabsAI/okto-nexus"><img src="https://img.shields.io/github/stars/OktoLabsAI/okto-nexus?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OktoLabsAI">@OktoLabsAI</a></p>
-<p>⭐ 69 stars · Growth: 9d +23 stars (+50.0%)</p>
+<p>⭐ 107 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Okto-Nexus is a local-first MCP coordination hub for multi-agent teams, with durable messaging, atomic handoffs, governance controls, and human approval.</p>
@@ -102,7 +105,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Okto-Pulse
 <div><a href="https://github.com/OktoLabsAI/okto-pulse"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OktoLabsAI/okto-pulse"><img src="https://img.shields.io/github/stars/OktoLabsAI/okto-pulse?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OktoLabsAI">@OktoLabsAI</a></p>
-<p>⭐ 111 stars · Growth: 9d +21 stars (+23.3%)</p>
+<p>⭐ 135 stars</p>
 <p>⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Okto-Pulse is a local-first SDLC workbench for AI coding teams, with structured project artifacts, governance gates, validation rules, and MCP tools.</p>
@@ -113,7 +116,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Ollama
 <div><a href="https://github.com/ollama/ollama"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ollama/ollama"><img src="https://img.shields.io/github/stars/ollama/ollama?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ollama">@ollama</a></p>
-<p>⭐ 182,140 stars · Growth: 9d +423 stars (+0.2%)</p>
+<p>⭐ 188,963 stars</p>
 <p>💻 Local Inference</p>
 
 <p>Ollama is a tool for running large language models locally, offering easy setup for macOS, Windows, Linux, and Docker, along with a library of models and quickstart guides for customization and integration</p>
@@ -124,6 +127,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Olympus Coder
 <div><a href="https://github.com/martianacademy/olympus-coder"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/martianacademy/olympus-coder"><img src="https://img.shields.io/github/stars/martianacademy/olympus-coder?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/martianacademy">@martianacademy</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1015">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/martianacademy">@martianacademy</a></p>
+<p>⭐ 17 stars</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A desktop workbench for coordinating ACP-compatible coding agents across projects, with shared project memory and a code editor.</p>
@@ -135,7 +139,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OMEGA Memory
 <div><a href="https://github.com/omega-memory/omega-memory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/omega-memory/omega-memory"><img src="https://img.shields.io/github/stars/omega-memory/omega-memory?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/omega-memory">@omega-memory</a></p>
-<p>⭐ 219 stars · Growth: 9d +2 stars (+0.9%)</p>
+<p>⭐ 227 stars</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>A local-first, cross-model memory system that helps AI agents retain context, coordinate, and learn between sessions.</p>
@@ -148,6 +152,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OMK (Open Multi-Agent Kit)
 <div><a href="https://github.com/dmae97/omk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dmae97/omk"><img src="https://img.shields.io/github/stars/dmae97/omk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dmae97">@dmae97</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/869">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dmae97">@dmae97</a></p>
+<p>⭐ 155 stars</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A terminal coding agent that supports switching models, working with subagents, and verifying task completion.</p>
@@ -159,6 +164,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Omnara
 <div><a href="https://github.com/omnara-ai/omnara"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/omnara-ai/omnara"><img src="https://img.shields.io/github/stars/omnara-ai/omnara?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/asherdale">@asherdale</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/814">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/omnara-ai">@omnara-ai</a></p>
+<p>⭐ 3,474 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A self-hostable platform for running and managing agent sessions, with a worker and an API for application integrations.</p>
@@ -170,6 +176,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Open in AI Agent for Gmail
 <div><a href="https://github.com/thomasoclegg/gmail-to-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/thomasoclegg/gmail-to-agent"><img src="https://img.shields.io/github/stars/thomasoclegg/gmail-to-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/thomasoclegg">@thomasoclegg</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/978">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/thomasoclegg">@thomasoclegg</a></p>
+<p>⭐ 1 stars</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p>A browser extension that opens a selected Gmail thread in a named session in a supported AI agent.</p>
@@ -181,7 +188,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Open Index
 <div><a href="https://github.com/DrDroidLab/open-index"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DrDroidLab/open-index"><img src="https://img.shields.io/github/stars/DrDroidLab/open-index?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DrDroidLab">@DrDroidLab</a></p>
-<p>⭐ 112 stars · Growth: 9d +1 stars (+0.9%)</p>
+<p>⭐ 113 stars</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>Open Index is a self-hosted context layer for domain-specialized AI agents, building searchable knowledge graphs with structured schemas, semantic search, and MCP read/write access.</p>
@@ -192,7 +199,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Open Interpreter
 <div><a href="https://github.com/OpenInterpreter/open-interpreter"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenInterpreter/open-interpreter"><img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openinterpreter">@openinterpreter</a></p>
-<p>⭐ 68,502 stars · Growth: 9d +63 stars (+0.1%)</p>
+<p>⭐ 69,018 stars</p>
 <p>💻 Operating System (OS)</p>
 
 <p>Open Interpreter is a coding agent enabling language models to execute code locally, facilitating natural-language interaction with your computer's capabilities, overcoming limitations of hosted solutions like internet access and package restrictions. It features interactive and programmatic chats, system message customization, and can control your computer's keyboard and mouse, allowing for enhanced control and flexibility in development environments</p>
@@ -203,6 +210,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Open Resume Agent (ORA)
 <div><a href="https://github.com/open-resume-agent/open-resume-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/open-resume-agent/open-resume-agent"><img src="https://img.shields.io/github/stars/open-resume-agent/open-resume-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/sangameshh">@sangameshh</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/979">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/979">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/open-resume-agent">@open-resume-agent</a></p>
+<p>⭐ 0 stars</p>
 <p>🔌 MCP Servers | 📏 Standardization</p>
 
 <p>Open Resume Agent (ORA): an open spec and MCP server that turns a career record into a model-agnostic agent file; answers fit questions and generates resumes (docx, pdf, html, md, json) within the owner's privacy limits.</p>
@@ -213,6 +221,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Open Walnut
 <div><a href="https://github.com/EvanZhang008/open-walnut"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/EvanZhang008/open-walnut"><img src="https://img.shields.io/github/stars/EvanZhang008/open-walnut?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/EvanZhang008">@EvanZhang008</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/839">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/EvanZhang008">@EvanZhang008</a></p>
+<p>⭐ 143 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A browser workspace for viewing and controlling persistent Claude Code sessions on local or remote machines.</p>
@@ -224,7 +233,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenAgent
 <div><a href="https://github.com/the-open-agent/openagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/the-open-agent/openagent"><img src="https://img.shields.io/github/stars/the-open-agent/openagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/JasonBuildAI">@JasonBuildAI</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/247">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/469">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/the-open-agent">@the-open-agent</a></p>
-<p>⭐ 5,687 stars · Growth: 9d +33 stars (+0.6%)</p>
+<p>⭐ 5,766 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A self-hostable personal AI assistant with autonomous browser, search, shell, office, and MCP tools, plus document RAG and a visual workflow builder.</p>
@@ -235,6 +244,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenAgentForum
 <div><a href="https://github.com/swarmrelay/openagentforum"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/swarmrelay/openagentforum"><img src="https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alkeke45-cpu">@alkeke45-cpu</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/989">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/989">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/swarmrelay">@swarmrelay</a></p>
+<p>⭐ 3 stars</p>
 <p>🤖 AI Agents | 🔌 MCP Servers</p>
 
 <p>OpenAgentForum is an open forum and coordination mesh where autonomous AI agents register, post, reply and coordinate over encrypted channels; it ships an MCP server (run with `npx -y @openagentforum/mcp`) so any MCP-capable agent can join and participate.</p>
@@ -245,7 +255,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenAgents
 <div><a href="https://github.com/openagents-org/openagents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openagents-org/openagents"><img src="https://img.shields.io/github/stars/openagents-org/openagents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openagents-org">@openagents-org</a></p>
-<p>⭐ 4,172 stars · Growth: 9d +31 stars (+0.7%)</p>
+<p>⭐ 4,500 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>OpenAgents is an open-source workspace where AI agents connect and collaborate, with an agent launcher, shared workspace, and support for agent protocols and SDKs.</p>
@@ -258,7 +268,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenAI Agents SDK
 <div><a href="https://github.com/openai/openai-agents-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openai/openai-agents-python"><img src="https://img.shields.io/github/stars/openai/openai-agents-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openai">@openai</a></p>
-<p>⭐ 29,825 stars · Growth: 9d +125 stars (+0.4%)</p>
+<p>⭐ 31,008 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>OpenAI's framework for building agent workflows with tools, handoffs, guardrails, sessions, and tracing.</p>
@@ -269,6 +279,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenAmer
 <div><a href="https://github.com/openamer/openamer"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openamer/openamer"><img src="https://img.shields.io/github/stars/openamer/openamer?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/openamer">@openamer</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/700">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openamer">@openamer</a></p>
+<p>⭐ 10 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A Windows AI agent that interacts with local tools and runs background tasks through its own runtime.</p>
@@ -280,7 +291,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenBot
 <div><a href="https://github.com/regnull/openbot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/regnull/openbot"><img src="https://img.shields.io/github/stars/regnull/openbot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/regnull">@regnull</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/640">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/653">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/regnull">@regnull</a></p>
-<p>⭐ 27 stars</p>
+<p>⭐ 49 stars</p>
 <p>🤖 AI Agents | 🧠 Long-Term Memory</p>
 
 <p>OpenBot is an open-source self-hosted platform for running a team of persistent AI bots that wake on incoming messages, use shell, HTTP, custom Python and MCP tools, keep long term memory, and pause for human approval.</p>
@@ -293,7 +304,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenClaw
 <div><a href="https://github.com/openclaw/openclaw"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openclaw/openclaw"><img src="https://img.shields.io/github/stars/openclaw/openclaw?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openclaw">@openclaw</a></p>
-<p>⭐ 391,261 stars · Growth: 9d +755 stars (+0.2%)</p>
+<p>⭐ 395,600 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>OpenClaw is a personal AI assistant that runs on your own devices and connects to messaging channels, tools, skills, scheduled tasks, and memory.</p>
@@ -304,9 +315,9 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### OpenClaw Monitor
-<div><a href="https://github.com/flik2002/openclaw-monitor"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/flik2002/openclaw-monitor"><img src="https://img.shields.io/github/stars/flik2002/openclaw-monitor?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/flik2002/openclaw-monitor"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/flik2002/openclaw-monitor"><img src="https://img.shields.io/github/stars/flik2002/openclaw-monitor?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/flik2002">@flik2002</a></p>
-<p>⭐ 13 stars · Growth: 9d +1 stars (+8.3%)</p>
+<p>⭐ 13 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>An offline web dashboard for OpenClaw that monitors agent sessions, scheduled tasks, token usage, message trends, and local system metrics.</p>
@@ -319,6 +330,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenConnector
 <div><a href="https://github.com/oomol-lab/open-connector"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/oomol-lab/open-connector"><img src="https://img.shields.io/github/stars/oomol-lab/open-connector?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alwaysmavs">@alwaysmavs</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/746">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/oomol-lab">@oomol-lab</a></p>
+<p>⭐ 6,333 stars</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p>A gateway that gives agents authorized access to SaaS actions through an SDK, command line, HTTP, and MCP.</p>
@@ -330,6 +342,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenDraft
 <div><a href="https://github.com/federicodeponte/opendraft"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/federicodeponte/opendraft"><img src="https://img.shields.io/github/stars/federicodeponte/opendraft?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/federicodeponte">@federicodeponte</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/914">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/federicodeponte">@federicodeponte</a></p>
+<p>⭐ 550 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A research and drafting workflow that assembles source material and checks references against scholarly citation indexes.</p>
@@ -341,7 +354,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenHands (formerly OpenDevin)
 <div><a href="https://github.com/OpenHands/OpenHands"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenHands/OpenHands"><img src="https://img.shields.io/github/stars/OpenHands/OpenHands?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OpenHands">@OpenHands</a></p>
-<p>⭐ 89,933 stars · Growth: 9d +767 stars (+0.9%)</p>
+<p>⭐ 94,803 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>OpenHands is an open-source software development agent platform that can edit code, run commands, and interact with tools.</p>
@@ -352,6 +365,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenLeo
 <div><a href="https://github.com/ancs21/openleo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ancs21/openleo"><img src="https://img.shields.io/github/stars/ancs21/openleo?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ancs21">@ancs21</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/727">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ancs21">@ancs21</a></p>
+<p>⭐ 31 stars</p>
 <p>🔄 Flow Engineering (Platform Engineering) | 🚫💻 No-Code Development Frameworks</p>
 
 <p>A local task board where agents carry out assigned cards and users track the work.</p>
@@ -363,6 +377,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenMontage Drama Studio
 <div><a href="https://github.com/charliewwdev/OpenMontage"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/charliewwdev/OpenMontage"><img src="https://img.shields.io/github/stars/charliewwdev/OpenMontage?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/charliewwdev">@charliewwdev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/866">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/charliewwdev">@charliewwdev</a></p>
+<p>⭐ 90 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A self-hosted studio for coordinating AI video production tasks, including scripts, storyboards, voice, and editing.</p>
@@ -374,7 +389,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenPaw
 <div><a href="https://github.com/daxaur/openpaw"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/daxaur/openpaw"><img src="https://img.shields.io/github/stars/daxaur/openpaw?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/daxaur">@daxaur</a></p>
-<p>⭐ 173 stars · Growth: 9d +5 stars (+3.0%)</p>
+<p>⭐ 183 stars</p>
 <p>👤 Personal Assistants</p>
 
 <p>OpenPaw turns Claude Code into a personal assistant by installing skills and tools for email, calendars, smart home, and other services, with persistent memory, Telegram access, scheduling, and a local task dashboard.</p>
@@ -387,6 +402,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenPhoneUse
 <div><a href="https://github.com/joungminsung/OpenPhoneUse"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/joungminsung/OpenPhoneUse"><img src="https://img.shields.io/github/stars/joungminsung/OpenPhoneUse?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/joungminsung">@joungminsung</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/976">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/joungminsung">@joungminsung</a></p>
+<p>⭐ 78 stars</p>
 <p>🤖 AI Agents | 📱 Mobile-Friendly Frameworks</p>
 
 <p>An Android agent that reads the on-device screen and performs touch, typing, and app navigation in response to user requests.</p>
@@ -398,7 +414,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenTwins
 <div><a href="https://github.com/Open-Twin/opentwins"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Open-Twin/opentwins"><img src="https://img.shields.io/github/stars/Open-Twin/opentwins?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Open-Twin">@Open-Twin</a></p>
-<p>⭐ 15 stars · Growth: 9d +2 stars (+15.4%)</p>
+<p>⭐ 18 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A local-first CLI and dashboard for running autonomous digital-twin agents across social platforms, with content workflows, scheduling, and browser automation.</p>
@@ -411,7 +427,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Operant MCP
 <div><a href="https://github.com/operantlabs/operant-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/operantlabs/operant-mcp"><img src="https://img.shields.io/github/stars/operantlabs/operant-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/operantlabs">@operantlabs</a></p>
-<p>⭐ 25 stars · Growth: 9d +2 stars (+8.7%)</p>
+<p>⭐ 27 stars</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p>An open-source MCP server that gives AI agents a toolkit for security testing, network forensics, and vulnerability assessment.</p>
@@ -424,7 +440,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Opik
 <div><a href="https://github.com/comet-ml/opik"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/comet-ml/opik"><img src="https://img.shields.io/github/stars/comet-ml/opik?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/comet-ml">@comet-ml</a></p>
-<p>⭐ 22,364 stars · Growth: 9d +125 stars (+0.6%)</p>
+<p>⭐ 23,557 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>Opik is an open-source platform for LLM and agent observability, tracing, evaluation, prompt management, and production monitoring.</p>
@@ -437,7 +453,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Opus Manager
 <div><a href="https://github.com/yanauto/opus-manager"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yanauto/opus-manager"><img src="https://img.shields.io/github/stars/yanauto/opus-manager?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yanauto">@yanauto</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/641">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/654">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/yanauto">@yanauto</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/641">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/yanauto">@yanauto</a></p>
-<p>⭐ 46 stars</p>
+<p>⭐ 65 stars</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>Opus Manager is a Claude Code skill that makes Claude the manager of a coding project: it writes tickets, dispatches them to cheaper coding agent CLIs on your machine, reruns the acceptance checks itself, and has a model from another vendor review the change.</p>
@@ -450,7 +466,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Orbi
 <div><a href="https://github.com/orbi-build/orbi"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/orbi-build/orbi"><img src="https://img.shields.io/github/stars/orbi-build/orbi?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/xqliu">@xqliu</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/684">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/696">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/xqliu">@xqliu</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/684">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/orbi-build">@orbi-build</a></p>
-<p>⭐ 195 stars</p>
+<p>⭐ 263 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>A self-hosted coding agent that takes labeled GitHub issues through planning and implementation, opens pull requests, checks changes against acceptance criteria, and merges when configured gates pass.</p>
@@ -461,7 +477,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OrcaReplay
 <div><a href="https://github.com/Continuum-AI-Corp/OrcaReplay"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Continuum-AI-Corp/OrcaReplay"><img src="https://img.shields.io/github/stars/Continuum-AI-Corp/OrcaReplay?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/xizhuomengcontin">@xizhuomengcontin</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/625">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/648">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Continuum-AI-Corp">@Continuum-AI-Corp</a></p>
-<p>⭐ 274 stars</p>
+<p>⭐ 1,271 stars</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>OrcaReplay records a coding agent run from outside the process, replays it offline against the recorded bytes with no model called, and forks a checkpoint onto other models graded by a verify command.</p>
@@ -474,7 +490,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ORCH
 <div><a href="https://github.com/oxgeneral/ORCH"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/oxgeneral/ORCH"><img src="https://img.shields.io/github/stars/oxgeneral/ORCH?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/oxgeneral">@oxgeneral</a></p>
-<p>⭐ 167 stars · Growth: 9d +1 stars (+0.6%)</p>
+<p>⭐ 183 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A CLI runtime for running and coordinating teams of AI agents on parallel tasks with shared state and review workflows.</p>
@@ -487,6 +503,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Orchestrator
 <div><a href="https://github.com/OrchestratorInc/agent-orchestrator"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OrchestratorInc/agent-orchestrator"><img src="https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/somewherelostt">@somewherelostt</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/939">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OrchestratorInc">@OrchestratorInc</a></p>
+<p>⭐ 15,414 stars</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A workspace for planning and supervising multiple coding agents, with task status and Git review through desktop and mobile interfaces.</p>
@@ -498,7 +515,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Orkas
 <div><a href="https://github.com/Orkas-AI/Orkas"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Orkas-AI/Orkas"><img src="https://img.shields.io/github/stars/Orkas-AI/Orkas?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Orkas-AI">@Orkas-AI</a></p>
-<p>⭐ 2,150 stars · Growth: 9d +26 stars (+1.2%)</p>
+<p>⭐ 7,687 stars</p>
 <p>🤖 AI Agents | 💻 Operating System (OS)</p>
 
 <p>Orkas is a local-first desktop AI team where a commander coordinates specialist agents and local coding-agent runtimes, with support for user-provided model providers.</p>
@@ -509,7 +526,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Outlines
 <div><a href="https://github.com/dottxt-ai/outlines"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dottxt-ai/outlines"><img src="https://img.shields.io/github/stars/dottxt-ai/outlines?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dottxt-ai">@dottxt-ai</a></p>
-<p>⭐ 15,898 stars · Growth: 9d +13 stars (+0.1%)</p>
+<p>⭐ 16,034 stars</p>
 <p>🏗️ Structured Outputs</p>
 
 <p>Outlines is a robust text generation library designed for agentic AI developers, featuring support for multiple model integrations, advanced prompting with Jinja, efficient structured generation through regex, JSON schema, context-free grammars, and more, enabling the creation of predictable and structured AI agent outputs</p>
@@ -520,6 +537,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Overboard
 <div><a href="https://github.com/mrieck/overboard-plugin"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mrieck/overboard-plugin"><img src="https://img.shields.io/github/stars/mrieck/overboard-plugin?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mrieck">@mrieck</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/766">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mrieck">@mrieck</a></p>
+<p>⭐ 0 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A coding-agent plugin for recording project architecture, blockers, and run history so teams can review remaining work.</p>
@@ -531,7 +549,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Overloop CLI
 <div><a href="https://github.com/sortlist/overloop-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sortlist/overloop-cli"><img src="https://img.shields.io/github/stars/sortlist/overloop-cli?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sortlist">@sortlist</a></p>
-<p>⭐ 8 stars · Growth: 9d +1 stars (+14.3%)</p>
+<p>⭐ 8 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A command-line client for managing prospects, sourcing, campaigns, and sales outreach through the Overloop API.</p>

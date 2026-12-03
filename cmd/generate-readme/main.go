@@ -43,7 +43,7 @@ func main() {
 }
 func run() error {
 	root := projectdata.Root()
-	data, e := projectdata.LoadData(root + "/awesome-agents.json")
+	data, e := projectdata.LoadDataForRendering(root + "/awesome-agents.json")
 	if e != nil {
 		return e
 	}
@@ -600,13 +600,19 @@ func renderSections(d projectdata.Data, em map[string]string, h map[string][]pro
 	for _, k := range keys {
 		a := m[k]
 		p := a.p
-		badge := p.Sources[0].SourceURL
+		badge := p.Sources[0]
 		if s := github(p); s != nil {
-			badge = s.SourceURL
+			badge = *s
 		}
 		yn, color := "Unverified", "red"
 		if p.HasPublicRepository {
 			yn, color = "Public", "green"
+		}
+		switch badge.RepositoryStatus {
+		case "not_found":
+			yn, color = "Unavailable", "red"
+		case "check_failed":
+			yn, color = "Check%20failed", "orange"
 		}
 		starBadge := ""
 		if s := github(p); s != nil {
@@ -614,7 +620,7 @@ func renderSections(d projectdata.Data, em map[string]string, h map[string][]pro
 				starBadge = fmt.Sprintf("<a href=\"%s\"><img src=\"https://img.shields.io/github/stars/%s/%s?style=social\" alt=\"GitHub stars\"></a>", s.SourceURL, mm[1], mm[2])
 			}
 		}
-		fmt.Fprintf(&out, "### %s\n<div><a href=\"%s\"><img src=\"https://img.shields.io/badge/Repository-%s-%s\" alt=\"Repository verification\"></a> %s</div>\n", p.Project, badge, yn, color, starBadge)
+		fmt.Fprintf(&out, "### %s\n<div><a href=\"%s\"><img src=\"https://img.shields.io/badge/Repository-%s-%s\" alt=\"Repository verification\"></a> %s</div>\n", p.Project, badge.SourceURL, yn, color, starBadge)
 		if provenance := renderProvenance(p, creditByID[p.ID]); provenance != "" {
 			fmt.Fprintf(&out, "<p class=\"project-provenance\">%s</p>\n", provenance)
 		}

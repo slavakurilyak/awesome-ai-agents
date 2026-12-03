@@ -172,16 +172,29 @@ func WriteJSON(path string, v any, newline bool) error {
 	return os.WriteFile(path, b, 0644)
 }
 func LoadData(path string) (Data, error) {
+	return loadData(path, false)
+}
+
+// LoadDataForRendering keeps listed projects visible when a repository check fails.
+func LoadDataForRendering(path string) (Data, error) {
+	return loadData(path, true)
+}
+
+func loadData(path string, allowUnavailable bool) (Data, error) {
 	var d Data
 	e := ReadJSON(path, &d)
 	if e != nil {
 		return d, e
 	}
-	return d, Validate(d)
+	return d, validate(d, allowUnavailable)
 }
 
-// Validate checks the fields required for a project to be reviewed and rendered.
+// Validate checks project structure and repository eligibility.
 func Validate(d Data) error {
+	return validate(d, false)
+}
+
+func validate(d Data, allowUnavailable bool) error {
 	if len(d.Agents) == 0 {
 		return fmt.Errorf("agents must contain at least one project")
 	}
@@ -217,20 +230,25 @@ func Validate(d Data) error {
 		if !p.HasPublicRepository {
 			return fmt.Errorf("agents[%d] (%s) is not eligible: every listed project must have a public GitHub, GitLab, or Codeberg repository", i, p.Project)
 		}
-		verified := false
+		hasEligibleSource := false
 		for _, source := range p.Sources {
 			if _, _, _, ok := ForgeRepository(source.SourceURL); !ok {
 				continue
 			}
-			if source.RepositoryStatus != "active" && source.RepositoryStatus != "archived" {
+			if _, err := time.Parse(time.RFC3339, source.RepositoryCheckedAt); err != nil {
 				continue
 			}
-			if _, err := time.Parse(time.RFC3339, source.RepositoryCheckedAt); err == nil {
-				verified = true
+			switch source.RepositoryStatus {
+			case "active", "archived":
+				hasEligibleSource = true
+			case "not_found", "check_failed":
+				hasEligibleSource = allowUnavailable
+			}
+			if hasEligibleSource {
 				break
 			}
 		}
-		if !verified {
+		if !hasEligibleSource {
 			return fmt.Errorf("agents[%d] (%s) needs a verified public repository on GitHub, GitLab, or Codeberg", i, p.Project)
 		}
 		for j, source := range p.Sources {

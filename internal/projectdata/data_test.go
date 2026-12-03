@@ -28,6 +28,24 @@ func TestValidateRejectsMissingDescription(t *testing.T) {
 	}
 }
 
+func TestRenderingKeepsProjectsWithUnavailableRepositories(t *testing.T) {
+	description := "An agent with observable behavior."
+	d := Data{Agents: []Project{{
+		ID: "example-12345678", Project: "Example", ProjectDescription: &description,
+		HasPublicRepository: true, Categories: []string{"AI Agents"},
+		Sources: []Source{{
+			Source: "github", SourceURL: "https://github.com/example/agent",
+			RepositoryCheckedAt: "2026-12-03T12:00:00Z", RepositoryStatus: "not_found",
+		}},
+	}}}
+	if err := validate(d, true); err != nil {
+		t.Fatalf("rendering rejected an existing project with an unavailable repository: %v", err)
+	}
+	if err := Validate(d); err == nil {
+		t.Fatal("eligibility validation accepted an unavailable repository")
+	}
+}
+
 func TestValidateRejectsUnverifiableSourceURL(t *testing.T) {
 	description := "A project description."
 	d := Data{Agents: []Project{{

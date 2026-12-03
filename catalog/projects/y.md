@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### YouTube Skills for AI Agents
 <div><a href="https://github.com/ZeroPointRepo/youtube-skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZeroPointRepo/youtube-skills"><img src="https://img.shields.io/github/stars/ZeroPointRepo/youtube-skills?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nikhonit">@nikhonit</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/155">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/477">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ZeroPointRepo">@ZeroPointRepo</a></p>
-<p>⭐ 1,004 stars · Growth: 9d +43 stars (+4.5%)</p>
+<p>⭐ 1,251 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A collection of agent skills for retrieving YouTube transcripts, searching videos, browsing channels, and extracting playlists through TranscriptAPI.</p>

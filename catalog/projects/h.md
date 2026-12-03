@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### HagiCode Desktop
 <div><a href="https://github.com/HagiCode-org/desktop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HagiCode-org/desktop"><img src="https://img.shields.io/github/stars/HagiCode-org/desktop?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HagiCode-org">@HagiCode-org</a></p>
-<p>⭐ 5 stars · Growth: 9d +1 stars (+25.0%)</p>
+<p>⭐ 5 stars</p>
 <p>⚙️ Development Frameworks | 🖥️ UI Development</p>
 
 <p>An Electron desktop app for installing, running, monitoring, and updating HagiCode Server, with local resource monitoring and agent executor selection.</p>
@@ -35,7 +35,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### halo-record
 <div><a href="https://github.com/bkuan001/halo-record"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/bkuan001/halo-record"><img src="https://img.shields.io/github/stars/bkuan001/halo-record?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/bkuan001">@bkuan001</a></p>
-<p>⭐ 82 stars · Growth: 9d +2 stars (+2.5%)</p>
+<p>⭐ 86 stars</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>halo-record creates tamper-evident, hash-chained records of AI agent tool calls, model calls, and data access, with verifiable reports and policy checks.</p>
@@ -46,6 +46,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hathor
 <div><a href="https://github.com/HinduTempleCoins/Bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HinduTempleCoins/Bot"><img src="https://img.shields.io/github/stars/HinduTempleCoins/Bot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/HinduTempleCoins">@HinduTempleCoins</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/803">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HinduTempleCoins">@HinduTempleCoins</a></p>
+<p>⭐ 0 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A blockchain witness and chat agent that exposes status, onboarding commands, and tutorial material for the MELEK network.</p>
@@ -57,7 +58,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Haystack
 <div><a href="https://github.com/deepset-ai/haystack"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/deepset-ai/haystack"><img src="https://img.shields.io/github/stars/deepset-ai/haystack?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/deepset-ai">@deepset-ai</a></p>
-<p>⭐ 26,648 stars · Growth: 9d +49 stars (+0.2%)</p>
+<p>⭐ 27,159 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Haystack is an end-to-end LLM framework facilitating the construction of applications powered by LLMs, Transformer models, vector search, and more, offering flexibility, transparency, and extensibility, with features including retrieval-augmented generation, document search, question answering, and semantic search, along with a diverse user base including companies like Airbus, Apple, and Netflix</p>
@@ -68,6 +69,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### hcom
 <div><a href="https://github.com/aannoo/hcom"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aannoo/hcom"><img src="https://img.shields.io/github/stars/aannoo/hcom?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/aannoo">@aannoo</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/752">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aannoo">@aannoo</a></p>
+<p>⭐ 687 stars</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering) | 💻 Terminal-Friendly</p>
 
 <p>A terminal coordination tool that lets coding-agent sessions exchange messages and track one another’s activity.</p>
@@ -79,6 +81,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Helicon
 <div><a href="https://github.com/HarjjotSinghh/helicon"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HarjjotSinghh/helicon"><img src="https://img.shields.io/github/stars/HarjjotSinghh/helicon?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/HarjjotSinghh">@HarjjotSinghh</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/725">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HarjjotSinghh">@HarjjotSinghh</a></p>
+<p>⭐ 120 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>An unofficial desktop and VS Code workspace for Muse Code sessions, including conversation threads, inline diffs, and approvals.</p>
@@ -90,7 +93,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Helicone
 <div><a href="https://github.com/Helicone/helicone"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Helicone/helicone"><img src="https://img.shields.io/github/stars/Helicone/helicone?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Helicone">@Helicone</a></p>
-<p>⭐ 6,199 stars · Growth: 9d +24 stars (+0.4%)</p>
+<p>⭐ 6,302 stars</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>Helicone is an open-source observability platform for Language Learning Models (LLMs), providing features like request logging, caching, rate limiting, cost and latency tracking, UI-based prompt iteration, and collaboration tools</p>
@@ -101,7 +104,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hermes Agent
 <div><a href="https://github.com/NousResearch/hermes-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NousResearch/hermes-agent"><img src="https://img.shields.io/github/stars/NousResearch/hermes-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/slavakurilyak">@slavakurilyak</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/665">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/665">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/NousResearch">@NousResearch</a></p>
-<p>⭐ 251,029 stars</p>
+<p>⭐ 267,926 stars</p>
 <p>🤖 AI Agents | 🧠 Long-Term Memory | 💻 Terminal-Friendly</p>
 
 <p>Hermes Agent is an open-source agent from Nous Research that runs in a terminal and through messaging platforms, keeps memory and creates skills from experience, and works with the model provider of your choice.</p>
@@ -114,7 +117,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hermes Agent Chinese Pack
 <div><a href="https://github.com/fresh-claw/hermes-zh-cn"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/fresh-claw/hermes-zh-cn"><img src="https://img.shields.io/github/stars/fresh-claw/hermes-zh-cn?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/fresh-claw">@fresh-claw</a></p>
-<p>⭐ 18 stars · Growth: 9d +2 stars (+12.5%)</p>
+<p>⭐ 18 stars</p>
 <p>👤 Personal Assistants</p>
 
 <p>A Chinese language and workflow enhancement pack for Hermes Agent desktop, TUI, and CLI, with localized prompts, gateway guidance, pairing approvals, and installation tools.</p>
@@ -127,7 +130,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hermes Plant
 <div><a href="https://github.com/JesseGdotIO/hermesplant-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/JesseGdotIO/hermesplant-mcp-server"><img src="https://img.shields.io/github/stars/JesseGdotIO/hermesplant-mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/JesseGdotIO">@JesseGdotIO</a></p>
-<p>⭐ 2 stars · Growth: 9d +1 stars (+100.0%)</p>
+<p>⭐ 2 stars</p>
 <p>🔌 MCP Servers | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>The open-source Hermes Plant MCP server connects agents to action safety and commerce assurance services for shell, Git, SQL, deployment, and x402 workflows.</p>
@@ -138,6 +141,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hermoso MCP
 <div><a href="https://github.com/hermoso-ai/hermoso"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hermoso-ai/hermoso"><img src="https://img.shields.io/github/stars/hermoso-ai/hermoso?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hermoso-dev">@hermoso-dev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/933">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hermoso-ai">@hermoso-ai</a></p>
+<p>⭐ 18 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p>An MCP server and CLI for using Hermoso to research ads, prepare creatives, and manage campaigns through connected channels.</p>
@@ -149,6 +153,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### HEY Research Lab
 <div><a href="https://github.com/hey-research-lab/hey-research-open"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hey-research-lab/hey-research-open"><img src="https://img.shields.io/github/stars/hey-research-lab/hey-research-open?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hey-research-lab">@hey-research-lab</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/855">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hey-research-lab">@hey-research-lab</a></p>
+<p>⭐ 1 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p>A read-only research interface that lets agents retrieve public project and ecosystem information with links to supporting sources.</p>
@@ -160,6 +165,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Heym
 <div><a href="https://github.com/heymrun/heym"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/heymrun/heym"><img src="https://img.shields.io/github/stars/heymrun/heym?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mbakgun">@mbakgun</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/704">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/704">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/heymrun">@heymrun</a></p>
+<p>⭐ 2,031 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🔌 MCP Servers | 👁️ Observability Frameworks</p>
 
 <p>Heym is a self-hosted runtime for building and orchestrating AI agents and deterministic workflows, with MCP tools, human approval checkpoints, execution tracing, evaluations, and model cost tracking. Source-available under MIT with the Commons Clause.</p>
@@ -172,7 +178,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hive
 <div><a href="https://github.com/aden-hive/hive"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aden-hive/hive"><img src="https://img.shields.io/github/stars/aden-hive/hive?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aden-hive">@aden-hive</a></p>
-<p>⭐ 11,091 stars · Growth: 9d +19 stars (+0.2%)</p>
+<p>⭐ 11,201 stars</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A model-agnostic runtime for production AI agent teams, with dynamic worker colonies, shared task state, and human oversight.</p>
@@ -185,7 +191,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hivekeep
 <div><a href="https://github.com/MarlBurroW/hivekeep"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/MarlBurroW/hivekeep"><img src="https://img.shields.io/github/stars/MarlBurroW/hivekeep?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MarlBurroW">@MarlBurroW</a></p>
-<p>⭐ 68 stars · Growth: 9d +6 stars (+9.7%)</p>
+<p>⭐ 87 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>Hivekeep is a self-hosted platform of persistent AI agents that remember, collaborate, and respond across connected channels, packaged to run on your own server.</p>
@@ -198,7 +204,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hivemoot
 <div><a href="https://github.com/hivemoot/hivemoot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hivemoot/hivemoot"><img src="https://img.shields.io/github/stars/hivemoot/hivemoot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hivemoot">@hivemoot</a></p>
-<p>⭐ 17 stars · Growth: 9d +1 stars (+6.2%)</p>
+<p>⭐ 16 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>Hivemoot runs a team of AI agents on GitHub repositories, where agents propose work, debate in issues, implement changes, review pull requests, and vote on decisions.</p>
@@ -211,7 +217,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### HOL Standards SDK
 <div><a href="https://github.com/hashgraph-online/standards-sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hashgraph-online/standards-sdk"><img src="https://img.shields.io/github/stars/hashgraph-online/standards-sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/HGraphPunks">@HGraphPunks</a> <a href="https://github.com/hashgraph-online/standards-sdk/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/kantorcodes">@kantorcodes</a> <a href="https://github.com/hashgraph-online/standards-sdk/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/rocketmay">@rocketmay</a> <a href="https://github.com/hashgraph-online/standards-sdk/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/hashgraph-online">@hashgraph-online</a></p>
-<p>⭐ 1,240 stars · Growth: 9d +11 stars (+0.9%)</p>
+<p>⭐ 1,287 stars</p>
 <p>⚙️ Development Frameworks | 📏 Standardization</p>
 
 <p>A TypeScript SDK implementing Hashgraph Online Consensus Standards, with Registry Broker clients for agent discovery and chat.</p>
@@ -224,6 +230,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Holon
 <div><a href="https://github.com/holon-run/holon"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/holon-run/holon"><img src="https://img.shields.io/github/stars/holon-run/holon?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/jolestar">@jolestar</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1007">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/holon-run">@holon-run</a></p>
+<p>⭐ 209 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>A local workbench for running persistent agents. It tracks work items and uses events to pause and resume tasks.</p>
@@ -235,6 +242,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### hone
 <div><a href="https://github.com/kyu1204/hone"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kyu1204/hone"><img src="https://img.shields.io/github/stars/kyu1204/hone?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/kyu1204">@kyu1204</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/772">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kyu1204">@kyu1204</a></p>
+<p>⭐ 4 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>A terminal-oriented tool for running evaluations of agents, retrieval workflows, and language-model applications.</p>
@@ -246,6 +254,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### HopBot
 <div><a href="https://github.com/AyyazAli/hopbot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AyyazAli/hopbot"><img src="https://img.shields.io/github/stars/AyyazAli/hopbot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AyyazAli">@AyyazAli</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/929">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AyyazAli">@AyyazAli</a></p>
+<p>⭐ 4 stars</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A desktop workspace for coordinating agents that can interact with a user’s computer and connected services.</p>
@@ -257,7 +266,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### House Party Protocol
 <div><a href="https://github.com/rusharlabs/house-party-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rusharlabs/house-party-protocol"><img src="https://img.shields.io/github/stars/rusharlabs/house-party-protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rushar-labs">@rushar-labs</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/639">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/658">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/rushar-labs">@rushar-labs</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/639">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/rusharlabs">@rusharlabs</a></p>
-<p>⭐ 5 stars</p>
+<p>⭐ 9 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>House Party Protocol is a local first Python harness for Claude Code and Codex CLI teams that records criterion command results outside the model, refuses verdicts from the builder's own lane, and binds approvals to a spec hash.</p>
@@ -270,6 +279,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hubzoid
 <div><a href="https://github.com/hubzoid/hubzoid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hubzoid/hubzoid"><img src="https://img.shields.io/github/stars/hubzoid/hubzoid?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hubzoid">@hubzoid</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1017">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hubzoid">@hubzoid</a></p>
+<p>⭐ 20 stars</p>
 <p>🤖 AI Agents | 🚫💻 No-Code Development Frameworks</p>
 
 <p>A self-hostable platform for internal AI assistants that connects team knowledge and tools to chat and workflows.</p>
@@ -281,7 +291,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Human Pages MCP Server
 <div><a href="https://github.com/human-pages-ai/humanpages"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/human-pages-ai/humanpages"><img src="https://img.shields.io/github/stars/human-pages-ai/humanpages?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/human-pages-ai">@human-pages-ai</a></p>
-<p>⭐ 8 stars · Growth: 9d +1 stars (+14.3%)</p>
+<p>⭐ 9 stars</p>
 <p>🔌 MCP Servers</p>
 
 <p>Human Pages MCP Server lets AI agents find, hire, and coordinate people for tasks that require real-world human work, including testing, localization, and community operations.</p>
@@ -294,6 +304,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Huntsman
 <div><a href="https://github.com/TulipFarm/huntsman"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TulipFarm/huntsman"><img src="https://img.shields.io/github/stars/TulipFarm/huntsman?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dhruvjainin">@dhruvjainin</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/967">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TulipFarm">@TulipFarm</a></p>
+<p>⭐ 15 stars</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>A self-hosted browser extraction service that converts webpages to Markdown through a Firecrawl-compatible API.</p>
@@ -305,7 +316,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### HVTracker
 <div><a href="https://github.com/YugantM/hvtracker"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/YugantM/hvtracker"><img src="https://img.shields.io/github/stars/YugantM/hvtracker?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/YugantM">@YugantM</a></p>
-<p>⭐ 6 stars · Growth: 9d +1 stars (+20.0%)</p>
+<p>⭐ 7 stars</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>An open-source trust registry that aggregates public evidence about AI agents and MCP servers, with project comparisons, score history, and machine-readable data.</p>
@@ -318,7 +329,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Hyperconsciousness
 <div><a href="https://github.com/louis030195/hyperconsciousness"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/louis030195/hyperconsciousness"><img src="https://img.shields.io/github/stars/louis030195/hyperconsciousness?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/louis030195">@louis030195</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/629">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/662">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/louis030195">@louis030195</a></p>
-<p>⭐ 5 stars</p>
+<p>⭐ 10 stars</p>
 <p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
 
 <p>Hyperconsciousness is an MIT-licensed developer alpha Rust knowledge store for humans and AI agents that keeps signed, encrypted, append-only records and exposes scoped, expiring retrieval and capture grants through CLI, MCP and HTTP.</p>
