@@ -370,7 +370,7 @@ func assignIDs(root string) error {
 			assigned++
 		}
 	}
-	if err := projectdata.Validate(data); err != nil {
+	if err := projectdata.ValidateCatalog(data); err != nil {
 		return err
 	}
 	if err := projectdata.WriteJSON(path, data, true); err != nil {

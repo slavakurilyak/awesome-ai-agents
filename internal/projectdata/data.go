@@ -175,29 +175,52 @@ func WriteJSON(path string, v any, newline bool) error {
 	return os.WriteFile(path, b, 0644)
 }
 func LoadData(path string) (Data, error) {
-	return loadData(path, false)
+	return loadData(path, catalogValidation)
 }
 
 // LoadDataForRendering keeps listed projects visible when a repository check fails.
 func LoadDataForRendering(path string) (Data, error) {
-	return loadData(path, true)
+	return loadData(path, renderingValidation)
 }
 
-func loadData(path string, allowUnavailable bool) (Data, error) {
+type validationMode int
+
+const (
+	strictValidation validationMode = iota
+	catalogValidation
+	renderingValidation
+)
+
+// Retain only these previously listed projects while their repositories are
+// unavailable. The exception does not establish eligibility for a submission.
+var retainedUnavailable = map[string]struct{ name, repository string }{
+	"vetto-877ec6bb":                      {"Vetto", "https://github.com/shleder/vetto"},
+	"buywhere-mcp-server-f3094b11":        {"BuyWhere MCP Server", "https://github.com/BuyWhere/buywhere-mcp"},
+	"ai-for-database-mcp-server-3dc1f30f": {"AI for Database MCP Server", "https://github.com/dann26parr69/aifordatabase-mcp"},
+	"openclaw-monitor-b5ef5695":           {"OpenClaw Monitor", "https://github.com/flik2002/openclaw-monitor"},
+}
+
+func loadData(path string, mode validationMode) (Data, error) {
 	var d Data
 	e := ReadJSON(path, &d)
 	if e != nil {
 		return d, e
 	}
-	return d, validate(d, allowUnavailable)
+	return d, validate(d, mode)
 }
 
 // Validate checks project structure and repository eligibility.
 func Validate(d Data) error {
-	return validate(d, false)
+	return validate(d, strictValidation)
 }
 
-func validate(d Data, allowUnavailable bool) error {
+// ValidateCatalog permits the explicitly retained unavailable projects while
+// applying normal eligibility requirements to all other catalog entries.
+func ValidateCatalog(d Data) error {
+	return validate(d, catalogValidation)
+}
+
+func validate(d Data, mode validationMode) error {
 	if len(d.Agents) == 0 {
 		return fmt.Errorf("agents must contain at least one project")
 	}
@@ -235,7 +258,8 @@ func validate(d Data, allowUnavailable bool) error {
 		}
 		hasEligibleSource := false
 		for _, source := range p.Sources {
-			if _, _, _, ok := ForgeRepository(source.SourceURL); !ok {
+			_, _, canonical, ok := ForgeRepository(source.SourceURL)
+			if !ok {
 				continue
 			}
 			if _, err := time.Parse(time.RFC3339, source.RepositoryCheckedAt); err != nil {
@@ -245,7 +269,8 @@ func validate(d Data, allowUnavailable bool) error {
 			case "active", "archived":
 				hasEligibleSource = true
 			case "not_found", "check_failed":
-				hasEligibleSource = allowUnavailable
+				retained, listed := retainedUnavailable[p.ID]
+				hasEligibleSource = mode == renderingValidation || (mode == catalogValidation && listed && p.Project == retained.name && strings.EqualFold(canonical, retained.repository))
 			}
 			if hasEligibleSource {
 				break

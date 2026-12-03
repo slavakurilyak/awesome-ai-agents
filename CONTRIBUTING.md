@@ -52,6 +52,8 @@ go run ./cmd/generate-readme
 
 Only the named project's forge metadata is checked live; the validator also checks the catalog's local structure. These commands do not make live forge requests for unrelated projects. Only public repositories qualify, and no license field or license allowlist is used. GitHub, GitLab.com, and Codeberg are supported. A check failure or inaccessible repository is unverified and does not qualify. Keep star counts and repository health metadata to the existing automated workflow. To run a full-catalog audit, explicitly pass `--all` to either forge command; full-catalog live checks are not part of routine per-PR validation.
 
+Catalog validation retains four previously listed projects with unavailable repositories under the explicit exceptions in `internal/projectdata/data.go`. Those exceptions do not establish eligibility for a submission: `validate-data --project` still requires the selected project to have a verified public repository, and `--all` checks every project strictly.
+
 Maintainers make the final inclusion and categorization decision after reviewing fit, evidence, duplicates, and presentation. A submission or skill recommendation is not a promise of acceptance, placement, audience reach, or project growth.
 
 ## Contribution credit
