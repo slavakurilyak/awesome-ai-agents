@@ -105,7 +105,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Playwright MCP
 <div><a href="https://github.com/microsoft/playwright-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/playwright-mcp"><img src="https://img.shields.io/github/stars/microsoft/playwright-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
-<p>⭐ 40,460 stars</p>
+<p>⭐ 40,460 stars · Growth: 7d +289 stars (+0.7%) · 30d +1,339 stars (+3.4%)</p>
 <p>🔌 MCP Servers | 🌐 Web Browsing Frameworks</p>
 
 <p>Microsoft's Playwright MCP server gives agents structured, accessibility-tree-based control of a real browser.</p>
@@ -189,7 +189,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### PraisonAI
 <div><a href="https://github.com/MervinPraison/PraisonAI/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/MervinPraison/PraisonAI/"><img src="https://img.shields.io/github/stars/MervinPraison/PraisonAI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MervinPraison">@MervinPraison</a></p>
-<p>⭐ 9,849 stars</p>
+<p>⭐ 9,849 stars · Growth: 7d +464 stars (+4.9%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Praison AI is a low-code, centralized framework leveraging AutoGen and CrewAI to simplify creating and orchestrating multi-agent systems for LLM applications, emphasizing customization and ease of human-agent interaction</p>
@@ -235,7 +235,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### PrivateGPT
 <div><a href="https://github.com/zylon-ai/private-gpt/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zylon-ai/private-gpt/"><img src="https://img.shields.io/github/stars/zylon-ai/private-gpt?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zylon-ai">@zylon-ai</a></p>
-<p>⭐ 57,666 stars</p>
+<p>⭐ 57,666 stars · Growth: 7d +6 stars (+0.0%) · 30d +36 stars (+0.1%)</p>
 <p>💻 Local Inference</p>
 
 <p>PrivateGPT is a secure, offline-capable AI tool for querying documents with Large Language Models, offering high-level and low-level APIs for privacy-conscious, context-aware application development</p>
@@ -307,7 +307,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Pydantic
 <div><a href="https://github.com/pydantic/pydantic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pydantic/pydantic"><img src="https://img.shields.io/github/stars/pydantic/pydantic?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pydantic">@pydantic</a></p>
-<p>⭐ 29,811 stars</p>
+<p>⭐ 29,811 stars · Growth: 7d +142 stars (+0.5%) · 30d +534 stars (+1.8%)</p>
 <p>🏗️ Structured Outputs</p>
 
 <p>Pydantic is a Python library facilitating data validation through type hints, particularly useful for AI agents, offering fast validation capabilities and compatibility with various development tools</p>

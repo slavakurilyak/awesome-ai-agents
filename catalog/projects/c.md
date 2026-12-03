@@ -58,7 +58,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### CAMEL
 <div><a href="https://github.com/camel-ai/camel"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/camel-ai/camel"><img src="https://img.shields.io/github/stars/camel-ai/camel?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/camel-ai">@camel-ai</a></p>
-<p>⭐ 18,086 stars · Growth: 7d +21 stars (+0.1%)</p>
+<p>⭐ 18,086 stars · Growth: 7d +21 stars (+0.1%) · 30d +74 stars (+0.4%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>CAMEL (Communicative Agents for Mind Exploration of Large Language Model Society) is an open-source library designed for studying autonomous and communicative agents, facilitating research in understanding their behaviors, capabilities, and potential risks through scalable techniques and cooperative frameworks, including role-playing, with extensive documentation, examples, and datasets, while also supporting integration with open-source models as backends for diverse applications</p>
@@ -153,7 +153,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ChatDev
 <div><a href="https://github.com/OpenBMB/ChatDev"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenBMB/ChatDev"><img src="https://img.shields.io/github/stars/OpenBMB/ChatDev?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OpenBMB">@OpenBMB</a></p>
-<p>⭐ 34,919 stars</p>
+<p>⭐ 34,919 stars · Growth: 7d +35 stars (+0.1%) · 30d +274 stars (+0.8%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>ChatDev is a virtual software company utilizing intelligent agents to revolutionize the digital world through programming, offering a highly customizable framework and integrating innovative approaches like Experiential Co-Learning, Docker support, Git management, and Human-Agent Interaction</p>
@@ -332,7 +332,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Cognee
 <div><a href="https://github.com/topoteretes/cognee"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/topoteretes/cognee"><img src="https://img.shields.io/github/stars/topoteretes/cognee?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/topoteretes">@topoteretes</a></p>
-<p>⭐ 33,819 stars · Growth: 7d +200 stars (+0.6%)</p>
+<p>⭐ 33,819 stars · Growth: 7d +200 stars (+0.6%) · 30d +795 stars (+2.4%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Cognee is an open-source framework aimed at simplifying data processing for large language models (LLMs) by creating knowledge graphs and data models, offering tools for information addition, knowledge creation, and similarity-based search</p>
@@ -391,7 +391,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Context7
 <div><a href="https://github.com/upstash/context7"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/upstash/context7"><img src="https://img.shields.io/github/stars/upstash/context7?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/upstash">@upstash</a></p>
-<p>⭐ 65,815 stars · Growth: 30d +1,715 stars (+2.7%)</p>
+<p>⭐ 65,815 stars · Growth: 7d +306 stars (+0.5%) · 30d +1,715 stars (+2.7%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>Context7 provides version-specific library documentation and code examples to agents through an MCP server.</p>
@@ -413,7 +413,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Continue
 <div><a href="https://github.com/continuedev/continue"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/continuedev/continue"><img src="https://img.shields.io/github/stars/continuedev/continue?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/continuedev">@continuedev</a></p>
-<p>⭐ 36,611 stars · Growth: 7d +45 stars (+0.1%)</p>
+<p>⭐ 36,611 stars · Growth: 7d +45 stars (+0.1%) · 30d +210 stars (+0.6%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Continue is an open-source autopilot plugin for VS Code and JetBrains, enhancing coding with LLMs through features like task and tab autocomplete, natural language edits, file generation, and customization options, available under the Apache 2.0 license</p>
@@ -547,7 +547,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Crawl4AI
 <div><a href="https://github.com/unclecode/crawl4ai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/unclecode/crawl4ai"><img src="https://img.shields.io/github/stars/unclecode/crawl4ai?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/unclecode">@unclecode</a></p>
-<p>⭐ 88,431 stars</p>
+<p>⭐ 88,431 stars · Growth: 7d +457 stars (+0.5%) · 30d +1,610 stars (+1.9%)</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>Crawl4AI is an open-source web crawler that produces Markdown and structured data for AI applications.</p>

@@ -60,7 +60,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### GitHub MCP Server
 <div><a href="https://github.com/github/github-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/github/github-mcp-server"><img src="https://img.shields.io/github/stars/github/github-mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/github">@github</a></p>
-<p>⭐ 34,933 stars</p>
+<p>⭐ 34,933 stars · Growth: 7d +151 stars (+0.4%) · 30d +749 stars (+2.2%)</p>
 <p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
 
 <p>GitHub's official MCP server lets AI agents work with repositories, issues, pull requests, Actions, and code security through the Model Context Protocol.</p>
@@ -118,7 +118,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### GPT Pilot
 <div><a href="https://github.com/Pythagora-io/gpt-pilot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Pythagora-io/gpt-pilot"><img src="https://img.shields.io/github/stars/Pythagora-io/gpt-pilot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Pythagora-io">@Pythagora-io</a></p>
-<p>⭐ 33,630 stars</p>
+<p>⭐ 33,630 stars · Growth: 7d -9 stars (-0.0%) · 30d -18 stars (-0.1%)</p>
 <p>🤖 AI Agents</p>
 
 <p>GPT Pilot is an open-source AI developer tool that aims to provide a comprehensive development companion, capable of writing features, debugging, and interacting with users, presenting itself as an alternative to Devin, the world's first AI software engineer developed by Cognition Labs</p>
@@ -129,7 +129,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### GPT Researcher by Tavily
 <div><a href="https://github.com/assafelovic/gpt-researcher"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/assafelovic/gpt-researcher"><img src="https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/assafelovic">@assafelovic</a></p>
-<p>⭐ 31,047 stars · Growth: 7d +139 stars (+0.4%)</p>
+<p>⭐ 31,047 stars · Growth: 7d +139 stars (+0.4%) · 30d +586 stars (+1.9%)</p>
 <p>🤖 AI Agents</p>
 
 <p>GPT Researcher is an AI-powered autonomous agent designed for efficient and unbiased online research, generating detailed reports by leveraging recent advancements in AI and web scraping, with a focus on speed, reliability, and cost-effectiveness</p>
@@ -187,7 +187,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Guidance
 <div><a href="https://github.com/guidance-ai/guidance"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guidance-ai/guidance"><img src="https://img.shields.io/github/stars/guidance-ai/guidance?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/Harsha-Nori">@Harsha-Nori</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/marcotcr">@marcotcr</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/slundberg">@slundberg</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/guidance-ai">@guidance-ai</a></p>
-<p>⭐ 21,832 stars</p>
+<p>⭐ 21,832 stars · Growth: 7d 0 stars (+0.0%) · 30d +15 stars (+0.1%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>The text describes 'guidance,' a programming paradigm that enhances control and efficiency in model generation by allowing for constraints like regex and CFGs, integrating stateful control, and offering a simplified interface for complex generation scenarios</p>

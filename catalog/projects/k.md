@@ -97,7 +97,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Kortix CompanyOS
 <div><a href="https://github.com/kortix-ai/CompanyOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kortix-ai/CompanyOS"><img src="https://img.shields.io/github/stars/kortix-ai/CompanyOS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ArtemShatokhin">@ArtemShatokhin</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/824">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kortix-ai">@kortix-ai</a></p>
-<p>⭐ 20,850 stars</p>
+<p>⭐ 20,850 stars · Growth: 7d +46 stars (+0.2%) · 30d +487 stars (+2.4%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A self-hostable workspace for coordinating AI agents across company workflows and connected data sources.</p>

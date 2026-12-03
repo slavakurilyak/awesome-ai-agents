@@ -45,7 +45,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangChain JS
 <div><a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/github/stars/langchain-ai/langchainjs?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 18,379 stars</p>
+<p>⭐ 18,379 stars · Growth: 7d +7 stars (+0.0%) · 30d +61 stars (+0.3%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangChain JS is a framework for developing applications powered by language models, enabling context-aware and reasoning-based applications through composable tools and off-the-shelf chains, with seamless integration with the LangChain Python package</p>
@@ -56,7 +56,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangChain JS Tools
 <div><a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/github/stars/langchain-ai/langchainjs?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 18,379 stars</p>
+<p>⭐ 18,379 stars · Growth: 7d +7 stars (+0.0%) · 30d +61 stars (+0.3%)</p>
 <p> Function Calling</p>
 
 <p>Langchain features VectorDBQAChain, which integrates LLMs and vector databases into agent tools for enhanced question-answering capabilities by leveraging data ingested into vector stores</p>
@@ -78,7 +78,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangFuse
 <div><a href="https://github.com/langfuse/langfuse"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langfuse/langfuse"><img src="https://img.shields.io/github/stars/langfuse/langfuse?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langfuse">@langfuse</a></p>
-<p>⭐ 38,160 stars</p>
+<p>⭐ 38,160 stars · Growth: 7d +281 stars (+0.7%) · 30d +1,215 stars (+3.3%)</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>Langfuse, an open-source LLM engineering platform, offers debugging, prompt management, metrics for LLM apps improvement, and won the #1 Golden Kitty in the AI Infra Category from Product Hunt</p>
@@ -217,7 +217,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LiveKit Agents
 <div><a href="https://github.com/livekit/agents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/livekit/agents"><img src="https://img.shields.io/github/stars/livekit/agents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/livekit">@livekit</a></p>
-<p>⭐ 15,453 stars · Growth: 7d +107 stars (+0.7%)</p>
+<p>⭐ 15,453 stars · Growth: 7d +107 stars (+0.7%) · 30d +383 stars (+2.5%)</p>
 <p>⚡ Real-Time</p>
 
 <p>An open-source framework for building real-time, programmable participants that run on servers, enabling easy integration with LiveKit WebRTC sessions for processing or generating audio, video, and data streams</p>
@@ -239,7 +239,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LlamaIndex Tools
 <div><a href="https://github.com/run-llama/llama_index"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/run-llama/llama_index"><img src="https://img.shields.io/github/stars/run-llama/llama_index?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/run-llama">@run-llama</a></p>
-<p>⭐ 53,118 stars</p>
+<p>⭐ 53,118 stars · Growth: 7d +101 stars (+0.2%) · 30d +323 stars (+0.6%)</p>
 <p> Function Calling</p>
 
 <p>LlamaIndex offers a variety of tools for building data agents, with top downloads including IonicShoppingToolSpec, OpenAPIToolSpec, WikipediaToolSpec, GmailToolSpec, and GoogleCalendarToolSpec, enabling seamless integration with user-defined functions, query engines, and third-party services</p>
@@ -297,7 +297,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LocalGPT
 <div><a href="https://github.com/PromtEngineer/localGPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/PromtEngineer/localGPT"><img src="https://img.shields.io/github/stars/PromtEngineer/localGPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/PromtEngineer">@PromtEngineer</a></p>
-<p>⭐ 22,184 stars</p>
+<p>⭐ 22,184 stars · Growth: 7d -7 stars (-0.0%) · 30d -18 stars (-0.1%)</p>
 <p>💻 Local Inference</p>
 
 <p>LocalGPT is an open-source project for secure, private interactions with documents locally, featuring comprehensive model support, embeddings, API for RAG applications, and GUI options, with a focus on privacy and local data processing</p>

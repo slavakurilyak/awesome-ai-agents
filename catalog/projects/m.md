@@ -155,7 +155,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### mem0
 <div><a href="https://github.com/mem0ai/mem0"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mem0ai/mem0"><img src="https://img.shields.io/github/stars/mem0ai/mem0?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mem0ai">@mem0ai</a></p>
-<p>⭐ 69,985 stars · Growth: 30d +1,693 stars (+2.5%)</p>
+<p>⭐ 69,985 stars · Growth: 7d +481 stars (+0.7%) · 30d +1,693 stars (+2.5%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>Mem0 is an intelligent memory layer for Large Language Models that enhances personalized AI experiences by retaining and utilizing contextual information across various applications.</p>
@@ -179,7 +179,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### MemGPT
 <div><a href="https://github.com/letta-ai/letta/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/letta-ai/letta/"><img src="https://img.shields.io/github/stars/letta-ai/letta?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/letta-ai">@letta-ai</a></p>
-<p>⭐ 25,634 stars</p>
+<p>⭐ 25,634 stars · Growth: 7d +73 stars (+0.3%) · 30d +305 stars (+1.2%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>MemGPT introduces a customizable AI chatbot framework with self-editing memory and access to unlimited data, promoting perpetual, context-rich conversations</p>
@@ -274,7 +274,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Microsoft Agent Framework
 <div><a href="https://github.com/microsoft/agent-framework"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/agent-framework"><img src="https://img.shields.io/github/stars/microsoft/agent-framework?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
-<p>⭐ 131 stars</p>
+<p>⭐ 131 stars · Growth: 30d -14,382 stars (-99.1%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Microsoft's framework for building AI agents and workflows, combining capabilities from AutoGen and Semantic Kernel.</p>
@@ -367,7 +367,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Moss
 <div><a href="https://github.com/usemoss/moss"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/usemoss/moss"><img src="https://img.shields.io/github/stars/usemoss/moss?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/usemoss">@usemoss</a></p>
-<p>⭐ 1,185 stars</p>
+<p>⭐ 1,185 stars · Growth: 7d +170 stars (+16.7%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>An open-source semantic search runtime for conversational AI agents, combining vector and keyword retrieval, built-in embeddings, metadata filters, and browser WebAssembly support.</p>

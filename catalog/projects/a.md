@@ -543,7 +543,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AgenticOS
 <div><a href="https://github.com/vstorm-co/agenticos"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vstorm-co/agenticos"><img src="https://img.shields.io/github/stars/vstorm-co/agenticos?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/DEENUU1">@DEENUU1</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/708">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/708">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vstorm-co">@vstorm-co</a></p>
-<p>⭐ 965 stars</p>
+<p>⭐ 965 stars · Growth: 7d +69 stars (+7.7%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>AgenticOS is a self-hosted, Apache-2.0 platform where a company builds, shares and governs AI agents in the browser, with skills, document search, MCP tools, schedules, per-agent budgets, approvals for sensitive tools and an audit log of runs; agents run on Pydantic AI with hosted or local models.</p>
@@ -780,7 +780,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AI SDK by Vercel
 <div><a href="https://github.com/vercel/ai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vercel/ai"><img src="https://img.shields.io/github/stars/vercel/ai?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vercel">@vercel</a></p>
-<p>⭐ 28,347 stars</p>
+<p>⭐ 28,347 stars · Growth: 7d +116 stars (+0.4%) · 30d +645 stars (+2.3%)</p>
 <p>🖥️ UI Development</p>
 
 <p>The Vercel AI SDK is an open-source library for creating AI-powered conversational interfaces, supporting multiple frameworks and languages, with built-in adapters for major AI services</p>
@@ -979,7 +979,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AnyModelBot
 <div><a href="https://github.com/modelflare-ai/AnyModelBot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/modelflare-ai/AnyModelBot"><img src="https://img.shields.io/github/stars/modelflare-ai/AnyModelBot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/magnus-minor">@magnus-minor</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/901">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/907">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/modelflare-ai">@modelflare-ai</a></p>
-<p>⭐ 5,332 stars</p>
+<p>⭐ 5,332 stars · Growth: 7d +330 stars (+6.6%)</p>
 <p>👤 Personal Assistants</p>
 
 <p>A local-first personal AI assistant with a desktop app and locally hosted web interface. It can run background tasks and carry persistent skills across conversations, with model access through the Modelflare API.</p>
@@ -1113,7 +1113,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Arize Phoenix
 <div><a href="https://github.com/Arize-ai/phoenix"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Arize-ai/phoenix"><img src="https://img.shields.io/github/stars/Arize-ai/phoenix?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lclark0308">@lclark0308</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/627">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/661">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Arize-ai">@Arize-ai</a></p>
-<p>⭐ 12,526 stars · Growth: 7d +100 stars (+0.8%)</p>
+<p>⭐ 12,526 stars · Growth: 7d +100 stars (+0.8%) · 30d +408 stars (+3.4%)</p>
 <p>📊 Evaluation Frameworks | 👁️ Observability Frameworks</p>
 
 <p>Arize Phoenix is a source-available AI observability and evaluation platform, built on OpenTelemetry and OpenInference, for tracing, evaluating and debugging AI applications and agents in your own environment.</p>

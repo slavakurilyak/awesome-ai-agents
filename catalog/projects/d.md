@@ -34,7 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DB-GPT
 <div><a href="https://github.com/eosphoros-ai/DB-GPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/eosphoros-ai/DB-GPT"><img src="https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/eosphoros-ai">@eosphoros-ai</a></p>
-<p>⭐ 20,360 stars · Growth: 7d +21 stars (+0.1%)</p>
+<p>⭐ 20,360 stars · Growth: 7d +21 stars (+0.1%) · 30d +111 stars (+0.5%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>DB-GPT revolutionizes database interactions using private LLM technology, enabling streamlined AI-native data app development with multi-model management, Text2SQL optimization, and fine-tuning, facilitating enterprises and developers to create bespoke applications in the Data 3.0 era</p>
@@ -126,7 +126,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DevOpsGPT
 <div><a href="https://github.com/kuafuai/DevOpsGPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kuafuai/DevOpsGPT"><img src="https://img.shields.io/github/stars/kuafuai/DevOpsGPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kuafuai">@kuafuai</a></p>
-<p>⭐ 5,971 stars</p>
+<p>⭐ 5,971 stars · Growth: 7d +1 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>DevOpsGPT is an AI-driven software development automation solution that combines large language models with DevOps tools to convert natural language requirements into working software, enhancing development efficiency, shortening cycles, and reducing communication costs</p>
@@ -187,7 +187,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DSPY
 <div><a href="https://github.com/stanfordnlp/dspy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/stanfordnlp/dspy"><img src="https://img.shields.io/github/stars/stanfordnlp/dspy?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/stanfordnlp">@stanfordnlp</a></p>
-<p>⭐ 39,355 stars</p>
+<p>⭐ 39,355 stars · Growth: 7d +111 stars (+0.3%) · 30d +452 stars (+1.2%)</p>
 <p>🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A cutting-edge framework that compiles declarative language model calls into self-improving pipelines, enabling the systematic and efficient optimization of LM prompts and weights within complex systems</p>

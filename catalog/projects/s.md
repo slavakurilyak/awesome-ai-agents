@@ -118,7 +118,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Screenpipe
 <div><a href="https://github.com/screenpipe/screenpipe"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/screenpipe/screenpipe"><img src="https://img.shields.io/github/stars/screenpipe/screenpipe?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/screenpipe">@screenpipe</a></p>
-<p>⭐ 22,645 stars</p>
+<p>⭐ 22,645 stars · Growth: 7d +89 stars (+0.4%) · 30d +429 stars (+1.9%)</p>
 <p>🤖 AI Agents | 💻 Local Inference | 🧠 Long-Term Memory | 👤 Personal Assistants</p>
 
 <p>Screenpipe captures screen and audio locally, then exposes searchable work history and agent context through an MCP server. It supports scheduled agent workflows and per-pipe access policies, with processing options that include local and configured remote models.</p>
@@ -201,7 +201,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Serena
 <div><a href="https://github.com/oraios/serena"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/oraios/serena"><img src="https://img.shields.io/github/stars/oraios/serena?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/oraios">@oraios</a></p>
-<p>⭐ 31,929 stars · Growth: 7d +224 stars (+0.7%)</p>
+<p>⭐ 31,929 stars · Growth: 7d +224 stars (+0.7%) · 30d +877 stars (+2.8%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>Serena is a coding-agent toolkit exposed as an MCP server, providing semantic code retrieval and editing through language-server-powered tools.</p>
@@ -298,7 +298,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Skyvern
 <div><a href="https://github.com/Skyvern-AI/skyvern"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Skyvern-AI/skyvern"><img src="https://img.shields.io/github/stars/Skyvern-AI/skyvern?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/suchintan">@suchintan</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/681">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/suchintan">@suchintan</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/681">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/Skyvern-AI">@Skyvern-AI</a></p>
-<p>⭐ 23,601 stars · Growth: 7d +60 stars (+0.3%)</p>
+<p>⭐ 23,601 stars · Growth: 7d +60 stars (+0.3%) · 30d +265 stars (+1.1%)</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>Skyvern automates browser workflows with language models and computer vision, including logging into portals, filling forms, downloading user-requested files, and extracting structured data.</p>
@@ -519,7 +519,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Stagehand
 <div><a href="https://github.com/browserbase/stagehand"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/browserbase/stagehand"><img src="https://img.shields.io/github/stars/browserbase/stagehand?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/browserbase">@browserbase</a></p>
-<p>⭐ 26,235 stars · Growth: 7d +84 stars (+0.3%)</p>
+<p>⭐ 26,235 stars · Growth: 7d +84 stars (+0.3%) · 30d +314 stars (+1.2%)</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>Stagehand adds natural-language act, extract, and observe APIs to Playwright for browser automation.</p>
@@ -745,7 +745,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### SWE-agent
 <div><a href="https://github.com/SWE-agent/SWE-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/SWE-agent/SWE-agent"><img src="https://img.shields.io/github/stars/SWE-agent/SWE-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/SWE-agent">@SWE-agent</a></p>
-<p>⭐ 20,913 stars</p>
+<p>⭐ 20,913 stars · Growth: 7d +40 stars (+0.2%) · 30d +197 stars (+1.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>This open source project introduces SWE-agent, a software engineering agent for LMs like GPT-4, enhancing bug and issue resolution in GitHub repositories with state-of-the-art performance, facilitated by a well-designed Agent-Computer Interface (ACI) and support for OpenAI and Anthropic Claude models</p>

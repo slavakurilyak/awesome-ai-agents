@@ -57,7 +57,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Oh My Hermes
 <div><a href="https://github.com/rlaope/oh-my-hermes"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rlaope/oh-my-hermes"><img src="https://img.shields.io/github/stars/rlaope/oh-my-hermes?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/frirenai">@frirenai</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/830">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rlaope">@rlaope</a></p>
-<p>⭐ 6,266 stars</p>
+<p>⭐ 6,266 stars · Growth: 7d +203 stars (+3.3%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A desktop workbench for running Hermes agent sessions, coordinating concurrent work, and restoring terminal sessions.</p>
@@ -233,7 +233,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### OpenAgent
 <div><a href="https://github.com/the-open-agent/openagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/the-open-agent/openagent"><img src="https://img.shields.io/github/stars/the-open-agent/openagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/JasonBuildAI">@JasonBuildAI</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/247">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/469">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/the-open-agent">@the-open-agent</a></p>
-<p>⭐ 5,766 stars</p>
+<p>⭐ 5,766 stars · Growth: 7d +11 stars (+0.2%)</p>
 <p>🤖 AI Agents | 👤 Personal Assistants | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A self-hostable personal AI assistant with autonomous browser, search, shell, office, and MCP tools, plus document RAG and a visual workflow builder.</p>
@@ -440,7 +440,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Opik
 <div><a href="https://github.com/comet-ml/opik"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/comet-ml/opik"><img src="https://img.shields.io/github/stars/comet-ml/opik?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/comet-ml">@comet-ml</a></p>
-<p>⭐ 23,557 stars · Growth: 7d +39 stars (+0.2%)</p>
+<p>⭐ 23,557 stars · Growth: 7d +39 stars (+0.2%) · 30d +415 stars (+1.8%)</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>Opik is an open-source platform for LLM and agent observability, tracing, evaluation, prompt management, and production monitoring.</p>
@@ -503,7 +503,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Orchestrator
 <div><a href="https://github.com/OrchestratorInc/agent-orchestrator"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OrchestratorInc/agent-orchestrator"><img src="https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/somewherelostt">@somewherelostt</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/939">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OrchestratorInc">@OrchestratorInc</a></p>
-<p>⭐ 15,414 stars</p>
+<p>⭐ 15,414 stars · Growth: 7d +234 stars (+1.5%) · 30d +1,369 stars (+9.7%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A workspace for planning and supervising multiple coding agents, with task status and Git review through desktop and mobile interfaces.</p>
@@ -526,7 +526,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Outlines
 <div><a href="https://github.com/dottxt-ai/outlines"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dottxt-ai/outlines"><img src="https://img.shields.io/github/stars/dottxt-ai/outlines?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dottxt-ai">@dottxt-ai</a></p>
-<p>⭐ 16,034 stars · Growth: 7d +10 stars (+0.1%)</p>
+<p>⭐ 16,034 stars · Growth: 7d +10 stars (+0.1%) · 30d +34 stars (+0.2%)</p>
 <p>🏗️ Structured Outputs</p>
 
 <p>Outlines is a robust text generation library designed for agentic AI developers, featuring support for multiple model integrations, advanced prompting with Jinja, efficient structured generation through regex, JSON schema, context-free grammars, and more, enabling the creation of predictable and structured AI agent outputs</p>

@@ -448,10 +448,13 @@ func topProjects(d projectdata.Data) ([]item, map[string]bool) {
 }
 func risingProjects(d projectdata.Data, exclude map[string]bool, h map[string][]projectdata.HistoryRow, days int) (items []item, measured, eligible int) {
 	all := []item{}
+	seen := map[string]bool{}
 	for _, p := range d.Agents {
-		if exclude[strings.ToLower(p.Project)] || stars(p) < 100 {
+		name := strings.ToLower(p.Project)
+		if exclude[name] || seen[name] || stars(p) < 100 {
 			continue
 		}
+		seen[name] = true
 		eligible++
 		window := days
 		if days == 1 {

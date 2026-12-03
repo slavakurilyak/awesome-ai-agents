@@ -34,7 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Tabby
 <div><a href="https://github.com/TabbyML/tabby"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TabbyML/tabby"><img src="https://img.shields.io/github/stars/TabbyML/tabby?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TabbyML">@TabbyML</a></p>
-<p>⭐ 33,941 stars</p>
+<p>⭐ 33,941 stars · Growth: 7d -3 stars (-0.0%) · 30d +24 stars (+0.1%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Tabby is a self-hosted, open-source AI coding assistant similar to GitHub Copilot, featuring a self-contained setup with no DBMS/cloud dependency, OpenAPI for easy integration, consumer-grade GPU support, and a full-feature admin UI in its latest release</p>
@@ -133,7 +133,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### TEN Framework
 <div><a href="https://github.com/TEN-framework/ten-framework"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TEN-framework/ten-framework"><img src="https://img.shields.io/github/stars/TEN-framework/ten-framework?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/liqingxuan886">@liqingxuan886</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/998">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/998">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TEN-framework">@TEN-framework</a></p>
-<p>⭐ 11,248 stars</p>
+<p>⭐ 11,248 stars · Growth: 7d 0 stars (+0.0%) · 30d +28 stars (+0.2%)</p>
 <p>⚙️ Development Frameworks | ⚡ Real-Time</p>
 
 <p>TEN is an open-source framework for real-time multimodal conversational AI.</p>

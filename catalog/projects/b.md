@@ -260,7 +260,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### browser-use
 <div><a href="https://github.com/browser-use/browser-use"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/browser-use/browser-use"><img src="https://img.shields.io/github/stars/browser-use/browser-use?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/browser-use">@browser-use</a></p>
-<p>⭐ 122,649 stars · Growth: 7d +572 stars (+0.5%)</p>
+<p>⭐ 122,649 stars · Growth: 7d +572 stars (+0.5%) · 30d +2,722 stars (+2.3%)</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>browser-use lets AI agents interact with websites through a browser using page structure and vision.</p>

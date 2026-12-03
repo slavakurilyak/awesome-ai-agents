@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### E2B
 <div><a href="https://github.com/e2b-dev/E2B"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/e2b-dev/E2B"><img src="https://img.shields.io/github/stars/e2b-dev/E2B?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/e2b-dev">@e2b-dev</a></p>
-<p>⭐ 15,112 stars · Growth: 7d +91 stars (+0.6%)</p>
+<p>⭐ 15,112 stars · Growth: 7d +91 stars (+0.6%) · 30d +423 stars (+2.9%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>E2B Sandbox offers secure cloud environments tailored for AI agents and apps, facilitating long-running sessions with various tools and can be integrated with any large language model</p>
@@ -127,7 +127,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ESP32 iPhone Agent
 <div><a href="https://github.com/onehumanbeing/esp32-iphone-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/onehumanbeing/esp32-iphone-agent"><img src="https://img.shields.io/github/stars/onehumanbeing/esp32-iphone-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/onehumanbeing">@onehumanbeing</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/764">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/onehumanbeing">@onehumanbeing</a></p>
-<p>⭐ 5,842 stars</p>
+<p>⭐ 5,842 stars · Growth: 7d +481 stars (+9.0%)</p>
 <p>🤖 AI Agents | 📱 Mobile-Friendly Frameworks</p>
 
 <p>A hardware-backed client that exposes iPhone screen state and input to a compatible AI agent through local controls.</p>

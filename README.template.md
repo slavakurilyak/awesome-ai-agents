@@ -35,7 +35,7 @@ According to [Andrew Ng (@andrewyng)](https://github.com/andrewyng):
 
 Projects are ranked by stars gained in each window; the percentage shows growth relative to the starting star count. “Today” ranks gains since the previous saved update; each entry labels the actual comparison interval when updates are more than a day apart. If no positive gains can be measured, it lists the current top projects by stars. Growth rankings exclude the top 10 projects by total stars and projects with fewer than 100 stars. The 7d and 30d rankings use rolling windows; unavailable windows show the recorded snapshot dates and the baseline needed for comparison.
 
-The November 3 and November 26, 2026 baselines use recorded GitHub star totals from [StarDay](https://github.day/methodology), [Tools Trends](https://toolstrends.com/research/open-source-star-growth), [Rising Repos Tracker](https://github.com/patrick-creates/rising-repos-tracker), and [GStars](https://www.gstars.dev/methodology). Sources for individual observations are recorded in [the snapshot history](github-stars-history.json).
+The November 3 and November 26, 2026 baselines use recorded GitHub star totals from [StarDay](https://github.day/methodology), [Tools Trends](https://toolstrends.com/research/open-source-star-growth), [Rising Repos Tracker](https://github.com/patrick-creates/rising-repos-tracker), [GStars](https://www.gstars.dev/methodology), [awesome/repos](https://joshi595.github.io/awesome-github-repos/about/), and [GitHub Trending Rank Radar](https://github.com/awesome-market/trending-rank-radar). Sources for individual observations are recorded in [the snapshot history](github-stars-history.json).
 
 ### Today
 

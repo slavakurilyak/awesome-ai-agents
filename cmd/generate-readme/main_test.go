@@ -36,6 +36,27 @@ func TestRecordedBackfillSupportsRollingWindows(t *testing.T) {
 	}
 }
 
+func TestRankingCoverageCountsProjectsOnce(t *testing.T) {
+	baseline, latest := 100, 110
+	project := projectdata.Project{
+		Project: "Agent",
+		Sources: []projectdata.Source{{
+			Source: "github", SourceURL: "https://github.com/example/agent", Stars: &latest,
+		}},
+	}
+	history := map[string][]projectdata.HistoryRow{
+		"example/agent": {
+			{Date: "2026-11-26", Stars: &baseline},
+			{Date: "2026-12-03", Stars: &latest},
+		},
+	}
+	data := projectdata.Data{Agents: []projectdata.Project{project, project}}
+	items, measured, eligible := risingProjects(data, nil, history, 7)
+	if len(items) != 1 || measured != 1 || eligible != 1 {
+		t.Fatalf("got %d ranked, %d measured, %d eligible, want one each", len(items), measured, eligible)
+	}
+}
+
 func TestRenderProvenanceShowsRolesOwnerAndEscapedEvidence(t *testing.T) {
 	project := projectdata.Project{
 		ID: "example-agent-12345678",
