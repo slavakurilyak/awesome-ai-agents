@@ -430,29 +430,6 @@
       ]
     },
     {
-      "id": "vetto-877ec6bb",
-      "project": "Vetto",
-      "project_description": "Vetto is a daemon-less, rootless sandbox that applies kernel-enforced security policies to AI coding agents, with agent command shims and MCP tool isolation.",
-      "has_public_repository": true,
-      "categories": [
-        "Development Frameworks",
-        "Safety Guardrails (Safeguarding)"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/shleder/vetto",
-          "repository_owner": "shleder",
-          "repository_owner_url": "https://github.com/shleder",
-          "stars": 45,
-          "stars_last_updated": "2026-10-05T09:27:25Z",
-          "repository_checked_at": "2026-12-03T10:33:34Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
-        }
-      ]
-    },
-    {
       "id": "nexus-agent-28b2b6af",
       "project": "Nexus-Agent",
       "project_description": "Nexus-Agent is an autonomous software-engineering agent with a self-healing execution loop, AST pre-validation, persistent rollback, and terminal and web interfaces.",
@@ -1214,89 +1191,6 @@
       ]
     },
     {
-      "id": "langserve-1238a1be",
-      "project": "LangServe",
-      "project_description": "Historical (archived): LangServe deployed LangChain runnables and chains as a REST API. The project is deprecated; its maintainers recommend LangGraph Platform for new projects.",
-      "has_public_repository": true,
-      "categories": [
-        "Development Frameworks"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/langchain-ai/langserve",
-          "repository_owner": "langchain-ai",
-          "repository_owner_url": "https://github.com/langchain-ai",
-          "stars": 2321,
-          "stars_last_updated": "2026-12-03T10:32:00Z",
-          "repository_checked_at": "2026-12-03T10:32:00Z",
-          "repository_status": "archived"
-        }
-      ]
-    },
-    {
-      "id": "autogen-by-microsoft-afa2ef03",
-      "project": "AutoGen by Microsoft",
-      "project_description": "Historical (archived): AutoGen is a multi-agent conversation framework. Microsoft no longer maintains the project and recommends Microsoft Agent Framework for new applications.",
-      "has_public_repository": true,
-      "categories": [
-        "Development Frameworks"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/microsoft/autogen",
-          "repository_owner": "microsoft",
-          "repository_owner_url": "https://github.com/microsoft",
-          "stars": 61966,
-          "stars_last_updated": "2026-12-03T10:32:22Z",
-          "repository_checked_at": "2026-12-03T10:32:22Z",
-          "repository_status": "archived"
-        },
-        {
-          "source": "video",
-          "source_url": "https://www.youtube.com/watch?v=DXhqhpHWRuM",
-          "stars_last_updated": null
-        }
-      ]
-    },
-    {
-      "id": "autogen-studio-by-microsoft-7ce80c8d",
-      "project": "AutoGen Studio by Microsoft",
-      "project_description": "Historical (archived): AutoGen Studio is a graphical interface for building and controlling AutoGen agents and workflows. Its repository is no longer maintained by Microsoft.",
-      "has_public_repository": true,
-      "categories": [
-        "Development Frameworks"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/microsoft/autogen",
-          "repository_owner": "microsoft",
-          "repository_owner_url": "https://github.com/microsoft",
-          "stars": 61966,
-          "stars_last_updated": "2026-12-03T10:32:22Z",
-          "repository_checked_at": "2026-12-03T10:32:22Z",
-          "repository_status": "archived"
-        },
-        {
-          "source": "website",
-          "source_url": "https://autogen-studio.com",
-          "stars_last_updated": null
-        },
-        {
-          "source": "landing page",
-          "source_url": "https://www.microsoft.com/en-us/research/project/autogen/",
-          "stars_last_updated": null
-        },
-        {
-          "source": "research paper",
-          "source_url": "https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/",
-          "stars_last_updated": null
-        }
-      ]
-    },
-    {
       "id": "chatdev-bb006374",
       "project": "ChatDev",
       "project_description": "ChatDev is a virtual software company utilizing intelligent agents to revolutionize the digital world through programming, offering a highly customizable framework and integrating innovative approaches like Experiential Co-Learning, Docker support, Git management, and Human-Agent Interaction",
@@ -1578,42 +1472,6 @@
         {
           "source": "github profile",
           "source_url": "https://github.com/fetchai",
-          "stars_last_updated": null
-        }
-      ]
-    },
-    {
-      "id": "flowise-82c3a176",
-      "project": "Flowise",
-      "project_description": "Historical (archived): Flowise was a visual builder for AI agents and LLM workflows. The project was archived after its maintainers announced end of life.",
-      "has_public_repository": true,
-      "categories": [
-        "Development Frameworks"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/FlowiseAI/Flowise",
-          "repository_owner": "FlowiseAI",
-          "repository_owner_url": "https://github.com/FlowiseAI",
-          "stars": 55608,
-          "stars_last_updated": "2026-12-03T10:31:13Z",
-          "repository_checked_at": "2026-12-03T10:31:13Z",
-          "repository_status": "archived"
-        },
-        {
-          "source": "website",
-          "source_url": "https://flowiseai.com/",
-          "stars_last_updated": null
-        },
-        {
-          "source": "docs",
-          "source_url": "https://docs.flowiseai.com/",
-          "stars_last_updated": null
-        },
-        {
-          "source": "github profile",
-          "source_url": "https://github.com/FlowiseAI",
           "stars_last_updated": null
         }
       ]
@@ -2948,28 +2806,6 @@
           "stars_last_updated": "2026-12-03T10:34:02Z",
           "repository_checked_at": "2026-12-03T10:34:02Z",
           "repository_status": "active"
-        }
-      ]
-    },
-    {
-      "id": "buywhere-mcp-server-f3094b11",
-      "project": "BuyWhere MCP Server",
-      "project_description": "An open-source MCP client that connects AI agents to BuyWhere’s hosted product-data API for product search, price comparison, and deal discovery.",
-      "has_public_repository": true,
-      "categories": [
-        "Tool Calling (Function Calling)"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/BuyWhere/buywhere-mcp",
-          "repository_owner": "BuyWhere",
-          "repository_owner_url": "https://github.com/BuyWhere",
-          "stars": 15,
-          "stars_last_updated": "2026-10-05T09:26:12Z",
-          "repository_checked_at": "2026-12-03T10:30:25Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
         }
       ]
     },
@@ -4745,42 +4581,6 @@
       ]
     },
     {
-      "id": "ai-for-database-mcp-server-3dc1f30f",
-      "project": "AI for Database MCP Server",
-      "project_description": "An open-source MCP server connecting agents to AI for Database's hosted API for scoped database queries, schema inspection, scheduled workflows, and dashboards.",
-      "has_public_repository": true,
-      "categories": [
-        "MCP Servers",
-        "Tool Calling (Function Calling)"
-      ],
-      "capabilities": [
-        "Inspect database connections and schemas",
-        "Run scoped database queries",
-        "Create and trigger scheduled workflows",
-        "Inspect dashboards and usage"
-      ],
-      "interfaces": [
-        "MCP",
-        "npx CLI",
-        "Claude Code",
-        "Claude Desktop",
-        "Cursor"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/dann26parr69/aifordatabase-mcp",
-          "repository_owner": "dann26parr69",
-          "repository_owner_url": "https://github.com/dann26parr69",
-          "stars": 1,
-          "stars_last_updated": "2026-10-05T09:26:20Z",
-          "repository_checked_at": "2026-12-03T10:30:45Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
-        }
-      ]
-    },
-    {
       "id": "due-diligence-agents-91c1d2ef",
       "project": "Due Diligence Agents",
       "project_description": "A local forensic M\u0026A due-diligence application that coordinates specialist agents across nine domains and traces findings to source pages and quotations.",
@@ -5298,38 +5098,6 @@
           "stars_last_updated": "2026-12-03T10:29:48Z",
           "repository_checked_at": "2026-12-03T10:29:48Z",
           "repository_status": "active"
-        }
-      ]
-    },
-    {
-      "id": "openclaw-monitor-b5ef5695",
-      "project": "OpenClaw Monitor",
-      "project_description": "An offline web dashboard for OpenClaw that monitors agent sessions, scheduled tasks, token usage, message trends, and local system metrics.",
-      "has_public_repository": true,
-      "categories": [
-        "AI Agents"
-      ],
-      "capabilities": [
-        "Monitor live agent sessions and task schedules",
-        "Track per-model token usage and message trends",
-        "Display local system uptime and memory metrics"
-      ],
-      "interfaces": [
-        "Web dashboard",
-        "Node.js API",
-        "Windows launcher"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/flik2002/openclaw-monitor",
-          "repository_owner": "flik2002",
-          "repository_owner_url": "https://github.com/flik2002",
-          "stars": 13,
-          "stars_last_updated": "2026-10-05T09:26:30Z",
-          "repository_checked_at": "2026-12-03T10:31:13Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
         }
       ]
     },

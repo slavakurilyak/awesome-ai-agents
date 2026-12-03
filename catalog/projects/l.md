@@ -108,17 +108,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/langchain-ai/langgraphjs">github</a></p>
 </div>
 
-### LangServe
-<div><a href="https://github.com/langchain-ai/langserve"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langserve"><img src="https://img.shields.io/github/stars/langchain-ai/langserve?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 2,321 stars</p>
-<p>⚙️ Development Frameworks</p>
-
-<p>Historical (archived): LangServe deployed LangChain runnables and chains as a REST API. The project is deprecated; its maintainers recommend LangGraph Platform for new projects.</p>
-
-<p><a href="https://github.com/langchain-ai/langserve">github</a></p>
-</div>
-
 ### LangSmith by LangChain
 <div><a href="https://github.com/langchain-ai/langsmith-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langsmith-python"><img src="https://img.shields.io/github/stars/langchain-ai/langsmith-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>

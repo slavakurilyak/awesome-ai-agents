@@ -19,9 +19,9 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
-- [🤖 AI Agents](catalog/categories/ai-agents.md) (249)
+- [🤖 AI Agents](catalog/categories/ai-agents.md) (248)
 - [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (39)
-- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (123)
+- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (118)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (5)
 - [📊 Evaluation Frameworks](catalog/categories/evaluation-frameworks.md) (30)
 - [👁️ Observability Frameworks](catalog/categories/observability-frameworks.md) (21)
@@ -32,10 +32,10 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [📏 Standardization](catalog/categories/standardization.md) (22)
 - [₿ Bitcoin](catalog/categories/bitcoin.md) (1)
 - [💻 Operating System (OS)](catalog/categories/operating-system-os.md) (9)
-- [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (53)
+- [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (52)
 - [🏗️ Structured Outputs](catalog/categories/structured-outputs.md) (6)
 - [🔀 Model Merges](catalog/categories/model-merges.md) (1)
-- [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (36)
+- [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (34)
 - [🖥️ UI Development](catalog/categories/ui-development.md) (13)
 - [✍️ Prompt Engineering](catalog/categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](catalog/categories/llm-friendly-languages.md) (1)
@@ -44,7 +44,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [💻 Terminal-Friendly](catalog/categories/terminal-friendly.md) (53)
 - [🤖 Assistants API](catalog/categories/assistants-api.md) (1)
 - [👤 Personal Assistants](catalog/categories/personal-assistants.md) (34)
-- [🔌 MCP Servers](catalog/categories/mcp-servers.md) (74)
+- [🔌 MCP Servers](catalog/categories/mcp-servers.md) (73)
 - [ Function Calling](catalog/categories/function-calling.md) (4)
 
 **Building an AI agent?** [Hire Slava](https://cal.com/slavakurilyak/discovery-call) · [Submit your project with the optional curation skill](https://github.com/slavakurilyak/awesome-ai-agents/tree/main/skills/awesome-ai-agents-curation)
@@ -84,7 +84,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### This Week (7 days)
 
-<p><em>Measured for 131 of 222 eligible projects.</em></p>
+<p><em>Measured for 131 of 218 eligible projects.</em></p>
 <ol>
 <li><a href="https://github.com/elie222/rakazo"><strong>Rakazo</strong></a> - 10,884 stars · 7d +1,082 stars (+11.0%)<br>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</li>
 <li><a href="https://github.com/onehumanbeing/esp32-iphone-agent"><strong>ESP32 iPhone Agent</strong></a> - 5,842 stars · 7d +481 stars (+9.0%)<br>A hardware-backed client that exposes iPhone screen state and input to a compatible AI agent through local controls.</li>
@@ -100,7 +100,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### This Month (30 days)
 
-<p><em>Measured for 103 of 222 eligible projects.</em></p>
+<p><em>Measured for 103 of 218 eligible projects.</em></p>
 <ol>
 <li><a href="https://github.com/elie222/rakazo"><strong>Rakazo</strong></a> - 10,884 stars · 30d +4,105 stars (+60.6%)<br>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</li>
 <li><a href="https://github.com/modelflare-ai/AnyModelBot"><strong>AnyModelBot</strong></a> - 5,332 stars · 30d +2,974 stars (+126.1%)<br>A local-first personal AI assistant with a desktop app and locally hosted web interface. It can run background tasks and carry persistent skills across conversations, with model access through the Modelflare API.</li>

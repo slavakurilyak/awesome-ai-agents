@@ -31,17 +31,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> API</p>
 </div>
 
-### Vetto
-<div><a href="https://github.com/shleder/vetto"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/shleder/vetto"><img src="https://img.shields.io/github/stars/shleder/vetto?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/shleder">@shleder</a></p>
-<p>⭐ 45 stars · Growth: today +1 stars (+2.3%)</p>
-<p>⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
-
-<p>Vetto is a daemon-less, rootless sandbox that applies kernel-enforced security policies to AI coding agents, with agent command shims and MCP tool isolation.</p>
-
-<p><a href="https://github.com/shleder/vetto">github</a></p>
-</div>
-
 ### VibeDesk
 <div><a href="https://github.com/fxd-gif/vibedesk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/fxd-gif/vibedesk"><img src="https://img.shields.io/github/stars/fxd-gif/vibedesk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/fxd-gif">@fxd-gif</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/862">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/fxd-gif">@fxd-gif</a></p>

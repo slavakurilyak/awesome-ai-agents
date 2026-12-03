@@ -314,19 +314,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · Web UI · Messaging</p>
 </div>
 
-### OpenClaw Monitor
-<div><a href="https://github.com/flik2002/openclaw-monitor"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/flik2002/openclaw-monitor"><img src="https://img.shields.io/github/stars/flik2002/openclaw-monitor?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/flik2002">@flik2002</a></p>
-<p>⭐ 13 stars · Growth: today 0 stars (+0.0%)</p>
-<p>🤖 AI Agents</p>
-
-<p>An offline web dashboard for OpenClaw that monitors agent sessions, scheduled tasks, token usage, message trends, and local system metrics.</p>
-
-<p><a href="https://github.com/flik2002/openclaw-monitor">github</a></p>
-<p><strong>Capabilities:</strong> Monitor live agent sessions and task schedules · Track per-model token usage and message trends · Display local system uptime and memory metrics</p>
-<p><strong>Interfaces:</strong> Web dashboard · Node.js API · Windows launcher</p>
-</div>
-
 ### OpenConnector
 <div><a href="https://github.com/oomol-lab/open-connector"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/oomol-lab/open-connector"><img src="https://img.shields.io/github/stars/oomol-lab/open-connector?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alwaysmavs">@alwaysmavs</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/746">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/oomol-lab">@oomol-lab</a></p>

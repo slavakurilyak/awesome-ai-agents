@@ -752,19 +752,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/garroshub/ai-economist-skill">github</a></p>
 </div>
 
-### AI for Database MCP Server
-<div><a href="https://github.com/dann26parr69/aifordatabase-mcp"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/dann26parr69/aifordatabase-mcp"><img src="https://img.shields.io/github/stars/dann26parr69/aifordatabase-mcp?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dann26parr69">@dann26parr69</a></p>
-<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
-<p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
-
-<p>An open-source MCP server connecting agents to AI for Database's hosted API for scoped database queries, schema inspection, scheduled workflows, and dashboards.</p>
-
-<p><a href="https://github.com/dann26parr69/aifordatabase-mcp">github</a></p>
-<p><strong>Capabilities:</strong> Inspect database connections and schemas · Run scoped database queries · Create and trigger scheduled workflows · Inspect dashboards and usage</p>
-<p><strong>Interfaces:</strong> MCP · npx CLI · Claude Code · Claude Desktop · Cursor</p>
-</div>
-
 ### AI Job Hunt OS
 <div><a href="https://github.com/landedjobs/ai-job-hunt-os"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/landedjobs/ai-job-hunt-os"><img src="https://img.shields.io/github/stars/landedjobs/ai-job-hunt-os?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/landedjobs">@landedjobs</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/865">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/landedjobs">@landedjobs</a></p>
@@ -1204,28 +1191,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>AutoDev is an AI-powered coding assistant offering multilingual support, automatic code generation, and debugging assistance, featuring customizable prompts and specialized tools for development, testing, documentation, and the integration of custom AI agents, with a focus on experimenting and building AI agents using its UI framework</p>
 
 <p><a href="https://github.com/phodal/auto-dev">github</a> | <a href="https://ide.unitmesh.cc">docs</a></p>
-</div>
-
-### AutoGen by Microsoft
-<div><a href="https://github.com/microsoft/autogen"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/autogen"><img src="https://img.shields.io/github/stars/microsoft/autogen?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
-<p>⭐ 61,966 stars · Growth: today +6 stars (+0.0%)</p>
-<p>⚙️ Development Frameworks</p>
-
-<p>Historical (archived): AutoGen is a multi-agent conversation framework. Microsoft no longer maintains the project and recommends Microsoft Agent Framework for new applications.</p>
-
-<p><a href="https://github.com/microsoft/autogen">github</a> | <a href="https://www.youtube.com/watch?v=DXhqhpHWRuM">video</a></p>
-</div>
-
-### AutoGen Studio by Microsoft
-<div><a href="https://github.com/microsoft/autogen"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/autogen"><img src="https://img.shields.io/github/stars/microsoft/autogen?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
-<p>⭐ 61,966 stars · Growth: today +6 stars (+0.0%)</p>
-<p>⚙️ Development Frameworks</p>
-
-<p>Historical (archived): AutoGen Studio is a graphical interface for building and controlling AutoGen agents and workflows. Its repository is no longer maintained by Microsoft.</p>
-
-<p><a href="https://github.com/microsoft/autogen">github</a> | <a href="https://autogen-studio.com">website</a> | <a href="https://www.microsoft.com/en-us/research/project/autogen/">landing page</a> | <a href="https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/">research paper</a></p>
 </div>
 
 ### AutoGPT

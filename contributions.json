@@ -1266,19 +1266,6 @@
       ]
     },
     {
-      "project_id": "buywhere-mcp-server-f3094b11",
-      "submitted_by": [
-        {
-          "github_id": 276059411,
-          "login": "BuyWhere",
-          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/237",
-          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/470",
-          "at": "2026-04-25T16:35:39Z",
-          "status": "accepted_submission"
-        }
-      ]
-    },
-    {
       "project_id": "call-me-d8d2129e",
       "submitted_by": [
         {

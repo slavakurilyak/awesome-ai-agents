@@ -187,7 +187,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [OpenAmer](../projects/o.md#openamer) — A Windows AI agent that interacts with local tools and runs background tasks through its own runtime.
 - [OpenBot](../projects/o.md#openbot) — OpenBot is an open-source self-hosted platform for running a team of persistent AI bots that wake on incoming messages, use shell, HTTP, custom Python and MCP tools, keep long term memory, and pause for human approval.
 - [OpenClaw](../projects/o.md#openclaw) — OpenClaw is a personal AI assistant that runs on your own devices and connects to messaging channels, tools, skills, scheduled tasks, and memory.
-- [OpenClaw Monitor](../projects/o.md#openclaw-monitor) — An offline web dashboard for OpenClaw that monitors agent sessions, scheduled tasks, token usage, message trends, and local system metrics.
 - [OpenDraft](../projects/o.md#opendraft) — A research and drafting workflow that assembles source material and checks references against scholarly citation indexes.
 - [OpenHands (formerly OpenDevin)](../projects/o.md#openhands-formerly-opendevin) — OpenHands is an open-source software development agent platform that can edit code, run commands, and interact with tools.
 - [OpenMontage Drama Studio](../projects/o.md#openmontage-drama-studio) — A self-hosted studio for coordinating AI video production tasks, including scripts, storyboards, voice, and editing.

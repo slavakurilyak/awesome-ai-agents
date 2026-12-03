@@ -339,17 +339,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP · OpenAPI · CLI</p>
 </div>
 
-### BuyWhere MCP Server
-<div><a href="https://github.com/BuyWhere/buywhere-mcp"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/BuyWhere/buywhere-mcp"><img src="https://img.shields.io/github/stars/BuyWhere/buywhere-mcp?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/BuyWhere">@BuyWhere</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/237">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/470">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/BuyWhere">@BuyWhere</a></p>
-<p>⭐ 15 stars · Growth: today 0 stars (+0.0%)</p>
-<p>🔧 Tool Calling (Function Calling)</p>
-
-<p>An open-source MCP client that connects AI agents to BuyWhere’s hosted product-data API for product search, price comparison, and deal discovery.</p>
-
-<p><a href="https://github.com/BuyWhere/buywhere-mcp">github</a></p>
-</div>
-
 ## 🙋‍♂️ Hire Me
 
 Do you want to develop a custom agentic AI solution or looking launch your own AI agent?

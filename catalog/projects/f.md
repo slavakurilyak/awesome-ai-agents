@@ -91,17 +91,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> TypeScript package on npm · CLI · MCP server · Local web console</p>
 </div>
 
-### Flowise
-<div><a href="https://github.com/FlowiseAI/Flowise"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/FlowiseAI/Flowise"><img src="https://img.shields.io/github/stars/FlowiseAI/Flowise?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/FlowiseAI">@FlowiseAI</a></p>
-<p>⭐ 55,608 stars</p>
-<p>⚙️ Development Frameworks</p>
-
-<p>Historical (archived): Flowise was a visual builder for AI agents and LLM workflows. The project was archived after its maintainers announced end of life.</p>
-
-<p><a href="https://github.com/FlowiseAI/Flowise">github</a> | <a href="https://flowiseai.com/">website</a> | <a href="https://docs.flowiseai.com/">docs</a> | <a href="https://github.com/FlowiseAI">github profile</a></p>
-</div>
-
 ### ForgeMind
 <div><a href="https://github.com/DIIIUA/ForgeMind"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DIIIUA/ForgeMind"><img src="https://img.shields.io/github/stars/DIIIUA/ForgeMind?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/DIIIUA">@DIIIUA</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/969">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DIIIUA">@DIIIUA</a></p>

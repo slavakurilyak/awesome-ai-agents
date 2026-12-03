@@ -70,7 +70,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [SUNGLASSES](../projects/s.md#sunglasses) — SUNGLASSES is an open-source local input firewall for AI agents that scans text and files for prompt injection, credential leaks and data exfiltration, and reports both what it matched and what it could not read.
 - [TealTiger](../projects/t.md#tealtiger) — An open-source security and governance SDK for AI applications, providing deterministic policy enforcement, guardrails, cost tracking, and audit evidence.
 - [Verified Action Protocol](../projects/v.md#verified-action-protocol) — An execution layer that journals planned agent actions, verifies side effects, and reconciles the recorded state before retrying.
-- [Vetto](../projects/v.md#vetto) — Vetto is a daemon-less, rootless sandbox that applies kernel-enforced security policies to AI coding agents, with agent command shims and MCP tool isolation.
 - [vulnify-examples](../projects/v.md#vulnify-examples) — Runnable SDK examples that show how to check and review proposed agent tool calls before execution.
 
 ## 🙋‍♂️ Hire Me
