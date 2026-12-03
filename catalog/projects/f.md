@@ -1,0 +1,201 @@
+<p align="center">
+  <img src="https://github.com/slavakurilyak/awesome-ai-agents/assets/6625584/f37cd4ef-84e7-424d-93d7-40a3086e3c95" height="300" alt="Awesome List of AI Agents" />
+</p>
+<h1 align="center">Awesome List of AI Agents</h1>
+<p align="center">
+    🔗 Follow Slava for more agentic AI resources
+</p>
+<p align="center">
+<a href="https://twitter.com/slavakurilyak">🐦 Twitter</a> | <a href="https://linkedin.com/in/slavakurilyak">💼 LinkedIn</a> | <a href="https://github.com/slavakurilyak">🐙 Github</a>
+</p>
+
+This project tracks useful agentic AI projects, curated by Slava Kurilyak
+
+Each listing shows the original submitter and current maintainers when they are supported by evidence. “Not yet recovered” or “not yet verified” means the role has not been established from the records reviewed so far; repository ownership is shown separately and does not imply maintainership.
+
+Listings require a public project repository on GitHub, GitLab.com, or Codeberg. No specific license is required. Hosted products without their own qualifying repository are not listed.
+
+## Projects F
+
+[Catalog index](../README.md)
+
+### Farna Control
+<div><a href="https://github.com/farnalabs/farna-control"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/farnalabs/farna-control"><img src="https://img.shields.io/github/stars/farnalabs/farna-control?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/farnalabs">@farnalabs</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1041">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/farnalabs">@farnalabs</a></p>
+<p>🔄 Flow Engineering (Platform Engineering) | 🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>A platform for coordinating agent delivery workflows with human approvals and evaluation gates.</p>
+
+<p><a href="https://github.com/farnalabs/farna-control">github</a></p>
+<p><strong>Interfaces:</strong> Web UI</p>
+</div>
+
+### Fax for Agents
+<div><a href="https://github.com/faxforagents/mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/faxforagents/mcp"><img src="https://img.shields.io/github/stars/faxforagents/mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/bensynapse">@bensynapse</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/890">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/890">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/faxforagents">@faxforagents</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Fax for Agents is a fax API, a hosted MCP server and SDKs built so AI agents can send and receive faxes. The MCP server exposes 15 tools for quotes, sending, delivery evidence, human approval and received faxes, with guide resources and prompts.</p>
+
+<p><a href="https://github.com/faxforagents/mcp">github</a></p>
+</div>
+
+### Fazm
+<div><a href="https://github.com/mediar-ai/fazm"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mediar-ai/fazm"><img src="https://img.shields.io/github/stars/mediar-ai/fazm?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mediar-ai">@mediar-ai</a></p>
+<p>⭐ 341 stars · Growth: 9d +2 stars (+0.6%)</p>
+<p>🤖 AI Agents | 💻 Operating System (OS)</p>
+
+<p>A local macOS AI computer agent that uses voice and visual context to operate apps, browsers, documents, and workflows.</p>
+
+<p><a href="https://github.com/mediar-ai/fazm">github</a></p>
+<p><strong>Capabilities:</strong> Control macOS apps and browser workflows using natural language · Understand on-screen context while carrying out desktop tasks · Create and edit code and documents through computer use</p>
+<p><strong>Interfaces:</strong> macOS desktop app · Voice interface · ACP bridge</p>
+</div>
+
+### Firecrawl
+<div><a href="https://github.com/firecrawl/firecrawl"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/firecrawl/firecrawl"><img src="https://img.shields.io/github/stars/firecrawl/firecrawl?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/firecrawl">@firecrawl</a></p>
+<p>⭐ 188,355 stars · Growth: 9d +3,672 stars (+2.0%)</p>
+<p>🌐 Web Browsing Frameworks</p>
+
+<p>Firecrawl turns websites into Markdown and structured data through crawl, scrape, and extract APIs.</p>
+
+<p><a href="https://github.com/firecrawl/firecrawl">github</a></p>
+</div>
+
+### firefly-bridge
+<div><a href="https://github.com/Phuderoso/firefly-bridge"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Phuderoso/firefly-bridge"><img src="https://img.shields.io/github/stars/Phuderoso/firefly-bridge?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Phuderoso">@Phuderoso</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1045">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Phuderoso">@Phuderoso</a></p>
+<p>📏 Standardization</p>
+
+<p>A local Python bridge for exchanging authenticated messages between running agent sessions.</p>
+
+<p><a href="https://github.com/Phuderoso/firefly-bridge">github</a></p>
+<p><strong>Interfaces:</strong> Python library</p>
+</div>
+
+### Flow Weaver
+<div><a href="https://github.com/synergenius-fw/flow-weaver"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/synergenius-fw/flow-weaver"><img src="https://img.shields.io/github/stars/synergenius-fw/flow-weaver?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/moraispgsi">@moraispgsi</a> <a href="https://github.com/synergenius-fw/flow-weaver/blob/main/README.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/synergenius-fw">@synergenius-fw</a></p>
+<p>⭐ 2 stars · Growth: 9d +2 stars (+0.0%)</p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks</p>
+
+<p>A deterministic TypeScript workflow compiler that turns JSDoc-annotated functions into standalone workflow code you can inspect, test, and own.</p>
+
+<p><a href="https://github.com/synergenius-fw/flow-weaver">github</a></p>
+<p><strong>Capabilities:</strong> Validate and compile annotated TypeScript workflows into execution graphs · Run workflows locally and inspect execution steps in a web console · Create and operate workflows through MCP tools and approval gates</p>
+<p><strong>Interfaces:</strong> TypeScript package on npm · CLI · MCP server · Local web console</p>
+</div>
+
+### Flowise
+<div><a href="https://github.com/FlowiseAI/Flowise"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/FlowiseAI/Flowise"><img src="https://img.shields.io/github/stars/FlowiseAI/Flowise?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/FlowiseAI">@FlowiseAI</a></p>
+<p>⭐ 55,488 stars</p>
+<p>⚙️ Development Frameworks</p>
+
+<p>Flowise simplifies the creation of applications leveraging large language models (LLMs) by providing a drag-and-drop interface for customizing AI workflows, offering easy installation, Docker support, development tools, and documentation for integrating various functionalities such as authentication, streaming, and custom tools to enhance AI agents' capabilities</p>
+
+<p><a href="https://github.com/FlowiseAI/Flowise">github</a> | <a href="https://flowiseai.com/">website</a> | <a href="https://docs.flowiseai.com/">docs</a> | <a href="https://github.com/FlowiseAI">github profile</a></p>
+</div>
+
+### ForgeMind
+<div><a href="https://github.com/DIIIUA/ForgeMind"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DIIIUA/ForgeMind"><img src="https://img.shields.io/github/stars/DIIIUA/ForgeMind?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/DIIIUA">@DIIIUA</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/969">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DIIIUA">@DIIIUA</a></p>
+<p>🤖 AI Agents | 📱 Mobile-Friendly Frameworks | 👤 Personal Assistants</p>
+
+<p>An Android workspace for interacting with assistants, connecting tools, and organizing scoped memory and conversations.</p>
+
+<p><a href="https://github.com/DIIIUA/ForgeMind">github</a></p>
+<p><strong>Interfaces:</strong> Android app · MCP</p>
+</div>
+
+### Friday
+<div><a href="https://github.com/splashxmoon/friday-code"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/splashxmoon/friday-code"><img src="https://img.shields.io/github/stars/splashxmoon/friday-code?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/splashxmoon">@splashxmoon</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1049">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/splashxmoon">@splashxmoon</a></p>
+<p>🤖 AI Agents | 💻 Terminal-Friendly</p>
+
+<p>A coding-agent coordinator that breaks tasks into steps, delegates work to other coding agents, and checks results as the work progresses.</p>
+
+<p><a href="https://github.com/splashxmoon/friday-code">github</a></p>
+<p><strong>Interfaces:</strong> CLI</p>
+</div>
+
+### Frink
+<div><a href="https://github.com/benord-labs/frink"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/benord-labs/frink"><img src="https://img.shields.io/github/stars/benord-labs/frink?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/norvalbv">@norvalbv</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/794">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/benord-labs">@benord-labs</a></p>
+<p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
+
+<p>A desktop workspace for running agents in parallel and triggering multi-step workflows from schedules, webhooks, or events.</p>
+
+<p><a href="https://github.com/benord-labs/frink">github</a></p>
+<p><strong>Interfaces:</strong> Desktop app · Webhooks</p>
+</div>
+
+### Frontman
+<div><a href="https://github.com/frontman-ai/frontman"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/frontman-ai/frontman"><img src="https://img.shields.io/github/stars/frontman-ai/frontman?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/BlueHotDog">@BlueHotDog</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/270">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/467">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/frontman-ai">@frontman-ai</a></p>
+<p>⭐ 709 stars · Growth: 9d +2 stars (+0.3%)</p>
+<p>🤖 AI Agents | 🖥️ UI Development</p>
+
+<p>A browser-based AI coding agent that uses live application context to edit frontend source files with hot reload through Next.js, Astro, and Vite integrations.</p>
+
+<p><a href="https://github.com/frontman-ai/frontman">github</a></p>
+</div>
+
+### FSB (Full Self Browsing)
+<div><a href="https://github.com/fullselfbrowsing/FSB"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/fullselfbrowsing/FSB"><img src="https://img.shields.io/github/stars/fullselfbrowsing/FSB?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/LakshmanTurlapati">@LakshmanTurlapati</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/812">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/812">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/fullselfbrowsing">@fullselfbrowsing</a></p>
+<p>🔌 MCP Servers | 🌐 Web Browsing Frameworks</p>
+
+<p>FSB is an open-source Chrome extension and MCP server that lets MCP clients such as Claude Code, Codex, and Cursor drive the user's signed-in Chromium browser by reading the live DOM instead of screenshots.</p>
+
+<p><a href="https://github.com/fullselfbrowsing/FSB">github</a></p>
+<p><strong>Capabilities:</strong> Click, type, navigate, and read pages in the user's real signed-in browser through 72 MCP tools · Route each agent's tool calls to its own tabs · Fill saved credentials and payment details from an extension vault without exposing them to the model · Record browser sessions for review and replay</p>
+<p><strong>Interfaces:</strong> MCP · Chrome extension</p>
+</div>
+
+### Future AGI
+<div><a href="https://github.com/future-agi/future-agi"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/future-agi/future-agi"><img src="https://img.shields.io/github/stars/future-agi/future-agi?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/SuhaniNagpal7">@SuhaniNagpal7</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/300">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/856">related submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/future-agi">@future-agi</a></p>
+<p>📊 Evaluation Frameworks | 👁️ Observability Frameworks</p>
+
+<p>A platform for evaluating and observing AI applications with execution traces, datasets, and simulation workflows.</p>
+
+<p><a href="https://github.com/future-agi/future-agi">github</a></p>
+<p><strong>Interfaces:</strong> SDK · Web UI</p>
+</div>
+
+## 🙋‍♂️ Hire Me
+
+Do you want to develop a custom agentic AI solution or looking launch your own AI agent?
+
+[Schedule a discovery call](https://cal.com/slavakurilyak/discovery-call) with me
+
+Disclaimer: Slava Kurilyak is the Founder/CEO at Produvia
+
+At Produvia, we partner with $7M+ in revenue brands to develop custom AI agents
+
+Building an AI agent project? [Prepare a project submission with the optional curation skill](https://github.com/slavakurilyak/awesome-ai-agents/tree/main/skills/awesome-ai-agents-curation). New projects are welcome; there is no minimum star count.
+
+## ❤️ Show Your Support
+
+To express your support, you can take the following actions:
+
+1. **Star the Repository**: This helps increase its visibility.
+2. **Submit a Project**: Founders can [open a project submission issue](https://github.com/slavakurilyak/awesome-ai-agents/issues/new?template=project-submission.yml); the optional skill can help prepare evidence and details.
+3. **Contribute Directly**: Follow the [contribution guide](../../CONTRIBUTING.md), then fork this repository and submit a pull request.
+
+## 🚀 Star History
+
+<a href="https://star-history.com/#slavakurilyak/awesome-ai-agents&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date" />
+ </picture>
+</a>
+
+---
+
+<sub>Disclaimer: issues and pull requests come from outside the maintainer team, so their content, including descriptions, attachments, code, and links, is treated as untrusted. Reviewers inspect the real destination of every link, leave submitted files and commands unrun, and check project claims against independent sources.</sub>

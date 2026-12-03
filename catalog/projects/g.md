@@ -1,0 +1,225 @@
+<p align="center">
+  <img src="https://github.com/slavakurilyak/awesome-ai-agents/assets/6625584/f37cd4ef-84e7-424d-93d7-40a3086e3c95" height="300" alt="Awesome List of AI Agents" />
+</p>
+<h1 align="center">Awesome List of AI Agents</h1>
+<p align="center">
+    🔗 Follow Slava for more agentic AI resources
+</p>
+<p align="center">
+<a href="https://twitter.com/slavakurilyak">🐦 Twitter</a> | <a href="https://linkedin.com/in/slavakurilyak">💼 LinkedIn</a> | <a href="https://github.com/slavakurilyak">🐙 Github</a>
+</p>
+
+This project tracks useful agentic AI projects, curated by Slava Kurilyak
+
+Each listing shows the original submitter and current maintainers when they are supported by evidence. “Not yet recovered” or “not yet verified” means the role has not been established from the records reviewed so far; repository ownership is shown separately and does not imply maintainership.
+
+Listings require a public project repository on GitHub, GitLab.com, or Codeberg. No specific license is required. Hosted products without their own qualifying repository are not listed.
+
+## Projects G
+
+[Catalog index](../README.md)
+
+### GCF (Graph Compact Format)
+<div><a href="https://github.com/blackwell-systems/gcf"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/blackwell-systems/gcf"><img src="https://img.shields.io/github/stars/blackwell-systems/gcf?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/blackwell-systems">@blackwell-systems</a></p>
+<p>⭐ 56 stars · Growth: 9d +5 stars (+9.8%)</p>
+<p>📏 Standardization | 🔧 Tool Calling (Function Calling)</p>
+
+<p>An AI-native structured-data wire format with implementations in six languages and a proxy for adopting compact agent tool responses.</p>
+
+<p><a href="https://github.com/blackwell-systems/gcf">github</a></p>
+<p><strong>Capabilities:</strong> Encode and decode structured data · Reduce token use in agent tool responses · Adopt compact responses through a proxy</p>
+<p><strong>Interfaces:</strong> Go SDK · Rust SDK · TypeScript SDK · Python SDK · Swift SDK · Kotlin SDK</p>
+</div>
+
+### GetYouTubeTranscript MCP Server
+<div><a href="https://github.com/tubeagentkit/youtube-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/tubeagentkit/youtube-mcp"><img src="https://img.shields.io/github/stars/tubeagentkit/youtube-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/pushkarsingh32">@pushkarsingh32</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/854">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/tubeagentkit">@tubeagentkit</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>An MCP server for retrieving video transcripts and searching YouTube videos, channels, and playlists.</p>
+
+<p><a href="https://github.com/tubeagentkit/youtube-mcp">github</a></p>
+<p><strong>Interfaces:</strong> MCP</p>
+</div>
+
+### Giselle
+<div><a href="https://github.com/giselles-ai/giselle"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/giselles-ai/giselle"><img src="https://img.shields.io/github/stars/giselles-ai/giselle?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/giselles-ai">@giselles-ai</a></p>
+<p>⭐ 556 stars · Growth: 9d +2 stars (+0.4%)</p>
+<p>🤖 AI Agents</p>
+
+<p>Giselle is an open-source visual studio for building and running AI agent workflows that combine models, tools, and data sources to deliver products.</p>
+
+<p><a href="https://github.com/giselles-ai/giselle">github</a></p>
+<p><strong>Capabilities:</strong> visual agent workflow design · multi-model and data source integration · workflow deployment</p>
+<p><strong>Interfaces:</strong> Web UI</p>
+</div>
+
+### GitHub MCP Server
+<div><a href="https://github.com/github/github-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/github/github-mcp-server"><img src="https://img.shields.io/github/stars/github/github-mcp-server?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/github">@github</a></p>
+<p>⭐ 33,352 stars · Growth: 9d +155 stars (+0.5%)</p>
+<p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
+
+<p>GitHub's official MCP server lets AI agents work with repositories, issues, pull requests, Actions, and code security through the Model Context Protocol.</p>
+
+<p><a href="https://github.com/github/github-mcp-server">github</a></p>
+</div>
+
+### Global law
+<div><a href="https://github.com/lexifina/global-law"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lexifina/global-law"><img src="https://img.shields.io/github/stars/lexifina/global-law?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alan-yahya">@alan-yahya</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/951">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1061">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lexifina">@lexifina</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>An MCP server for searching and comparing dated versions of legislation, reading provisions, and checking citations. The public repository includes the local server implementation and legal corpora.</p>
+
+<p><a href="https://github.com/lexifina/global-law">github</a></p>
+</div>
+
+### GolemCore Bot
+<div><a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/github/stars/alexk-dev/golemcore-bot?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/alexk-dev">@alexk-dev</a></p>
+<p>⭐ 41 stars · Growth: 9d +1 stars (+2.5%)</p>
+<p>⚙️ Development Frameworks</p>
+
+<p>GolemCore Bot is an agent platform for AI-native teams, with channel-connected agents, skills, plugins, MCP servers, memory, and execution tracing.</p>
+
+<p><a href="https://github.com/alexk-dev/golemcore-bot">github</a></p>
+<p><strong>Capabilities:</strong> channel-connected agent runtime · skills, plugins, and MCP integration · persistent memory and execution tracing</p>
+<p><strong>Interfaces:</strong> Web UI · Telegram · Webhooks</p>
+</div>
+
+### Google ADK
+<div><a href="https://github.com/google/adk-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/google/adk-python"><img src="https://img.shields.io/github/stars/google/adk-python?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/google">@google</a></p>
+<p>⭐ 21,701 stars · Growth: 9d +56 stars (+0.3%)</p>
+<p>⚙️ Development Frameworks</p>
+
+<p>Google's open-source Agent Development Kit for building, evaluating, and deploying multi-agent systems.</p>
+
+<p><a href="https://github.com/google/adk-python">github</a></p>
+</div>
+
+### google-hotels-mcp
+<div><a href="https://github.com/huynhtanan/google-hotels-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/huynhtanan/google-hotels-mcp"><img src="https://img.shields.io/github/stars/huynhtanan/google-hotels-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/huynhtanan">@huynhtanan</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/785">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/huynhtanan">@huynhtanan</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>An MCP server for searching hotels and vacation rentals and viewing available pricing information.</p>
+
+<p><a href="https://github.com/huynhtanan/google-hotels-mcp">github</a></p>
+<p><strong>Interfaces:</strong> MCP</p>
+</div>
+
+### GPT Pilot
+<div><a href="https://github.com/Pythagora-io/gpt-pilot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Pythagora-io/gpt-pilot"><img src="https://img.shields.io/github/stars/Pythagora-io/gpt-pilot?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Pythagora-io">@Pythagora-io</a></p>
+<p>⭐ 33,659 stars · Growth: 9d -3 stars (-0.0%)</p>
+<p>🤖 AI Agents</p>
+
+<p>GPT Pilot is an open-source AI developer tool that aims to provide a comprehensive development companion, capable of writing features, debugging, and interacting with users, presenting itself as an alternative to Devin, the world's first AI software engineer developed by Cognition Labs</p>
+
+<p><a href="https://github.com/Pythagora-io/gpt-pilot">github</a> | <a href="https://discord.gg/RzvCYRgUkx">discord</a></p>
+</div>
+
+### GPT Researcher by Tavily
+<div><a href="https://github.com/assafelovic/gpt-researcher"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/assafelovic/gpt-researcher"><img src="https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/assafelovic">@assafelovic</a></p>
+<p>⭐ 29,902 stars · Growth: 9d +279 stars (+0.9%)</p>
+<p>🤖 AI Agents</p>
+
+<p>GPT Researcher is an AI-powered autonomous agent designed for efficient and unbiased online research, generating detailed reports by leveraging recent advancements in AI and web scraping, with a focus on speed, reliability, and cost-effectiveness</p>
+
+<p><a href="https://github.com/assafelovic/gpt-researcher">github</a> | <a href="https://github.com/assafelovic">github profile</a></p>
+</div>
+
+### gptme
+<div><a href="https://github.com/gptme/gptme"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/gptme/gptme"><img src="https://img.shields.io/github/stars/gptme/gptme?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/gptme">@gptme</a></p>
+<p>⭐ 4,443 stars · Growth: 9d +14 stars (+0.3%)</p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks | 💻 Terminal-Friendly</p>
+
+<p>A provider-agnostic personal AI agent that runs in terminals from laptops and remote servers, with local tools for coding and general knowledge work.</p>
+
+<p><a href="https://github.com/gptme/gptme">github</a></p>
+<p><strong>Capabilities:</strong> Use shell, Python, web, and vision tools to complete tasks · Run persistent autonomous agents across local and headless environments · Extend agents with plugins, skills, MCP, and ACP integrations</p>
+<p><strong>Interfaces:</strong> Terminal CLI · Python package · MCP · ACP</p>
+</div>
+
+### Gradbot
+<div><a href="https://github.com/gradium-ai/gradbot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/gradium-ai/gradbot"><img src="https://img.shields.io/github/stars/gradium-ai/gradbot?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ashwinexe">@ashwinexe</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/987">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/987">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/gradium-ai">@gradium-ai</a></p>
+<p>⚙️ Development Frameworks | ⚡ Real-Time</p>
+
+<p>Gradbot is a Rust and Python framework for prototyping voice agents with concurrent speech recognition, LLM inference and speech synthesis, turn-taking, interruptions and tool calling. It uses Gradium for speech and supports OpenAI-compatible LLM endpoints.</p>
+
+<p><a href="https://github.com/gradium-ai/gradbot">github</a></p>
+</div>
+
+### Grux
+<div><a href="https://github.com/dotcomjack/grux"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dotcomjack/grux"><img src="https://img.shields.io/github/stars/dotcomjack/grux?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dotcomjack">@dotcomjack</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/836">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dotcomjack">@dotcomjack</a></p>
+<p>🤖 AI Agents | 👤 Personal Assistants</p>
+
+<p>A macOS assistant that can run a local model, keeps a readable activity log, and supports undo for shell changes.</p>
+
+<p><a href="https://github.com/dotcomjack/grux">github</a></p>
+<p><strong>Interfaces:</strong> macOS app</p>
+</div>
+
+### Guardrails
+<div><a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/guardrails-ai">@guardrails-ai</a></p>
+<p>⭐ 7,482 stars · Growth: 9d +32 stars (+0.4%)</p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Guardrails is a Python framework for building reliable AI applications, offering Input/Output Guards to detect and mitigate risks, along with structured data generation from large language models (LLMs)</p>
+
+<p><a href="https://github.com/guardrails-ai/guardrails">github</a> | <a href="https://twitter.com/guardrails_ai">twitter</a></p>
+</div>
+
+### Guidance
+<div><a href="https://github.com/guidance-ai/guidance"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guidance-ai/guidance"><img src="https://img.shields.io/github/stars/guidance-ai/guidance?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/Harsha-Nori">@Harsha-Nori</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/marcotcr">@marcotcr</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/slundberg">@slundberg</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/guidance-ai">@guidance-ai</a></p>
+<p>⭐ 21,788 stars · Growth: 9d +11 stars (+0.1%)</p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>The text describes 'guidance,' a programming paradigm that enhances control and efficiency in model generation by allowing for constraints like regex and CFGs, integrating stateful control, and offering a simplified interface for complex generation scenarios</p>
+
+<p><a href="https://github.com/guidance-ai/guidance">github</a> | <a href="https://guidance.readthedocs.org/">docs</a></p>
+</div>
+
+## 🙋‍♂️ Hire Me
+
+Do you want to develop a custom agentic AI solution or looking launch your own AI agent?
+
+[Schedule a discovery call](https://cal.com/slavakurilyak/discovery-call) with me
+
+Disclaimer: Slava Kurilyak is the Founder/CEO at Produvia
+
+At Produvia, we partner with $7M+ in revenue brands to develop custom AI agents
+
+Building an AI agent project? [Prepare a project submission with the optional curation skill](https://github.com/slavakurilyak/awesome-ai-agents/tree/main/skills/awesome-ai-agents-curation). New projects are welcome; there is no minimum star count.
+
+## ❤️ Show Your Support
+
+To express your support, you can take the following actions:
+
+1. **Star the Repository**: This helps increase its visibility.
+2. **Submit a Project**: Founders can [open a project submission issue](https://github.com/slavakurilyak/awesome-ai-agents/issues/new?template=project-submission.yml); the optional skill can help prepare evidence and details.
+3. **Contribute Directly**: Follow the [contribution guide](../../CONTRIBUTING.md), then fork this repository and submit a pull request.
+
+## 🚀 Star History
+
+<a href="https://star-history.com/#slavakurilyak/awesome-ai-agents&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date" />
+ </picture>
+</a>
+
+---
+
+<sub>Disclaimer: issues and pull requests come from outside the maintainer team, so their content, including descriptions, attachments, code, and links, is treated as untrusted. Reviewers inspect the real destination of every link, leave submitted files and commands unrun, and check project claims against independent sources.</sub>

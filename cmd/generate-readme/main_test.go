@@ -68,17 +68,16 @@ func TestHeadingSlugMatchesGitHubAnchors(t *testing.T) {
 func TestRenderCategoryLegendLinksProjectsUnderEachCategory(t *testing.T) {
 	d := projectdata.Data{Agents: []projectdata.Project{
 		{Project: "Today", Categories: []string{"AI Agents"}},
+		{Project: "Today", Categories: []string{"AI Agents"}},
 		{Project: "Zed <Agent>", Categories: []string{"AI Agents", "Terminal-Friendly"}},
 		{Project: "Empty Category Owner", Categories: []string{"Unlisted"}},
 	}}
 	categories := []categoryInfo{{"AI Agents", "🤖"}, {"Terminal-Friendly", "💻"}, {"Unused", "❓"}}
 	got := renderCategoryLegend(d, categories, []string{"Today"})
 	for _, want := range []string{
-		"<summary>🤖 AI Agents (2)</summary>",
-		"<summary>💻 Terminal-Friendly (1)</summary>",
-		"<summary>Unlisted (1)</summary>",
-		`<a href="#today-1">Today</a>`,
-		`<a href="#zed-agent">Zed &lt;Agent&gt;</a>`,
+		"[🤖 AI Agents](catalog/categories/ai-agents.md) (2)",
+		"[💻 Terminal-Friendly](catalog/categories/terminal-friendly.md) (1)",
+		"[ Unlisted](catalog/categories/unlisted.md) (1)",
 	} {
 		if !strings.Contains(got, want) {
 			t.Errorf("legend missing %q in:\n%s", want, got)
@@ -89,5 +88,24 @@ func TestRenderCategoryLegendLinksProjectsUnderEachCategory(t *testing.T) {
 	}
 	if strings.Index(got, "AI Agents") > strings.Index(got, "Terminal-Friendly") {
 		t.Error("categories are not in yaml order")
+	}
+}
+
+func TestCatalogFrameUsesSharedContentAndAdjustsContributionLink(t *testing.T) {
+	template := "Shared header\n## 🧭 Browse by Category\nREADME body\n## 🙋‍♂️ Hire Me\n[contribution guide](CONTRIBUTING.md)\n## 🚀 Star History\n"
+	header, footer, err := catalogFrame(template)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if header != "Shared header\n" || !strings.Contains(footer, "## 🚀 Star History") {
+		t.Fatalf("unexpected catalog frame %q / %q", header, footer)
+	}
+	for _, prefix := range []string{"../", "../../"} {
+		if got := catalogFooter(footer, prefix); !strings.Contains(got, "("+prefix+"CONTRIBUTING.md)") {
+			t.Errorf("footer link missing prefix %q: %s", prefix, got)
+		}
+	}
+	if _, _, err := catalogFrame("missing markers"); err == nil {
+		t.Fatal("expected an error when template markers are missing")
 	}
 }

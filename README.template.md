@@ -17,7 +17,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 ## 🧭 Browse by Category
 
-Pick a category, open it, and choose a project to jump straight to its listing. A project with more than one category appears under each of them.
+Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
 ${CATEGORY_LEGEND}
 

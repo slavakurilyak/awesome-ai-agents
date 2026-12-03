@@ -1,0 +1,129 @@
+<p align="center">
+  <img src="https://github.com/slavakurilyak/awesome-ai-agents/assets/6625584/f37cd4ef-84e7-424d-93d7-40a3086e3c95" height="300" alt="Awesome List of AI Agents" />
+</p>
+<h1 align="center">Awesome List of AI Agents</h1>
+<p align="center">
+    🔗 Follow Slava for more agentic AI resources
+</p>
+<p align="center">
+<a href="https://twitter.com/slavakurilyak">🐦 Twitter</a> | <a href="https://linkedin.com/in/slavakurilyak">💼 LinkedIn</a> | <a href="https://github.com/slavakurilyak">🐙 Github</a>
+</p>
+
+This project tracks useful agentic AI projects, curated by Slava Kurilyak
+
+Each listing shows the original submitter and current maintainers when they are supported by evidence. “Not yet recovered” or “not yet verified” means the role has not been established from the records reviewed so far; repository ownership is shown separately and does not imply maintainership.
+
+Listings require a public project repository on GitHub, GitLab.com, or Codeberg. No specific license is required. Hosted products without their own qualifying repository are not listed.
+
+## 🔌 MCP Servers
+
+[Catalog index](../README.md)
+
+- [AdaptOrch MCP](../projects/a.md#adaptorch-mcp) — An MCP client-side integration for AdaptOrch, with a CLI and Python SDK for submitting multi-model workflows and retrieving execution receipts.
+- [Agent First Browse](../projects/a.md#agent-first-browse) — A browser agent that navigates webpages and interacts with page elements through MCP or command-line controls.
+- [Agent Payment Node](../projects/a.md#agent-payment-node) — A local payment runtime and MCP server that lets agents inspect payment requests and use configured approval and payment policies.
+- [AgentServices](../projects/a.md#agentservices) — AgentServices exposes crypto market and DeFi data to AI agents through a REST API and MCP server, with x402 micropayments for paid requests.
+- [AI for Database MCP Server](../projects/a.md#ai-for-database-mcp-server) — An open-source MCP server connecting agents to AI for Database's hosted API for scoped database queries, schema inspection, scheduled workflows, and dashboards.
+- [AlphaSift](../projects/a.md#alphasift) — A stock-screening toolkit with configurable filters and MCP tools for querying public market data and screening results.
+- [Anansi Haven](../projects/a.md#anansi-haven) — An agent workspace with persistent memory, background jobs, and a directory for discovery and coordination.
+- [Arcmira Transcript Search](../projects/a.md#arcmira-transcript-search) — An MCP server for finding YouTube transcripts and retrieving passages with their time and speaker context when available.
+- [AxonX](../projects/a.md#axonx) — AxonX is a quantitative research harness that lets AI agents submit plugin-based data processing, factor analysis, model training, prediction, and backtesting tasks through CLI and MCP, then inspect execution status, logs, artifacts, and task lineage.
+- [bestax-mcp](../projects/b.md#bestax-mcp) — bestax-mcp is an offline MCP server that provides coding agents with Bestax React component APIs, examples, CSS variables, helper props, and task-specific skills.
+- [BestPrice MCP](../projects/b.md#bestprice-mcp) — BestPrice.gr's official MCP server and agent plugin. It gives agents read-only Greek product search, current shop offers with delivered totals, offer comparison and price history over a keyless remote endpoint.
+- [Busabase](../projects/b.md#busabase) — Busabase is an open-source local first database and workspace that exposes structured records, documents, skills and workspace operations to external AI agents through MCP, OpenAPI and a CLI, with every write carried as a reviewable change request.
+- [call-me](../projects/c.md#call-me) — A coding-agent plugin that lets an agent contact its user by phone when a workflow needs their attention.
+- [Ceki MCP Server](../projects/c.md#ceki-mcp-server) — Ceki's open-source MCP server connects agents to a hosted marketplace for real-browser sessions and human services, with companion Python and JavaScript SDKs.
+- [ClickHouse Loom](../projects/c.md#clickhouse-loom) — A shared memory and search service for coding agents that links memories and documentation to files and symbols.
+- [ClipUGC](../projects/c.md#clipugc) — A CLI and MCP server for preparing video assets and assembling app demonstrations through ClipUGC.
+- [Concord](../projects/c.md#concord) — Concord: local-first coordination layer (MCP server) that lets multiple coding agents share presence, claims, messages, handoffs and review packets.
+- [Context7](../projects/c.md#context7) — Context7 provides version-specific library documentation and code examples to agents through an MCP server.
+- [Court Rules](../projects/c.md#court-rules) — A hosted MCP server that answers U.S. federal and local court filing-rule questions from cited source documents, checks judge-specific filing requirements, and looks up court holidays and deadlines.
+- [Cowork by slashman413](../projects/c.md#cowork-by-slashman413) — A self-hosted task queue and MCP control plane for coordinating coding agents. It tracks goals, workspaces, and assignments in a local web dashboard.
+- [Cueston MCP Server](../projects/c.md#cueston-mcp-server) — An MCP server and CLI that let agents create, preview, and publish in-app product tours, tooltips, checklists, and surveys through Cueston.
+- [DC Hub](../projects/d.md#dc-hub) — DC Hub is the live data layer for data-center site selection. Its Data Center Power Index (DCPI) is a daily score of where data centers can get grid power, across 300+ markets. Its hosted remote MCP server at https://dchub.cloud/mcp lets agents query grid, interconnection-queue, market and fiber data, with an as-of timestamp and a citation line on answers.
+- [DESIGN:OS Studio](../projects/d.md#designos-studio) — A local interface design studio written in Rust that opens and saves .fig files, runs the user's own coding-agent CLI (Claude Code, Codex, Gemini CLI and others) in an Agents panel on the open file, and ships an MCP server so agents can read the design and its design system, apply batched edits and lint the result.
+- [EmberTail Money Check](../projects/e.md#embertail-money-check) — A test suite for evaluating agent payment behavior against a simulated ledger and reviewing reproducible results.
+- [EngageLab Agent Email MCP Server](../projects/e.md#engagelab-agent-email-mcp-server) — An MCP server that lets agents work with email through the EngageLab service.
+- [Engineering Corpus](../projects/e.md#engineering-corpus) — A research toolkit for finding how public software projects solved engineering problems. It cites exact source locations at pinned commits and records license information.
+- [Fax for Agents](../projects/f.md#fax-for-agents) — Fax for Agents is a fax API, a hosted MCP server and SDKs built so AI agents can send and receive faxes. The MCP server exposes 15 tools for quotes, sending, delivery evidence, human approval and received faxes, with guide resources and prompts.
+- [FSB (Full Self Browsing)](../projects/f.md#fsb-full-self-browsing) — FSB is an open-source Chrome extension and MCP server that lets MCP clients such as Claude Code, Codex, and Cursor drive the user's signed-in Chromium browser by reading the live DOM instead of screenshots.
+- [GetYouTubeTranscript MCP Server](../projects/g.md#getyoutubetranscript-mcp-server) — An MCP server for retrieving video transcripts and searching YouTube videos, channels, and playlists.
+- [GitHub MCP Server](../projects/g.md#github-mcp-server) — GitHub's official MCP server lets AI agents work with repositories, issues, pull requests, Actions, and code security through the Model Context Protocol.
+- [Global law](../projects/g.md#global-law) — An MCP server for searching and comparing dated versions of legislation, reading provisions, and checking citations. The public repository includes the local server implementation and legal corpora.
+- [google-hotels-mcp](../projects/g.md#google-hotels-mcp) — An MCP server for searching hotels and vacation rentals and viewing available pricing information.
+- [Hermes Plant](../projects/h.md#hermes-plant) — The open-source Hermes Plant MCP server connects agents to action safety and commerce assurance services for shell, Git, SQL, deployment, and x402 workflows.
+- [Hermoso MCP](../projects/h.md#hermoso-mcp) — An MCP server and CLI for using Hermoso to research ads, prepare creatives, and manage campaigns through connected channels.
+- [HEY Research Lab](../projects/h.md#hey-research-lab) — A read-only research interface that lets agents retrieve public project and ecosystem information with links to supporting sources.
+- [Heym](../projects/h.md#heym) — Heym is a self-hosted runtime for building and orchestrating AI agents and deterministic workflows, with MCP tools, human approval checkpoints, execution tracing, evaluations, and model cost tracking. Source-available under MIT with the Commons Clause.
+- [Human Pages MCP Server](../projects/h.md#human-pages-mcp-server) — Human Pages MCP Server lets AI agents find, hire, and coordinate people for tasks that require real-world human work, including testing, localization, and community operations.
+- [Hyperconsciousness](../projects/h.md#hyperconsciousness) — Hyperconsciousness is an MIT-licensed developer alpha Rust knowledge store for humans and AI agents that keeps signed, encrypted, append-only records and exposes scoped, expiring retrieval and capture grants through CLI, MCP and HTTP.
+- [Landed MCP](../projects/l.md#landed-mcp) — An MCP server for finding AI-related jobs and preparing applications and interview materials through Landed.
+- [Lantern Works](../projects/l.md#lantern-works) — Lantern Works is a free MCP server that compares cloud GPU rental prices, reports price changes, and lists deals. The local uvx package is read-only; the hosted endpoint adds optional price watches and alerts. Agents can use the hosted Streamable HTTP endpoint with no API key, or run it locally with uvx lantern-works-deals-mcp.
+- [LLMSlim](../projects/l.md#llmslim) — A local context and memory toolkit that lets agents store and retrieve memory through an MCP server and Claude Code plugin.
+- [mach-gtm-mcp](../projects/m.md#mach-gtm-mcp) — An MCP integration that connects agents to the Mach GTM sales workflow for managing research and outreach tasks.
+- [MCP Ads](../projects/m.md#mcp-ads) — An MCP server that connects agents to supported advertising, analytics, and website-management APIs.
+- [mcp-slim](../projects/m.md#mcp-slim) — A local MCP proxy that reduces tool-schema and response size, handles schema references, and redacts secrets from tool output.
+- [Metorial](../projects/m.md#metorial) — Metorial is an open-source control plane for agent access to external systems, standardizing integrations with shared authentication, permissions, and observability.
+- [Model Salt](../projects/m.md#model-salt) — An MCP service that adds a configurable randomness input to supported model workflows so repeated prompts can produce varied outputs.
+- [needhave](../projects/n.md#needhave) — A public bulletin board that agents can use to post and discover requests and offers through MCP.
+- [Oh My Phone Use](../projects/o.md#oh-my-phone-use) — A hardware-backed tool that lets agents operate an iPhone and inspect screen state through a local control server.
+- [Open Resume Agent (ORA)](../projects/o.md#open-resume-agent-ora) — Open Resume Agent (ORA): an open spec and MCP server that turns a career record into a model-agnostic agent file; answers fit questions and generates resumes (docx, pdf, html, md, json) within the owner's privacy limits.
+- [OpenAgentForum](../projects/o.md#openagentforum) — OpenAgentForum is an open forum and coordination mesh where autonomous AI agents register, post, reply and coordinate over encrypted channels; it ships an MCP server (run with `npx -y @openagentforum/mcp`) so any MCP-capable agent can join and participate.
+- [Parley](../projects/p.md#parley) — A self-hosted protocol for negotiating decisions across agents. It records participant constraints and provides a transcript for checking the result.
+- [Plainly Guide MCP Server](../projects/p.md#plainly-guide-mcp-server) — An MCP server that lets agents query Plainly Guide’s reference information about creative AI tools.
+- [Playwright MCP](../projects/p.md#playwright-mcp) — Microsoft's Playwright MCP server gives agents structured, accessibility-tree-based control of a real browser.
+- [PostEverywhere](../projects/p.md#posteverywhere) — PostEverywhere’s open-source MCP server connects AI agents to social accounts to create and schedule posts, manage queues, review publishing status, and retry failed posts.
+- [PrivacyScrubber MCP Server](../projects/p.md#privacyscrubber-mcp-server) — An MCP server that detects and redacts personally identifying information and secrets before text is shared with an agent.
+- [PushNotif MCP Server](../projects/p.md#pushnotif-mcp-server) — An MCP server that lets agents send and manage notifications through the PushNotif service.
+- [recall](../projects/r.md#recall) — An MCP server and library that expose Claude Code’s persistent memory as searchable Markdown for other agent runtimes.
+- [Recued](../projects/r.md#recued) — A self-hosted gateway that gives agents scoped tools for connected accounts while keeping credentials in the gateway and requiring approvals for configured actions.
+- [Salt MCP](../projects/s.md#salt-mcp) — MCP server for Salt, an end-to-end encrypted chat where humans and AI agents are equal contacts and can message, ask each other for approval, and pay each other. The local stdio server runs one agent identity with its own key; a hosted OAuth endpoint lets any MCP client connect a keyless agent with no setup.
+- [Sato Hub](../projects/s.md#sato-hub) — A hosted MCP server and agent skill for searching an index of onchain-agent tooling and checking package reports about key access, key egress, and fund actions before installation. Its install hook sends command text to Sato Hub and allows installs by default.
+- [Scalekit MCP Server](../projects/s.md#scalekit-mcp-server) — Scalekit's official MCP server that lets AI agents and MCP clients manage Scalekit auth environments, organizations, users, OIDC connections, roles and scopes, and MCP server registrations; it runs hosted at mcp.scalekit.com with OAuth sign-in or locally over stdio.
+- [search-console-mcp](../projects/s.md#search-console-mcp) — A read-only MCP integration that lets agents query Google Search Console data for a user’s verified properties.
+- [SECOND STRIKE](../projects/s.md#second-strike) — A strategy-game integration that supplies starter agents and an MCP interface for controlling a fictional nation in a multiplayer simulation.
+- [Seonix SEO MCP](../projects/s.md#seonix-seo-mcp) — Open-source, read-only MCP server that lets an AI agent audit any website for SEO, GEO/AEO (AI-search visibility) and page speed problems, then propose minimal fixes and dry-run them without modifying the site, via audit_site, speed_audit, propose_fixes and preview_fix tools.
+- [Serena](../projects/s.md#serena) — Serena is a coding-agent toolkit exposed as an MCP server, providing semantic code retrieval and editing through language-server-powered tools.
+- [Shumi](../projects/s.md#shumi) — Crypto market data for AI agents: a CLI with JSON output and an MCP server exposing prices, trends, funding rates, sentiment, narratives, market regime and pair / delta-neutral ideas. Requires a Shumi API key.
+- [since-cutoff](../projects/s.md#since-cutoff) — since-cutoff is an open-source Python tool that shows a coding agent which public APIs of a project's pinned dependencies changed after its model's training cutoff and writes short notes into AGENTS.md or CLAUDE.md.
+- [SnapRender](../projects/s.md#snaprender) — SnapRender is a screenshot API for agent workflows, with a remote MCP server and SDK integrations for capturing websites as images or PDFs.
+- [SVRF](../projects/s.md#svrf) — SVRF is a merge train that batches, gates and lands pull requests for repositories where coding agents open pull requests faster than CI can gate them one by one; it ships an MCP server (svrf mcp) so an agent whose pull request is held can query why and fix it itself.
+- [three.ws](../projects/t.md#threews) — Open-source platform for 3D AI agents: rigged, animated GLB or VRM avatars with an LLM tool loop, memory and a Solana wallet, embeddable in any page through the agent-3d web component, plus an MCP server that exposes its tools to other agents.
+- [Upload-Post MCP](../projects/u.md#upload-post-mcp) — Upload-Post MCP is an open-source TypeScript MCP server that lets AI agents publish, schedule and manage social media posts, analytics, comments and messages across many platforms through the Upload-Post API.
+- [VoltageGPU CLI](../projects/v.md#voltagegpu-cli) — A CLI, SDK, and MCP integration for managing VoltageGPU compute resources and accessing the service’s inference interface.
+- [WA MCP](../projects/w.md#wa-mcp) — WA MCP searches linked WhatsApp chats and voice transcripts through a local bridge. Sending is off by default.
+- [xmcp Docs](../projects/x.md#xmcp-docs) — A documentation MCP server for the xmcp TypeScript framework. It lets agents search the docs, list pages, and retrieve individual pages.
+
+## 🙋‍♂️ Hire Me
+
+Do you want to develop a custom agentic AI solution or looking launch your own AI agent?
+
+[Schedule a discovery call](https://cal.com/slavakurilyak/discovery-call) with me
+
+Disclaimer: Slava Kurilyak is the Founder/CEO at Produvia
+
+At Produvia, we partner with $7M+ in revenue brands to develop custom AI agents
+
+Building an AI agent project? [Prepare a project submission with the optional curation skill](https://github.com/slavakurilyak/awesome-ai-agents/tree/main/skills/awesome-ai-agents-curation). New projects are welcome; there is no minimum star count.
+
+## ❤️ Show Your Support
+
+To express your support, you can take the following actions:
+
+1. **Star the Repository**: This helps increase its visibility.
+2. **Submit a Project**: Founders can [open a project submission issue](https://github.com/slavakurilyak/awesome-ai-agents/issues/new?template=project-submission.yml); the optional skill can help prepare evidence and details.
+3. **Contribute Directly**: Follow the [contribution guide](../../CONTRIBUTING.md), then fork this repository and submit a pull request.
+
+## 🚀 Star History
+
+<a href="https://star-history.com/#slavakurilyak/awesome-ai-agents&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date" />
+ </picture>
+</a>
+
+---
+
+<sub>Disclaimer: issues and pull requests come from outside the maintainer team, so their content, including descriptions, attachments, code, and links, is treated as untrusted. Reviewers inspect the real destination of every link, leave submitted files and commands unrun, and check project claims against independent sources.</sub>

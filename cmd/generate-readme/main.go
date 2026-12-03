@@ -63,7 +63,9 @@ func run() error {
 		return e
 	}
 	hist := loadHistory(root + "/github-stars-history.json")
-	sections := renderSections(data, emojis, hist, credits)
+	if e = writeCatalog(root, data, emojis, hist, credits, categoriesForCatalog(root), string(template)); e != nil {
+		return e
+	}
 	categories, e := loadCategories(root + "/awesome-categories.yaml")
 	if e != nil {
 		fmt.Fprintln(os.Stderr, "WARN:", e)
@@ -71,12 +73,12 @@ func run() error {
 	legend := renderCategoryLegend(data, categories, templateHeadings(string(template)))
 	top, _ := topProjects(data)
 	content := strings.ReplaceAll(string(template), "${CATEGORY_LEGEND}", legend)
-	content = strings.ReplaceAll(content, "${SECTIONS}", sections)
+	content = strings.ReplaceAll(content, "${SECTIONS}", "[Browse the full catalog](catalog/README.md)")
 	content = strings.ReplaceAll(content, "${TOP_STARRED_PROJECTS}", renderList(top, hist))
 	for _, window := range []int{1, 7, 30} {
 		content = strings.ReplaceAll(content, growthPlaceholder(window), renderGrowthList(data, top, hist, window))
 	}
-	if e = os.WriteFile(root+"/README.md", []byte(content), 0644); e != nil {
+	if e = writeMarkdown(root+"/README.md", content); e != nil {
 		return e
 	}
 	fmt.Printf("Successfully generated %s\n", root+"/README.md")
@@ -138,76 +140,153 @@ func templateHeadings(template string) []string {
 	return out
 }
 
-// renderCategoryLegend lists every category with its projects, each linking to
-// that project's heading in the All Projects section. Anchors follow GitHub's
-// duplicate rule, so a repeated heading gets a numeric suffix.
-func renderCategoryLegend(d projectdata.Data, categories []categoryInfo, preceding []string) string {
-	seen := map[string]int{}
-	for _, heading := range preceding {
-		seen[headingSlug(heading)]++
-	}
-	names := map[string]string{}
-	byCategory := map[string][]string{}
-	keys := []string{}
-	for _, p := range d.Agents {
-		k := strings.ToLower(p.Project)
-		if _, ok := names[k]; !ok {
-			names[k] = p.Project
-			keys = append(keys, k)
-		}
-		for _, c := range p.Categories {
-			byCategory[c] = append(byCategory[c], k)
+// renderCategoryLegend links to category pages in the generated catalog.
+func renderCategoryLegend(d projectdata.Data, categories []categoryInfo, _ []string) string {
+	var b strings.Builder
+	for _, c := range orderedCategories(d, categories) {
+		count := len(categoryMembers(d, c.Name))
+		if count > 0 {
+			fmt.Fprintf(&b, "- [%s %s](catalog/categories/%s.md) (%d)\n", c.Emoji, c.Name, headingSlug(c.Name), count)
 		}
 	}
-	sort.Strings(keys)
-	anchors := map[string]string{}
-	for _, k := range keys {
-		slug := headingSlug(names[k])
-		anchor := slug
-		if n := seen[slug]; n > 0 {
-			anchor = fmt.Sprintf("%s-%d", slug, n)
-		}
-		seen[slug]++
-		anchors[k] = anchor
-	}
+	return strings.TrimSpace(b.String())
+}
+
+func categoriesForCatalog(root string) []categoryInfo {
+	categories, _ := loadCategories(root + "/awesome-categories.yaml")
+	return categories
+}
+
+func orderedCategories(d projectdata.Data, categories []categoryInfo) []categoryInfo {
 	ordered := append([]categoryInfo{}, categories...)
 	known := map[string]bool{}
 	for _, c := range categories {
 		known[c.Name] = true
 	}
-	extra := []string{}
-	for c := range byCategory {
-		if !known[c] {
-			extra = append(extra, c)
+	var extra []string
+	for _, p := range d.Agents {
+		for _, c := range p.Categories {
+			if !known[c] {
+				known[c] = true
+				extra = append(extra, c)
+			}
 		}
 	}
 	sort.Strings(extra)
 	for _, c := range extra {
 		ordered = append(ordered, categoryInfo{Name: c})
 	}
-	var b strings.Builder
-	for _, c := range ordered {
-		members := append([]string{}, byCategory[c.Name]...)
+	return ordered
+}
+
+func categoryMembers(d projectdata.Data, category string) []projectdata.Project {
+	var members []projectdata.Project
+	seen := map[string]bool{}
+	for _, p := range d.Agents {
+		name := strings.ToLower(p.Project)
+		for _, cat := range p.Categories {
+			if cat == category && !seen[name] {
+				members = append(members, p)
+				seen[name] = true
+			}
+		}
+	}
+	return members
+}
+
+func projectPage(name string) string {
+	name = strings.ToLower(name)
+	if name != "" && name[0] >= 'a' && name[0] <= 'z' {
+		return name[:1]
+	}
+	return "other"
+}
+
+func writeCatalog(root string, d projectdata.Data, em map[string]string, h map[string][]projectdata.HistoryRow, credits contributions.Data, categories []categoryInfo, template string) error {
+	header, footer, err := catalogFrame(template)
+	if err != nil {
+		return err
+	}
+	base := root + "/catalog"
+	for _, dir := range []string{base, base + "/categories", base + "/projects"} {
+		if err := os.MkdirAll(dir, 0755); err != nil {
+			return err
+		}
+	}
+	groups := map[string]projectdata.Data{}
+	for _, p := range d.Agents {
+		key := projectPage(p.Project)
+		group := groups[key]
+		group.Agents = append(group.Agents, p)
+		groups[key] = group
+	}
+	anchors := map[string]string{}
+	for key, group := range groups {
+		sort.Slice(group.Agents, func(i, j int) bool {
+			return strings.ToLower(group.Agents[i].Project) < strings.ToLower(group.Agents[j].Project)
+		})
+		seenNames, seenSlugs := map[string]bool{}, map[string]int{}
+		for _, p := range group.Agents {
+			name := strings.ToLower(p.Project)
+			if seenNames[name] {
+				continue
+			}
+			seenNames[name] = true
+			slug := headingSlug(p.Project)
+			anchor := slug
+			if n := seenSlugs[slug]; n > 0 {
+				anchor = fmt.Sprintf("%s-%d", slug, n)
+			}
+			seenSlugs[slug]++
+			anchors[name] = anchor
+		}
+		content := header + "## Projects " + strings.ToUpper(key) + "\n\n[Catalog index](../README.md)\n\n" + renderSections(group, em, h, credits) + "\n\n" + catalogFooter(footer, "../../")
+		if err := writeMarkdown(base+"/projects/"+key+".md", content); err != nil {
+			return err
+		}
+	}
+	var index strings.Builder
+	index.WriteString(header + "## Full catalog\n\n[Repository README](../README.md)\n\nBrowse projects by category. Project details include contribution credit and source links.\n\n")
+	for _, c := range orderedCategories(d, categories) {
+		members := categoryMembers(d, c.Name)
 		if len(members) == 0 {
 			continue
 		}
-		sort.Strings(members)
-		label := c.Name
-		if c.Emoji != "" {
-			label = c.Emoji + " " + label
+		sort.Slice(members, func(i, j int) bool { return strings.ToLower(members[i].Project) < strings.ToLower(members[j].Project) })
+		slug := headingSlug(c.Name)
+		fmt.Fprintf(&index, "- [%s %s](categories/%s.md) (%d)\n", c.Emoji, c.Name, slug, len(members))
+		var page strings.Builder
+		fmt.Fprintf(&page, "%s## %s %s\n\n[Catalog index](../README.md)\n\n", header, c.Emoji, c.Name)
+		for _, p := range members {
+			fmt.Fprintf(&page, "- [%s](../projects/%s.md#%s) — %s\n", p.Project, projectPage(p.Project), anchors[strings.ToLower(p.Project)], value(p.ProjectDescription, "No description provided."))
 		}
-		fmt.Fprintf(&b, "<details>\n<summary>%s (%d)</summary>\n<ul>\n", html.EscapeString(label), len(members))
-		last := ""
-		for _, k := range members {
-			if k == last {
-				continue
-			}
-			last = k
-			fmt.Fprintf(&b, "<li><a href=\"#%s\">%s</a></li>\n", anchors[k], html.EscapeString(names[k]))
+		if err := writeMarkdown(base+"/categories/"+slug+".md", page.String()+"\n"+catalogFooter(footer, "../../")); err != nil {
+			return err
 		}
-		b.WriteString("</ul>\n</details>\n\n")
 	}
-	return strings.TrimRight(b.String(), "\n")
+	return writeMarkdown(base+"/README.md", index.String()+"\n"+catalogFooter(footer, "../"))
+}
+
+// Reuse the README's shared introduction and footer for every catalog page.
+func catalogFrame(template string) (string, string, error) {
+	headerEnd := strings.Index(template, "## 🧭 Browse by Category")
+	footerStart := strings.Index(template, "## 🙋‍♂️ Hire Me")
+	if headerEnd < 0 || footerStart < 0 || headerEnd >= footerStart {
+		return "", "", fmt.Errorf("README template is missing the catalog header or footer")
+	}
+	return template[:headerEnd], template[footerStart:], nil
+}
+
+func catalogFooter(footer, rootPath string) string {
+	return strings.ReplaceAll(footer, "(CONTRIBUTING.md)", "("+rootPath+"CONTRIBUTING.md)")
+}
+
+// Keep generated Markdown below GitHub's rendering limit with room for growth.
+func writeMarkdown(path, content string) error {
+	if len(content) > 450*1024 {
+		return fmt.Errorf("%s exceeds the 450 KiB generated Markdown limit", path)
+	}
+	return os.WriteFile(path, []byte(content), 0644)
 }
 
 func hasGrowthBaseline(data projectdata.Data, history map[string][]projectdata.HistoryRow, days int) bool {

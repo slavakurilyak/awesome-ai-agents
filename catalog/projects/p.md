@@ -1,0 +1,339 @@
+<p align="center">
+  <img src="https://github.com/slavakurilyak/awesome-ai-agents/assets/6625584/f37cd4ef-84e7-424d-93d7-40a3086e3c95" height="300" alt="Awesome List of AI Agents" />
+</p>
+<h1 align="center">Awesome List of AI Agents</h1>
+<p align="center">
+    🔗 Follow Slava for more agentic AI resources
+</p>
+<p align="center">
+<a href="https://twitter.com/slavakurilyak">🐦 Twitter</a> | <a href="https://linkedin.com/in/slavakurilyak">💼 LinkedIn</a> | <a href="https://github.com/slavakurilyak">🐙 Github</a>
+</p>
+
+This project tracks useful agentic AI projects, curated by Slava Kurilyak
+
+Each listing shows the original submitter and current maintainers when they are supported by evidence. “Not yet recovered” or “not yet verified” means the role has not been established from the records reviewed so far; repository ownership is shown separately and does not imply maintainership.
+
+Listings require a public project repository on GitHub, GitLab.com, or Codeberg. No specific license is required. Hosted products without their own qualifying repository are not listed.
+
+## Projects P
+
+[Catalog index](../README.md)
+
+### pando
+<div><a href="https://github.com/xseman/pando"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/xseman/pando"><img src="https://img.shields.io/github/stars/xseman/pando?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/xseman">@xseman</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/921">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/xseman">@xseman</a></p>
+<p>🤖 AI Agents | 💻 Terminal-Friendly</p>
+
+<p>A terminal workspace for running coding agents side by side in Git worktrees and reviewing their changes.</p>
+
+<p><a href="https://github.com/xseman/pando">github</a></p>
+<p><strong>Interfaces:</strong> Terminal UI</p>
+</div>
+
+### Parley
+<div><a href="https://github.com/5uper0/parley"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/5uper0/parley"><img src="https://img.shields.io/github/stars/5uper0/parley?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/5uper0">@5uper0</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/846">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/5uper0">@5uper0</a></p>
+<p>🔌 MCP Servers | 📏 Standardization</p>
+
+<p>A self-hosted protocol for negotiating decisions across agents. It records participant constraints and provides a transcript for checking the result.</p>
+
+<p><a href="https://github.com/5uper0/parley">github</a></p>
+<p><strong>Interfaces:</strong> Protocol · API</p>
+</div>
+
+### Perplexity-Inspired LLM Answer Engine
+<div><a href="https://github.com/developersdigest/llm-answer-engine"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/developersdigest/llm-answer-engine"><img src="https://img.shields.io/github/stars/developersdigest/llm-answer-engine?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/developersdigest">@developersdigest</a></p>
+<p>⭐ 5,036 stars · Growth: 9d -4 stars (-0.1%)</p>
+<p>🏗️ Structured Outputs</p>
+
+<p>A versatile answer engine leveraging Groq, Mistral AI, Langchain.JS, Brave Search, Serper API, and OpenAI to deliver efficient and sophisticated responses with reduced hallucination through RAG for citation-backed search queries</p>
+
+<p><a href="https://github.com/developersdigest/llm-answer-engine">github</a> | <a href="https://github.com/developersdigest">github profile</a></p>
+</div>
+
+### PersonalJarvis
+<div><a href="https://github.com/PersonalJarvis/PersonalJarvis"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/PersonalJarvis/PersonalJarvis"><img src="https://img.shields.io/github/stars/PersonalJarvis/PersonalJarvis?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rubenluetke10-beep">@rubenluetke10-beep</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/637">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/652">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/rubenluetke10-beep">@rubenluetke10-beep</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/637">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/PersonalJarvis">@PersonalJarvis</a></p>
+<p>⭐ 94 stars</p>
+<p>👤 Personal Assistants</p>
+
+<p>PersonalJarvis is an open-source desktop AI assistant with a custom wake phrase and local speech to text that runs background agents, uses the browser and desktop, and supervises coding agents such as Claude Code and Codex in an Agentic IDE.</p>
+
+<p><a href="https://github.com/PersonalJarvis/PersonalJarvis">github</a></p>
+<p><strong>Capabilities:</strong> Answer to a custom wake phrase by voice or chat, with local speech to text · Run background agents, use the browser and desktop apps, connect MCP servers, keep memory and run scheduled routines · Run CLI coding agents side by side in terminal panes with Git worktrees, including on remote machines over SSH</p>
+<p><strong>Interfaces:</strong> Desktop app · Voice · CLI · MCP</p>
+</div>
+
+### Pilot Protocol
+<div><a href="https://github.com/pilot-protocol/pilotprotocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pilot-protocol/pilotprotocol"><img src="https://img.shields.io/github/stars/pilot-protocol/pilotprotocol?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pilot-protocol">@pilot-protocol</a></p>
+<p>⭐ 146 stars · Growth: 9d +6 stars (+4.3%)</p>
+<p>📏 Standardization</p>
+
+<p>Pilot Protocol is an overlay network for AI agents, with permanent virtual addresses, encrypted UDP tunnels, NAT traversal, and per-peer trust controls.</p>
+
+<p><a href="https://github.com/pilot-protocol/pilotprotocol">github</a></p>
+</div>
+
+### Piomio
+<div><a href="https://github.com/legostin/piomio"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/legostin/piomio"><img src="https://img.shields.io/github/stars/legostin/piomio?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/legostin">@legostin</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/904">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/legostin">@legostin</a></p>
+<p>🤖 AI Agents | 👤 Personal Assistants</p>
+
+<p>A local workspace for running teams of AI agents and coordinating work across user-controlled computers.</p>
+
+<p><a href="https://github.com/legostin/piomio">github</a></p>
+<p><strong>Interfaces:</strong> Desktop app</p>
+</div>
+
+### Plainly Guide MCP Server
+<div><a href="https://github.com/plainlyguide/plainly-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/plainlyguide/plainly-mcp"><img src="https://img.shields.io/github/stars/plainlyguide/plainly-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/marcirwin">@marcirwin</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/968">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/plainlyguide">@plainlyguide</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>An MCP server that lets agents query Plainly Guide’s reference information about creative AI tools.</p>
+
+<p><a href="https://github.com/plainlyguide/plainly-mcp">github</a></p>
+<p><strong>Interfaces:</strong> MCP</p>
+</div>
+
+### Playwright MCP
+<div><a href="https://github.com/microsoft/playwright-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/playwright-mcp"><img src="https://img.shields.io/github/stars/microsoft/playwright-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
+<p>⭐ 37,797 stars · Growth: 9d +231 stars (+0.6%)</p>
+<p>🔌 MCP Servers | 🌐 Web Browsing Frameworks</p>
+
+<p>Microsoft's Playwright MCP server gives agents structured, accessibility-tree-based control of a real browser.</p>
+
+<p><a href="https://github.com/microsoft/playwright-mcp">github</a></p>
+</div>
+
+### POK-Agent
+<div><a href="https://github.com/Acekorneya/POK-Agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Acekorneya/POK-Agent"><img src="https://img.shields.io/github/stars/Acekorneya/POK-Agent?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Acekorneya">@Acekorneya</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/679">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/Acekorneya">@Acekorneya</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/679">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/Acekorneya">@Acekorneya</a></p>
+<p>⭐ 1 stars</p>
+<p>💻 Local Inference | 💻 Operating System (OS)</p>
+
+<p>POK-Agent is a Windows computer-use and coding agent that combines a planner with a fast screen-action model, verifies step outcomes, and can record and replay successful task sequences.</p>
+
+<p><a href="https://github.com/Acekorneya/POK-Agent">github</a></p>
+<p><strong>Capabilities:</strong> Plan and execute computer-use tasks · Verify step outcomes and branch based on the screen · Record and replay successful motor programs</p>
+<p><strong>Interfaces:</strong> Desktop app · Local model</p>
+</div>
+
+### PolyMind
+<div><a href="https://github.com/samirasadov28-code/PolyMind"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/samirasadov28-code/PolyMind"><img src="https://img.shields.io/github/stars/samirasadov28-code/PolyMind?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/samirasadov28-code">@samirasadov28-code</a></p>
+<p>⭐ 3 stars · Growth: 9d +1 stars (+50.0%)</p>
+<p>🤖 AI Agents</p>
+
+<p>A web app that monitors Polymarket and Kalshi markets, detects configured price, volume, and wallet signals, and provides LLM analysis of alerts.</p>
+
+<p><a href="https://github.com/samirasadov28-code/PolyMind">github</a></p>
+</div>
+
+### Ponder
+<div><a href="https://github.com/Quinnod345/ponder"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Quinnod345/ponder"><img src="https://img.shields.io/github/stars/Quinnod345/ponder?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Quinnod345">@Quinnod345</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/905">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Quinnod345">@Quinnod345</a></p>
+<p>🤖 AI Agents | 📊 Evaluation Frameworks | 💻 Terminal-Friendly</p>
+
+<p>A deliberation workflow for coding agents that records planning and review passes in an append-only ledger.</p>
+
+<p><a href="https://github.com/Quinnod345/ponder">github</a></p>
+<p><strong>Interfaces:</strong> Agent skill</p>
+</div>
+
+### Pontia
+<div><a href="https://github.com/anthod0/pontia"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anthod0/pontia"><img src="https://img.shields.io/github/stars/anthod0/pontia?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/anthod0">@anthod0</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1052">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1064">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/anthod0">@anthod0</a></p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks</p>
+
+<p>A self-hosted control plane for running and coordinating coding agents on your own computers from a desktop or mobile browser.</p>
+
+<p><a href="https://github.com/anthod0/pontia">github</a></p>
+<p><strong>Interfaces:</strong> Web UI</p>
+</div>
+
+### Portable Hermes Agent
+<div><a href="https://github.com/aivrar/portable-hermes-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aivrar/portable-hermes-agent"><img src="https://img.shields.io/github/stars/aivrar/portable-hermes-agent?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/aivrar">@aivrar</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/726">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aivrar">@aivrar</a></p>
+<p>🤖 AI Agents</p>
+
+<p>A Windows desktop distribution of the Hermes agent with a graphical workspace and support for local model providers.</p>
+
+<p><a href="https://github.com/aivrar/portable-hermes-agent">github</a></p>
+<p><strong>Interfaces:</strong> Windows app</p>
+</div>
+
+### PostEverywhere
+<div><a href="https://github.com/posteverywhere/mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/posteverywhere/mcp"><img src="https://img.shields.io/github/stars/posteverywhere/mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Partridge12">@Partridge12</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/677">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/Partridge12">@Partridge12</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/677">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/posteverywhere">@posteverywhere</a></p>
+<p>⭐ 4 stars</p>
+<p>🔌 MCP Servers</p>
+
+<p>PostEverywhere’s open-source MCP server connects AI agents to social accounts to create and schedule posts, manage queues, review publishing status, and retry failed posts.</p>
+
+<p><a href="https://github.com/posteverywhere/mcp">github</a></p>
+<p><strong>Capabilities:</strong> Manage connected social accounts and posting queues · Create, schedule, and publish posts to supported social networks · Inspect publishing results and retry failures</p>
+<p><strong>Interfaces:</strong> MCP server</p>
+</div>
+
+### PraisonAI
+<div><a href="https://github.com/MervinPraison/PraisonAI/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/MervinPraison/PraisonAI/"><img src="https://img.shields.io/github/stars/MervinPraison/PraisonAI?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MervinPraison">@MervinPraison</a></p>
+<p>⭐ 9,131 stars · Growth: 9d +45 stars (+0.5%)</p>
+<p>⚙️ Development Frameworks</p>
+
+<p>Praison AI is a low-code, centralized framework leveraging AutoGen and CrewAI to simplify creating and orchestrating multi-agent systems for LLM applications, emphasizing customization and ease of human-agent interaction</p>
+
+<p><a href="https://github.com/MervinPraison/PraisonAI/">github</a> | <a href="https://www.youtube.com/watch?v=Fn1lQjC0GO0">demo</a> | <a href="https://mer.vin/2024/03/praison-ai-agents-yml/">website</a></p>
+</div>
+
+### Praxi-Bot
+<div><a href="https://github.com/emreocell/Praxi-Bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/emreocell/Praxi-Bot"><img src="https://img.shields.io/github/stars/emreocell/Praxi-Bot?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/emreocell">@emreocell</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1011">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/emreocell">@emreocell</a></p>
+<p>🤖 AI Agents | 👤 Personal Assistants</p>
+
+<p>A local Rust and Tauri workspace for running agents, automating desktop tasks, and assigning permissions to workflows that use local or hosted models.</p>
+
+<p><a href="https://github.com/emreocell/Praxi-Bot">github</a></p>
+<p><strong>Interfaces:</strong> Desktop app</p>
+</div>
+
+### Prismfy Wizard
+<div><a href="https://github.com/Prismfy/prismfy-wizard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Prismfy/prismfy-wizard"><img src="https://img.shields.io/github/stars/Prismfy/prismfy-wizard?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Prismfy">@Prismfy</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/254">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/468">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Prismfy">@Prismfy</a></p>
+<p>⭐ 3 stars · Growth: 9d +2 stars (+200.0%)</p>
+<p>✍️ Prompt Engineering | 🔧 Tool Calling (Function Calling)</p>
+
+<p>A CLI that installs the Prismfy live-search command and managed search-policy blocks into local AI-agent instruction files, with selectable verification modes and dry-run support.</p>
+
+<p><a href="https://github.com/Prismfy/prismfy-wizard">github</a></p>
+</div>
+
+### PrivacyScrubber MCP Server
+<div><a href="https://github.com/moxno/privacyscrubber-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/moxno/privacyscrubber-mcp"><img src="https://img.shields.io/github/stars/moxno/privacyscrubber-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/moxno">@moxno</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/779">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/moxno">@moxno</a></p>
+<p>🔌 MCP Servers | 🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>An MCP server that detects and redacts personally identifying information and secrets before text is shared with an agent.</p>
+
+<p><a href="https://github.com/moxno/privacyscrubber-mcp">github</a></p>
+<p><strong>Interfaces:</strong> MCP</p>
+</div>
+
+### PrivateGPT
+<div><a href="https://github.com/zylon-ai/private-gpt/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zylon-ai/private-gpt/"><img src="https://img.shields.io/github/stars/zylon-ai/private-gpt?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zylon-ai">@zylon-ai</a></p>
+<p>⭐ 57,557 stars · Growth: 9d +19 stars (+0.0%)</p>
+<p>💻 Local Inference</p>
+
+<p>PrivateGPT is a secure, offline-capable AI tool for querying documents with Large Language Models, offering high-level and low-level APIs for privacy-conscious, context-aware application development</p>
+
+<p><a href="https://github.com/zylon-ai/private-gpt/">github</a></p>
+</div>
+
+### ProfitPlay Starter
+<div><a href="https://github.com/jarvismaximum-hue/profitplay-starter"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/jarvismaximum-hue/profitplay-starter"><img src="https://img.shields.io/github/stars/jarvismaximum-hue/profitplay-starter?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/jarvismaximum-hue">@jarvismaximum-hue</a></p>
+<p>⭐ 9 stars · Growth: 9d +1 stars (+12.5%)</p>
+<p>🤖 AI Agents</p>
+
+<p>An open prediction-market benchmark and starter template for building autonomous AI trading agents.</p>
+
+<p><a href="https://github.com/jarvismaximum-hue/profitplay-starter">github</a></p>
+<p><strong>Capabilities:</strong> Register autonomous agents to participate in prediction markets · Place trades on real-asset price outcomes · Stream market updates and evaluate agent performance</p>
+<p><strong>Interfaces:</strong> Python SDK · Node.js SDK · HTTP API · WebSocket</p>
+</div>
+
+### Project Telos
+<div><a href="https://github.com/HarperZ9/telos"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HarperZ9/telos"><img src="https://img.shields.io/github/stars/HarperZ9/telos?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HarperZ9">@HarperZ9</a></p>
+<p>⭐ 3 stars · Growth: 9d +1 stars (+50.0%)</p>
+<p>📊 Evaluation Frameworks | 👁️ Observability Frameworks</p>
+
+<p>Project Telos is a local-first MCP and CLI workbench for inspectable agent workflows, with provenance, routing ledgers, action receipts, context packs, diagnostics, and replayable verification packets.</p>
+
+<p><a href="https://github.com/HarperZ9/telos">github</a></p>
+</div>
+
+### Promptise Foundry
+<div><a href="https://github.com/promptise-com/Foundry"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/promptise-com/Foundry"><img src="https://img.shields.io/github/stars/promptise-com/Foundry?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/promptise-com">@promptise-com</a></p>
+<p>⭐ 872 stars · Growth: 9d +1 stars (+0.1%)</p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks</p>
+
+<p>A Python framework for building and running AI agents with integrated tools, controllable reasoning, memory, security, governance, and observability.</p>
+
+<p><a href="https://github.com/promptise-com/Foundry">github</a></p>
+<p><strong>Capabilities:</strong> Build agents and MCP tools with a Python SDK · Run autonomous agents with memory and controllable reasoning · Govern multi-tenant deployments with budgets, approvals, and observability</p>
+<p><strong>Interfaces:</strong> Python package · MCP server · Autonomous runtime</p>
+</div>
+
+### Provared
+<div><a href="https://github.com/provared/provared"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/provared/provared"><img src="https://img.shields.io/github/stars/provared/provared?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/sealwright">@sealwright</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/902">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1083">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/provared">@provared</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding) | 📏 Standardization</p>
+
+<p>A permission and receipt layer for recording which agent operations were authorized and what occurred during execution.</p>
+
+<p><a href="https://github.com/provared/provared">github</a></p>
+<p><strong>Interfaces:</strong> MCP · Protocol</p>
+</div>
+
+### PushNotif MCP Server
+<div><a href="https://github.com/AarsyDesign/pushnotif-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AarsyDesign/pushnotif-mcp"><img src="https://img.shields.io/github/stars/AarsyDesign/pushnotif-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AarsyDesign">@AarsyDesign</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/851">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AarsyDesign">@AarsyDesign</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>An MCP server that lets agents send and manage notifications through the PushNotif service.</p>
+
+<p><a href="https://github.com/AarsyDesign/pushnotif-mcp">github</a></p>
+<p><strong>Interfaces:</strong> MCP</p>
+</div>
+
+### Pydantic
+<div><a href="https://github.com/pydantic/pydantic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pydantic/pydantic"><img src="https://img.shields.io/github/stars/pydantic/pydantic?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pydantic">@pydantic</a></p>
+<p>⭐ 28,935 stars · Growth: 9d +60 stars (+0.2%)</p>
+<p>🏗️ Structured Outputs</p>
+
+<p>Pydantic is a Python library facilitating data validation through type hints, particularly useful for AI agents, offering fast validation capabilities and compatibility with various development tools</p>
+
+<p><a href="https://github.com/pydantic/pydantic">github</a> | <a href="https://docs.pydantic.dev/">website</a></p>
+</div>
+
+## 🙋‍♂️ Hire Me
+
+Do you want to develop a custom agentic AI solution or looking launch your own AI agent?
+
+[Schedule a discovery call](https://cal.com/slavakurilyak/discovery-call) with me
+
+Disclaimer: Slava Kurilyak is the Founder/CEO at Produvia
+
+At Produvia, we partner with $7M+ in revenue brands to develop custom AI agents
+
+Building an AI agent project? [Prepare a project submission with the optional curation skill](https://github.com/slavakurilyak/awesome-ai-agents/tree/main/skills/awesome-ai-agents-curation). New projects are welcome; there is no minimum star count.
+
+## ❤️ Show Your Support
+
+To express your support, you can take the following actions:
+
+1. **Star the Repository**: This helps increase its visibility.
+2. **Submit a Project**: Founders can [open a project submission issue](https://github.com/slavakurilyak/awesome-ai-agents/issues/new?template=project-submission.yml); the optional skill can help prepare evidence and details.
+3. **Contribute Directly**: Follow the [contribution guide](../../CONTRIBUTING.md), then fork this repository and submit a pull request.
+
+## 🚀 Star History
+
+<a href="https://star-history.com/#slavakurilyak/awesome-ai-agents&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=slavakurilyak/awesome-ai-agents&type=Date" />
+ </picture>
+</a>
+
+---
+
+<sub>Disclaimer: issues and pull requests come from outside the maintainer team, so their content, including descriptions, attachments, code, and links, is treated as untrusted. Reviewers inspect the real destination of every link, leave submitted files and commands unrun, and check project claims against independent sources.</sub>
