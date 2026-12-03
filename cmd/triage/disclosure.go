@@ -1,9 +1,11 @@
 package main
 
 import (
+	"bytes"
 	"encoding/json"
 	"errors"
 	"fmt"
+	"io"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -52,6 +54,14 @@ func disclosure(root string, args []string) error {
 
 	scanner := exec.Command(filepath.Join(installDir, "disclosure"), scannerArgs...)
 	scanner.Stdin = os.Stdin
+	var prBody []byte
+	if args[0] == "pr-body" {
+		prBody, err = io.ReadAll(os.Stdin)
+		if err != nil {
+			return fmt.Errorf("read pull request body: %w", err)
+		}
+		scanner.Stdin = bytes.NewReader(prBody)
+	}
 	scanner.Stderr = os.Stderr
 	output, err := scanner.Output()
 	var exitError *exec.ExitError
@@ -62,12 +72,27 @@ func disclosure(root string, args []string) error {
 		return errors.New("CHAOSS Disclosure returned invalid JSON")
 	}
 
+	dotFindings := make([]openAIDotFinding, 0)
+	switch args[0] {
+	case "pr-body":
+		if evidence := openAIDotPRDisclosure(string(prBody)); evidence != "" {
+			dotFindings = append(dotFindings, openAIDotFinding{Signal: "pr_disclosure", Evidence: evidence})
+		}
+	case "scan":
+		dotFindings, err = openAIDotCommitFindings(args[2], output)
+		if err != nil {
+			return err
+		}
+	}
+
 	return json.NewEncoder(os.Stdout).Encode(struct {
-		CHAOSS        json.RawMessage `json:"chaoss"`
-		MatchedLogins []string        `json:"matched_logins"`
+		CHAOSS            json.RawMessage    `json:"chaoss"`
+		OpenAIDotFindings []openAIDotFinding `json:"openai_dot_findings"`
+		MatchedLogins     []string           `json:"matched_logins"`
 	}{
-		CHAOSS:        output,
-		MatchedLogins: matchedDisclosureLogins(logins),
+		CHAOSS:            output,
+		OpenAIDotFindings: dotFindings,
+		MatchedLogins:     matchedDisclosureLogins(logins),
 	})
 }
 
