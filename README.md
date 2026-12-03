@@ -22,7 +22,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [🤖 AI Agents](catalog/categories/ai-agents.md) (248)
 - [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (39)
 - [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (118)
-- [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (5)
+- [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (6)
 - [📊 Evaluation Frameworks](catalog/categories/evaluation-frameworks.md) (30)
 - [👁️ Observability Frameworks](catalog/categories/observability-frameworks.md) (21)
 - [📱 Mobile-Friendly Frameworks](catalog/categories/mobile-friendly-frameworks.md) (6)
@@ -43,7 +43,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [🔄 Flow Engineering (Platform Engineering)](catalog/categories/flow-engineering-platform-engineering.md) (34)
 - [💻 Terminal-Friendly](catalog/categories/terminal-friendly.md) (53)
 - [🤖 Assistants API](catalog/categories/assistants-api.md) (1)
-- [👤 Personal Assistants](catalog/categories/personal-assistants.md) (34)
+- [👤 Personal Assistants](catalog/categories/personal-assistants.md) (35)
 - [🔌 MCP Servers](catalog/categories/mcp-servers.md) (73)
 - [ Function Calling](catalog/categories/function-calling.md) (4)
 

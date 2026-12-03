@@ -71,12 +71,12 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/taskade/taskade"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/taskade/taskade"><img src="https://img.shields.io/github/stars/taskade/taskade?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/johnxie">@johnxie</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/62">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/483">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/taskade">@taskade</a></p>
 <p>⭐ 71 stars</p>
-<p>🤖 AI Agents</p>
+<p>🤖 AI Agents | 🚫💻 No-Code Development Frameworks | 👤 Personal Assistants</p>
 
-<p>An AI-native workspace with custom agents, workflow automation, and prompt-built apps; its official public repository contains product documentation and clone-ready App Kits.</p>
+<p>Taskade Genesis turns one prompt into a working hosted app—a CRM, client portal, invoice tracker, or booking page—and readers can clone ready apps from the App Factory. Taskade EVE is the workspace agent that remembers work, asks when it needs a fact, and runs the next step; automations connect external tools. Users can publish apps, use custom domains, and let clients sign in. The public repository documents the product and ships clone-ready App Kits.</p>
 
-<p><a href="https://github.com/taskade/taskade">github</a></p>
-<p><strong>Capabilities:</strong> Custom AI agents · Workflow automation · Prompt-built apps</p>
+<p><a href="https://github.com/taskade/taskade">github</a> | <a href="https://www.taskade.com/">website</a></p>
+<p><strong>Capabilities:</strong> Prompt-built hosted apps (Taskade Genesis) · Workspace agent with memory (Taskade EVE) · Workflow automation · Custom AI agents · Published apps with custom domains and client sign-in</p>
 <p><strong>Interfaces:</strong> Web application · REST API · MCP server</p>
 </div>
 
