@@ -28,6 +28,14 @@ Fetches current repository stars and archived status for GitHub sources, updates
 GITHUB_TOKEN="your_github_pat" go run ./cmd/update-github-stars
 ```
 
+Each result is saved as it is checked. Retry incomplete repositories on the
+same UTC day with `go run ./cmd/update-github-stars --retry-missing`.
+
+Run `go run ./cmd/update-github-stars --check` independently to check today's
+saved history and repository metadata. The check lists missing repositories
+and exits nonzero if incomplete. It also lists archived and not-found
+repositories for review. Retries preserve completed checks, including 404s.
+
 ## Generate README
 
 Uses `awesome-agents.json`, `awesome-categories.yaml`, `github-stars-history.json`, and `README.template.md` to generate `README.md`, including top starred and seven-day rising projects.

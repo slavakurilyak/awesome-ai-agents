@@ -2,12 +2,16 @@ package main
 
 import (
 	"encoding/json"
+	"flag"
 	"fmt"
 	"net/http"
 	"os"
+	"os/exec"
+	"path/filepath"
 	"regexp"
 	"sort"
 	"strings"
+	"syscall"
 	"time"
 
 	"awesome-ai-agents/internal/projectdata"
@@ -22,7 +26,33 @@ func main() {
 	}
 }
 func run() error {
-	root := projectdata.Root()
+	check := flag.Bool("check", false, "check today's saved snapshot without making requests")
+	retry := flag.Bool("retry-missing", false, "refresh only repositories missing a completed snapshot today")
+	flag.Parse()
+	if flag.NArg() != 0 || (*check && *retry) {
+		return fmt.Errorf("use either --check or --retry-missing")
+	}
+	return refresh(projectdata.Root(), *check, *retry, &http.Client{Timeout: 30 * time.Second})
+}
+
+func refresh(root string, check, retry bool, client *http.Client) error {
+	lockPath, err := exec.Command("git", "-C", root, "rev-parse", "--git-path", "star-snapshot.lock").Output()
+	if err != nil {
+		return fmt.Errorf("locate snapshot lock: %w", err)
+	}
+	lockName := strings.TrimSpace(string(lockPath))
+	if !filepath.IsAbs(lockName) {
+		lockName = filepath.Join(root, lockName)
+	}
+	lock, err := os.OpenFile(lockName, os.O_CREATE|os.O_RDWR, 0600)
+	if err != nil {
+		return err
+	}
+	defer lock.Close()
+	if err := syscall.Flock(int(lock.Fd()), syscall.LOCK_EX); err != nil {
+		return err
+	}
+	defer syscall.Flock(int(lock.Fd()), syscall.LOCK_UN)
 	dataPath := root + "/awesome-agents.json"
 	histPath := root + "/github-stars-history.json"
 	var data projectdata.Data
@@ -43,7 +73,7 @@ func run() error {
 			}
 			m := repoPattern.FindStringSubmatch(s.SourceURL)
 			if len(m) < 3 {
-				continue
+				return fmt.Errorf("invalid GitHub repository URL for %s", data.Agents[i].Project)
 			}
 			repo := strings.ToLower(m[1] + "/" + strings.TrimSuffix(m[2], ".git"))
 			repos[repo] = append(repos[repo], s)
@@ -54,9 +84,32 @@ func run() error {
 		keys = append(keys, k)
 	}
 	sort.Strings(keys)
-	client := &http.Client{Timeout: 30 * time.Second}
+	if len(keys) == 0 {
+		return fmt.Errorf("no GitHub repositories found in catalog")
+	}
+	completed := completedToday(repos, history, today)
+	if check {
+		fmt.Printf("Snapshot date: %s; expected: %d; completed: %d; missing: %d\n", today, len(keys), len(completed), len(keys)-len(completed))
+		for _, key := range keys {
+			if !completed[key] {
+				fmt.Printf("MISSING %s\n", key)
+			} else if repos[key][0].RepositoryStatus == "not_found" || repos[key][0].RepositoryStatus == "archived" {
+				fmt.Printf("REVIEW %s: %s\n", key, repos[key][0].RepositoryStatus)
+			}
+		}
+		if len(completed) != len(keys) {
+			return fmt.Errorf("snapshot is incomplete")
+		}
+		return nil
+	}
 	failures := 0
 	for _, key := range keys {
+		if retry && completed[key] {
+			continue
+		}
+		if time.Now().UTC().Format("2006-01-02") != today {
+			return fmt.Errorf("UTC date changed during refresh; run again for the new day")
+		}
 		req, e := http.NewRequest(http.MethodGet, "https://api.github.com/repos/"+key, nil)
 		if e != nil {
 			return e
@@ -74,13 +127,16 @@ func run() error {
 				s.RepositoryCheckedAt = time.Now().UTC().Format("2006-01-02T15:04:05Z")
 			}
 			fmt.Fprintf(os.Stderr, "WARN %s: %v\n", key, e)
+			if err := saveSnapshot(dataPath, histPath, data, history); err != nil {
+				return err
+			}
 			continue
 		}
-		checked := time.Now().UTC().Format("2006-01-02T15:04:05Z")
+		checked := time.Now().UTC().Format(time.RFC3339Nano)
 		if resp.StatusCode == 200 {
 			var gh struct {
-				Stars    int    `json:"stargazers_count"`
-				Archived bool   `json:"archived"`
+				Stars    *int   `json:"stargazers_count"`
+				Archived *bool  `json:"archived"`
 				FullName string `json:"full_name"`
 				Owner    struct {
 					Login   string `json:"login"`
@@ -89,15 +145,27 @@ func run() error {
 			}
 			e = json.NewDecoder(resp.Body).Decode(&gh)
 			resp.Body.Close()
+			if e == nil && (gh.Stars == nil || *gh.Stars < 0 || gh.Archived == nil) {
+				e = fmt.Errorf("missing or invalid star count or archive status")
+			}
 			if e != nil {
-				return e
+				failures++
+				setFailure(repos[key], "check_failed", "GitHub returned invalid repository metadata; retry next run.")
+				for _, s := range repos[key] {
+					s.RepositoryCheckedAt = checked
+				}
+				fmt.Fprintf(os.Stderr, "WARN %s: invalid GitHub response: %v\n", key, e)
+				if err := saveSnapshot(dataPath, histPath, data, history); err != nil {
+					return err
+				}
+				continue
 			}
 			status := "active"
-			if gh.Archived {
+			if *gh.Archived {
 				status = "archived"
 			}
 			for _, s := range repos[key] {
-				n := gh.Stars
+				n := *gh.Stars
 				s.Stars = &n
 				s.StarsLastUpdated = &checked
 				s.RepositoryCheckedAt = checked
@@ -111,15 +179,15 @@ func run() error {
 					s.RepositoryOwnerURL = "https://github.com/" + s.RepositoryOwner
 				}
 			}
-			n := gh.Stars
-			upsertSnapshot(&history, projectdata.HistoryRow{Repository: key, Date: today, Stars: &n, Status: status})
+			n := *gh.Stars
+			upsertSnapshot(&history, projectdata.HistoryRow{Repository: key, Date: checked[:10], Stars: &n, Status: status, ObservedAt: checked})
 		} else if resp.StatusCode == 404 {
 			resp.Body.Close()
 			setFailure(repos[key], "not_found", "GitHub returned 404; repository may be deleted, private, or renamed.")
 			for _, s := range repos[key] {
 				s.RepositoryCheckedAt = checked
 			}
-			upsertSnapshot(&history, projectdata.HistoryRow{Repository: key, Date: today, Status: "not_found"})
+			upsertSnapshot(&history, projectdata.HistoryRow{Repository: key, Date: checked[:10], Status: "not_found", ObservedAt: checked})
 		} else {
 			code := resp.StatusCode
 			resp.Body.Close()
@@ -130,6 +198,9 @@ func run() error {
 			}
 			fmt.Fprintf(os.Stderr, "WARN %s: HTTP %d\n", key, code)
 		}
+		if err := saveSnapshot(dataPath, histPath, data, history); err != nil {
+			return err
+		}
 	}
 	sort.Slice(history.Snapshots, func(i, j int) bool {
 		a, b := history.Snapshots[i], history.Snapshots[j]
@@ -138,11 +209,11 @@ func run() error {
 		}
 		return a.Date < b.Date
 	})
-	if e := projectdata.WriteJSON(histPath, history, true); e != nil {
-		return e
+	if err := saveSnapshot(dataPath, histPath, data, history); err != nil {
+		return err
 	}
-	if e := projectdata.WriteJSON(dataPath, data, true); e != nil {
-		return e
+	if time.Now().UTC().Format("2006-01-02") != today {
+		return fmt.Errorf("UTC date changed during refresh; run again for the new day")
 	}
 	fmt.Printf("Snapshot date: %s; repositories checked: %d; API failures: %d\n", today, len(repos), failures)
 	if failures > 0 {
@@ -165,4 +236,95 @@ func upsertSnapshot(history *projectdata.History, row projectdata.HistoryRow) {
 		}
 	}
 	history.Snapshots = append(history.Snapshots, row)
+}
+
+// A saved row and matching source metadata together establish a completed check.
+// This also supports daily records written before observation timestamps existed.
+func completedToday(repos map[string][]*projectdata.Source, history projectdata.History, day string) map[string]bool {
+	rows := make(map[string]projectdata.HistoryRow)
+	for _, row := range history.Snapshots {
+		if row.Date == day && row.SourceURL == "" {
+			rows[strings.ToLower(row.Repository)] = row
+		}
+	}
+	done := make(map[string]bool)
+	for key, sources := range repos {
+		row, ok := rows[key]
+		if !ok || (row.Status != "active" && row.Status != "archived" && row.Status != "not_found") {
+			continue
+		}
+		if row.Status != "not_found" && row.Stars == nil {
+			continue
+		}
+		valid := true
+		for _, source := range sources {
+			checked, err := time.Parse(time.RFC3339, source.RepositoryCheckedAt)
+			if err != nil || checked.UTC().Format("2006-01-02") != day || source.RepositoryStatus != row.Status {
+				valid = false
+				break
+			}
+			if row.ObservedAt != "" {
+				observed, err := time.Parse(time.RFC3339, row.ObservedAt)
+				if err != nil || !observed.Equal(checked) {
+					valid = false
+					break
+				}
+			}
+			if row.Stars != nil && (source.Stars == nil || *source.Stars != *row.Stars) {
+				valid = false
+				break
+			}
+			if row.Stars != nil {
+				if source.StarsLastUpdated == nil {
+					valid = false
+					break
+				}
+				updated, err := time.Parse(time.RFC3339, *source.StarsLastUpdated)
+				if err != nil || updated.UTC().Format("2006-01-02") != day {
+					valid = false
+					break
+				}
+			}
+		}
+		if valid {
+			done[key] = true
+		}
+	}
+	return done
+}
+
+func saveSnapshot(dataPath, historyPath string, data projectdata.Data, history projectdata.History) error {
+	// The observation timestamp exposes an interrupted metadata write on retry.
+	if err := atomicJSON(historyPath, history); err != nil {
+		return err
+	}
+	return atomicJSON(dataPath, data)
+}
+
+func atomicJSON(path string, value any) error {
+	content, err := json.MarshalIndent(value, "", "  ")
+	if err != nil {
+		return err
+	}
+	content = append(content, '\n')
+	file, err := os.CreateTemp(filepath.Dir(path), ".star-snapshot-*")
+	if err != nil {
+		return err
+	}
+	name := file.Name()
+	defer os.Remove(name)
+	if err = file.Chmod(0644); err == nil {
+		_, err = file.Write(content)
+	}
+	if err == nil {
+		err = file.Sync()
+	}
+	closeErr := file.Close()
+	if err != nil {
+		return err
+	}
+	if closeErr != nil {
+		return closeErr
+	}
+	return os.Rename(name, path)
 }
