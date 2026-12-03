@@ -24,7 +24,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [🤖 AI Agents](categories/ai-agents.md) (248)
 - [🧠 Long-Term Memory](categories/long-term-memory.md) (39)
 - [⚙️ Development Frameworks](categories/development-frameworks.md) (118)
-- [🚫💻 No-Code Development Frameworks](categories/no-code-development-frameworks.md) (5)
+- [🚫💻 No-Code Development Frameworks](categories/no-code-development-frameworks.md) (6)
 - [📊 Evaluation Frameworks](categories/evaluation-frameworks.md) (30)
 - [👁️ Observability Frameworks](categories/observability-frameworks.md) (21)
 - [📱 Mobile-Friendly Frameworks](categories/mobile-friendly-frameworks.md) (6)
@@ -45,7 +45,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [🔄 Flow Engineering (Platform Engineering)](categories/flow-engineering-platform-engineering.md) (34)
 - [💻 Terminal-Friendly](categories/terminal-friendly.md) (53)
 - [🤖 Assistants API](categories/assistants-api.md) (1)
-- [👤 Personal Assistants](categories/personal-assistants.md) (34)
+- [👤 Personal Assistants](categories/personal-assistants.md) (35)
 - [🔌 MCP Servers](categories/mcp-servers.md) (73)
 - [ Function Calling](categories/function-calling.md) (4)
 

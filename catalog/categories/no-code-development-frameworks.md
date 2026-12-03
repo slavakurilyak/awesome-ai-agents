@@ -24,6 +24,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Anselm](../projects/a.md#anselm) — A workflow platform that lets users describe and schedule work carried out by agents, functions, and automated workflows.
 - [Hubzoid](../projects/h.md#hubzoid) — A self-hostable platform for internal AI assistants that connects team knowledge and tools to chat and workflows.
 - [OpenLeo](../projects/o.md#openleo) — A local task board where agents carry out assigned cards and users track the work.
+- [Taskade](../projects/t.md#taskade) — Taskade Genesis turns one prompt into a working hosted app—a CRM, client portal, invoice tracker, or booking page—and readers can clone ready apps from the App Factory. Taskade EVE is the workspace agent that remembers work, asks when it needs a fact, and runs the next step; automations connect external tools. Users can publish apps, use custom domains, and let clients sign in. The public repository documents the product and ships clone-ready App Kits.
 
 ## 🙋‍♂️ Hire Me
 

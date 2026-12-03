@@ -3081,15 +3081,19 @@
     {
       "id": "taskade-4c2c8d04",
       "project": "Taskade",
-      "project_description": "An AI-native workspace with custom agents, workflow automation, and prompt-built apps; its official public repository contains product documentation and clone-ready App Kits.",
+      "project_description": "Taskade Genesis turns one prompt into a working hosted app—a CRM, client portal, invoice tracker, or booking page—and readers can clone ready apps from the App Factory. Taskade EVE is the workspace agent that remembers work, asks when it needs a fact, and runs the next step; automations connect external tools. Users can publish apps, use custom domains, and let clients sign in. The public repository documents the product and ships clone-ready App Kits.",
       "has_public_repository": true,
       "categories": [
-        "AI Agents"
+        "AI Agents",
+        "No-Code Development Frameworks",
+        "Personal Assistants"
       ],
       "capabilities": [
-        "Custom AI agents",
+        "Prompt-built hosted apps (Taskade Genesis)",
+        "Workspace agent with memory (Taskade EVE)",
         "Workflow automation",
-        "Prompt-built apps"
+        "Custom AI agents",
+        "Published apps with custom domains and client sign-in"
       ],
       "interfaces": [
         "Web application",
@@ -3104,8 +3108,13 @@
           "repository_owner_url": "https://github.com/taskade",
           "stars": 71,
           "stars_last_updated": "2026-12-03T10:33:58Z",
-          "repository_checked_at": "2026-12-03T10:33:58Z",
+          "repository_checked_at": "2026-12-03T22:06:40Z",
           "repository_status": "active"
+        },
+        {
+          "source": "website",
+          "source_url": "https://www.taskade.com/",
+          "stars_last_updated": null
         }
       ]
     },
