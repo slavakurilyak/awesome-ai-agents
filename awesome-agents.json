@@ -1,5 +1,6 @@
 {
   "agents": [
+    {"id":"aifetchly-8d3f2a1b","project":"aiFetchly","project_description":"Open-source, local-first desktop AI agent for business automation: research, document processing, customer communication, scheduled workflows, plugins, and a local knowledge base. Free Community edition; Plus from $10/mo.","has_public_repository":true,"categories":["AI Agents"],"capabilities":["Local knowledge library RAG","Outreach automation","Scheduled workflows"],"interfaces":["Desktop app"],"sources":[{"source":"github","source_url":"https://github.com/robertzengcn/aiFetchly","repository_owner":"robertzengcn","repository_owner_url":"https://github.com/robertzengcn","stars_last_updated":null,"repository_checked_at":"<set by forge verifier>","repository_status":"active"},{"source":"website","source_url":"https://www.aifetchly.com","stars_last_updated":null}]},
     {
       "id": "bello-5f3bb42a",
       "project": "Bello",
