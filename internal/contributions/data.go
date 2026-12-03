@@ -33,6 +33,7 @@ type Data struct {
 }
 
 var githubLogin = regexp.MustCompile(`^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37})$`)
+var commitSHA = regexp.MustCompile(`^[0-9a-fA-F]{40}$`)
 
 func Read(path string) (Data, error) {
 	var d Data
@@ -70,8 +71,8 @@ func Validate(catalog projectdata.Data, data Data) error {
 			if !repositoryIssueURL(credit.EvidenceURL) {
 				return fmt.Errorf("projects[%d].submitted_by[%d].evidence_url must link to an issue or pull request in this repository", i, j)
 			}
-			if !repositoryPullURL(credit.AcceptanceURL) {
-				return fmt.Errorf("projects[%d].submitted_by[%d].acceptance_url must link to the accepted pull request in this repository", i, j)
+			if !repositoryPullURL(credit.AcceptanceURL) && !IsRepositoryCommitURL(credit.AcceptanceURL) {
+				return fmt.Errorf("projects[%d].submitted_by[%d].acceptance_url must link to an accepted pull request or integration commit in this repository", i, j)
 			}
 			for k, evidenceURL := range credit.AdditionalEvidenceURLs {
 				if !repositoryIssueURL(evidenceURL) {
@@ -153,6 +154,16 @@ func repositoryPullURL(raw string) bool {
 	}
 	parts := strings.Split(strings.Trim(u.Path, "/"), "/")
 	return len(parts) == 4 && strings.EqualFold(parts[0], "slavakurilyak") && strings.EqualFold(parts[1], "awesome-ai-agents") && parts[2] == "pull"
+}
+
+// IsRepositoryCommitURL identifies an integration commit in this repository.
+func IsRepositoryCommitURL(raw string) bool {
+	u, err := url.Parse(raw)
+	if err != nil || !strings.EqualFold(u.Scheme, "https") || !strings.EqualFold(u.Host, "github.com") || u.User != nil || u.RawQuery != "" || u.Fragment != "" {
+		return false
+	}
+	parts := strings.Split(strings.Trim(u.Path, "/"), "/")
+	return len(parts) == 4 && strings.EqualFold(parts[0], "slavakurilyak") && strings.EqualFold(parts[1], "awesome-ai-agents") && parts[2] == "commit" && commitSHA.MatchString(parts[3])
 }
 
 func httpsURL(raw string) bool {

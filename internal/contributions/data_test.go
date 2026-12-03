@@ -44,6 +44,27 @@ func TestValidateRejectsUntrustedEvidenceScheme(t *testing.T) {
 	}
 }
 
+func TestValidateIntegrationCommitEvidence(t *testing.T) {
+	catalog := projectdata.Data{Agents: []projectdata.Project{{ID: "example-12345678", Project: "Example"}}}
+	credit := Credit{GitHubID: 42, Login: "founder", EvidenceURL: "https://github.com/slavakurilyak/awesome-ai-agents/pull/1091", At: "2026-01-02T03:04:05Z", Status: "accepted_submission"}
+	for _, tc := range []struct {
+		url   string
+		valid bool
+	}{
+		{"https://github.com/slavakurilyak/awesome-ai-agents/commit/6e6cdee4cad165385cc8d7614fa3e825524f2146", true},
+		{"https://github.com/slavakurilyak/awesome-ai-agents/pull/1091", true},
+		{"https://github.com/other/awesome-ai-agents/commit/6e6cdee4cad165385cc8d7614fa3e825524f2146", false},
+		{"https://github.com/slavakurilyak/awesome-ai-agents/commit/main", false},
+		{"https://github.com/slavakurilyak/awesome-ai-agents/commit/6e6cdee4cad165385cc8d7614fa3e825524f2146?redirect=evil", false},
+	} {
+		credit.AcceptanceURL = tc.url
+		data := Data{Projects: []Project{{ProjectID: "example-12345678", SubmittedBy: []Credit{credit}}}}
+		if err := Validate(catalog, data); (err == nil) != tc.valid {
+			t.Errorf("Validate(%q) = %v; want valid %v", tc.url, err, tc.valid)
+		}
+	}
+}
+
 func TestRequireSubmitterRejectsProjectWithoutCredit(t *testing.T) {
 	catalog := projectdata.Data{Agents: []projectdata.Project{
 		{ID: "credited-11111111", Project: "Credited"},

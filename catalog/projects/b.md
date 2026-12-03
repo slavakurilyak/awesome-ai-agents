@@ -92,7 +92,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 ### Bello
 <div><a href="https://github.com/Makson179/Bello"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Makson179/Bello"><img src="https://img.shields.io/github/stars/Makson179/Bello?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Makson179">@Makson179</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1091">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1091">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Makson179">@Makson179</a></p>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Makson179">@Makson179</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1091">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/commit/6e6cdee4cad165385cc8d7614fa3e825524f2146">integration commit</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Makson179">@Makson179</a></p>
 <p>⭐ 451 stars</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 

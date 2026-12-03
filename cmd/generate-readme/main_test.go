@@ -113,6 +113,15 @@ func TestRenderProvenanceShowsOwnerWithoutInferringMaintainer(t *testing.T) {
 	}
 }
 
+func TestRenderProvenanceLabelsIntegrationCommit(t *testing.T) {
+	url := "https://github.com/slavakurilyak/awesome-ai-agents/commit/6e6cdee4cad165385cc8d7614fa3e825524f2146"
+	credit := contributions.Project{SubmittedBy: []contributions.Credit{{Login: "founder", EvidenceURL: "https://github.com/slavakurilyak/awesome-ai-agents/pull/1091", AcceptanceURL: url}}}
+	got := renderProvenance(projectdata.Project{}, credit)
+	if !strings.Contains(got, `href="`+url+`">integration commit</a>`) || strings.Contains(got, "accepted PR") {
+		t.Fatalf("incorrect acceptance label: %s", got)
+	}
+}
+
 func TestHeadingSlugMatchesGitHubAnchors(t *testing.T) {
 	for heading, want := range map[string]string{
 		"Cal.ai":                   "calai",

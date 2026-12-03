@@ -689,7 +689,11 @@ func renderProvenance(p projectdata.Project, credit contributions.Project) strin
 			for _, evidenceURL := range person.AdditionalEvidenceURLs {
 				label += fmt.Sprintf(" <a href=\"%s\">related submission</a>", html.EscapeString(evidenceURL))
 			}
-			label += fmt.Sprintf(" <a href=\"%s\">accepted PR</a>", html.EscapeString(person.AcceptanceURL))
+			acceptanceLabel := "accepted PR"
+			if contributions.IsRepositoryCommitURL(person.AcceptanceURL) {
+				acceptanceLabel = "integration commit"
+			}
+			label += fmt.Sprintf(" <a href=\"%s\">%s</a>", html.EscapeString(person.AcceptanceURL), acceptanceLabel)
 			people = append(people, label)
 		}
 		parts = append(parts, "<strong>Submitted by:</strong> "+strings.Join(people, ", "))
