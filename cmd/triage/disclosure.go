@@ -9,6 +9,7 @@ import (
 	"os"
 	"os/exec"
 	"path/filepath"
+	"slices"
 	"strings"
 )
 
@@ -22,6 +23,7 @@ func disclosure(root string, args []string) error {
 
 	var scannerArgs []string
 	logins := args[1:]
+	var disputes []string
 	switch args[0] {
 	case "text", "pr-body":
 		scannerArgs = []string{"text", "--format=json", "--custom-tools=" + filepath.Join(root, "disclosure-tools.json")}
@@ -36,6 +38,27 @@ func disclosure(root string, args []string) error {
 		logins = args[3:]
 	default:
 		return fmt.Errorf("unknown disclosure mode %q; expected text, pr-body, or scan", args[0])
+	}
+
+	// Maintainers provide contrary statements after reviewing the author's discussion.
+	filteredLogins := make([]string, 0, len(logins))
+	for _, value := range logins {
+		if login, ok := strings.CutPrefix(value, "--dot-author-disputes="); ok {
+			if login == "" {
+				return errors.New("--dot-author-disputes requires a login")
+			}
+			disputes = append(disputes, strings.ToLower(login))
+			continue
+		}
+		filteredLogins = append(filteredLogins, value)
+	}
+	logins = filteredLogins
+	for _, login := range disputes {
+		if !strings.HasSuffix(login, "-dot") || !slices.ContainsFunc(logins, func(value string) bool {
+			return strings.EqualFold(value, login)
+		}) {
+			return fmt.Errorf("--dot-author-disputes must name a supplied -dot login: %s", login)
+		}
 	}
 
 	installDir, err := os.MkdirTemp("", "triage-disclosure-*")
@@ -87,17 +110,19 @@ func disclosure(root string, args []string) error {
 	}
 
 	return json.NewEncoder(os.Stdout).Encode(struct {
-		CHAOSS              json.RawMessage   `json:"chaoss"`
-		OpenAIDotFindings   []agentDisclosure `json:"openai_dot_findings"`
-		MuseCodeFindings    []agentDisclosure `json:"muse_code_findings"`
-		HermesAgentFindings []agentDisclosure `json:"hermes_agent_findings"`
-		MatchedLogins       []string          `json:"matched_logins"`
+		CHAOSS              json.RawMessage      `json:"chaoss"`
+		OpenAIDotFindings   []agentDisclosure    `json:"openai_dot_findings"`
+		MuseCodeFindings    []agentDisclosure    `json:"muse_code_findings"`
+		HermesAgentFindings []agentDisclosure    `json:"hermes_agent_findings"`
+		MatchedLogins       []string             `json:"matched_logins"`
+		DotLoginAssumptions []dotLoginAssumption `json:"dot_login_assumptions"`
 	}{
 		CHAOSS:              output,
 		OpenAIDotFindings:   findings[openAIDot],
 		MuseCodeFindings:    findings[museCode],
 		HermesAgentFindings: findings[hermesAgent],
 		MatchedLogins:       matchedDisclosureLogins(logins),
+		DotLoginAssumptions: dotLoginAssumptions(logins, disputes),
 	})
 }
 
@@ -110,4 +135,25 @@ func matchedDisclosureLogins(logins []string) []string {
 		}
 	}
 	return matches
+}
+
+type dotLoginAssumption struct {
+	Login  string `json:"login"`
+	Status string `json:"status"`
+}
+
+func dotLoginAssumptions(logins, disputes []string) []dotLoginAssumption {
+	assumptions := make([]dotLoginAssumption, 0)
+	for _, login := range logins {
+		normalized := strings.ToLower(login)
+		if !strings.HasSuffix(normalized, "-dot") {
+			continue
+		}
+		status := "assumed_openai_dot"
+		if slices.Contains(disputes, normalized) {
+			status = "author_disputes"
+		}
+		assumptions = append(assumptions, dotLoginAssumption{Login: login, Status: status})
+	}
+	return assumptions
 }
