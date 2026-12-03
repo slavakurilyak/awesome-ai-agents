@@ -35,7 +35,10 @@ func main() {
 }
 
 func run(projectName string, fullAudit bool) error {
-	root := projectdata.Root()
+	return runWithClient(projectdata.Root(), projectName, fullAudit, &http.Client{Timeout: 30 * time.Second})
+}
+
+func runWithClient(root, projectName string, fullAudit bool, client *http.Client) error {
 	var data projectdata.Data
 	if err := projectdata.ReadJSON(root+"/awesome-agents.json", &data); err != nil {
 		return err
@@ -58,7 +61,6 @@ func run(projectName string, fullAudit bool) error {
 			return fmt.Errorf("project name %q is not unique", projectName)
 		}
 	}
-	client := &http.Client{Timeout: 30 * time.Second}
 	failures, checked, ineligible := 0, 0, 0
 	for _, i := range projectIndexes {
 		project := &data.Agents[i]

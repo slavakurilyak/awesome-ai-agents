@@ -21,7 +21,6 @@ Pull requests are welcome for direct edits. `awesome-agents.json` is the canonic
 
 ```json
 {
-  "id": "project-name-a1b2c3d4",
   "project": "Project name",
   "project_description": "A concise, evidence-backed description of the agent and its useful behavior.",
   "has_public_repository": true,
@@ -38,17 +37,26 @@ Pull requests are welcome for direct edits. `awesome-agents.json` is the canonic
 }
 ```
 
-Use an existing category from `awesome-categories.yaml`. Describe observable capabilities accurately; do not infer features from marketing claims alone. The `has_public_repository` value is derived from a successful forge metadata check, not from the contributor's assertion. For a single-project change, run these targeted commands from the repository root before opening a pull request, replacing the placeholder with the exact `project` value:
+Use an existing category from `awesome-categories.yaml`. Describe observable capabilities accurately; do not infer features from marketing claims alone. The `has_public_repository` value is derived from a successful forge metadata check, not from the contributor's assertion. The forge verifier also assigns a stable `id` if one is missing. For a single-project change, run these targeted commands from the repository root before opening a pull request, replacing the placeholder with the exact `project` value:
 
 ```sh
-go run ./cmd/contributions assign-ids
 go run ./cmd/verify-forge-repositories --project "Project name"
+go run ./cmd/contributions assign-ids
 go run ./cmd/validate-data --project "Project name"
+go run ./cmd/contributions validate
+go run ./cmd/generate-readme
+```
+
+For a direct addition with no earlier submission, after the pull request is opened, the maintainer records its author and validates the project's credit before merge:
+
+```sh
 go run ./cmd/contributions record-direct-pr --project "Project name" --pr <pull-request-number>
 go run ./cmd/contributions validate --project "Project name"
 go run ./cmd/contributions validate
 go run ./cmd/generate-readme
 ```
+
+If an issue or earlier pull request was the original submission, credit its author using the reviewed contribution workflow instead of recording the follow-up PR author as the submitter.
 
 Only the named project's forge metadata is checked live; the validator also checks the catalog's local structure. These commands do not make live forge requests for unrelated projects. Only public repositories qualify, and no license field or license allowlist is used. GitHub, GitLab.com, and Codeberg are supported. A check failure or inaccessible repository is unverified and does not qualify. Keep star counts and repository health metadata to the existing automated workflow. To run a full-catalog audit, explicitly pass `--all` to either forge command; full-catalog live checks are not part of routine per-PR validation.
 
