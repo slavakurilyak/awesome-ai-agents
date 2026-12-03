@@ -70,7 +70,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### SandBase Harness
 <div><a href="https://github.com/sandbaseai/sandbase-harness"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sandbaseai/sandbase-harness"><img src="https://img.shields.io/github/stars/sandbaseai/sandbase-harness?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sandbaseai">@sandbaseai</a></p>
-<p>⭐ 642 stars</p>
+<p>⭐ 642 stars · Growth: 30d +2 stars (+0.3%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>SandBase Harness is a self-hosted AI agent runtime and MCP bridge for persistent sessions, sandboxed tool execution, credentials, audit logs, and replay. It supports local and container-based execution backends, whose isolation properties differ.</p>

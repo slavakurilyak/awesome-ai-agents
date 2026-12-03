@@ -100,7 +100,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangGraph.js
 <div><a href="https://github.com/langchain-ai/langgraphjs"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langgraphjs"><img src="https://img.shields.io/github/stars/langchain-ai/langgraphjs?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 3,438 stars</p>
+<p>⭐ 3,438 stars · Growth: 30d +44 stars (+1.3%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangGraph.js is a TypeScript and JavaScript library enabling the development of stateful, multi-actor applications with LLMs, featuring capabilities to construct cyclic coordination across multiple computation steps for complex agent-like behaviors, with support for conditional edges and cycles, not limited to DAGs, and extensive documentation with examples on implementation</p>

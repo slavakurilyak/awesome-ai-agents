@@ -39,6 +39,8 @@ The November 3 and November 26, 2026 baselines use recorded GitHub star totals. 
 
 Sources include [StarDay](https://github.day/methodology), [Tools Trends](https://toolstrends.com/research/open-source-star-growth), [Rising Repos Tracker](https://github.com/patrick-creates/rising-repos-tracker), [GStars](https://www.gstars.dev/methodology), [awesome/repos](https://joshi595.github.io/awesome-github-repos/about/), [GitHub Trending Rank Radar](https://github.com/awesome-market/trending-rank-radar), [starwire](https://starwire.foo/how.html), and [OSS Radar](https://ossradar.net).
 
+Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology), [whatstrending.ai](https://whatstrending.ai/repos), and [whichlib](https://github.com/josifb/whichlib).
+
 ### Today
 
 ${RISING_1D}

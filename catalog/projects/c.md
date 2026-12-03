@@ -176,7 +176,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Chrome Relay
 <div><a href="https://github.com/aindeev/agent-chrome-relay"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aindeev/agent-chrome-relay"><img src="https://img.shields.io/github/stars/aindeev/agent-chrome-relay?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/aindeev">@aindeev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/741">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aindeev">@aindeev</a></p>
-<p>⭐ 177 stars</p>
+<p>⭐ 177 stars · Growth: 30d -108 stars (-37.9%)</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>A CLI and browser bridge that lets an agent use tabs in a browser the user already controls.</p>

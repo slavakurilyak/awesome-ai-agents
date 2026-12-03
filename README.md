@@ -65,6 +65,8 @@ The November 3 and November 26, 2026 baselines use recorded GitHub star totals. 
 
 Sources include [StarDay](https://github.day/methodology), [Tools Trends](https://toolstrends.com/research/open-source-star-growth), [Rising Repos Tracker](https://github.com/patrick-creates/rising-repos-tracker), [GStars](https://www.gstars.dev/methodology), [awesome/repos](https://joshi595.github.io/awesome-github-repos/about/), [GitHub Trending Rank Radar](https://github.com/awesome-market/trending-rank-radar), [starwire](https://starwire.foo/how.html), and [OSS Radar](https://ossradar.net).
 
+Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology), [whatstrending.ai](https://whatstrending.ai/repos), and [whichlib](https://github.com/josifb/whichlib).
+
 ### Today
 
 <ol>
@@ -98,7 +100,7 @@ Sources include [StarDay](https://github.day/methodology), [Tools Trends](https:
 
 ### This Month (30 days)
 
-<p><em>Measured for 91 of 222 eligible projects.</em></p>
+<p><em>Measured for 103 of 222 eligible projects.</em></p>
 <ol>
 <li><a href="https://github.com/elie222/rakazo"><strong>Rakazo</strong></a> - 10,884 stars · 30d +4,105 stars (+60.6%)<br>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</li>
 <li><a href="https://github.com/modelflare-ai/AnyModelBot"><strong>AnyModelBot</strong></a> - 5,332 stars · 30d +2,974 stars (+126.1%)<br>A local-first personal AI assistant with a desktop app and locally hosted web interface. It can run background tasks and carry persistent skills across conversations, with model access through the Modelflare API.</li>

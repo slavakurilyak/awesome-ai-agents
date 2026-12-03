@@ -588,7 +588,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AgentOps
 <div><a href="https://github.com/AgentOps-AI/agentops"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AgentOps-AI/agentops"><img src="https://img.shields.io/github/stars/AgentOps-AI/agentops?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AgentOps-AI">@AgentOps-AI</a></p>
-<p>⭐ 5,984 stars · Growth: 7d +10 stars (+0.2%)</p>
+<p>⭐ 5,984 stars · Growth: 7d +10 stars (+0.2%) · 30d +48 stars (+0.8%)</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>AgentOps aims to improve AI agent development with tools for observability, evaluations, and replay analytics, offering a streamlined process for testing and debugging compliant AI agents through a user-friendly interface and comprehensive documentation</p>
@@ -858,7 +858,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AIWG
 <div><a href="https://github.com/jmagly/aiwg"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/jmagly/aiwg"><img src="https://img.shields.io/github/stars/jmagly/aiwg?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/jmagly">@jmagly</a></p>
-<p>⭐ 233 stars</p>
+<p>⭐ 233 stars · Growth: 30d +5 stars (+2.2%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>AIWG deploys specialized agents, skills, context, rules, and governed workflows into native project paths across multiple AI coding platforms.</p>

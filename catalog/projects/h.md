@@ -93,7 +93,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Helicone
 <div><a href="https://github.com/Helicone/helicone"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Helicone/helicone"><img src="https://img.shields.io/github/stars/Helicone/helicone?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Helicone">@Helicone</a></p>
-<p>⭐ 6,302 stars</p>
+<p>⭐ 6,302 stars · Growth: 30d +47 stars (+0.8%)</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>Helicone is an open-source observability platform for Language Learning Models (LLMs), providing features like request logging, caching, rate limiting, cost and latency tracking, UI-based prompt iteration, and collaboration tools</p>

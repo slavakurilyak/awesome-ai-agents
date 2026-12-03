@@ -71,7 +71,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Global law
 <div><a href="https://github.com/lexifina/global-law"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lexifina/global-law"><img src="https://img.shields.io/github/stars/lexifina/global-law?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alan-yahya">@alan-yahya</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/951">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1061">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lexifina">@lexifina</a></p>
-<p>⭐ 2,364 stars</p>
+<p>⭐ 2,364 stars · Growth: 30d +635 stars (+36.7%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>An MCP server for searching and comparing dated versions of legislation, reading provisions, and checking citations. The public repository includes the local server implementation and legal corpora.</p>

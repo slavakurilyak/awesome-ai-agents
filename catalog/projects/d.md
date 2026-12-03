@@ -80,7 +80,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### deja-vu
 <div><a href="https://github.com/vshulcz/deja-vu"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vshulcz/deja-vu"><img src="https://img.shields.io/github/stars/vshulcz/deja-vu?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/vshulcz">@vshulcz</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/936">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vshulcz">@vshulcz</a></p>
-<p>⭐ 1,727 stars · Growth: 7d +50 stars (+3.0%)</p>
+<p>⭐ 1,727 stars · Growth: 7d +50 stars (+3.0%) · 30d +352 stars (+25.6%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>A local memory and session-history tool that lets coding agents search past work and carry context into a handoff.</p>
