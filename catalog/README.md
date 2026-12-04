@@ -21,7 +21,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse projects by category. Project details include contribution credit and source links.
 
-- [🤖 AI Agents](categories/ai-agents.md) (248)
+- [🤖 AI Agents](categories/ai-agents.md) (249)
 - [🧠 Long-Term Memory](categories/long-term-memory.md) (39)
 - [⚙️ Development Frameworks](categories/development-frameworks.md) (118)
 - [🚫💻 No-Code Development Frameworks](categories/no-code-development-frameworks.md) (5)
@@ -30,7 +30,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [📱 Mobile-Friendly Frameworks](categories/mobile-friendly-frameworks.md) (6)
 - [📞 Phone Calling](categories/phone-calling.md) (3)
 - [💻 Local Inference](categories/local-inference.md) (12)
-- [⚡ Real-Time](categories/real-time.md) (6)
+- [⚡ Real-Time](categories/real-time.md) (7)
 - [📏 Standardization](categories/standardization.md) (22)
 - [₿ Bitcoin](categories/bitcoin.md) (1)
 - [💻 Operating System (OS)](categories/operating-system-os.md) (9)

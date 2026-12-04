@@ -15303,6 +15303,37 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "talkalive-f4f7b345",
+      "project": "TalkAlive",
+      "project_description": "Apache-2.0 modular real-time digital human runtime (MuseTalk 1.5 / Wav2Lip / QuickTalk, 25fps WebRTC, ~3.4GB VRAM, 9-state emotion choreography, 60s zero-GPU quickstart).",
+      "has_public_repository": true,
+      "categories": [
+        "Real-Time",
+        "AI Agents"
+      ],
+      "capabilities": [
+        "Real-time WebRTC audio-video streaming",
+        "LLM-driven 9-state emotion choreography",
+        "Pluggable ASR, LLM, TTS, LipSync, Knowledge, and Tools slots"
+      ],
+      "interfaces": [
+        "Web UI",
+        "REST API",
+        "WebRTC"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/dingguoliang8-eng/TalkAlive",
+          "repository_owner": "dingguoliang8-eng",
+          "repository_owner_url": "https://github.com/dingguoliang8-eng",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-04T16:16:05Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

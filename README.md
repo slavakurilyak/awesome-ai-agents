@@ -19,7 +19,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
-- [🤖 AI Agents](catalog/categories/ai-agents.md) (248)
+- [🤖 AI Agents](catalog/categories/ai-agents.md) (249)
 - [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (39)
 - [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (118)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (5)
@@ -28,7 +28,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [📱 Mobile-Friendly Frameworks](catalog/categories/mobile-friendly-frameworks.md) (6)
 - [📞 Phone Calling](catalog/categories/phone-calling.md) (3)
 - [💻 Local Inference](catalog/categories/local-inference.md) (12)
-- [⚡ Real-Time](catalog/categories/real-time.md) (6)
+- [⚡ Real-Time](catalog/categories/real-time.md) (7)
 - [📏 Standardization](catalog/categories/standardization.md) (22)
 - [₿ Bitcoin](catalog/categories/bitcoin.md) (1)
 - [💻 Operating System (OS)](catalog/categories/operating-system-os.md) (9)
