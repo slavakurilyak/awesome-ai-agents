@@ -1199,7 +1199,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>⭐ 188,274 stars · Growth: today +19 stars (+0.0%) · 8d +74 stars (+0.0%) · 31d +388 stars (+0.2%)</p>
 <p>🤖 AI Agents</p>
 
-<p>AutoGPT provides accessible AI tools for building and using AI agents, offering a comprehensive framework including Forge for agent creation, agbenchmark for performance evaluation, a leaderboard for competition, a user-friendly UI, and CLI for seamless integration and management</p>
+<p>AutoGPT is a platform of specialist AI agents for research, content, sales, and operations, with a lead agent that coordinates them, scheduled routines, connected apps, and a visual workflow builder. It runs as a hosted service or self-hosted with Docker.</p>
 
 <p><a href="https://github.com/Significant-Gravitas/AutoGPT">github</a> | <a href="https://github.com/Significant-Gravitas">github profile</a></p>
 </div>

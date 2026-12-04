@@ -647,7 +647,7 @@
     {
       "id": "autogpt-8b2b6adf",
       "project": "AutoGPT",
-      "project_description": "AutoGPT provides accessible AI tools for building and using AI agents, offering a comprehensive framework including Forge for agent creation, agbenchmark for performance evaluation, a leaderboard for competition, a user-friendly UI, and CLI for seamless integration and management",
+      "project_description": "AutoGPT is a platform of specialist AI agents for research, content, sales, and operations, with a lead agent that coordinates them, scheduled routines, connected apps, and a visual workflow builder. It runs as a hosted service or self-hosted with Docker.",
       "has_public_repository": true,
       "categories": [
         "AI Agents"
