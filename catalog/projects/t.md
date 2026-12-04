@@ -55,6 +55,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web app · REST API · MCP endpoint</p>
 </div>
 
+### TalkAlive
+<div><a href="https://github.com/dingguoliang8-eng/TalkAlive"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dingguoliang8-eng/TalkAlive"><img src="https://img.shields.io/github/stars/dingguoliang8-eng/TalkAlive?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dingguoliang8-eng">@dingguoliang8-eng</a></p>
+<p>🤖 AI Agents | ⚡ Real-Time</p>
+
+<p>Apache-2.0 modular real-time digital human runtime (MuseTalk 1.5 / Wav2Lip / QuickTalk, 25fps WebRTC, ~3.4GB VRAM, 9-state emotion choreography, 60s zero-GPU quickstart).</p>
+
+<p><a href="https://github.com/dingguoliang8-eng/TalkAlive">github</a></p>
+<p><strong>Capabilities:</strong> Real-time WebRTC audio-video streaming · LLM-driven 9-state emotion choreography · Pluggable ASR, LLM, TTS, LipSync, Knowledge, and Tools slots</p>
+<p><strong>Interfaces:</strong> Web UI · REST API · WebRTC</p>
+</div>
+
 ### Tares
 <div><a href="https://github.com/glassflow/tares"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/glassflow/tares"><img src="https://img.shields.io/github/stars/glassflow/tares?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/PabloPardoGarcia">@PabloPardoGarcia</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/882">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/glassflow">@glassflow</a></p>
