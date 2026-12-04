@@ -56,6 +56,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [SourceWeft](../projects/s.md#sourceweft) — A self-hostable AI workspace that connects agents, skills, and MCP tools to knowledge sources with citations.
 - [TeamHero](../projects/t.md#teamhero) — A self-hosted workspace for coordinating AI agent teams with structured tasks, persistent memory, and file-conflict controls.
 - [Tree Ring Memory Framework](../projects/t.md#tree-ring-memory-framework) — Tree Ring Memory is a framework-agnostic, local-first memory lifecycle for AI agents, with SQLite search, deliberate forgetting, audit logs, consolidation, and runtime adapters.
+- [ValorBrain CLI](../projects/v.md#valorbrain-cli) — An open-source CLI and stdio MCP bridge for the hosted ValorBrain memory service, giving coding agents a shared team memory with stable keys, superseded entries, and search.
 - [vidbyte-memory](../projects/v.md#vidbyte-memory) — A template that turns corrections to coding agents into persistent, testable project memory stored in Git.
 - [Zep](../projects/z.md#zep) — Zep is a long-term memory service for AI assistants that enhances recall, understanding, and data extraction from chat histories to power personalized AI experiences
 

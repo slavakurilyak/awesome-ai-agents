@@ -19,6 +19,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+### ValorBrain CLI
+<div><a href="https://github.com/ValorBrain/valorbrain-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ValorBrain/valorbrain-cli"><img src="https://img.shields.io/github/stars/ValorBrain/valorbrain-cli?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ValorBrain">@ValorBrain</a></p>
+<p>🧠 Long-Term Memory</p>
+
+<p>An open-source CLI and stdio MCP bridge for the hosted ValorBrain memory service, giving coding agents a shared team memory with stable keys, superseded entries, and search.</p>
+
+<p><a href="https://github.com/ValorBrain/valorbrain-cli">github</a></p>
+<p><strong>Capabilities:</strong> Create a memory account and MCP token from the terminal with npx, without email or a dashboard · Store memories under stable keys that revise in place, and mark older memories as superseded · Search shared memory and bridge stdio MCP clients such as Claude Code, Codex, and Gemini CLI to the hosted server</p>
+<p><strong>Interfaces:</strong> CLI · MCP · npm package</p>
+</div>
+
 ### Verified Action Protocol
 <div><a href="https://github.com/arajgor1/verified-action-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/arajgor1/verified-action-protocol"><img src="https://img.shields.io/github/stars/arajgor1/verified-action-protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/arajgor1">@arajgor1</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/886">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/arajgor1">@arajgor1</a></p>
