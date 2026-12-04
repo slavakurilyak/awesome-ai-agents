@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### k8s4claw
 <div><a href="https://github.com/Prismer-AI/k8s4claw"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Prismer-AI/k8s4claw"><img src="https://img.shields.io/github/stars/Prismer-AI/k8s4claw?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Prismer-AI">@Prismer-AI</a></p>
-<p>⭐ 11 stars</p>
+<p>⭐ 11 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>A Kubernetes operator for deploying and managing AI agent runtimes, with bounded self-healing that keeps LLMs out of the cluster's workload write path.</p>
@@ -35,7 +35,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### KinetAios
 <div><a href="https://github.com/phinn/KinetAios"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/phinn/KinetAios"><img src="https://img.shields.io/github/stars/phinn/KinetAios?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/phinn">@phinn</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/931">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/phinn">@phinn</a></p>
-<p>⭐ 17 stars</p>
+<p>⭐ 17 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A local dashboard for running multiple coding-agent engines, loading skills and MCP tools, and viewing agent activity in a shared workspace.</p>
@@ -47,7 +47,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Kitaru
 <div><a href="https://github.com/zenml-io/kitaru"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zenml-io/kitaru"><img src="https://img.shields.io/github/stars/zenml-io/kitaru?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zenml-io">@zenml-io</a></p>
-<p>⭐ 327 stars</p>
+<p>⭐ 327 stars · Growth: today 0 stars (+0.0%)</p>
 <p>📊 Evaluation Frameworks | 👁️ Observability Frameworks</p>
 
 <p>An open-source replay-based evaluation toolkit for AI agents that records or imports production traces as sessions and reruns them against model, prompt, or code changes.</p>
@@ -60,7 +60,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### kith
 <div><a href="https://github.com/theNamek/kith"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/theNamek/kith"><img src="https://img.shields.io/github/stars/theNamek/kith?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/theNamek">@theNamek</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/682">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/theNamek">@theNamek</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 0 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>kith gives multi-agent systems relationship memory: agents record scoped observations and derive trust, reliability, sentiment, and capability views with provenance.</p>
@@ -73,7 +73,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Kodema
 <div><a href="https://github.com/optimiware/kodema"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/optimiware/kodema"><img src="https://img.shields.io/github/stars/optimiware/kodema?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mod">@mod</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/970">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/970">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/optimiware">@optimiware</a></p>
-<p>⭐ 3 stars</p>
+<p>⭐ 3 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>An API-first platform for running coding agents and delivery pipelines on local containers or Kubernetes. It provides REST and MCP interfaces, human approvals, and multi-tenant controls.</p>
@@ -84,7 +84,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Kodo
 <div><a href="https://github.com/ikamensh/kodo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ikamensh/kodo"><img src="https://img.shields.io/github/stars/ikamensh/kodo?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ikamensh">@ikamensh</a></p>
-<p>⭐ 140 stars</p>
+<p>⭐ 140 stars · Growth: today 0 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>An autonomous multi-agent coding orchestrator that runs coding agents through work cycles with independent verification.</p>
@@ -97,7 +97,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Kortix CompanyOS
 <div><a href="https://github.com/kortix-ai/CompanyOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kortix-ai/CompanyOS"><img src="https://img.shields.io/github/stars/kortix-ai/CompanyOS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ArtemShatokhin">@ArtemShatokhin</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/824">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kortix-ai">@kortix-ai</a></p>
-<p>⭐ 20,850 stars · Growth: 7d +46 stars (+0.2%) · 30d +487 stars (+2.4%)</p>
+<p>⭐ 20,857 stars · Growth: today +7 stars (+0.0%) · 8d +53 stars (+0.3%) · 31d +494 stars (+2.4%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A self-hostable workspace for coordinating AI agents across company workflows and connected data sources.</p>
@@ -109,7 +109,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Kraft
 <div><a href="https://github.com/itsOmidKarami/kraft"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/itsOmidKarami/kraft"><img src="https://img.shields.io/github/stars/itsOmidKarami/kraft?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/itsOmidKarami">@itsOmidKarami</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/955">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/itsOmidKarami">@itsOmidKarami</a></p>
-<p>⭐ 16 stars</p>
+<p>⭐ 16 stars · Growth: today 0 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A local orchestrator for taking coding-agent work from a specification to a pull request, with pauses for decisions that need human input.</p>
@@ -121,7 +121,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### KubeStellar Console
 <div><a href="https://github.com/kubestellar/console"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kubestellar/console"><img src="https://img.shields.io/github/stars/kubestellar/console?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/clubanderson">@clubanderson</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/eeshaanSA">@eeshaanSA</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/MikeSpreitzer">@MikeSpreitzer</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/Nupurshivani">@Nupurshivani</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/kubestellar">@kubestellar</a></p>
-<p>⭐ 156 stars</p>
+<p>⭐ 156 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A self-hosted multi-cluster Kubernetes dashboard with an AI operations agent that connects language models to live clusters through MCP.</p>
@@ -134,7 +134,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Kuudo Skills
 <div><a href="https://github.com/KuudoAI/skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/KuudoAI/skills"><img src="https://img.shields.io/github/stars/KuudoAI/skills?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/tspicer">@tspicer</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/800">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/KuudoAI">@KuudoAI</a></p>
-<p>⭐ 4 stars</p>
+<p>⭐ 5 stars · Growth: today +1 stars (+25.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Agent skills that guide recurring Amazon Ads and Seller workflows, including campaign and listing tasks.</p>

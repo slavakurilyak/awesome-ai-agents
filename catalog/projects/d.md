@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Dawnmere
 <div><a href="https://github.com/LF-Labs-Inc/dawnmere"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LF-Labs-Inc/dawnmere"><img src="https://img.shields.io/github/stars/LF-Labs-Inc/dawnmere?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/jappabl">@jappabl</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/952">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/LF-Labs-Inc">@LF-Labs-Inc</a></p>
-<p>⭐ 2 stars</p>
+<p>⭐ 2 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>A local shared-memory service for coding agents that exposes searchable memories over MCP.</p>
@@ -34,7 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DB-GPT
 <div><a href="https://github.com/eosphoros-ai/DB-GPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/eosphoros-ai/DB-GPT"><img src="https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/eosphoros-ai">@eosphoros-ai</a></p>
-<p>⭐ 20,360 stars · Growth: 7d +21 stars (+0.1%) · 30d +111 stars (+0.5%)</p>
+<p>⭐ 20,366 stars · Growth: today +6 stars (+0.0%) · 8d +27 stars (+0.1%) · 31d +117 stars (+0.6%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>DB-GPT revolutionizes database interactions using private LLM technology, enabling streamlined AI-native data app development with multi-model management, Text2SQL optimization, and fine-tuning, facilitating enterprises and developers to create bespoke applications in the Data 3.0 era</p>
@@ -45,7 +45,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DC Hub
 <div><a href="https://github.com/azmartone67/dchub-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/azmartone67/dchub-mcp-server"><img src="https://img.shields.io/github/stars/azmartone67/dchub-mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/azmartone67">@azmartone67</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/813">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/813">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/azmartone67">@azmartone67</a></p>
-<p>⭐ 3 stars</p>
+<p>⭐ 3 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
 
 <p>DC Hub is the live data layer for data-center site selection. Its Data Center Power Index (DCPI) is a daily score of where data centers can get grid power, across 300+ markets. Its hosted remote MCP server at https://dchub.cloud/mcp lets agents query grid, interconnection-queue, market and fiber data, with an as-of timestamp and a citation line on answers.</p>
@@ -56,7 +56,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Deedglass
 <div><a href="https://github.com/deedglass/deedglass"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/deedglass/deedglass"><img src="https://img.shields.io/github/stars/deedglass/deedglass?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/aju-songsail">@aju-songsail</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/859">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/deedglass">@deedglass</a></p>
-<p>⭐ 7 stars</p>
+<p>⭐ 7 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding) | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A policy and verification layer for agent actions that checks which operations are allowed and compares reported changes with stored records.</p>
@@ -68,7 +68,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Deep Research Studio
 <div><a href="https://github.com/Moonaria123/Deep-Research-Studio"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Moonaria123/Deep-Research-Studio"><img src="https://img.shields.io/github/stars/Moonaria123/Deep-Research-Studio?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Moonaria123">@Moonaria123</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/982">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Moonaria123">@Moonaria123</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A local-first research workspace that runs research tasks using the user’s chosen model and organizes the resulting material for review.</p>
@@ -80,7 +80,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### deja-vu
 <div><a href="https://github.com/vshulcz/deja-vu"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vshulcz/deja-vu"><img src="https://img.shields.io/github/stars/vshulcz/deja-vu?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/vshulcz">@vshulcz</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/936">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vshulcz">@vshulcz</a></p>
-<p>⭐ 1,727 stars · Growth: 7d +50 stars (+3.0%) · 30d +352 stars (+25.6%)</p>
+<p>⭐ 1,735 stars · Growth: today +8 stars (+0.5%) · 8d +58 stars (+3.5%) · 31d +360 stars (+26.2%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>A local memory and session-history tool that lets coding agents search past work and carry context into a handoff.</p>
@@ -92,7 +92,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DESIGN:OS Studio
 <div><a href="https://github.com/jangtrinh/design-os-studio"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/jangtrinh/design-os-studio"><img src="https://img.shields.io/github/stars/jangtrinh/design-os-studio?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/jangtrinh">@jangtrinh</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/864">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/864">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/jangtrinh">@jangtrinh</a></p>
-<p>⭐ 118 stars</p>
+<p>⭐ 118 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>A local interface design studio written in Rust that opens and saves .fig files, runs the user's own coding-agent CLI (Claude Code, Codex, Gemini CLI and others) in an Agents panel on the open file, and ships an MCP server so agents can read the design and its design system, apply batched edits and lint the result.</p>
@@ -103,7 +103,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Devid by Agency Swarm
 <div><a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/Devid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/Devid"><img src="https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VRSEN">@VRSEN</a></p>
-<p>⭐ 4,645 stars</p>
+<p>⭐ 4,646 stars · Growth: today +1 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Devid Agent, a new AI software development tool, has been integrated into the Agency Swarm framework to enhance automated AI agency operations, alternative to Cognition AI's Devin</p>
@@ -114,7 +114,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DevIntern
 <div><a href="https://github.com/getdevintern/devintern"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/getdevintern/devintern"><img src="https://img.shields.io/github/stars/getdevintern/devintern?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/danii1">@danii1</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/870">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/getdevintern">@getdevintern</a></p>
-<p>⭐ 6 stars</p>
+<p>⭐ 6 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A self-hosted worker that turns issue-tracker assignments into coding-agent work and handles follow-up from PR feedback.</p>
@@ -126,7 +126,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DevOpsGPT
 <div><a href="https://github.com/kuafuai/DevOpsGPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kuafuai/DevOpsGPT"><img src="https://img.shields.io/github/stars/kuafuai/DevOpsGPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kuafuai">@kuafuai</a></p>
-<p>⭐ 5,971 stars · Growth: 7d +1 stars (+0.0%) · 30d -2 stars (-0.0%)</p>
+<p>⭐ 5,971 stars · Growth: today 0 stars (+0.0%) · 8d +1 stars (+0.0%) · 31d -2 stars (-0.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>DevOpsGPT is an AI-driven software development automation solution that combines large language models with DevOps tools to convert natural language requirements into working software, enhancing development efficiency, shortening cycles, and reducing communication costs</p>
@@ -137,7 +137,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Dex
 <div><a href="https://github.com/exmergo/dex"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/exmergo/dex"><img src="https://img.shields.io/github/stars/exmergo/dex?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/marcociav-exmergo">@marcociav-exmergo</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/837">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/exmergo">@exmergo</a></p>
-<p>⭐ 162 stars · Growth: 7d +18 stars (+12.5%) · 30d +55 stars (+51.4%)</p>
+<p>⭐ 161 stars · Growth: today -1 stars (-0.6%) · 8d +17 stars (+11.8%) · 31d +54 stars (+50.5%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A set of coding-agent skills for exploring, maintaining, and transforming analytics projects.</p>
@@ -149,7 +149,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Dorothy
 <div><a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/github/stars/Charlie85270/Dorothy?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Charlie85270">@Charlie85270</a></p>
-<p>⭐ 358 stars · Growth: 7d +1 stars (+0.3%) · 30d +1 stars (+0.3%)</p>
+<p>⭐ 358 stars · Growth: today 0 stars (+0.0%) · 8d +1 stars (+0.3%) · 31d +1 stars (+0.3%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>A desktop workspace for orchestrating, monitoring, and automating multiple AI coding agents.</p>
@@ -162,7 +162,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### dortort/claude-plugins
 <div><a href="https://github.com/dortort/claude-plugins"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dortort/claude-plugins"><img src="https://img.shields.io/github/stars/dortort/claude-plugins?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dortort">@dortort</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1026">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dortort">@dortort</a></p>
-<p>⭐ 4 stars</p>
+<p>⭐ 4 stars · Growth: today 0 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A collection of Claude Code plugins and portable skills that extend coding-agent workflows with additional tools and callbacks.</p>
@@ -174,7 +174,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DSH Studio
 <div><a href="https://github.com/Moresyl/dsh-studio"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Moresyl/dsh-studio"><img src="https://img.shields.io/github/stars/Moresyl/dsh-studio?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Moresyl">@Moresyl</a></p>
-<p>⭐ 133 stars</p>
+<p>⭐ 133 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🖥️ UI Development</p>
 
 <p>DSH Studio is a cross-platform desktop interface for supervising and managing the local DeepSeek Harness service. It monitors and restarts the service, manages plugin installation, and offers optional paired-phone access through a separate local-network gateway.</p>
@@ -187,7 +187,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### DSPY
 <div><a href="https://github.com/stanfordnlp/dspy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/stanfordnlp/dspy"><img src="https://img.shields.io/github/stars/stanfordnlp/dspy?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/stanfordnlp">@stanfordnlp</a></p>
-<p>⭐ 39,355 stars · Growth: 7d +111 stars (+0.3%) · 30d +452 stars (+1.2%)</p>
+<p>⭐ 39,366 stars · Growth: today +11 stars (+0.0%) · 8d +122 stars (+0.3%) · 31d +463 stars (+1.2%)</p>
 <p>🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A cutting-edge framework that compiles declarative language model calls into self-improving pipelines, enabling the systematic and efficient optimization of LM prompts and weights within complex systems</p>
@@ -198,7 +198,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Due Diligence Agents
 <div><a href="https://github.com/zoharbabin/due-diligence-agents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zoharbabin/due-diligence-agents"><img src="https://img.shields.io/github/stars/zoharbabin/due-diligence-agents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zoharbabin">@zoharbabin</a></p>
-<p>⭐ 142 stars</p>
+<p>⭐ 142 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A local forensic M&A due-diligence application that coordinates specialist agents across nine domains and traces findings to source pages and quotations.</p>

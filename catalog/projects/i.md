@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### improvemyagent
 <div><a href="https://github.com/AgnostAI/improvemyagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AgnostAI/improvemyagent"><img src="https://img.shields.io/github/stars/AgnostAI/improvemyagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ShubhamPalriwala">@ShubhamPalriwala</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/963">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AgnostAI">@AgnostAI</a></p>
-<p>⭐ 5 stars</p>
+<p>⭐ 5 stars · Growth: today 0 stars (+0.0%)</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>A tool that captures repeated corrections to coding agents and proposes persistent project instructions for later sessions.</p>
@@ -34,7 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### INAM Protocol
 <div><a href="https://github.com/inamprotocol/inam-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/inamprotocol/inam-protocol"><img src="https://img.shields.io/github/stars/inamprotocol/inam-protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hheskihoran">@hheskihoran</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/737">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/inamprotocol">@inamprotocol</a></p>
-<p>⭐ 3 stars</p>
+<p>⭐ 3 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding) | 📏 Standardization</p>
 
 <p>A protocol for checking agent work-history receipts and verifying eligibility before a configured payment is made.</p>
@@ -46,7 +46,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Instructor
 <div><a href="https://github.com/567-labs/instructor"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/567-labs/instructor"><img src="https://img.shields.io/github/stars/567-labs/instructor?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/567-labs">@567-labs</a></p>
-<p>⭐ 14,168 stars · Growth: 7d +24 stars (+0.2%) · 30d +76 stars (+0.5%)</p>
+<p>⭐ 14,167 stars · Growth: today -1 stars (-0.0%) · 8d +23 stars (+0.2%) · 31d +75 stars (+0.5%)</p>
 <p>🏗️ Structured Outputs</p>
 
 <p>Instructor, a Python library, facilitates working with structured outputs from large language models (LLMs), offering features like response model specification, retry management, validation, and streaming support, primarily aimed at enhancing workflows of AI agents utilizing LLMs</p>
@@ -57,7 +57,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### InsumerAPI Agent Tools
 <div><a href="https://github.com/douglasborthwick-crypto/mcp-server-insumer"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/douglasborthwick-crypto/mcp-server-insumer"><img src="https://img.shields.io/github/stars/douglasborthwick-crypto/mcp-server-insumer?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/douglasborthwick-crypto">@douglasborthwick-crypto</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/70">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/482">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/insumerapi">@insumerapi</a></p>
-<p>⭐ 2 stars</p>
+<p>⭐ 2 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Open-source MCP and LangChain integrations for calling Insumer’s hosted service to verify on-chain wallet conditions and return signed attestations.</p>
@@ -70,7 +70,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Ironheights
 <div><a href="https://github.com/Frank-Masciopinto/ironheights"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Frank-Masciopinto/ironheights"><img src="https://img.shields.io/github/stars/Frank-Masciopinto/ironheights?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Frank-Masciopinto">@Frank-Masciopinto</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/768">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Frank-Masciopinto">@Frank-Masciopinto</a></p>
-<p>⭐ 5 stars</p>
+<p>⭐ 5 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding) | 💻 Terminal-Friendly</p>
 
 <p>A defensive scanner that checks agent skills and configurations for risky behavior and reports findings.</p>

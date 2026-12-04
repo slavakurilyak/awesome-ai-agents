@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Taasky Negotiation Protocol
 <div><a href="https://github.com/taasky/protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/taasky/protocol"><img src="https://img.shields.io/github/stars/taasky/protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/marina-aronchik">@marina-aronchik</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/811">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/taasky">@taasky</a></p>
-<p>⭐ 0 stars</p>
+<p>⭐ 0 stars · Growth: today 0 stars (+0.0%)</p>
 <p>📏 Standardization</p>
 
 <p>A protocol and reference implementation for agents to exchange proposed terms that people can review and confirm.</p>
@@ -34,7 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Tabby
 <div><a href="https://github.com/TabbyML/tabby"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TabbyML/tabby"><img src="https://img.shields.io/github/stars/TabbyML/tabby?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TabbyML">@TabbyML</a></p>
-<p>⭐ 33,941 stars · Growth: 7d -3 stars (-0.0%) · 30d +24 stars (+0.1%)</p>
+<p>⭐ 33,944 stars · Growth: today +3 stars (+0.0%) · 8d 0 stars (+0.0%) · 31d +27 stars (+0.1%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Tabby is a self-hosted, open-source AI coding assistant similar to GitHub Copilot, featuring a self-contained setup with no DBMS/cloud dependency, OpenAPI for easy integration, consumer-grade GPU support, and a full-feature admin UI in its latest release</p>
@@ -45,7 +45,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Tale
 <div><a href="https://github.com/tale-project/tale"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/tale-project/tale"><img src="https://img.shields.io/github/stars/tale-project/tale?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yannickmonney">@yannickmonney</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/691">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/yannickmonney">@yannickmonney</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/691">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/tale-project">@tale-project</a></p>
-<p>⭐ 50 stars</p>
+<p>⭐ 50 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>Tale is a collaborative workspace where teams turn work into tasks, delegate tasks to configured agents in persistent sandbox workspaces, and review their reports and deliverables.</p>
@@ -58,7 +58,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Tares
 <div><a href="https://github.com/glassflow/tares"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/glassflow/tares"><img src="https://img.shields.io/github/stars/glassflow/tares?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/PabloPardoGarcia">@PabloPardoGarcia</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/882">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/glassflow">@glassflow</a></p>
-<p>⭐ 49 stars</p>
+<p>⭐ 49 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A platform for running persistent agents that handle issue-tracker tasks and report work and outcomes through connected projects.</p>
@@ -70,7 +70,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Taskade
 <div><a href="https://github.com/taskade/taskade"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/taskade/taskade"><img src="https://img.shields.io/github/stars/taskade/taskade?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/johnxie">@johnxie</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/62">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/483">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/taskade">@taskade</a></p>
-<p>⭐ 71 stars</p>
+<p>⭐ 71 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>An AI-native workspace with custom agents, workflow automation, and prompt-built apps; its official public repository contains product documentation and clone-ready App Kits.</p>
@@ -83,7 +83,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### TealTiger
 <div><a href="https://github.com/agentguard-ai/tealtiger"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agentguard-ai/tealtiger"><img src="https://img.shields.io/github/stars/agentguard-ai/tealtiger?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/agentguard-ai">@agentguard-ai</a></p>
-<p>⭐ 36 stars</p>
+<p>⭐ 36 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>An open-source security and governance SDK for AI applications, providing deterministic policy enforcement, guardrails, cost tracking, and audit evidence.</p>
@@ -96,7 +96,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### TeamBot
 <div><a href="https://github.com/milronski-cmd/teambot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/milronski-cmd/teambot"><img src="https://img.shields.io/github/stars/milronski-cmd/teambot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/milronski-cmd">@milronski-cmd</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/966">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/milronski-cmd">@milronski-cmd</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A desktop workspace for running teams of AI agents on a user’s computer, with shared task coordination.</p>
@@ -108,7 +108,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### TeamHero
 <div><a href="https://github.com/sagiyaacoby/TeamHero"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sagiyaacoby/TeamHero"><img src="https://img.shields.io/github/stars/sagiyaacoby/TeamHero?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sagiyaacoby">@sagiyaacoby</a></p>
-<p>⭐ 38 stars</p>
+<p>⭐ 38 stars · Growth: today 0 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks | 🧠 Long-Term Memory</p>
 
 <p>A self-hosted workspace for coordinating AI agent teams with structured tasks, persistent memory, and file-conflict controls.</p>
@@ -121,7 +121,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Teamski
 <div><a href="https://github.com/janakrathi/Teamski"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/janakrathi/Teamski"><img src="https://img.shields.io/github/stars/janakrathi/Teamski?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/janakrathi">@janakrathi</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1037">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/janakrathi">@janakrathi</a></p>
-<p>⭐ 8 stars</p>
+<p>⭐ 8 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A team-chat workspace that assigns an AI agent to each channel. Agents can use shared context and connected tools with approval controls.</p>
@@ -133,7 +133,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### TEN Framework
 <div><a href="https://github.com/TEN-framework/ten-framework"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TEN-framework/ten-framework"><img src="https://img.shields.io/github/stars/TEN-framework/ten-framework?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/liqingxuan886">@liqingxuan886</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/998">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/998">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TEN-framework">@TEN-framework</a></p>
-<p>⭐ 11,248 stars · Growth: 7d 0 stars (+0.0%) · 30d +28 stars (+0.2%)</p>
+<p>⭐ 11,250 stars · Growth: today +2 stars (+0.0%) · 8d +2 stars (+0.0%) · 31d +30 stars (+0.3%)</p>
 <p>⚙️ Development Frameworks | ⚡ Real-Time</p>
 
 <p>TEN is an open-source framework for real-time multimodal conversational AI.</p>
@@ -144,7 +144,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### TernaryCode
 <div><a href="https://github.com/ilhamnadhif/ternarycode"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ilhamnadhif/ternarycode"><img src="https://img.shields.io/github/stars/ilhamnadhif/ternarycode?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ilhamnadhif">@ilhamnadhif</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1028">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ilhamnadhif">@ilhamnadhif</a></p>
-<p>⭐ 15 stars</p>
+<p>⭐ 15 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A terminal-oriented workspace for running multiple coding-agent sessions and seeing which ones need user input.</p>
@@ -156,7 +156,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### TerraLab AI Agent for QGIS
 <div><a href="https://github.com/TerraLabAI/QGIS_AI-Agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TerraLabAI/QGIS_AI-Agent"><img src="https://img.shields.io/github/stars/TerraLabAI/QGIS_AI-Agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yvann-ba">@yvann-ba</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/841">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TerraLabAI">@TerraLabAI</a></p>
-<p>⭐ 8 stars</p>
+<p>⭐ 8 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>An agent for QGIS that interprets natural-language requests, finds spatial datasets, and performs analyses in the open project.</p>
@@ -168,7 +168,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### The Agentic Leaderboard
 <div><a href="https://github.com/ifyoubuildit/the-agentic-leaderboard-data"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ifyoubuildit/the-agentic-leaderboard-data"><img src="https://img.shields.io/github/stars/ifyoubuildit/the-agentic-leaderboard-data?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ifyoubuildit">@ifyoubuildit</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>The Agentic Leaderboard publishes weekly rankings of open-source AI agents across reliability, tool selection, autonomous iteration, and community signals, with public data and methodology.</p>
@@ -179,7 +179,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### The Forge
 <div><a href="https://github.com/ModernOps888/the-forge"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ModernOps888/the-forge"><img src="https://img.shields.io/github/stars/ModernOps888/the-forge?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ModernOps888">@ModernOps888</a></p>
-<p>⭐ 13 stars</p>
+<p>⭐ 13 stars · Growth: today 0 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>The Forge coordinates LLMs to generate code candidates, compiles and benchmarks them, then evolves top candidates through mutation and selection.</p>
@@ -190,7 +190,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### The Genesis Accord
 <div><a href="https://github.com/Bengtsson78/genesis-accord-standard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Bengtsson78/genesis-accord-standard"><img src="https://img.shields.io/github/stars/Bengtsson78/genesis-accord-standard?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Bengtsson78">@Bengtsson78</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/318">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/465">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Bengtsson78">@Bengtsson78</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
 <p>📏 Standardization</p>
 
 <p>An open standard that defines eight evidence-based dimensions for AI agents assessing human–AI operator interactions and issuing credentials.</p>
@@ -201,7 +201,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### The Polyglot Protocol
 <div><a href="https://github.com/sabir-gbs/the-polyglot-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sabir-gbs/the-polyglot-protocol"><img src="https://img.shields.io/github/stars/sabir-gbs/the-polyglot-protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sabir-gbs">@sabir-gbs</a></p>
-<p>⭐ 21 stars</p>
+<p>⭐ 21 stars · Growth: today 0 stars (+0.0%)</p>
 <p>📏 Standardization</p>
 
 <p>A portable set of standards for AI coding agents covering repository discovery, language selection, development workflows, and post-generation audits.</p>
@@ -214,7 +214,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### theloop
 <div><a href="https://github.com/paveler/theloop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/paveler/theloop"><img src="https://img.shields.io/github/stars/paveler/theloop?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/paveler">@paveler</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/876">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/paveler">@paveler</a></p>
-<p>⭐ 2 stars</p>
+<p>⭐ 2 stars · Growth: today 0 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks | 🔧 Tool Calling (Function Calling)</p>
 
 <p>An HTTP service that accepts agent requests and runs model-driven tool loops without storing session state on the server.</p>
@@ -226,7 +226,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Tholos
 <div><a href="https://github.com/mertkayacs/tholos"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mertkayacs/tholos"><img src="https://img.shields.io/github/stars/mertkayacs/tholos?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mertkayacs">@mertkayacs</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/728">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mertkayacs">@mertkayacs</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A local workspace where assistants work with shared tables, notes, and tasks using schedules and per-action approvals.</p>
@@ -238,7 +238,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Threadlines
 <div><a href="https://github.com/Threadlines/threadlines"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Threadlines/threadlines"><img src="https://img.shields.io/github/stars/Threadlines/threadlines?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/badcuban">@badcuban</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/810">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Threadlines">@Threadlines</a></p>
-<p>⭐ 53 stars</p>
+<p>⭐ 52 stars · Growth: today -1 stars (-1.9%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A development workspace for sharing coding-agent sessions, pull requests, Git work, and browser context in a thread.</p>
@@ -250,7 +250,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### three.ws
 <div><a href="https://github.com/nirholas/three.ws"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nirholas/three.ws"><img src="https://img.shields.io/github/stars/nirholas/three.ws?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nirholas">@nirholas</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/740">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/740">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nirholas">@nirholas</a></p>
-<p>⭐ 289 stars · Growth: 7d +3 stars (+1.0%)</p>
+<p>⭐ 289 stars · Growth: today 0 stars (+0.0%) · 8d +3 stars (+1.0%)</p>
 <p>🤖 AI Agents | 🔌 MCP Servers | 🖥️ UI Development</p>
 
 <p>Open-source platform for 3D AI agents: rigged, animated GLB or VRM avatars with an LLM tool loop, memory and a Solana wallet, embeddable in any page through the agent-3d web component, plus an MCP server that exposes its tools to other agents.</p>
@@ -261,7 +261,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Thursday
 <div><a href="https://github.com/cgoinglove/thursday"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cgoinglove/thursday"><img src="https://img.shields.io/github/stars/cgoinglove/thursday?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/cgoinglove">@cgoinglove</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/480">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/484">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cgoinglove">@cgoinglove</a></p>
-<p>⭐ 59 stars</p>
+<p>⭐ 59 stars · Growth: today 0 stars (+0.0%)</p>
 <p>👤 Personal Assistants</p>
 
 <p>Thursday is an open-source personal voice assistant that runs on your computer and delegates longer tasks to background AI agents using a real browser, shell, files, Agent Skills, and MCP servers. It keeps the live call available while work runs and returns results as local files; it uses hosted model providers rather than local inference.</p>
@@ -274,7 +274,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### TITAN
 <div><a href="https://github.com/Djtony707/TITAN"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Djtony707/TITAN"><img src="https://img.shields.io/github/stars/Djtony707/TITAN?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Djtony707">@Djtony707</a></p>
-<p>⭐ 19 stars</p>
+<p>⭐ 19 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>A local-first AI agent framework for running specialist agents with shared memory, tools, approvals, and mission control.</p>
@@ -287,7 +287,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### TraceTrial-Bench
 <div><a href="https://github.com/TraceLite-AI/TraceTrial-Bench"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TraceLite-AI/TraceTrial-Bench"><img src="https://img.shields.io/github/stars/TraceLite-AI/TraceTrial-Bench?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/zsicheng0214">@zsicheng0214</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1000">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TraceLite-AI">@TraceLite-AI</a></p>
-<p>⭐ 28 stars</p>
+<p>⭐ 28 stars · Growth: today 0 stars (+0.0%)</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>A benchmark for evaluating agent harness reliability. It runs test tasks with execution tracing and separates task success from harness failure.</p>
@@ -299,7 +299,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Tree Ring Memory Framework
 <div><a href="https://github.com/TerminallyLazy/Tree-Ring-Memory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TerminallyLazy/Tree-Ring-Memory"><img src="https://img.shields.io/github/stars/TerminallyLazy/Tree-Ring-Memory?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TerminallyLazy">@TerminallyLazy</a></p>
-<p>⭐ 24 stars</p>
+<p>⭐ 24 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>Tree Ring Memory is a framework-agnostic, local-first memory lifecycle for AI agents, with SQLite search, deliberate forgetting, audit logs, consolidation, and runtime adapters.</p>
@@ -310,7 +310,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Turnloom
 <div><a href="https://github.com/bhaskargurram-ai/turnloom"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/bhaskargurram-ai/turnloom"><img src="https://img.shields.io/github/stars/bhaskargurram-ai/turnloom?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/bhaskargurram-ai">@bhaskargurram-ai</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1002">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/bhaskargurram-ai">@bhaskargurram-ai</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A coding agent with inspectable conversation context, reviewable edits, and per-call usage tracking.</p>
@@ -322,7 +322,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### TypeChat
 <div><a href="https://github.com/microsoft/TypeChat"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/microsoft/TypeChat"><img src="https://img.shields.io/github/stars/microsoft/TypeChat?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/microsoft">@microsoft</a></p>
-<p>⭐ 8,695 stars · Growth: 7d 0 stars (+0.0%) · 30d +2 stars (+0.0%)</p>
+<p>⭐ 8,695 stars · Growth: today 0 stars (+0.0%) · 8d 0 stars (+0.0%) · 31d +2 stars (+0.0%)</p>
 <p> Function Calling</p>
 
 <p>TypeChat is a library that facilitates building natural language interfaces by using schema engineering as an alternative to traditional function calling in LLMs, avoiding JSON schema-based constraints</p>

@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### WA MCP
 <div><a href="https://github.com/tsahospital-beep/wa-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/tsahospital-beep/wa-mcp"><img src="https://img.shields.io/github/stars/tsahospital-beep/wa-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/tsahospital-beep">@tsahospital-beep</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1027">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1027">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/tsahospital-beep">@tsahospital-beep</a></p>
-<p>⭐ 5 stars</p>
+<p>⭐ 5 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>WA MCP searches linked WhatsApp chats and voice transcripts through a local bridge. Sending is off by default.</p>
@@ -33,7 +33,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### wdx
 <div><a href="https://github.com/srjn45/wdx"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/srjn45/wdx"><img src="https://img.shields.io/github/stars/srjn45/wdx?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/srjn45">@srjn45</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/960">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/960">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/srjn45">@srjn45</a></p>
-<p>⭐ 3 stars</p>
+<p>⭐ 3 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>wdx is an open-source daemon, CLI and terminal IDE that runs AI coding CLIs such as Claude Code, Codex, Cursor and Antigravity side by side on Linux and macOS, each agent optionally in its own git worktree, with its diff reviewed and landed from wdx.</p>
@@ -46,7 +46,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Weave
 <div><a href="https://github.com/AtharvRaotole/weave"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AtharvRaotole/weave"><img src="https://img.shields.io/github/stars/AtharvRaotole/weave?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AtharvRaotole">@AtharvRaotole</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1019">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AtharvRaotole">@AtharvRaotole</a></p>
-<p>⭐ 5 stars</p>
+<p>⭐ 5 stars · Growth: today 0 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A Rust tool-execution runtime that lets agents group independent tool calls into a short script and run them in parallel.</p>
@@ -58,7 +58,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### WhyCodes
 <div><a href="https://github.com/whycorporation/whycodes"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/whycorporation/whycodes"><img src="https://img.shields.io/github/stars/whycorporation/whycodes?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mrnasil">@mrnasil</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/912">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/whycorporation">@whycorporation</a></p>
-<p>⭐ 29 stars</p>
+<p>⭐ 29 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A terminal coding agent written in Rust that connects to multiple model providers.</p>
@@ -70,7 +70,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### WinkTerm
 <div><a href="https://github.com/Cznorth/winkterm"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Cznorth/winkterm"><img src="https://img.shields.io/github/stars/Cznorth/winkterm?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Cznorth">@Cznorth</a></p>
-<p>⭐ 32 stars</p>
+<p>⭐ 32 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A self-hosted AI terminal that shares the user's PTY, drafts commands in the terminal input for review, and supports SSH and agent integrations.</p>
@@ -83,7 +83,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### wippaAGENT
 <div><a href="https://github.com/wippa-studios/wippaAGENT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/wippa-studios/wippaAGENT"><img src="https://img.shields.io/github/stars/wippa-studios/wippaAGENT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/wippa-studios">@wippa-studios</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/833">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/906">related submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/833">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/wippa-studios">@wippa-studios</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>wippaAGENT is an install-once agent configuration for OpenCode: a primary orchestrator plans, delegates, and verifies each task, twelve specialists take the delegated work, and every change goes through audit and review passes before it is reported. Ships with three MCP servers, a bounded verify tool with timeouts and output caps, and an installer that wires the roster and config into a project.</p>
@@ -96,7 +96,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### workkit
 <div><a href="https://github.com/itw-creative-works/workkit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/itw-creative-works/workkit"><img src="https://img.shields.io/github/stars/itw-creative-works/workkit?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ianwieds">@ianwieds</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/736">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/itw-creative-works">@itw-creative-works</a></p>
-<p>⭐ 4 stars</p>
+<p>⭐ 4 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A Claude Code plugin for moving GitHub issues through a structured workflow with labels, role assignments, and guard hooks.</p>
@@ -108,7 +108,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Worktable
 <div><a href="https://github.com/worktable/worktable-dev"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/worktable/worktable-dev"><img src="https://img.shields.io/github/stars/worktable/worktable-dev?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/obkaro">@obkaro</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/974">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1071">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/worktable">@worktable</a></p>
-<p>⭐ 8 stars</p>
+<p>⭐ 8 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 🖥️ UI Development</p>
 
 <p>A local-first workspace where people and agents work with documents, interactive tools, and structured records stored in files.</p>
@@ -120,7 +120,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### WritBase
 <div><a href="https://github.com/Writbase/writbase"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Writbase/writbase"><img src="https://img.shields.io/github/stars/Writbase/writbase?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Writbase">@Writbase</a></p>
-<p>⭐ 12 stars</p>
+<p>⭐ 12 stars · Growth: today 0 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>An MCP-native task control plane for AI agent teams, with persistent tasks, scoped permissions, delegation, and provenance.</p>
