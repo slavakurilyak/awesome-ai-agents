@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
 - [🤖 AI Agents](catalog/categories/ai-agents.md) (248)
-- [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (39)
+- [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (40)
 - [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (118)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (5)
 - [📊 Evaluation Frameworks](catalog/categories/evaluation-frameworks.md) (30)

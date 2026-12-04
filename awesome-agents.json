@@ -15303,6 +15303,36 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "valorbrain-cli-a8d00fdb",
+      "project": "ValorBrain CLI",
+      "project_description": "An open-source CLI and stdio MCP bridge for the hosted ValorBrain memory service, giving coding agents a shared team memory with stable keys, superseded entries, and search.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "capabilities": [
+        "Create a memory account and MCP token from the terminal with npx, without email or a dashboard",
+        "Store memories under stable keys that revise in place, and mark older memories as superseded",
+        "Search shared memory and bridge stdio MCP clients such as Claude Code, Codex, and Gemini CLI to the hosted server"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP",
+        "npm package"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ValorBrain/valorbrain-cli",
+          "repository_owner": "ValorBrain",
+          "repository_owner_url": "https://github.com/ValorBrain",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-04T19:13:04Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
