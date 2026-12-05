@@ -163,7 +163,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 ### Grip
 <div><a href="https://github.com/DO-SAY-GO/gripui"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DO-SAY-GO/gripui"><img src="https://img.shields.io/github/stars/DO-SAY-GO/gripui?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DO-SAY-GO">@DO-SAY-GO</a></p>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dosaygocoder4">@dosaygocoder4</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1162">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1162">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DO-SAY-GO">@DO-SAY-GO</a></p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>Grip is a paid CLI that lets people and AI agents drive a local Chrome or Firefox browser and hand control between them.</p>
