@@ -15303,6 +15303,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "grip-057a5714",
+      "project": "Grip",
+      "project_description": "Grip is a paid CLI that lets people and AI agents drive a local Chrome or Firefox browser and hand control between them.",
+      "has_public_repository": true,
+      "categories": [
+        "Web Browsing Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/DO-SAY-GO/gripui",
+          "repository_owner": "DO-SAY-GO",
+          "repository_owner_url": "https://github.com/DO-SAY-GO",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-05T11:13:47Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

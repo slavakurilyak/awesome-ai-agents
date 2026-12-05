@@ -782,13 +782,13 @@
           "github_id": 13747699,
           "login": "earayu",
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1021",
+          "additional_evidence_urls": [
+            "https://github.com/slavakurilyak/awesome-ai-agents/issues/1022"
+          ],
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1075",
           "at": "2026-11-23T05:31:46Z",
           "status": "accepted_submission",
-          "founder_team_claim": true,
-          "additional_evidence_urls": [
-            "https://github.com/slavakurilyak/awesome-ai-agents/issues/1022"
-          ]
+          "founder_team_claim": true
         }
       ]
     },
@@ -2114,12 +2114,12 @@
           "github_id": 200998993,
           "login": "SuhaniNagpal7",
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/300",
-          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1079",
-          "at": "2026-06-14T22:21:37Z",
-          "status": "accepted_submission",
           "additional_evidence_urls": [
             "https://github.com/slavakurilyak/awesome-ai-agents/issues/856"
-          ]
+          ],
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1079",
+          "at": "2026-06-14T22:21:37Z",
+          "status": "accepted_submission"
         }
       ]
     },
@@ -2173,6 +2173,19 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/987",
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/987",
           "at": "2026-11-18T10:47:24Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
+      "project_id": "grip-057a5714",
+      "submitted_by": [
+        {
+          "github_id": 261687506,
+          "login": "dosaygocoder4",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1162",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1162",
+          "at": "2026-12-05T11:14:26Z",
           "status": "accepted_submission"
         }
       ]
@@ -5130,12 +5143,12 @@
           "github_id": 301074627,
           "login": "wippa-studios",
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/833",
-          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/833",
-          "at": "2026-10-23T01:50:49Z",
-          "status": "accepted_submission",
           "additional_evidence_urls": [
             "https://github.com/slavakurilyak/awesome-ai-agents/issues/906"
           ],
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/833",
+          "at": "2026-10-23T01:50:49Z",
+          "status": "accepted_submission",
           "founder_team_claim": true
         }
       ]
