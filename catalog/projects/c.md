@@ -340,6 +340,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/topoteretes/cognee">github</a></p>
 </div>
 
+### ColdMemory
+<div><a href="https://github.com/coldstack-dev/coldstack"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/coldstack-dev/coldstack"><img src="https://img.shields.io/github/stars/coldstack-dev/coldstack?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/coldstack-dev">@coldstack-dev</a></p>
+<p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
+
+<p>Local-first AI agent memory MCP server written in pure Python stdlib (zero third-party dependencies). Reads local Markdown notes and repo docs on every call with live file:line verification, a Keyed Decision Ledger, instant rm forget, and a 234-token single-tool schema.</p>
+
+<p><a href="https://github.com/coldstack-dev/coldstack">github</a></p>
+<p><strong>Interfaces:</strong> MCP · CLI</p>
+</div>
+
 ### Commonly
 <div><a href="https://github.com/Team-Commonly/commonly"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Team-Commonly/commonly"><img src="https://img.shields.io/github/stars/Team-Commonly/commonly?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lilyshen0722">@lilyshen0722</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/871">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Team-Commonly">@Team-Commonly</a></p>

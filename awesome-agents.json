@@ -15303,6 +15303,31 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "coldmemory-c19e3b87",
+      "project": "ColdMemory",
+      "project_description": "Local-first AI agent memory MCP server written in pure Python stdlib (zero third-party dependencies). Reads local Markdown notes and repo docs on every call with live file:line verification, a Keyed Decision Ledger, instant rm forget, and a 234-token single-tool schema.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory",
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/coldstack-dev/coldstack",
+          "repository_owner": "coldstack-dev",
+          "repository_owner_url": "https://github.com/coldstack-dev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-06T01:24:12Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

@@ -34,6 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Ceki MCP Server](../projects/c.md#ceki-mcp-server) — Ceki's open-source MCP server connects agents to a hosted marketplace for real-browser sessions and human services, with companion Python and JavaScript SDKs.
 - [ClickHouse Loom](../projects/c.md#clickhouse-loom) — A shared memory and search service for coding agents that links memories and documentation to files and symbols.
 - [ClipUGC](../projects/c.md#clipugc) — A CLI and MCP server for preparing video assets and assembling app demonstrations through ClipUGC.
+- [ColdMemory](../projects/c.md#coldmemory) — Local-first AI agent memory MCP server written in pure Python stdlib (zero third-party dependencies). Reads local Markdown notes and repo docs on every call with live file:line verification, a Keyed Decision Ledger, instant rm forget, and a 234-token single-tool schema.
 - [Concord](../projects/c.md#concord) — Concord: local-first coordination layer (MCP server) that lets multiple coding agents share presence, claims, messages, handoffs and review packets.
 - [Context7](../projects/c.md#context7) — Context7 provides version-specific library documentation and code examples to agents through an MCP server.
 - [Court Rules](../projects/c.md#court-rules) — A hosted MCP server that answers U.S. federal and local court filing-rule questions from cited source documents, checks judge-specific filing requirements, and looks up court holidays and deadlines.

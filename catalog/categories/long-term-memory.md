@@ -25,6 +25,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Axonio (ClawDB engine)](../projects/a.md#axonio-clawdb-engine) — The public ClawDB memory engine used by Axonio. It stores agent memories, supports vector and graph retrieval, and lets agents work with separate branches of memory.
 - [Big Agentic Brain](../projects/b.md#big-agentic-brain) — An agent coordination service with shared memory, reminders, and messages between agents.
 - [ClickHouse Loom](../projects/c.md#clickhouse-loom) — A shared memory and search service for coding agents that links memories and documentation to files and symbols.
+- [ColdMemory](../projects/c.md#coldmemory) — Local-first AI agent memory MCP server written in pure Python stdlib (zero third-party dependencies). Reads local Markdown notes and repo docs on every call with live file:line verification, a Keyed Decision Ledger, instant rm forget, and a 234-token single-tool schema.
 - [ContextStream](../projects/c.md#contextstream) — ContextStream is an MCP server for shared project context and persistent agent memory, with semantic search, traceable sources, and scoped access.
 - [Corellis](../projects/c.md#corellis) — An OpenClaw-based multi-agent workforce framework with shared team memory, goal decomposition, fleet learning, task management, and approval workflows.
 - [Cortex Memory](../projects/c.md#cortex-memory) — A local-first memory tool for AI coding assistants that captures project context and carries it across sessions.

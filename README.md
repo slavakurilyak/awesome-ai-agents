@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
 - [🤖 AI Agents](catalog/categories/ai-agents.md) (248)
-- [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (39)
+- [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (40)
 - [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (118)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (5)
 - [📊 Evaluation Frameworks](catalog/categories/evaluation-frameworks.md) (30)
@@ -44,7 +44,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [💻 Terminal-Friendly](catalog/categories/terminal-friendly.md) (53)
 - [🤖 Assistants API](catalog/categories/assistants-api.md) (1)
 - [👤 Personal Assistants](catalog/categories/personal-assistants.md) (34)
-- [🔌 MCP Servers](catalog/categories/mcp-servers.md) (73)
+- [🔌 MCP Servers](catalog/categories/mcp-servers.md) (74)
 - [ Function Calling](catalog/categories/function-calling.md) (4)
 
 **Building an AI agent?** [Hire Slava](https://cal.com/slavakurilyak/discovery-call) · [Submit your project with the optional curation skill](https://github.com/slavakurilyak/awesome-ai-agents/tree/main/skills/awesome-ai-agents-curation)
