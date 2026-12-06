@@ -15303,6 +15303,31 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "iafri-x402-mcp-fd3602af",
+      "project": "iAfri x402 MCP",
+      "project_description": "Zero-dependency Python stdio-to-Streamable-HTTP MCP bridge and remote server exposing 74 pay-per-call AI, DeFi, security, web, macro, and dev tools plus keyless LLM inference settled per call in Base and Solana USDC via x402 v2 and MPP.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP server",
+        "HTTP API",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/hpower2/iafri-x402-mcp",
+          "repository_owner": "hpower2",
+          "repository_owner_url": "https://github.com/hpower2",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-06T18:41:03Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
