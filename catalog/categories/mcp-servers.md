@@ -22,6 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [AdaptOrch MCP](../projects/a.md#adaptorch-mcp) — An MCP client-side integration for AdaptOrch, with a CLI and Python SDK for submitting multi-model workflows and retrieving execution receipts.
 - [Agent First Browse](../projects/a.md#agent-first-browse) — A browser agent that navigates webpages and interacts with page elements through MCP or command-line controls.
 - [Agent Payment Node](../projects/a.md#agent-payment-node) — A local payment runtime and MCP server that lets agents inspect payment requests and use configured approval and payment policies.
+- [Agent Primitives (ap)](../projects/a.md#agent-primitives-ap) — Agent Primitives (ap) is an open-source single-binary Rust CLI and 37-tool local stdio MCP server (io.github.xgbtxy/ap) for AI coding agents, providing Tree-sitter AST code navigation, hashline and AST patching, SQLite FTS5/BM25 log compression, 50-slot WAL undo, headless CDP browser verification, and Win32 Job Object process sandboxing.
 - [AgentServices](../projects/a.md#agentservices) — AgentServices exposes crypto market and DeFi data to AI agents through a REST API and MCP server, with x402 micropayments for paid requests.
 - [AlphaSift](../projects/a.md#alphasift) — A stock-screening toolkit with configurable filters and MCP tools for querying public market data and screening results.
 - [Anansi Haven](../projects/a.md#anansi-haven) — An agent workspace with persistent memory, background jobs, and a directory for discovery and coordination.

@@ -21,6 +21,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 - [AgenC Core](../projects/a.md#agenc-core) — An agent framework for planning tasks, calling tools, and recording outcomes across different model providers.
 - [agency-runner](../projects/a.md#agency-runner) — A CLI for running the Agency Agents NEXUS pipeline as a staged workflow, with gates and support for resuming prior runs.
+- [Agent Primitives (ap)](../projects/a.md#agent-primitives-ap) — Agent Primitives (ap) is an open-source single-binary Rust CLI and 37-tool local stdio MCP server (io.github.xgbtxy/ap) for AI coding agents, providing Tree-sitter AST code navigation, hashline and AST patching, SQLite FTS5/BM25 log compression, 50-slot WAL undo, headless CDP browser verification, and Win32 Job Object process sandboxing.
 - [agent-manager](../projects/a.md#agent-manager) — agent-manager is an open-source terminal UI that runs coding agent CLIs such as Claude Code, Codex, OpenCode and Gemini CLI unmodified, each in its own persistent tmux session, with a git worktree per session and diff review comments sent back to the agent.
 - [AgentForge Harness](../projects/a.md#agentforge-harness) — A terminal coding-agent harness for studying tool use, agent loops, skills, and persistence. It exposes the runtime so users can inspect its behavior.
 - [AgentTime](../projects/a.md#agenttime) — A local activity ledger that separates coding-agent execution time from time waiting for human review.

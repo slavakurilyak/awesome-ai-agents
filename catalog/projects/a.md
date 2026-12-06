@@ -295,6 +295,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> HTTP and JSON API · Docker · FastAPI</p>
 </div>
 
+### Agent Primitives (ap)
+<div><a href="https://github.com/xgbtxy/ap"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/xgbtxy/ap"><img src="https://img.shields.io/github/stars/xgbtxy/ap?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/xgbtxy">@xgbtxy</a></p>
+<p>🔌 MCP Servers | 💻 Terminal-Friendly | 🔧 Tool Calling (Function Calling)</p>
+
+<p>Agent Primitives (ap) is an open-source single-binary Rust CLI and 37-tool local stdio MCP server (io.github.xgbtxy/ap) for AI coding agents, providing Tree-sitter AST code navigation, hashline and AST patching, SQLite FTS5/BM25 log compression, 50-slot WAL undo, headless CDP browser verification, and Win32 Job Object process sandboxing.</p>
+
+<p><a href="https://github.com/xgbtxy/ap">github</a></p>
+<p><strong>Capabilities:</strong> Navigate and patch codebases deterministically with Tree-sitter AST slicing, hashline anchors, and 50-slot WAL undo · Compress build and test logs via local SQLite FTS5/BM25 indexing and persist cross-session rules in SQLite · Verify web UIs and HTTP/WS endpoints via headless Chrome/Edge CDP and isolate child processes in Win32 Job Object cages</p>
+<p><strong>Interfaces:</strong> CLI · MCP server · Docker · Antigravity plugin</p>
+</div>
+
 ### Agent QA
 <div><a href="https://github.com/vostride/agent-qa"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vostride/agent-qa"><img src="https://img.shields.io/github/stars/vostride/agent-qa?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vostride">@vostride</a></p>
