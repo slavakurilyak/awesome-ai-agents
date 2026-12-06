@@ -37,7 +37,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [🛡️ Safety Guardrails (Safeguarding)](categories/safety-guardrails-safeguarding.md) (52)
 - [🏗️ Structured Outputs](categories/structured-outputs.md) (6)
 - [🔀 Model Merges](categories/model-merges.md) (1)
-- [🔧 Tool Calling (Function Calling)](categories/tool-calling-function-calling.md) (34)
+- [🔧 Tool Calling (Function Calling)](categories/tool-calling-function-calling.md) (35)
 - [🖥️ UI Development](categories/ui-development.md) (13)
 - [✍️ Prompt Engineering](categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](categories/llm-friendly-languages.md) (1)
@@ -46,7 +46,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [💻 Terminal-Friendly](categories/terminal-friendly.md) (53)
 - [🤖 Assistants API](categories/assistants-api.md) (1)
 - [👤 Personal Assistants](categories/personal-assistants.md) (34)
-- [🔌 MCP Servers](categories/mcp-servers.md) (73)
+- [🔌 MCP Servers](categories/mcp-servers.md) (74)
 - [ Function Calling](categories/function-calling.md) (4)
 
 ## 🙋‍♂️ Hire Me

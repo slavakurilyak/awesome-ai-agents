@@ -15303,6 +15303,39 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "causal-bazaar-30da45ad",
+      "project": "Causal Bazaar",
+      "project_description": "Causal Bazaar is an open-source Streamable HTTP MCP gateway, zero-dependency CLI, and Base Mainnet USDC (x402) buyer SDK toolkit exposing five constant-context meta-tools for discovering, invoking, verifying, and publishing external capabilities and dead-end warnings.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Tool Calling (Function Calling)"
+      ],
+      "capabilities": [
+        "Expose five constant-context (\u003c4.5KB) MCP meta-tools (bazaar_whoami, bazaar_find, bazaar_use, bazaar_receipt, bazaar_publish_card)",
+        "Surface verified dead-end pitfall warnings and signed execution receipts before capability invocation",
+        "Verify and sign Base Mainnet USDC (x402 / EIP-712 ERC-3009) payments using zero-dependency Python 3.12+ and TypeScript SDKs",
+        "Bridge local CLI, Python, HTTP, or stdio MCP handlers over outbound HTTP polling without inbound ports"
+      ],
+      "interfaces": [
+        "MCP server",
+        "CLI",
+        "Python SDK",
+        "TypeScript SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/pjrpjr/causal-bazaar",
+          "repository_owner": "pjrpjr",
+          "repository_owner_url": "https://github.com/pjrpjr",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-06T19:40:59Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
