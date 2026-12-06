@@ -15303,6 +15303,30 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "shipbastion-mcp-2835df52",
+      "project": "ShipBastion MCP",
+      "project_description": "Zero-dependency MCP server and CLI (plus hosted Streamable HTTP endpoint) that audits web apps before launch for leaked JS secrets, exposed source maps, Supabase RLS, security headers, SPF/DKIM/DMARC email DNS, and /llms.txt AI search visibility.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/zColdWater/shipbastion-mcp",
+          "repository_owner": "zColdWater",
+          "repository_owner_url": "https://github.com/zColdWater",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-06T08:13:08Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
