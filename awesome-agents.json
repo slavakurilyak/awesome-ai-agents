@@ -15303,6 +15303,19 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "TabRetake",
+      "project_description": "Agent skill and local CLI that records web app flows with Playwright and re-renders them as repeatable README GIFs and 9:16 demo videos from editable JSON steps or screen recordings — demos are regenerated after UI changes instead of re-recorded.",
+      "has_public_repository": true,
+      "categories": ["Development Frameworks"],
+      "capabilities": [
+        "Record web app flows with Playwright into editable JSON steps",
+        "Re-render README GIFs and 9:16 vertical demo videos from one timeline after UI changes",
+        "Re-cut existing screen recordings with annotations"
+      ],
+      "interfaces": ["Agent Skill for Claude Code, Codex, and Cursor", "Local CLI (npm)"],
+      "sources": [{ "source": "github", "source_url": "https://github.com/gnawbit/tabretake", "repository_owner": "gnawbit", "repository_owner_url": "https://github.com/gnawbit", "repository_status": "active", "repository_checked_at": "<set by forge verifier>", "stars_last_updated": null }]
     }
   ],
   "categories": [
