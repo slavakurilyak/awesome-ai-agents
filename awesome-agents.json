@@ -15303,6 +15303,30 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "globalvisions-agent-data-mcp-c49a3f1f",
+      "project": "GlobalVisions Agent Data MCP",
+      "project_description": "Open-source stdio Model Context Protocol (MCP) server exposing 16 live international data, market intelligence, and EU compliance tools (SEC EDGAR, Polymarket, DeFiLlama, ECB FX, US Treasury, Federal Register, ClinicalTrials, openFDA, EU TED, OSV CVEs, and EU AI Act) to AI agents with a zero-key 3-record live preview mode.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP server",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/lrnzsp/globalvisions-agent-data-mcp",
+          "repository_owner": "lrnzsp",
+          "repository_owner_url": "https://github.com/lrnzsp",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-08T02:15:42Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

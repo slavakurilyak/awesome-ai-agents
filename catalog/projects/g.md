@@ -79,6 +79,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/lexifina/global-law">github</a></p>
 </div>
 
+### GlobalVisions Agent Data MCP
+<div><a href="https://github.com/lrnzsp/globalvisions-agent-data-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lrnzsp/globalvisions-agent-data-mcp"><img src="https://img.shields.io/github/stars/lrnzsp/globalvisions-agent-data-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lrnzsp">@lrnzsp</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Open-source stdio Model Context Protocol (MCP) server exposing 16 live international data, market intelligence, and EU compliance tools (SEC EDGAR, Polymarket, DeFiLlama, ECB FX, US Treasury, Federal Register, ClinicalTrials, openFDA, EU TED, OSV CVEs, and EU AI Act) to AI agents with a zero-key 3-record live preview mode.</p>
+
+<p><a href="https://github.com/lrnzsp/globalvisions-agent-data-mcp">github</a></p>
+<p><strong>Interfaces:</strong> MCP server · CLI</p>
+</div>
+
 ### GolemCore Bot
 <div><a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/github/stars/alexk-dev/golemcore-bot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/alexk-dev">@alexk-dev</a></p>
