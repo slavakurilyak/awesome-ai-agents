@@ -15303,6 +15303,42 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "tivrin-mcp-server-f1c46578",
+      "project": "Tivrin MCP Server",
+      "project_description": "Official Model Context Protocol (MCP) server, Streamable HTTP connector, and CLI client providing AI assistants with direct-employer job search across remote, US, UK, UAE/GCC, and India, live stated-pay benchmarks, market salary guides, anonymized candidate demand tiers, and 20-second hiring brief link drafting.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "capabilities": [
+        "Search 600,000+ direct-employer jobs across remote and regional hubs via search_jobs and get_job",
+        "Query stated-pay percentile benchmarks and market salary guides via salary_for_role and get_market_salary_guide",
+        "Preview anonymized candidate supply and demand tiers via preview_candidate_demand and draft hiring brief links via draft_job_post_link"
+      ],
+      "interfaces": [
+        "MCP Server",
+        "Streamable HTTP",
+        "CLI",
+        "Node.js package"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Tivrin/tivrin-mcp-server",
+          "repository_owner": "Tivrin",
+          "repository_owner_url": "https://github.com/Tivrin",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-08T14:40:48Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "website",
+          "source_url": "https://tivrin.com/connector",
+          "stars_last_updated": null
+        }
+      ]
     }
   ],
   "categories": [

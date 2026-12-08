@@ -284,6 +284,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · MCP server · Local web interface · npm package</p>
 </div>
 
+### Tivrin MCP Server
+<div><a href="https://github.com/Tivrin/tivrin-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Tivrin/tivrin-mcp-server"><img src="https://img.shields.io/github/stars/Tivrin/tivrin-mcp-server?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Tivrin">@Tivrin</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Official Model Context Protocol (MCP) server, Streamable HTTP connector, and CLI client providing AI assistants with direct-employer job search across remote, US, UK, UAE/GCC, and India, live stated-pay benchmarks, market salary guides, anonymized candidate demand tiers, and 20-second hiring brief link drafting.</p>
+
+<p><a href="https://github.com/Tivrin/tivrin-mcp-server">github</a> | <a href="https://tivrin.com/connector">website</a></p>
+<p><strong>Capabilities:</strong> Search 600,000+ direct-employer jobs across remote and regional hubs via search_jobs and get_job · Query stated-pay percentile benchmarks and market salary guides via salary_for_role and get_market_salary_guide · Preview anonymized candidate supply and demand tiers via preview_candidate_demand and draft hiring brief links via draft_job_post_link</p>
+<p><strong>Interfaces:</strong> MCP Server · Streamable HTTP · CLI · Node.js package</p>
+</div>
+
 ### TraceTrial-Bench
 <div><a href="https://github.com/TraceLite-AI/TraceTrial-Bench"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TraceLite-AI/TraceTrial-Bench"><img src="https://img.shields.io/github/stars/TraceLite-AI/TraceTrial-Bench?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/zsicheng0214">@zsicheng0214</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1000">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TraceLite-AI">@TraceLite-AI</a></p>
