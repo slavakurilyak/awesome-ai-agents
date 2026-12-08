@@ -67,6 +67,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Dorothy](../projects/d.md#dorothy) — A desktop workspace for orchestrating, monitoring, and automating multiple AI coding agents.
 - [dortort/claude-plugins](../projects/d.md#dortortclaude-plugins) — A collection of Claude Code plugins and portable skills that extend coding-agent workflows with additional tools and callbacks.
 - [E2B](../projects/e.md#e2b) — E2B Sandbox offers secure cloud environments tailored for AI agents and apps, facilitating long-running sessions with various tools and can be integrated with any large language model
+- [FastAgent](../projects/f.md#fastagent) — FastAgent is an open-source TypeScript runtime for building durable AI agents backed by SQLite or PostgreSQL, with built-in human-in-the-loop (HITL) approval pauses, isolated sandboxes, QuickJS-WASM codemode, and MCP, AG-UI 1.0, and A2A 1.0 support.
 - [Flow Weaver](../projects/f.md#flow-weaver) — A deterministic TypeScript workflow compiler that turns JSDoc-annotated functions into standalone workflow code you can inspect, test, and own.
 - [GolemCore Bot](../projects/g.md#golemcore-bot) — GolemCore Bot is an agent platform for AI-native teams, with channel-connected agents, skills, plugins, MCP servers, memory, and execution tracing.
 - [Google ADK](../projects/g.md#google-adk) — Google's open-source Agent Development Kit for building, evaluating, and deploying multi-agent systems.

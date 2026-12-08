@@ -23,7 +23,7 @@ Browse projects by category. Project details include contribution credit and sou
 
 - [🤖 AI Agents](categories/ai-agents.md) (248)
 - [🧠 Long-Term Memory](categories/long-term-memory.md) (39)
-- [⚙️ Development Frameworks](categories/development-frameworks.md) (118)
+- [⚙️ Development Frameworks](categories/development-frameworks.md) (119)
 - [🚫💻 No-Code Development Frameworks](categories/no-code-development-frameworks.md) (5)
 - [📊 Evaluation Frameworks](categories/evaluation-frameworks.md) (30)
 - [👁️ Observability Frameworks](categories/observability-frameworks.md) (21)
@@ -31,7 +31,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [📞 Phone Calling](categories/phone-calling.md) (3)
 - [💻 Local Inference](categories/local-inference.md) (12)
 - [⚡ Real-Time](categories/real-time.md) (6)
-- [📏 Standardization](categories/standardization.md) (22)
+- [📏 Standardization](categories/standardization.md) (23)
 - [₿ Bitcoin](categories/bitcoin.md) (1)
 - [💻 Operating System (OS)](categories/operating-system-os.md) (9)
 - [🛡️ Safety Guardrails (Safeguarding)](categories/safety-guardrails-safeguarding.md) (52)

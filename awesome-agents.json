@@ -15303,6 +15303,42 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "fastagent-61ffa1dd",
+      "project": "FastAgent",
+      "project_description": "FastAgent is an open-source TypeScript runtime for building durable AI agents backed by SQLite or PostgreSQL, with built-in human-in-the-loop (HITL) approval pauses, isolated sandboxes, QuickJS-WASM codemode, and MCP, AG-UI 1.0, and A2A 1.0 support.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Standardization"
+      ],
+      "capabilities": [
+        "Externalize session state in SQLite or PostgreSQL with single-writer isolation and crash recovery",
+        "Pause tool execution for human approval or structured input while sleeping at zero idle compute",
+        "Run tools inside isolated local OS or cloud sandboxes (E2B, Modal, Cloudflare, Vercel) without leaking secrets",
+        "Batch and filter read-only tool calls in a QuickJS-WASM sandbox via codemode",
+        "Expose agents over resumable HTTP/SSE streams, Vercel AI SDK useChat(), AG-UI 1.0, A2A 1.0, and MCP"
+      ],
+      "interfaces": [
+        "TypeScript SDK",
+        "CLI",
+        "HTTP/SSE API",
+        "AG-UI 1.0",
+        "A2A 1.0",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/fastagent-sh/fastagent",
+          "repository_owner": "fastagent-sh",
+          "repository_owner_url": "https://github.com/fastagent-sh",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-08T18:21:00Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

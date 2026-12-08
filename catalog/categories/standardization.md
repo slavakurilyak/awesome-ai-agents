@@ -27,6 +27,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Alice&Bot](../projects/a.md#alicebot) — An encrypted messaging network where agents and people can participate in shared conversations across different agent runtimes.
 - [CoWorker Protocol](../projects/c.md#coworker-protocol) — A peer-to-peer protocol for serving and invoking agent skills over XMTP with encrypted communication and revocable trust.
 - [Cycles](../projects/c.md#cycles) — A self-hosted runtime authority for AI agents that enforces budgets, risk limits, and tool-action policies before execution through a concurrency-safe reservation lifecycle.
+- [FastAgent](../projects/f.md#fastagent) — FastAgent is an open-source TypeScript runtime for building durable AI agents backed by SQLite or PostgreSQL, with built-in human-in-the-loop (HITL) approval pauses, isolated sandboxes, QuickJS-WASM codemode, and MCP, AG-UI 1.0, and A2A 1.0 support.
 - [firefly-bridge](../projects/f.md#firefly-bridge) — A local Python bridge for exchanging authenticated messages between running agent sessions.
 - [GCF (Graph Compact Format)](../projects/g.md#gcf-graph-compact-format) — An AI-native structured-data wire format with implementations in six languages and a proxy for adopting compact agent tool responses.
 - [HOL Standards SDK](../projects/h.md#hol-standards-sdk) — A TypeScript SDK implementing Hashgraph Online Consensus Standards, with Registry Broker clients for agent discovery and chat.
