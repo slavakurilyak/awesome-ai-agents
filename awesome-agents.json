@@ -1,6 +1,29 @@
 {
   "agents": [
     {
+      "id": "desearch-mcp-10cff632",
+      "project": "Desearch MCP",
+      "project_description": "Search the web and extract content from public pages in MCP clients.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Desearch-ai/mcp-desearch",
+          "repository_owner": "Desearch-ai",
+          "repository_owner_url": "https://github.com/Desearch-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-08T11:57:38Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "bello-5f3bb42a",
       "project": "Bello",
       "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
