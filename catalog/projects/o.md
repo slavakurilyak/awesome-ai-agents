@@ -43,6 +43,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> TypeScript SDK · Python SDK · Local web widget</p>
 </div>
 
+### OctaDezx MCP
+<div><a href="https://github.com/cleverfox-77/octadezx-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cleverfox-77/octadezx-mcp"><img src="https://img.shields.io/github/stars/cleverfox-77/octadezx-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/cleverfox-77">@cleverfox-77</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1139">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cleverfox-77">@cleverfox-77</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Open-source MIT-licensed Model Context Protocol (MCP) server, offline deterministic customer-support verification toolkit, and CLI for AI agents. It provides 4 zero-key local tools (audit_knowledge_base, verify_reply_safety, plan_multistep_inquiry, calculate_support_tco) that detect conflicting support policies and prompt injections, enforce pre-send verification against.</p>
+
+<p><a href="https://github.com/cleverfox-77/octadezx-mcp">github</a></p>
+</div>
+
 ### Octomind
 <div><a href="https://github.com/Muvon/octomind"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Muvon/octomind"><img src="https://img.shields.io/github/stars/Muvon/octomind?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/donhardman">@donhardman</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/234">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/471">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Muvon">@Muvon</a></p>
@@ -181,6 +191,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/omnara-ai/omnara">github</a></p>
 <p><strong>Interfaces:</strong> API · CLI</p>
+</div>
+
+### OneBrain Rooms
+<div><a href="https://github.com/0xTaoZ/onebrain-rooms"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/0xTaoZ/onebrain-rooms"><img src="https://img.shields.io/github/stars/0xTaoZ/onebrain-rooms?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/0xTaoZ">@0xTaoZ</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1123">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/0xTaoZ">@0xTaoZ</a></p>
+<p>🤖 AI Agents | 🧠 Long-Term Memory</p>
+
+<p>OneBrain Rooms (One Brain Rooms): one memory for all your coding agents. Claude Code, Codex and Gemini in one Mac group chat, sharing a git-tracked Markdown memory. Each reads only what's new: up to 8.</p>
+
+<p><a href="https://github.com/0xTaoZ/onebrain-rooms">github</a></p>
 </div>
 
 ### Open in AI Agent for Gmail
@@ -357,6 +377,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>OpenHands is an open-source software development agent platform that can edit code, run commands, and interact with tools.</p>
 
 <p><a href="https://github.com/OpenHands/OpenHands">github</a></p>
+</div>
+
+### OpenLeads
+<div><a href="https://github.com/Samyrrrrrr990/openleads"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Samyrrrrrr990/openleads"><img src="https://img.shields.io/github/stars/Samyrrrrrr990/openleads?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Samyrrrrrr990">@Samyrrrrrr990</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1124">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Samyrrrrrr990">@Samyrrrrrr990</a></p>
+<p>🔌 MCP Servers | 🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>OpenLeads is an open-source sales workspace that an AI agent can run inside limits it cannot talk its way past. Over MCP an agent finds people at companies from free public sources, verifies addresses, reads buying signals such as hiring and new sites, drafts emails, and works lists, tasks, and sequences.</p>
+
+<p><a href="https://github.com/Samyrrrrrr990/openleads">github</a></p>
 </div>
 
 ### OpenLeo
@@ -538,6 +568,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>orno is a Rust CLI and GitHub Action that runs LLM agent loops under a runtime contract written in YAML. Each agent node gets hard limits on iterations, the tools it may call (builtins, MCP tools, subagents), effects (mutations, network access, allowed and blocked domains), and resources (total tokens, tool calls, subagent depth).</p>
 
 <p><a href="https://github.com/DoctorMozg/orno">github</a></p>
+</div>
+
+### OursMeme MCP Trading Agent
+<div><a href="https://github.com/muranwirebaugh-cmyk/ours-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/muranwirebaugh-cmyk/ours-mcp"><img src="https://img.shields.io/github/stars/muranwirebaugh-cmyk/ours-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/muranwirebaugh-cmyk">@muranwirebaugh-cmyk</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1117">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/muranwirebaugh-cmyk">@muranwirebaugh-cmyk</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>ours-mcp is an open-source Model Context Protocol (MCP) server and local execution bridge for autonomous perpetual futures trading on BNB Chain via ours.meme. It exposes 48 remote MCP tools (plus a dedicated 50-tool Binance Agentic Wallet MCP endpoint) so AI agents in Claude, Cursor, or OpenClaw can inspect live BTC, ETH, and 24/7 Gold perp markets, simulate funding and fee.</p>
+
+<p><a href="https://github.com/muranwirebaugh-cmyk/ours-mcp">github</a></p>
 </div>
 
 ### Outlines

@@ -101,6 +101,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://www.helicone.ai/">website</a> | <a href="https://github.com/Helicone/helicone">github</a></p>
 </div>
 
+### Hercules
+<div><a href="https://github.com/test-zeus-ai/testzeus-hercules"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/test-zeus-ai/testzeus-hercules"><img src="https://img.shields.io/github/stars/test-zeus-ai/testzeus-hercules?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/generalrobin">@generalrobin</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1134">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/test-zeus-ai">@test-zeus-ai</a></p>
+<p>🤖 AI Agents | 🌐 Web Browsing Frameworks</p>
+
+<p>Hercules is an open-source QA agent for web apps, by TestZeus. You give it a URL and a time limit; explorer agents roam the app in a real browser, and every clue is replayed from a clean browser before it is reported, so only reproducible bugs reach you, each with steps, a screenshot and a failing test case.</p>
+
+<p><a href="https://github.com/test-zeus-ai/testzeus-hercules">github</a></p>
+</div>
+
 ### Hermes Agent
 <div><a href="https://github.com/NousResearch/hermes-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NousResearch/hermes-agent"><img src="https://img.shields.io/github/stars/NousResearch/hermes-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/slavakurilyak">@slavakurilyak</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/665">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/665">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/NousResearch">@NousResearch</a></p>
@@ -136,6 +146,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>The open-source Hermes Plant MCP server connects agents to action safety and commerce assurance services for shell, Git, SQL, deployment, and x402 workflows.</p>
 
 <p><a href="https://github.com/JesseGdotIO/hermesplant-mcp-server">github</a></p>
+</div>
+
+### Hermes Super Agent
+<div><a href="https://github.com/JerryLiu369/hermes-super-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/JerryLiu369/hermes-super-agent"><img src="https://img.shields.io/github/stars/JerryLiu369/hermes-super-agent?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/JerryLiu369">@JerryLiu369</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1121">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/JerryLiu369">@JerryLiu369</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>Hermes Super Agent is an MIT-licensed governance and orchestration plugin for Hermes Agent. It keeps the main chat assistant responsive while background workers execute by enforcing structured subagent briefings, turn-budget gating that excludes human-in-the-loop waiting time, repeat-loop detection on worker outputs, and a local SQLite task ledger.</p>
+
+<p><a href="https://github.com/JerryLiu369/hermes-super-agent">github</a></p>
 </div>
 
 ### Hermoso MCP

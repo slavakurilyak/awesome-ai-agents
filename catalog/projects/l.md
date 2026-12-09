@@ -156,6 +156,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web UI</p>
 </div>
 
+### leaktap
+<div><a href="https://github.com/vssinghh/leaktap"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vssinghh/leaktap"><img src="https://img.shields.io/github/stars/vssinghh/leaktap?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/vssinghh">@vssinghh</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1131">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vssinghh">@vssinghh</a></p>
+<p>🔌 MCP Servers | 🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Offline MIT-licensed Rust CLI and terminal UI that helps developers secure local AI coding agent setups (Claude Code, Codex CLI, Cursor, Gemini CLI, Windsurf, Cline, Continue, Aider, Antigravity CLI, and local MCP servers).</p>
+
+<p><a href="https://github.com/vssinghh/leaktap">github</a></p>
+</div>
+
 ### LedgerGuard
 <div><a href="https://github.com/Val1-IT/Arvanta-Ledgerguard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Val1-IT/Arvanta-Ledgerguard"><img src="https://img.shields.io/github/stars/Val1-IT/Arvanta-Ledgerguard?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Val1-IT">@Val1-IT</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/722">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Val1-IT">@Val1-IT</a></p>
@@ -234,6 +244,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>LlamaIndex offers a variety of tools for building data agents, with top downloads including IonicShoppingToolSpec, OpenAPIToolSpec, WikipediaToolSpec, GmailToolSpec, and GoogleCalendarToolSpec, enabling seamless integration with user-defined functions, query engines, and third-party services</p>
 
 <p><a href="https://github.com/run-llama/llama_index">github</a> | <a href="https://llamahub.ai/?tab=tools">website</a> | <a href="https://docs.llamaindex.ai/en/latest/module_guides/deploying/agents/tools/">docs</a></p>
+</div>
+
+### llm-api-purity-check
+<div><a href="https://github.com/yiios/llm-api-purity-check"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yiios/llm-api-purity-check"><img src="https://img.shields.io/github/stars/yiios/llm-api-purity-check?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yiios">@yiios</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1130">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/yiios">@yiios</a></p>
+<p>📊 Evaluation Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Open-source (MIT), zero-dependency Node.js 18+ CLI and cross-platform Agent Skill (aiapipk-check) that lets coding agents (Claude Code, Codex CLI, Cursor, Gemini CLI, Antigravity) and developers audit third-party LLM API proxies, gateways, and relays locally before routing production or agent sessions through them.</p>
+
+<p><a href="https://github.com/yiios/llm-api-purity-check">github</a></p>
 </div>
 
 ### LLMSlim

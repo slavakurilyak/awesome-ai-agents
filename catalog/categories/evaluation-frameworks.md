@@ -41,9 +41,11 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [JDE (Jeb Decision Engine)](../projects/j.md#jde-jeb-decision-engine) — A service for capturing agent judgments, applying thresholds, and recording the resulting decisions. It includes examples for common agent SDKs.
 - [Kitaru](../projects/k.md#kitaru) — An open-source replay-based evaluation toolkit for AI agents that records or imports production traces as sessions and reruns them against model, prompt, or code changes.
 - [LangFuse](../projects/l.md#langfuse) — Langfuse, an open-source LLM engineering platform, offers debugging, prompt management, metrics for LLM apps improvement, and won the #1 Golden Kitty in the AI Infra Category from Product Hunt
+- [llm-api-purity-check](../projects/l.md#llm-api-purity-check) — Open-source (MIT), zero-dependency Node.js 18+ CLI and cross-platform Agent Skill (aiapipk-check) that lets coding agents (Claude Code, Codex CLI, Cursor, Gemini CLI, Antigravity) and developers audit third-party LLM API proxies, gateways, and relays locally before routing production or agent sessions through them.
 - [memory-bench](../projects/m.md#memory-bench) — A benchmark for agent memory systems. It replays a fictional user’s sessions and evaluates recall, forgetting, and whether private or corrupted memories surface.
 - [Michelin](../projects/m.md#michelin) — An evaluation harness for AI agents that scores critical user journeys and generates reports for comparing results.
 - [Opik](../projects/o.md#opik) — Opik is an open-source platform for LLM and agent observability, tracing, evaluation, prompt management, and production monitoring.
+- [PlumbCheck](../projects/p.md#plumbcheck) — PlumbCheck is an open-source test runner for what AI agents do with tools. You write a JSON contract (expected tool calls, allowed, denied and approval-required tools, and checks on the final answer), and PlumbCheck answers every tool call from fixtures, so tests make zero live tool calls.
 - [Ponder](../projects/p.md#ponder) — A deliberation workflow for coding agents that records planning and review passes in an append-only ledger.
 - [Project Telos](../projects/p.md#project-telos) — Project Telos is a local-first MCP and CLI workbench for inspectable agent workflows, with provenance, routing ledgers, action receipts, context packs, diagnostics, and replayable verification packets.
 - [prowl-bench](../projects/p.md#prowl-bench) — Open-source CLI that benchmarks how usable an API is for an AI agent. Given a URL or OpenAPI spec, it reads the spec, plans test calls, executes real HTTP requests, and has an LLM interpret the results into scores across 8 dimensions (response parseability, first-try auth success, error clarity, token cost of the docs, latency, consistency, and more).
@@ -53,6 +55,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [The A+ Loop](../projects/t.md#the-a-loop) — Zero-dependency Markdown tracker and CLI checker that forces every agent done claim to cite evidence and pass a strict cycle check, with per-row checks and freshness gates.
 - [The Agentic Leaderboard](../projects/t.md#the-agentic-leaderboard) — The Agentic Leaderboard publishes weekly rankings of open-source AI agents across reliability, tool selection, autonomous iteration, and community signals, with public data and methodology.
 - [TraceTrial-Bench](../projects/t.md#tracetrial-bench) — A benchmark for evaluating agent harness reliability. It runs test tasks with execution tracing and separates task success from harness failure.
+- [Wovi Agent Failure Labs](../projects/w.md#wovi-agent-failure-labs) — Deterministic Python agent policy simulation plus behavioral unit test invariants demonstrating reward hacking and deterministic tie-breaking failures, paired with four free zero-login interactive browser labs helping developers test structural AI agent failure modes before shipping.
 
 ## 🙋‍♂️ Hire Me
 

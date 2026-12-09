@@ -70,6 +70,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Python library · LangGraph adapter · MemoryProvider plugin · A2A integration</p>
 </div>
 
+### Knovum
+<div><a href="https://github.com/madebyzan/knovum"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/madebyzan/knovum"><img src="https://img.shields.io/github/stars/madebyzan/knovum?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/madebyzan">@madebyzan</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1154">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/madebyzan">@madebyzan</a></p>
+<p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
+
+<p>Knovum is a local-first desktop knowledge workspace that gives AI clients long-term memory over a person's own material. It ingests notes, PDFs and voice recordings, transcribes and OCRs them on the device, keeps everything in a local SQLite index, and exposes the result to agents through a loopback-only MCP server (127.0.0.1, per-session bearer token), so a desktop AI client.</p>
+
+<p><a href="https://github.com/madebyzan/knovum">github</a></p>
+</div>
+
 ### Kodema
 <div><a href="https://github.com/optimiware/kodema"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/optimiware/kodema"><img src="https://img.shields.io/github/stars/optimiware/kodema?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mod">@mod</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/970">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/970">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/optimiware">@optimiware</a></p>

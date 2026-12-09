@@ -78,6 +78,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP server · LangChain toolkit</p>
 </div>
 
+### Intent
+<div><a href="https://github.com/intent-hq/intent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/intent-hq/intent"><img src="https://img.shields.io/github/stars/intent-hq/intent?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/wookiehangover">@wookiehangover</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1141">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/intent-hq">@intent-hq</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Desktop app that coordinates Claude Code, Codex and Cursor from a shared living spec, with an isolated workspace for each parallel task.</p>
+
+<p><a href="https://github.com/intent-hq/intent">github</a></p>
+</div>
+
 ### Ironheights
 <div><a href="https://github.com/Frank-Masciopinto/ironheights"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Frank-Masciopinto/ironheights"><img src="https://img.shields.io/github/stars/Frank-Masciopinto/ironheights?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Frank-Masciopinto">@Frank-Masciopinto</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/768">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Frank-Masciopinto">@Frank-Masciopinto</a></p>

@@ -294,6 +294,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · HTTP API · Docker</p>
 </div>
 
+### CloudGPU MCP
+<div><a href="https://github.com/cloudgpu-app/cloudgpu-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cloudgpu-app/cloudgpu-mcp"><img src="https://img.shields.io/github/stars/cloudgpu-app/cloudgpu-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/cloudgpuapp">@cloudgpuapp</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1140">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cloudgpu-app">@cloudgpu-app</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>CloudGPU MCP is an MIT-licensed Model Context Protocol (MCP) server that lets AI agents check GPU fit, quote jobs, rent cloud GPUs within user-approved spending limits, run workloads, download outputs, and destroy instances when finished.</p>
+
+<p><a href="https://github.com/cloudgpu-app/cloudgpu-mcp">github</a></p>
+</div>
+
 ### CodeAF
 <div><a href="https://github.com/Agent-Field/CodeAF"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Agent-Field/CodeAF"><img src="https://img.shields.io/github/stars/Agent-Field/CodeAF?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AbirAbbas">@AbirAbbas</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/888">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Agent-Field">@Agent-Field</a></p>

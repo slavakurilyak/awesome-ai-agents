@@ -66,6 +66,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Sno Station](../projects/s.md#sno-station) — A workspace for handing work between coding agents while keeping shared project context and session memory.
 - [Solenta](../projects/s.md#solenta) — A desktop workspace for running coding agents in parallel, with Git worktrees and shared project context.
 - [Spyhop](../projects/s.md#spyhop) — A macOS dashboard for tracking active coding-agent sessions and viewing their progress across terminal applications.
+- [Talos](../projects/t.md#talos) — Talos is a terminal agent for your own computer: you type a task, it reads and writes files, runs commands, searches the web and your notes, and answers. It has plan and build agents, memory that lasts between chats, skills it writes for itself, scheduled jobs and MCP, and works with any model: local ones through Ollama or LM Studio, or a provider's key.
 - [TernaryCode](../projects/t.md#ternarycode) — A terminal-oriented workspace for running multiple coding-agent sessions and seeing which ones need user input.
 - [Turnloom](../projects/t.md#turnloom) — A coding agent with inspectable conversation context, reviewable edits, and per-call usage tracking.
 - [VibeDesk](../projects/v.md#vibedesk) — A Windows workspace that shows multiple Claude Code sessions, their approval requests, project files, and previews.

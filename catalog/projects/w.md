@@ -117,6 +117,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Desktop app · Web UI</p>
 </div>
 
+### Wovi Agent Failure Labs
+<div><a href="https://github.com/360611957/wovi-agent-failure-labs"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/360611957/wovi-agent-failure-labs"><img src="https://img.shields.io/github/stars/360611957/wovi-agent-failure-labs?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/360611957">@360611957</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1136">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/360611957">@360611957</a></p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>Deterministic Python agent policy simulation plus behavioral unit test invariants demonstrating reward hacking and deterministic tie-breaking failures, paired with four free zero-login interactive browser labs helping developers test structural AI agent failure modes before shipping.</p>
+
+<p><a href="https://github.com/360611957/wovi-agent-failure-labs">github</a></p>
+</div>
+
 ### WritBase
 <div><a href="https://github.com/Writbase/writbase"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Writbase/writbase"><img src="https://img.shields.io/github/stars/Writbase/writbase?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Writbase">@Writbase</a></p>

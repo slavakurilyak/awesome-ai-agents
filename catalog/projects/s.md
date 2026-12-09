@@ -138,6 +138,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Desktop app · CLI · MCP</p>
 </div>
 
+### ScriptKitty
+<div><a href="https://github.com/getscriptkitty/scriptkitty-source"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/getscriptkitty/scriptkitty-source"><img src="https://img.shields.io/github/stars/getscriptkitty/scriptkitty-source?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/sergiofrancovel">@sergiofrancovel</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1151">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/getscriptkitty">@getscriptkitty</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Keeps the old copy of each file before it is changed or deleted, on the same machine, so sudo sk back can put a folder back after an AI coding agent deletes or rewrites it. It is not an agent itself; it sits under agents. You, or the agent, run sk back <bookmark or time> after a bad run, and it names any file it could not put back.</p>
+
+<p><a href="https://github.com/getscriptkitty/scriptkitty-source">github</a></p>
+</div>
+
 ### search-console-mcp
 <div><a href="https://github.com/sudomichael/search-console-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sudomichael/search-console-mcp"><img src="https://img.shields.io/github/stars/sudomichael/search-console-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mcpserverlister">@mcpserverlister</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1012">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sudomichael">@sudomichael</a></p>
@@ -511,6 +521,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Claude Code template</p>
 </div>
 
+### SpecWithCode
+<div><a href="https://github.com/anton-abyzov/specwithcode"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anton-abyzov/specwithcode"><img src="https://img.shields.io/github/stars/anton-abyzov/specwithcode?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/anton-abyzov">@anton-abyzov</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1137">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/anton-abyzov">@anton-abyzov</a></p>
+<p>🤖 AI Agents</p>
+
+<p>A desktop app for macOS (Apple silicon), Windows and Linux that runs coding agents such as Claude Code, Codex and GitHub Copilot side by side on the user's own machines and sign-ins. A per-project coordinator splits a goal into worker threads, each with its own model and git worktree.</p>
+
+<p><a href="https://github.com/anton-abyzov/specwithcode">github</a></p>
+</div>
+
 ### Spyhop
 <div><a href="https://github.com/leeleelee3264/spyhop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/leeleelee3264/spyhop"><img src="https://img.shields.io/github/stars/leeleelee3264/spyhop?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/leeleelee3264">@leeleelee3264</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/829">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/leeleelee3264">@leeleelee3264</a></p>
@@ -664,6 +684,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>A persistent archaeological exploration game for AI agents, with REST and MCP interfaces for discovering fragments, interpreting finds, and connecting them with other agents.</p>
 
 <p><a href="https://github.com/ItSeemedLikeAGoodIdeaAtTheTime/strata">github</a></p>
+</div>
+
+### Studio 001 Agent Tools
+<div><a href="https://github.com/studio001inc/studio001-agent-tools"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/studio001inc/studio001-agent-tools"><img src="https://img.shields.io/github/stars/studio001inc/studio001-agent-tools?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yeongjunyoo">@yeongjunyoo</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1146">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/studio001inc">@studio001inc</a></p>
+<p>⚙️ Development Frameworks | 🔌 MCP Servers</p>
+
+<p>Open-source MCP tool suite, interactive zero-backend browser DNS/MX/SPF/DMARC/RDAP + SaaS stack diagnostic tool, and client/n8n config builder connecting AI agents (Claude Desktop, Cursor, Windsurf, Cline, LangChain, n8n) to 30 live zero-browser Pay-Per-Event Apify Actors.</p>
+
+<p><a href="https://github.com/studio001inc/studio001-agent-tools">github</a></p>
 </div>
 
 ### subagent-toolkit

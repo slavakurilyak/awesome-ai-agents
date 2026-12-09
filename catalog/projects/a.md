@@ -514,6 +514,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · Docker · Cloud virtual machines · Claude Code · Codex · OpenCode</p>
 </div>
 
+### AgentCostGuard
+<div><a href="https://github.com/rwachtendorff/agent-cost-guard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rwachtendorff/agent-cost-guard"><img src="https://img.shields.io/github/stars/rwachtendorff/agent-cost-guard?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rwachtendorff">@rwachtendorff</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1142">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rwachtendorff">@rwachtendorff</a></p>
+<p>🔌 MCP Servers | 👁️ Observability Frameworks</p>
+
+<p>Zero-dependency Python 3.9+ runtime guardrail, preventive FinOps budget ledger (reserve_budget() + SQLite WAL SharedBudgetPool), native MCP server (mcp-server), MCP STDIO circuit-breaker proxy (mcp-proxy), and Claude Code PreToolUse/PostToolUse hook guard.</p>
+
+<p><a href="https://github.com/rwachtendorff/agent-cost-guard">github</a></p>
+</div>
+
 ### AgentDecisionHarness
 <div><a href="https://github.com/garroshub/AgentDecisionHarness"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/garroshub/AgentDecisionHarness"><img src="https://img.shields.io/github/stars/garroshub/AgentDecisionHarness?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/garroshub">@garroshub</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/739">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/739">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/garroshub">@garroshub</a></p>
@@ -726,6 +736,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> TypeScript library · CLI · MCP server</p>
 </div>
 
+### AgentWorks
+<div><a href="https://github.com/manishiitg/agentworks"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/manishiitg/agentworks"><img src="https://img.shields.io/github/stars/manishiitg/agentworks?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/manishiitg">@manishiitg</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1120">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/manishiitg">@manishiitg</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Open-source workspace where people run their coding agents side by side on one project. Claude Code, Codex, Cursor CLI, Antigravity, Pi and Muse each run in their own chat tab with their own model. The project's files, memory, skills, tools and browser are shared. Agents can hand work to each other. Teammates' agents can share a project through an AgentWorks server.</p>
+
+<p><a href="https://github.com/manishiitg/agentworks">github</a></p>
+</div>
+
 ### AGiXT
 <div><a href="https://github.com/Josh-XT/AGiXT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Josh-XT/AGiXT"><img src="https://img.shields.io/github/stars/Josh-XT/AGiXT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Josh-XT">@Josh-XT</a></p>
@@ -839,6 +859,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/NavikkumarModi/AIActGuard">github</a></p>
 </div>
 
+### aideploy
+<div><a href="https://github.com/belongnet/aideploy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/belongnet/aideploy"><img src="https://img.shields.io/github/stars/belongnet/aideploy?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nomadcalendar">@nomadcalendar</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1147">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/belongnet">@belongnet</a></p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks</p>
+
+<p>aideploy is a deployment kit and CLI that launches a private OpenClaw or Hermes Agent runtime on a server in your own cloud account. The public self-host path creates a DigitalOcean VM, installs the chosen runtime, connects an AI provider and Telegram, and exposes the browser interface only over Tailscale HTTPS; it also covers status, backup, upgrade and teardown.</p>
+
+<p><a href="https://github.com/belongnet/aideploy">github</a></p>
+</div>
+
 ### Aider
 <div><a href="https://github.com/Aider-AI/aider"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Aider-AI/aider"><img src="https://img.shields.io/github/stars/Aider-AI/aider?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Aider-AI">@Aider-AI</a></p>
@@ -928,6 +958,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/HMAKT99/AKF">github</a></p>
 <p><strong>Capabilities:</strong> Attach provenance and trust metadata to files · Inspect and verify claims and evidence · Replay checks against recorded evidence</p>
 <p><strong>Interfaces:</strong> CLI · Python package · TypeScript package · MCP server</p>
+</div>
+
+### Akii SEO & AI Search Optimizer
+<div><a href="https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer"><img src="https://img.shields.io/github/stars/akii-technologies-ltd/akii-seo-ai-search-optimizer?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/akii-technologies">@akii-technologies</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1125">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/akii-technologies-ltd">@akii-technologies-ltd</a></p>
+<p>🤖 AI Agents</p>
+
+<p>A free MIT-licensed Claude Code plugin for people who run or maintain websites. Its agents and skills audit a site for search issues, plan content, suggest schema markup, and check links. The current release includes 12 skills and five agents that run in Claude Code.</p>
+
+<p><a href="https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer">github</a></p>
 </div>
 
 ### Alchemist Coder
@@ -1034,6 +1074,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>A local-first personal AI assistant with a desktop app and locally hosted web interface. It can run background tasks and carry persistent skills across conversations, with model access through the Modelflare API.</p>
 
 <p><a href="https://github.com/modelflare-ai/AnyModelBot">github</a></p>
+</div>
+
+### APA (Awesome Personal Agent)
+<div><a href="https://github.com/xiaohei-info/awesome-personal-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/xiaohei-info/awesome-personal-agent"><img src="https://img.shields.io/github/stars/xiaohei-info/awesome-personal-agent?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/xiaohei-info">@xiaohei-info</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1128">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/xiaohei-info">@xiaohei-info</a></p>
+<p>🤖 AI Agents | 👤 Personal Assistants</p>
+
+<p>For people who run CLI coding/personal agents (Claude Code, Codex CLI, Hermes, Pi, and others) across several parallel lines of work: APA fills the gap between a single-session agent harness and multi-day, multi-source work. An agent's lifecycle is one session; the work's lifecycle is not.</p>
+
+<p><a href="https://github.com/xiaohei-info/awesome-personal-agent">github</a></p>
 </div>
 
 ### ApeRAG
