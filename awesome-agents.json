@@ -18280,6 +18280,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "epistemic-verify-260b4c9b",
+      "project": "Epistemic Verify",
+      "project_description": "Zero-dependency deterministic verification suite and stdio MCP server for auditing AI evaluation harnesses, scientific papers, and inference benchmarks. It provides exact-rational GRIM and GRIMMER statistical feasibility checks, GPU HBM memory-bandwidth roofline verification, symbolic Z3 metamorphic invariance proofs, exact McNemar testing, a compiled C99 eval-contamination guard, and Python AST scoring-integrity scanning.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine",
+          "repository_owner": "pjrpjr",
+          "repository_owner_url": "https://github.com/pjrpjr",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T21:32:01Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
