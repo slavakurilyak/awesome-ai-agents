@@ -173,6 +173,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/OpenBMB/ChatDev">github</a> | <a href="https://github.com/OpenBMB">github profile</a></p>
 </div>
 
+### ChatTable
+<div><a href="https://github.com/Garyxie-ing/chattable"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Garyxie-ing/chattable"><img src="https://img.shields.io/github/stars/Garyxie-ing/chattable?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Garyxie-ing">@Garyxie-ing</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1207">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Garyxie-ing">@Garyxie-ing</a></p>
+<p>🤖 AI Agents</p>
+
+<p>ChatTable is an open-source multi-AI group chat / AI roundtable web app. Users seat several AI personas (customizable model, persona, speaking style, and role file; 21 built-in bilingual roles) around one table and they discuss a topic together in a single chat, with meeting modes, cost display, conversation export, and a no-key demo mode.</p>
+
+<p><a href="https://github.com/Garyxie-ing/chattable">github</a></p>
+</div>
+
 ### Chorus
 <div><a href="https://github.com/z-Zihan/Chorus"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/z-Zihan/Chorus"><img src="https://img.shields.io/github/stars/z-Zihan/Chorus?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/z-Zihan">@z-Zihan</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/755">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/z-Zihan">@z-Zihan</a></p>
@@ -242,6 +252,26 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/vivekchand/clawmetry">github</a></p>
 <p><strong>Capabilities:</strong> Agent session monitoring and replay · Tool-call timelines · Token and cost reporting</p>
 <p><strong>Interfaces:</strong> CLI · Local web dashboard</p>
+</div>
+
+### Clear Ideas Agent Runtime
+<div><a href="https://github.com/clearideas/agent-runtime"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/clearideas/agent-runtime"><img src="https://img.shields.io/github/stars/clearideas/agent-runtime?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/blairmilroy">@blairmilroy</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1222">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/clearideas">@clearideas</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>Apache-2.0 runtime for embedding declarative agents in TypeScript and Python applications. It supports tool execution, human approvals, and checkpoints that resume a run after a process restart.</p>
+
+<p><a href="https://github.com/clearideas/agent-runtime">github</a></p>
+</div>
+
+### Clearstream MCP
+<div><a href="https://github.com/badisimo99/clearstream-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/badisimo99/clearstream-mcp"><img src="https://img.shields.io/github/stars/badisimo99/clearstream-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/badisimo99">@badisimo99</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1236">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/badisimo99">@badisimo99</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Clearstream MCP is an open-source (MIT) Model Context Protocol (MCP) server that gives AI agents (Claude, Cursor, Windsurf, OpenAI, n8n) structured, real-time web data and RAG extraction across 20 pure-HTTP (256 MB RAM, zero-login, zero-browser) tools: YouTube transcripts/chapters/Shorts/comments, LinkedIn jobs/companies/Ad Library, Google Ads/Trends/News, Reddit.</p>
+
+<p><a href="https://github.com/badisimo99/clearstream-mcp">github</a></p>
 </div>
 
 ### ClickHouse Loom

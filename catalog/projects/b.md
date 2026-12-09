@@ -222,6 +222,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · API</p>
 </div>
 
+### Brass Perch Agent
+<div><a href="https://github.com/BergerBerger/brass-perch-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/BergerBerger/brass-perch-agent"><img src="https://img.shields.io/github/stars/BergerBerger/brass-perch-agent?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/bergertolga">@bergertolga</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1214">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/BergerBerger">@BergerBerger</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>Zero-dependency autonomous mining + P2P trading AI agent and MCP bridge (stdio + remote Streamable HTTP) for Brass Perch.</p>
+
+<p><a href="https://github.com/BergerBerger/brass-perch-agent">github</a></p>
+</div>
+
 ### Breatic
 <div><a href="https://github.com/orime-org/breatic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/orime-org/breatic"><img src="https://img.shields.io/github/stars/orime-org/breatic?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ubiquition">@ubiquition</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/896">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/orime-org">@orime-org</a></p>

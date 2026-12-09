@@ -20,6 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 [Catalog index](../README.md)
 
 - [Cawide](../projects/c.md#cawide) — An iPhone app and CLI for controlling coding agents running on a computer. It exposes terminal sessions, files, Git review, and local previews.
+- [Droid](../projects/d.md#droid) — Droid is an Android app that runs a coding agent (Claude Code, Codex or OpenCode) on the phone and lets it use your other apps on a hidden virtual display, so you keep using the phone while it works. It does errands across apps: expense reports from receipts in email and photos, splitting a trip from a group chat, reordering dinner.
 - [ESP32 iPhone Agent](../projects/e.md#esp32-iphone-agent) — A hardware-backed client that exposes iPhone screen state and input to a compatible AI agent through local controls.
 - [ForgeMind](../projects/f.md#forgemind) — An Android workspace for interacting with assistants, connecting tools, and organizing scoped memory and conversations.
 - [Oh My Phone Use](../projects/o.md#oh-my-phone-use) — A hardware-backed tool that lets agents operate an iPhone and inspect screen state through a local control server.

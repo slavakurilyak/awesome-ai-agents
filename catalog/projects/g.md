@@ -204,6 +204,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> macOS app</p>
 </div>
 
+### Guaardvark
+<div><a href="https://github.com/guaardvark/guaardvark"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guaardvark/guaardvark"><img src="https://img.shields.io/github/stars/guaardvark/guaardvark?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/guaardvark">@guaardvark</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1204">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/guaardvark">@guaardvark</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>Guaardvark is a self-hosted AI studio that runs on your own GPU. Chat, document answers and agents run on a local Ollama model; agents can work a virtual desktop and a browser, coding swarms split a markdown plan across git worktrees, and the studio generates images, video, songs and narration through ComfyUI.</p>
+
+<p><a href="https://github.com/guaardvark/guaardvark">github</a></p>
+</div>
+
 ### Guardrails
 <div><a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/guardrails-ai">@guardrails-ai</a></p>

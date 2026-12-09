@@ -359,6 +359,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Discord · Feishu</p>
 </div>
 
+### Mint Three.js Agent Skills
+<div><a href="https://github.com/mintdotgg/mint-threejs-skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mintdotgg/mint-threejs-skills"><img src="https://img.shields.io/github/stars/mintdotgg/mint-threejs-skills?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/carrabre">@carrabre</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1226">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mintdotgg">@mintdotgg</a></p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks</p>
+
+<p>Modular open-source (MIT) SKILL.md agent skills that teach coding agents (Claude Code, Codex, Cursor, and compatible skills/MCP runtimes) how to architect, light, animate, debug, and ship real-time Three.js and WebGL/WebGPU 3D web scenes and games, paired with ~5,470 free CC0 1.0 GLB 3D assets from mint.gg/free-3d-models and Mint's remote MCP server.</p>
+
+<p><a href="https://github.com/mintdotgg/mint-threejs-skills">github</a></p>
+</div>
+
 ### Mixdog
 <div><a href="https://github.com/tribgames/mixdog"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/tribgames/mixdog"><img src="https://img.shields.io/github/stars/tribgames/mixdog?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/JYP8877">@JYP8877</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/799">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/799">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/tribgames">@tribgames</a></p>

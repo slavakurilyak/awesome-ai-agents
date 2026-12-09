@@ -116,6 +116,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web UI</p>
 </div>
 
+### nib
+<div><a href="https://github.com/getnib/nib"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/getnib/nib"><img src="https://img.shields.io/github/stars/getnib/nib?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/0xcindersec">@0xcindersec</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1220">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/getnib">@getnib</a></p>
+<p>🤖 AI Agents</p>
+
+<p>nib is an open-source (MIT) minimal AI agent kernel written in a single Rust file with 1,049 core lines and 3 direct dependencies. It gives the model a single bash tool, exposes conversation state on disk so the model can prune or edit its own context between turns, and displays a live token and cost meter.</p>
+
+<p><a href="https://github.com/getnib/nib">github</a></p>
+</div>
+
 ### NIS
 <div><a href="https://github.com/Siwendelimao/Niusdream"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Siwendelimao/Niusdream"><img src="https://img.shields.io/github/stars/Siwendelimao/Niusdream?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Siwendelimao">@Siwendelimao</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/753">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Siwendelimao">@Siwendelimao</a></p>

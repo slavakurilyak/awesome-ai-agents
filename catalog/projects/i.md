@@ -30,6 +30,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP server · HTTP API · CLI</p>
 </div>
 
+### IMBA Wallet Agent MCP
+<div><a href="https://github.com/IMBAwallet/agent-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/IMBAwallet/agent-mcp"><img src="https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/clnt2021">@clnt2021</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1216">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/IMBAwallet">@IMBAwallet</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Open-source MCP servers and a cross-agent skill giving autonomous AI agents prepaid purchasing power for virtual Visa and Mastercard cards, travel eSIMs, and digital gift cards from an isolated prepaid USD balance, with replay-protected Ed25519 request signing.</p>
+
+<p><a href="https://github.com/IMBAwallet/agent-mcp">github</a></p>
+</div>
+
 ### improvemyagent
 <div><a href="https://github.com/AgnostAI/improvemyagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AgnostAI/improvemyagent"><img src="https://img.shields.io/github/stars/AgnostAI/improvemyagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ShubhamPalriwala">@ShubhamPalriwala</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/963">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AgnostAI">@AgnostAI</a></p>
@@ -86,6 +96,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>Desktop app that coordinates Claude Code, Codex and Cursor from a shared living spec, with an isolated workspace for each parallel task.</p>
 
 <p><a href="https://github.com/intent-hq/intent">github</a></p>
+</div>
+
+### intentic
+<div><a href="https://github.com/intentic/intentic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/intentic/intentic"><img src="https://img.shields.io/github/stars/intentic/intentic?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/radarsu">@radarsu</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1227">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/intentic">@intentic</a></p>
+<p>🤖 AI Agents</p>
+
+<p>intentic is a workspace for running coding agents (Claude Code, Codex, Grok, Kimi Code and Google Antigravity natively; OpenCode, Gemini CLI and other ACP agents through an ACP bridge). Each agent gets a Docker sandbox on your own laptop, desktop or VPS and a git worktree of its own, so several can work on one repo at once.</p>
+
+<p><a href="https://github.com/intentic/intentic">github</a></p>
 </div>
 
 ### Ironheights

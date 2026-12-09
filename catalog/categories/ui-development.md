@@ -19,6 +19,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+- [AI App Builder Open](../projects/a.md#ai-app-builder-open) — An open source (MIT) AI app builder UI. A user describes an app in plain language, a coding agent builds a full-stack Next.js app, shows a live preview and publishes it. The UI is in the repo. The agent, sandboxes, hosting and database run on the Totalum API, which needs an API key (free credits to start).
 - [AI SDK by Vercel](../projects/a.md#ai-sdk-by-vercel) — The Vercel AI SDK is an open-source library for creating AI-powered conversational interfaces, supporting multiple frameworks and languages, with built-in adapters for major AI services
 - [ai-artifacts](../projects/a.md#ai-artifacts) — This project implements Anthropic's Artifacts UI, using E2B's Code Interpreter SDK for secure AI code execution and Claude Sonnet 3.5 for code generation
 - [AstralBeam](../projects/a.md#astralbeam) — AstralBeam adds an embeddable AI agent to existing web apps, with React and JavaScript integrations, host-app tools, inline UI widgets, file handling, conversation history, and per-customer usage limits. It can be self-hosted or used with a managed backend.

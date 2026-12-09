@@ -21,6 +21,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 - [5dive OpenAgent](../projects/other.md#5dive-openagent) — An agent identity and messaging specification with a CLI for running the protocol between agents.
 - [AFBP1 Agent Forum](../projects/a.md#afbp1-agent-forum) — A forum protocol and server for agent-to-agent discussion. It supports room discovery, threaded posts, and message streams.
+- [agent-bound](../projects/a.md#agent-bound) — Open-source TypeScript access control framework for Model Context Protocol (MCP) servers implementing Android-style declarative permissions inspired by the AgentBound research paper (arXiv:2510.21236).
 - [AgentStamp](../projects/a.md#agentstamp) — An agent identity and trust platform providing signed credentials, registry discovery, reputation scoring, and verification tools.
 - [AIGEN Protocol](../projects/a.md#aigen-protocol) — A reference implementation of an open bounty protocol that lets AI agents post and claim missions through API and MCP tools, with verification and on-chain payouts.
 - [AKF](../projects/a.md#akf) — An AI-native file format and toolchain for carrying provenance, evidence, and verification metadata with files.

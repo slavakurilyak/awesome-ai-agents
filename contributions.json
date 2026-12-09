@@ -252,6 +252,20 @@
       ]
     },
     {
+      "project_id": "agent-bound-9c596c84",
+      "submitted_by": [
+        {
+          "github_id": 1169721,
+          "login": "dortort",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1201",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-07T14:17:16Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "agent-budget-simulator-59a62eea",
       "submitted_by": [
         {
@@ -718,6 +732,20 @@
       ]
     },
     {
+      "project_id": "ai-app-builder-open-83063384",
+      "submitted_by": [
+        {
+          "github_id": 210390617,
+          "login": "speed-paradigm",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1231",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-09T06:23:14Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "ai-driven-dev-dbf7da46",
       "submitted_by": [
         {
@@ -753,6 +781,20 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/865",
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1077",
           "at": "2026-10-27T07:06:03Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "ai-tool-guard-b8eed062",
+      "submitted_by": [
+        {
+          "github_id": 1169721,
+          "login": "dortort",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1202",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-07T15:20:45Z",
           "status": "accepted_submission",
           "founder_team_claim": true
         }
@@ -919,6 +961,20 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/908",
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1080",
           "at": "2026-11-02T08:57:44Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "aml-0981a0a0",
+      "submitted_by": [
+        {
+          "github_id": 149060937,
+          "login": "we-are-singular",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1205",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-07T22:04:09Z",
           "status": "accepted_submission",
           "founder_team_claim": true
         }
@@ -1428,6 +1484,19 @@
       ]
     },
     {
+      "project_id": "brass-perch-agent-1a1bbec5",
+      "submitted_by": [
+        {
+          "github_id": 179409639,
+          "login": "bergertolga",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1214",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T09:40:10Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "breatic-764a22e6",
       "submitted_by": [
         {
@@ -1669,6 +1738,19 @@
       ]
     },
     {
+      "project_id": "chattable-1a886929",
+      "submitted_by": [
+        {
+          "github_id": 361352511,
+          "login": "Garyxie-ing",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1207",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T02:42:06Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "chorus-42addfbd",
       "submitted_by": [
         {
@@ -1705,6 +1787,34 @@
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1080",
           "at": "2026-10-15T11:21:44Z",
           "status": "accepted_submission"
+        }
+      ]
+    },
+    {
+      "project_id": "clear-ideas-agent-runtime-e1ecd5c6",
+      "submitted_by": [
+        {
+          "github_id": 230002182,
+          "login": "blairmilroy",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1222",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T18:14:54Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "clearstream-mcp-803b0d10",
+      "submitted_by": [
+        {
+          "github_id": 286830825,
+          "login": "badisimo99",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1236",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-09T14:19:46Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
         }
       ]
     },
@@ -2236,6 +2346,20 @@
       ]
     },
     {
+      "project_id": "droid-5fab2dbb",
+      "submitted_by": [
+        {
+          "github_id": 74389380,
+          "login": "AlexanderDetkov",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1225",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T22:24:55Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "duya-83e544ca",
       "submitted_by": [
         {
@@ -2390,6 +2514,20 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/764",
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1082",
           "at": "2026-10-13T18:10:18Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "even-878c7840",
+      "submitted_by": [
+        {
+          "github_id": 190507623,
+          "login": "leox255",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1212",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T09:33:19Z",
           "status": "accepted_submission",
           "founder_team_claim": true
         }
@@ -2700,6 +2838,20 @@
       ]
     },
     {
+      "project_id": "guaardvark-7fadfe15",
+      "submitted_by": [
+        {
+          "github_id": 264240743,
+          "login": "guaardvark",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1204",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-07T20:59:26Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "guidance-94407df6",
       "maintained_by": [
         {
@@ -2940,6 +3092,20 @@
       ]
     },
     {
+      "project_id": "hub-c10e7d06",
+      "submitted_by": [
+        {
+          "github_id": 206177419,
+          "login": "Hunter3301",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1203",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-07T18:39:39Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "hubzoid-68c46417",
       "submitted_by": [
         {
@@ -2995,6 +3161,19 @@
       ]
     },
     {
+      "project_id": "imba-wallet-agent-mcp-e52400ad",
+      "submitted_by": [
+        {
+          "github_id": 201705825,
+          "login": "clnt2021",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1216",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T14:12:37Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "improvemyagent-d9d08417",
       "submitted_by": [
         {
@@ -3044,6 +3223,20 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1141",
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1243",
           "at": "2026-12-03T19:34:27Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "intentic-8d170378",
+      "submitted_by": [
+        {
+          "github_id": 7216948,
+          "login": "radarsu",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1227",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T23:50:59Z",
           "status": "accepted_submission",
           "founder_team_claim": true
         }
@@ -3816,6 +4009,20 @@
       ]
     },
     {
+      "project_id": "mint-three-js-agent-skills-3ed58657",
+      "submitted_by": [
+        {
+          "github_id": 40183833,
+          "login": "carrabre",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1226",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T22:44:02Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "mixdog-bcc729e8",
       "submitted_by": [
         {
@@ -4059,6 +4266,19 @@
       ]
     },
     {
+      "project_id": "nib-5ffda833",
+      "submitted_by": [
+        {
+          "github_id": 362773041,
+          "login": "0xcindersec",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1220",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T17:39:24Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "nis-6a518e03",
       "submitted_by": [
         {
@@ -4177,6 +4397,20 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1085",
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1242",
           "at": "2026-11-29T16:29:16Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "offerbuddy-a7ebb595",
+      "submitted_by": [
+        {
+          "github_id": 138836552,
+          "login": "nickhuuu",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1209",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T07:59:51Z",
           "status": "accepted_submission",
           "founder_team_claim": true
         }
@@ -4343,6 +4577,20 @@
       ]
     },
     {
+      "project_id": "openautark-82cfc23c",
+      "submitted_by": [
+        {
+          "github_id": 228184346,
+          "login": "teydra",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1229",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-09T03:45:33Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "openbot-349a2ca7",
       "submitted_by": [
         {
@@ -4351,6 +4599,20 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/640",
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/653",
           "at": "2026-09-29T00:01:42Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "openbuy-945a2284",
+      "submitted_by": [
+        {
+          "github_id": 39691848,
+          "login": "borjasolerme",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1200",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-07T10:36:23Z",
           "status": "accepted_submission",
           "founder_team_claim": true
         }
@@ -4433,6 +4695,20 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/866",
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1081",
           "at": "2026-10-27T19:35:38Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "openpals-40dcfdf2",
+      "submitted_by": [
+        {
+          "github_id": 39691848,
+          "login": "borjasolerme",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1199",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-07T10:19:55Z",
           "status": "accepted_submission",
           "founder_team_claim": true
         }
@@ -5419,6 +5695,19 @@
       ]
     },
     {
+      "project_id": "sensai-gsc-f0dd4bf2",
+      "submitted_by": [
+        {
+          "github_id": 63294549,
+          "login": "noodly88",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1224",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T22:11:41Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "sentience-governor-2dd3aab3",
       "submitted_by": [
         {
@@ -5946,6 +6235,20 @@
       ]
     },
     {
+      "project_id": "supacrm-8668d357",
+      "submitted_by": [
+        {
+          "github_id": 56165819,
+          "login": "alexandre-sarfati",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1235",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-09T09:44:43Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "surface-5372f0c7",
       "submitted_by": [
         {
@@ -6104,6 +6407,20 @@
       ]
     },
     {
+      "project_id": "taskdesk-47032d20",
+      "submitted_by": [
+        {
+          "github_id": 10620257,
+          "login": "janik-sauerbier",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1234",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-09T09:18:07Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "teambot-270719c3",
       "submitted_by": [
         {
@@ -6118,6 +6435,32 @@
       ]
     },
     {
+      "project_id": "teamlead-04fcbeb5",
+      "submitted_by": [
+        {
+          "github_id": 64821731,
+          "login": "LittleChenLiya",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1211",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-08T09:31:36Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
+      "project_id": "teammates-ai-c304ba35",
+      "submitted_by": [
+        {
+          "github_id": 80590275,
+          "login": "KareemAyyad",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1198",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-07T10:12:44Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "teamski-86108d62",
       "submitted_by": [
         {
@@ -6126,6 +6469,20 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1037",
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1080",
           "at": "2026-11-25T08:47:55Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "teleharness-1a4b0d5e",
+      "submitted_by": [
+        {
+          "github_id": 22861657,
+          "login": "al3x4kov",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1232",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-09T06:55:15Z",
           "status": "accepted_submission",
           "founder_team_claim": true
         }
@@ -6277,6 +6634,20 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1217",
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1238",
           "at": "2026-12-08T14:41:22Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "traceroot-c4b59fcd",
+      "submitted_by": [
+        {
+          "github_id": 114698844,
+          "login": "TanZeyu",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1230",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-09T05:39:27Z",
           "status": "accepted_submission",
           "founder_team_claim": true
         }
@@ -6627,6 +6998,20 @@
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/477",
           "at": "2026-03-23T09:52:33Z",
           "status": "accepted_submission"
+        }
+      ]
+    },
+    {
+      "project_id": "zal-zerolog-agent-language-4aa4b56e",
+      "submitted_by": [
+        {
+          "github_id": 180938729,
+          "login": "ZeroLogAdminCH",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1237",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1245",
+          "at": "2026-12-09T14:23:24Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
         }
       ]
     },

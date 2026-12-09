@@ -462,6 +462,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/1420079678-ctrl/agent-body">github</a></p>
 </div>
 
+### agent-bound
+<div><a href="https://github.com/dortort/agent-bound"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dortort/agent-bound"><img src="https://img.shields.io/github/stars/dortort/agent-bound?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dortort">@dortort</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1201">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dortort">@dortort</a></p>
+<p>🔌 MCP Servers | 🛡️ Safety Guardrails (Safeguarding) | 📏 Standardization</p>
+
+<p>Open-source TypeScript access control framework for Model Context Protocol (MCP) servers implementing Android-style declarative permissions inspired by the AgentBound research paper (arXiv:2510.21236).</p>
+
+<p><a href="https://github.com/dortort/agent-bound">github</a></p>
+</div>
+
 ### agent-kit
 <div><a href="https://github.com/socialrobot-io/agent-kit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/socialrobot-io/agent-kit"><img src="https://img.shields.io/github/stars/socialrobot-io/agent-kit?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/socialrobot-io">@socialrobot-io</a></p>
@@ -823,6 +833,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · Local web dashboard · macOS desktop app · npm package</p>
 </div>
 
+### AI App Builder Open
+<div><a href="https://github.com/totalumlabs/ai-app-builder-open"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/totalumlabs/ai-app-builder-open"><img src="https://img.shields.io/github/stars/totalumlabs/ai-app-builder-open?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/speed-paradigm">@speed-paradigm</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1231">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/totalumlabs">@totalumlabs</a></p>
+<p>🚫💻 No-Code Development Frameworks | 🖥️ UI Development</p>
+
+<p>An open source (MIT) AI app builder UI. A user describes an app in plain language, a coding agent builds a full-stack Next.js app, shows a live preview and publishes it. The UI is in the repo. The agent, sandboxes, hosting and database run on the Totalum API, which needs an API key (free credits to start).</p>
+
+<p><a href="https://github.com/totalumlabs/ai-app-builder-open">github</a></p>
+</div>
+
 ### AI Economist
 <div><a href="https://github.com/garroshub/ai-economist-skill"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/garroshub/ai-economist-skill"><img src="https://img.shields.io/github/stars/garroshub/ai-economist-skill?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/garroshub">@garroshub</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/745">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/745">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/garroshub">@garroshub</a></p>
@@ -886,6 +906,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.</p>
 
 <p><a href="https://github.com/ai-driven-dev/framework">github</a></p>
+</div>
+
+### ai-tool-guard
+<div><a href="https://github.com/dortort/ai-tool-guard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dortort/ai-tool-guard"><img src="https://img.shields.io/github/stars/dortort/ai-tool-guard?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dortort">@dortort</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1202">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dortort">@dortort</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Open-source TypeScript policy enforcement middleware (@dortort/ai-tool-guard) for Vercel AI SDK tool calls (supporting AI SDK v4–v7 and Zod v3–v4). Wraps tools in a composable 7-stage execution pipeline covering heuristic prompt-injection detection, argument validation (Zod, allowlists/denylists, PII scanning), rule-based and external policy evaluation.</p>
+
+<p><a href="https://github.com/dortort/ai-tool-guard">github</a></p>
 </div>
 
 ### AIActGuard
@@ -1066,6 +1096,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/AlysisAi/AlysisCode">github</a></p>
 <p><strong>Interfaces:</strong> Desktop app · VS Code extension</p>
+</div>
+
+### AML
+<div><a href="https://github.com/we-are-singular/aml"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/we-are-singular/aml"><img src="https://img.shields.io/github/stars/we-are-singular/aml?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/we-are-singular">@we-are-singular</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1205">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/we-are-singular">@we-are-singular</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>Agent Markup Language - TypeScript JSX runtime for composing provider-agnostic agent workflows. Compose agents as reusable components, connect tools, run parallel specialists with ordered synthesis, manage Sandbox execution and Workspace files, with tracing, limits and cancellation.</p>
+
+<p><a href="https://github.com/we-are-singular/aml">github</a></p>
 </div>
 
 ### Anansi Haven

@@ -182,6 +182,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent plugins</p>
 </div>
 
+### Droid
+<div><a href="https://github.com/AlexanderDetkov/droid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AlexanderDetkov/droid"><img src="https://img.shields.io/github/stars/AlexanderDetkov/droid?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AlexanderDetkov">@AlexanderDetkov</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1225">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AlexanderDetkov">@AlexanderDetkov</a></p>
+<p>📱 Mobile-Friendly Frameworks | 👤 Personal Assistants</p>
+
+<p>Droid is an Android app that runs a coding agent (Claude Code, Codex or OpenCode) on the phone and lets it use your other apps on a hidden virtual display, so you keep using the phone while it works. It does errands across apps: expense reports from receipts in email and photos, splitting a trip from a group chat, reordering dinner.</p>
+
+<p><a href="https://github.com/AlexanderDetkov/droid">github</a></p>
+</div>
+
 ### DSH Studio
 <div><a href="https://github.com/Moresyl/dsh-studio"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Moresyl/dsh-studio"><img src="https://img.shields.io/github/stars/Moresyl/dsh-studio?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Moresyl">@Moresyl</a></p>

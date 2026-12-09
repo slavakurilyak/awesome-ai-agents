@@ -19,6 +19,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+### ZAL (ZeroLog Agent Language)
+<div><a href="https://github.com/ZerologCH/zal"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZerologCH/zal"><img src="https://img.shields.io/github/stars/ZerologCH/zal?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ZeroLogAdminCH">@ZeroLogAdminCH</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1237">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ZerologCH">@ZerologCH</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>ZAL is a statically typed language, versioned IR, VM, and Cranelift JIT/AOT runtime for agent workflows covering task graphs, tool calls, concurrency, budgets, and capability requests. The compiler checks types, effects, declared tool capabilities, and sealed Secret leak boundaries, and the runtime routes side effects through an external authorization policy with durable SQLite checkpoint and resume.</p>
+
+<p><a href="https://github.com/ZerologCH/zal">github</a></p>
+</div>
+
 ### ZaoWu
 <div><a href="https://github.com/wqe1212/zaowu"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/wqe1212/zaowu"><img src="https://img.shields.io/github/stars/wqe1212/zaowu?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/wqe1212">@wqe1212</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1129">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/wqe1212">@wqe1212</a></p>

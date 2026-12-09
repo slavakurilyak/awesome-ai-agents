@@ -43,6 +43,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [OrcaReplay](../projects/o.md#orcareplay) — OrcaReplay records a coding agent run from outside the process, replays it offline against the recorded bytes with no model called, and forks a checkpoint onto other models graded by a verify command.
 - [Project Telos](../projects/p.md#project-telos) — Project Telos is a local-first MCP and CLI workbench for inspectable agent workflows, with provenance, routing ledgers, action receipts, context packs, diagnostics, and replayable verification packets.
 - [Spyhop](../projects/s.md#spyhop) — A macOS dashboard for tracking active coding-agent sessions and viewing their progress across terminal applications.
+- [traceroot](../projects/t.md#traceroot) — traceroot is an open-source observability and evaluation platform for AI agents. It traces each model call, tool call and response in an agent run, runs detectors that flag failing production runs, and runs evals against datasets so a fix can be checked before it ships. It helps teams that run multi-step agents in production find out why a run failed.
 
 ## 🙋‍♂️ Hire Me
 

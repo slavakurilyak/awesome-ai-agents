@@ -74,6 +74,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/off-grid-ai/OGAD">github</a></p>
 </div>
 
+### OfferBuddy
+<div><a href="https://github.com/nickhuuu/OfferBuddy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nickhuuu/OfferBuddy"><img src="https://img.shields.io/github/stars/nickhuuu/OfferBuddy?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nickhuuu">@nickhuuu</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1209">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nickhuuu">@nickhuuu</a></p>
+<p>🤖 AI Agents</p>
+
+<p>OfferBuddy is a self-hosted multi-agent AI technical interview coach and post-interview review platform for software engineering candidates, with a zero-setup interactive online web demo.</p>
+
+<p><a href="https://github.com/nickhuuu/OfferBuddy">github</a></p>
+</div>
+
 ### Oh My Hermes
 <div><a href="https://github.com/rlaope/oh-my-hermes"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rlaope/oh-my-hermes"><img src="https://img.shields.io/github/stars/rlaope/oh-my-hermes?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/frirenai">@frirenai</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/830">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rlaope">@rlaope</a></p>
@@ -318,6 +328,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Windows app</p>
 </div>
 
+### OpenAutark
+<div><a href="https://github.com/teydra/OpenAutark"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/teydra/OpenAutark"><img src="https://img.shields.io/github/stars/teydra/OpenAutark?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/teydra">@teydra</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1229">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/teydra">@teydra</a></p>
+<p>👤 Personal Assistants</p>
+
+<p>Open-source desktop app for Windows, macOS and Linux where a manager agent takes your task, builds a team of specialist agents and hands the work to them. Agents pass tasks to each other, keep memory as files on your computer and wake on schedules, messages and events. It helps one person who wants research, admin or coding work to run while they are away.</p>
+
+<p><a href="https://github.com/teydra/OpenAutark">github</a></p>
+</div>
+
 ### OpenBot
 <div><a href="https://github.com/regnull/openbot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/regnull/openbot"><img src="https://img.shields.io/github/stars/regnull/openbot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/regnull">@regnull</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/640">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/653">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/regnull">@regnull</a></p>
@@ -329,6 +349,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/regnull/openbot">github</a></p>
 <p><strong>Capabilities:</strong> Run named bots with their own instructions, tools and long term memory that wake when mail arrives · Hand a thread from one bot to another with an @mention, with a hop limit that stops runaway loops · Pause and ask a human before a sensitive action</p>
 <p><strong>Interfaces:</strong> Web UI · HTTP API · MCP</p>
+</div>
+
+### Openbuy
+<div><a href="https://github.com/borjasolerme/Openbuy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/borjasolerme/Openbuy"><img src="https://img.shields.io/github/stars/borjasolerme/Openbuy?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/borjasolerme">@borjasolerme</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1200">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/borjasolerme">@borjasolerme</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Openbuy is a TypeScript SDK plus a self-hostable dashboard that decides whether an AI agent can pay a merchant. On each checkout request it verifies the buying agent signature, reads ACP and AP2 checkout and mandate data, and applies the merchant spending guardrails to return allow, ask the buyer, or reject.</p>
+
+<p><a href="https://github.com/borjasolerme/Openbuy">github</a></p>
 </div>
 
 ### OpenClaw
@@ -411,6 +441,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/charliewwdev/OpenMontage">github</a></p>
 <p><strong>Interfaces:</strong> Web UI</p>
+</div>
+
+### Openpals
+<div><a href="https://github.com/borjasolerme/Openpals"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/borjasolerme/Openpals"><img src="https://img.shields.io/github/stars/borjasolerme/Openpals?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/borjasolerme">@borjasolerme</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1199">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/borjasolerme">@borjasolerme</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Openpals is an open-source (Apache-2.0), self-hosted chat app where every contact is an AI bot. You make bots like a Researcher, a Writer or an Inbox helper and talk to each one in its own chat.</p>
+
+<p><a href="https://github.com/borjasolerme/Openpals">github</a></p>
 </div>
 
 ### OpenPaw
