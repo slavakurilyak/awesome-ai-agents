@@ -78,6 +78,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/socai-io/jev-social">github</a></p>
 </div>
 
+### jev-harness-router
+<div><a href="https://github.com/JoacoMarc/jev-harness-router"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/JoacoMarc/jev-harness-router"><img src="https://img.shields.io/github/stars/JoacoMarc/jev-harness-router?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/JoacoMarc">@JoacoMarc</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1143">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/JoacoMarc">@JoacoMarc</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>TypeScript library that routes each turn of an AI agent harness: before the turn runs, one ~350ms call picks the model tier, reasoning effort, enabled tools and skill, behind a hard deadline with a regex fallback.</p>
+
+<p><a href="https://github.com/JoacoMarc/jev-harness-router">github</a></p>
+</div>
+
 ### jevme
 <div><a href="https://github.com/danielyedaniel/jevme"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/danielyedaniel/jevme"><img src="https://img.shields.io/github/stars/danielyedaniel/jevme?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/danielyedaniel">@danielyedaniel</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/431">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/429">related submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/442">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/danielyedaniel">@danielyedaniel</a></p>

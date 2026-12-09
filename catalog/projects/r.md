@@ -76,6 +76,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP · CLI</p>
 </div>
 
+### Recallic
+<div><a href="https://github.com/Recallic/Recallic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Recallic/Recallic"><img src="https://img.shields.io/github/stars/Recallic/Recallic?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AyishikD">@AyishikD</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1127">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Recallic">@Recallic</a></p>
+<p>🧠 Long-Term Memory</p>
+
+<p>Self-hosted long-term memory for AI agents. It stores what each user tells an agent and recalls what is relevant to the current question, using small local models with no LLM calls. It keeps facts current when they change, and when nothing stored answers a question it returns an explicit "no record" instead of near-misses, so the agent says "I don't know" rather than guessing.</p>
+
+<p><a href="https://github.com/Recallic/Recallic">github</a></p>
+</div>
+
 ### Recued
 <div><a href="https://github.com/recued/recued"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/recued/recued"><img src="https://img.shields.io/github/stars/recued/recued?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/recued">@recued</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/884">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/recued">@recued</a></p>
@@ -221,6 +231,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Python async HTTP client · PyPI package</p>
 </div>
 
+### Rudder
+<div><a href="https://github.com/Undertone0809/rudder"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Undertone0809/rudder"><img src="https://img.shields.io/github/stars/Undertone0809/rudder?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Undertone0809">@Undertone0809</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1145">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Undertone0809">@Undertone0809</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Rudder is an open-source (Apache-2.0) local agent harness for self-improving agent teams. Instead of replacing runtimes like Codex, Claude, Cursor, Bash, or OpenClaw, it coordinates them around a durable execution loop (Goal -> Issue -> Agent run -> Review -> Feedback -> Reusable skills and memory), with scheduled heartbeats, human approval gates, run traces, and spend.</p>
+
+<p><a href="https://github.com/Undertone0809/rudder">github</a></p>
+</div>
+
 ### Runi
 <div><a href="https://github.com/OmniMindNB/ai-assistant-for-browsers"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OmniMindNB/ai-assistant-for-browsers"><img src="https://img.shields.io/github/stars/OmniMindNB/ai-assistant-for-browsers?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/cache1990">@cache1990</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/805">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OmniMindNB">@OmniMindNB</a></p>
@@ -242,6 +262,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>A Rust research prototype for LLM runtime and agent control, with routing, memory, runtime adapters, rollback, tracing, and gated self-evolution.</p>
 
 <p><a href="https://github.com/yanghao1143/rust-norion">github</a></p>
+</div>
+
+### Ruvo
+<div><a href="https://github.com/nri99/ruvo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nri99/ruvo"><img src="https://img.shields.io/github/stars/nri99/ruvo?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nri99">@nri99</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1152">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nri99">@nri99</a></p>
+<p>👤 Personal Assistants | 🌐 Web Browsing Frameworks</p>
+
+<p>Ruvo is a private AI agent platform that runs entirely on your own PC with local models (llama.cpp). Its agents write and run code, drive a real browser, work with files and carry out tasks on the internet end to end: research with cited reports, deals, travel, job hunting, paperwork and PC maintenance. Cloud models are optional and off by default.</p>
+
+<p><a href="https://github.com/nri99/ruvo">github</a></p>
 </div>
 
 ## 🙋‍♂️ Hire Me

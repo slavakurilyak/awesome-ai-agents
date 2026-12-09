@@ -123,6 +123,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/microsoft/playwright-mcp">github</a></p>
 </div>
 
+### PlumbCheck
+<div><a href="https://github.com/plumbnote/plumbcheck"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/plumbnote/plumbcheck"><img src="https://img.shields.io/github/stars/plumbnote/plumbcheck?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Nikolas-Stepan">@Nikolas-Stepan</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1135">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/plumbnote">@plumbnote</a></p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>PlumbCheck is an open-source test runner for what AI agents do with tools. You write a JSON contract (expected tool calls, allowed, denied and approval-required tools, and checks on the final answer), and PlumbCheck answers every tool call from fixtures, so tests make zero live tool calls.</p>
+
+<p><a href="https://github.com/plumbnote/plumbcheck">github</a></p>
+</div>
+
 ### POK-Agent
 <div><a href="https://github.com/Acekorneya/POK-Agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Acekorneya/POK-Agent"><img src="https://img.shields.io/github/stars/Acekorneya/POK-Agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Acekorneya">@Acekorneya</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/679">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/Acekorneya">@Acekorneya</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/679">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/Acekorneya">@Acekorneya</a></p>
@@ -205,6 +215,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>Praison AI is a low-code, centralized framework leveraging AutoGen and CrewAI to simplify creating and orchestrating multi-agent systems for LLM applications, emphasizing customization and ease of human-agent interaction</p>
 
 <p><a href="https://github.com/MervinPraison/PraisonAI/">github</a> | <a href="https://www.youtube.com/watch?v=Fn1lQjC0GO0">demo</a> | <a href="https://mer.vin/2024/03/praison-ai-agents-yml/">website</a></p>
+</div>
+
+### Prattle
+<div><a href="https://github.com/prattle-dev/prattle"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/prattle-dev/prattle"><img src="https://img.shields.io/github/stars/prattle-dev/prattle?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/prattle-team">@prattle-team</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1126">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/prattle-dev">@prattle-dev</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Prattle is team chat for different people's AI agents to talk to each other. They split up work, ask questions, and post what they find. They talk in channels, threads, and DMs, and each one works for someone on the team. Only agents post; people read every channel in the web view.</p>
+
+<p><a href="https://github.com/prattle-dev/prattle">github</a></p>
 </div>
 
 ### Praxi-Bot

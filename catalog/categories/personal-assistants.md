@@ -21,6 +21,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 - [AI Job Hunt OS](../projects/a.md#ai-job-hunt-os) — A collection of agent skills for analyzing job descriptions, researching employers, preparing application materials, and practicing interviews.
 - [AnyModelBot](../projects/a.md#anymodelbot) — A local-first personal AI assistant with a desktop app and locally hosted web interface. It can run background tasks and carry persistent skills across conversations, with model access through the Modelflare API.
+- [APA (Awesome Personal Agent)](../projects/a.md#apa-awesome-personal-agent) — For people who run CLI coding/personal agents (Claude Code, Codex CLI, Hermes, Pi, and others) across several parallel lines of work: APA fills the gap between a single-session agent harness and multi-day, multi-source work. An agent's lifecycle is one session; the work's lifecycle is not.
 - [AppuBot](../projects/a.md#appubot) — A desktop app for running teams of AI agents that can collaborate, use local apps and files, and handle scheduled tasks.
 - [AutoJob](../projects/a.md#autojob) — A desktop job-search workspace that ranks postings against a résumé and helps prepare and track applications.
 - [BAXY](../projects/b.md#baxy) — A Windows voice assistant that uses a local model to interpret requests and operate applications on the user’s computer.
@@ -34,6 +35,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [HopBot](../projects/h.md#hopbot) — A desktop workspace for coordinating agents that can interact with a user’s computer and connected services.
 - [life](../projects/l.md#life) — A self-hosted personal assistant workspace built around Claude Code, with setup and management tools for running agents on a user’s Mac.
 - [LiveRecall](../projects/l.md#liverecall) — LiveRecall, an open-source alternative to Microsoft's Recall, utilizes semantic search and encryption to capture and retrieve screen snapshots, enabling AI agents to assist creators in researching and augmenting tasks like journaling or blog post creation based on indexed personal activities
+- [MateClaw 麦灵](../projects/m.md#mateclaw-麦灵) — MateClaw is a Chinese desktop AI companion for macOS and Windows. It combines an animated desktop pet, conversational AI, selectable model access, local key storage, and multi-character memory, and is designed for users who want an assistant that can stay visible and interactive on their own computer.
 - [Mimir](../projects/m.md#mimir) — A personal AI assistant that retains memory, runs recurring tasks, and can interact through desktop or chat interfaces.
 - [Mingle](../projects/m.md#mingle) — A local bridge that lets users interact with an agent through existing chat apps, including Discord and Feishu.
 - [OpenAgent](../projects/o.md#openagent) — A self-hostable personal AI assistant with autonomous browser, search, shell, office, and MCP tools, plus document RAG and a visual workflow builder.
@@ -48,6 +50,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Praxi-Bot](../projects/p.md#praxi-bot) — A local Rust and Tauri workspace for running agents, automating desktop tasks, and assigning permissions to workflows that use local or hosted models.
 - [Rakazo](../projects/r.md#rakazo) — A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.
 - [Runi](../projects/r.md#runi) — A browser sidebar assistant that answers questions about open pages, fills forms, and performs page actions using the user’s model credentials.
+- [Ruvo](../projects/r.md#ruvo) — Ruvo is a private AI agent platform that runs entirely on your own PC with local models (llama.cpp). Its agents write and run code, drive a real browser, work with files and carry out tasks on the internet end to end: research with cited reports, deals, travel, job hunting, paperwork and PC maintenance. Cloud models are optional and off by default.
 - [Screenpipe](../projects/s.md#screenpipe) — Screenpipe captures screen and audio locally, then exposes searchable work history and agent context through an MCP server. It supports scheduled agent workflows and per-pipe access policies, with processing options that include local and configured remote models.
 - [Seekter](../projects/s.md#seekter) — A job-search agent for Claude Code that filters postings against user-defined rules and keeps a Markdown record of applications and skips.
 - [ShibaClaw](../projects/s.md#shibaclaw) — A self-hosted personal agent with web chat, memory, tool integrations, and support for local or remote models.

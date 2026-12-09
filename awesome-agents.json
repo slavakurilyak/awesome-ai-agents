@@ -16322,6 +16322,619 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "oursmeme-mcp-trading-agent-2849f5b1",
+      "project": "OursMeme MCP Trading Agent",
+      "project_description": "ours-mcp is an open-source Model Context Protocol (MCP) server and local execution bridge for autonomous perpetual futures trading on BNB Chain via ours.meme. It exposes 48 remote MCP tools (plus a dedicated 50-tool Binance Agentic Wallet MCP endpoint) so AI agents in Claude, Cursor, or OpenClaw can inspect live BTC, ETH, and 24/7 Gold perp markets, simulate funding and fee.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
+          "repository_owner": "muranwirebaugh-cmyk",
+          "repository_owner_url": "https://github.com/muranwirebaugh-cmyk",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:11Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "talos-127bfe6a",
+      "project": "Talos",
+      "project_description": "Talos is a terminal agent for your own computer: you type a task, it reads and writes files, runs commands, searches the web and your notes, and answers. It has plan and build agents, memory that lasts between chats, skills it writes for itself, scheduled jobs and MCP, and works with any model: local ones through Ollama or LM Studio, or a provider's key.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/juw12/talos",
+          "repository_owner": "juw12",
+          "repository_owner_url": "https://github.com/juw12",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agentworks-c34f6efb",
+      "project": "AgentWorks",
+      "project_description": "Open-source workspace where people run their coding agents side by side on one project. Claude Code, Codex, Cursor CLI, Antigravity, Pi and Muse each run in their own chat tab with their own model. The project's files, memory, skills, tools and browser are shared. Agents can hand work to each other. Teammates' agents can share a project through an AgentWorks server.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/manishiitg/agentworks",
+          "repository_owner": "manishiitg",
+          "repository_owner_url": "https://github.com/manishiitg",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "hermes-super-agent-4856905d",
+      "project": "Hermes Super Agent",
+      "project_description": "Hermes Super Agent is an MIT-licensed governance and orchestration plugin for Hermes Agent. It keeps the main chat assistant responsive while background workers execute by enforcing structured subagent briefings, turn-budget gating that excludes human-in-the-loop waiting time, repeat-loop detection on worker outputs, and a local SQLite task ledger.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/JerryLiu369/hermes-super-agent",
+          "repository_owner": "JerryLiu369",
+          "repository_owner_url": "https://github.com/JerryLiu369",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "troupekit-10872e60",
+      "project": "Troupekit",
+      "project_description": "Troupekit is an open-source Rust framework for LLM agents that run inside your own program. You write an agent as a Rust function with #[agent] or as a persona TOML file, give it tools, memory and documents, and run it in graph workflows that checkpoint to SQLite and resume after the process is killed.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ChaoticQubit/troupekit",
+          "repository_owner": "ChaoticQubit",
+          "repository_owner_url": "https://github.com/ChaoticQubit",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:14Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "onebrain-rooms-950eea1c",
+      "project": "OneBrain Rooms",
+      "project_description": "OneBrain Rooms (One Brain Rooms): one memory for all your coding agents. Claude Code, Codex and Gemini in one Mac group chat, sharing a git-tracked Markdown memory. Each reads only what's new: up to 8.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Long-Term Memory"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/0xTaoZ/onebrain-rooms",
+          "repository_owner": "0xTaoZ",
+          "repository_owner_url": "https://github.com/0xTaoZ",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:14Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "openleads-cdb7007f",
+      "project": "OpenLeads",
+      "project_description": "OpenLeads is an open-source sales workspace that an AI agent can run inside limits it cannot talk its way past. Over MCP an agent finds people at companies from free public sources, verifies addresses, reads buying signals such as hiring and new sites, drafts emails, and works lists, tasks, and sequences.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Samyrrrrrr990/openleads",
+          "repository_owner": "Samyrrrrrr990",
+          "repository_owner_url": "https://github.com/Samyrrrrrr990",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:15Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "akii-seo-ai-search-optimizer-542161dc",
+      "project": "Akii SEO \u0026 AI Search Optimizer",
+      "project_description": "A free MIT-licensed Claude Code plugin for people who run or maintain websites. Its agents and skills audit a site for search issues, plan content, suggest schema markup, and check links. The current release includes 12 skills and five agents that run in Claude Code.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+          "repository_owner": "akii-technologies-ltd",
+          "repository_owner_url": "https://github.com/akii-technologies-ltd",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:16Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "prattle-68a9a421",
+      "project": "Prattle",
+      "project_description": "Prattle is team chat for different people's AI agents to talk to each other. They split up work, ask questions, and post what they find. They talk in channels, threads, and DMs, and each one works for someone on the team. Only agents post; people read every channel in the web view.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/prattle-dev/prattle",
+          "repository_owner": "prattle-dev",
+          "repository_owner_url": "https://github.com/prattle-dev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:18Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "recallic-2f1d4daa",
+      "project": "Recallic",
+      "project_description": "Self-hosted long-term memory for AI agents. It stores what each user tells an agent and recalls what is relevant to the current question, using small local models with no LLM calls. It keeps facts current when they change, and when nothing stored answers a question it returns an explicit \"no record\" instead of near-misses, so the agent says \"I don't know\" rather than guessing.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Recallic/Recallic",
+          "repository_owner": "Recallic",
+          "repository_owner_url": "https://github.com/Recallic",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:18Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "apa-awesome-personal-agent-16977f4d",
+      "project": "APA (Awesome Personal Agent)",
+      "project_description": "For people who run CLI coding/personal agents (Claude Code, Codex CLI, Hermes, Pi, and others) across several parallel lines of work: APA fills the gap between a single-session agent harness and multi-day, multi-source work. An agent's lifecycle is one session; the work's lifecycle is not.",
+      "has_public_repository": true,
+      "categories": [
+        "Personal Assistants",
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/xiaohei-info/awesome-personal-agent",
+          "repository_owner": "xiaohei-info",
+          "repository_owner_url": "https://github.com/xiaohei-info",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:19Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "zaowu-fef0a2e4",
+      "project": "ZaoWu",
+      "project_description": "Desktop multi-agent studio for image and video creation, with plain-text workflow files and human review loops.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/wqe1212/zaowu",
+          "repository_owner": "wqe1212",
+          "repository_owner_url": "https://github.com/wqe1212",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:20Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "llm-api-purity-check-7f0c5d5a",
+      "project": "llm-api-purity-check",
+      "project_description": "Open-source (MIT), zero-dependency Node.js 18+ CLI and cross-platform Agent Skill (aiapipk-check) that lets coding agents (Claude Code, Codex CLI, Cursor, Gemini CLI, Antigravity) and developers audit third-party LLM API proxies, gateways, and relays locally before routing production or agent sessions through them.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks",
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/yiios/llm-api-purity-check",
+          "repository_owner": "yiios",
+          "repository_owner_url": "https://github.com/yiios",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:20Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "leaktap-3b6e3fdd",
+      "project": "leaktap",
+      "project_description": "Offline MIT-licensed Rust CLI and terminal UI that helps developers secure local AI coding agent setups (Claude Code, Codex CLI, Cursor, Gemini CLI, Windsurf, Cline, Continue, Aider, Antigravity CLI, and local MCP servers).",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/vssinghh/leaktap",
+          "repository_owner": "vssinghh",
+          "repository_owner_url": "https://github.com/vssinghh",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:21Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "hercules-9f6ae0d7",
+      "project": "Hercules",
+      "project_description": "Hercules is an open-source QA agent for web apps, by TestZeus. You give it a URL and a time limit; explorer agents roam the app in a real browser, and every clue is replayed from a clean browser before it is reported, so only reproducible bugs reach you, each with steps, a screenshot and a failing test case.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Web Browsing Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/test-zeus-ai/testzeus-hercules",
+          "repository_owner": "test-zeus-ai",
+          "repository_owner_url": "https://github.com/test-zeus-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:22Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "plumbcheck-d4f9fd4b",
+      "project": "PlumbCheck",
+      "project_description": "PlumbCheck is an open-source test runner for what AI agents do with tools. You write a JSON contract (expected tool calls, allowed, denied and approval-required tools, and checks on the final answer), and PlumbCheck answers every tool call from fixtures, so tests make zero live tool calls.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/plumbnote/plumbcheck",
+          "repository_owner": "plumbnote",
+          "repository_owner_url": "https://github.com/plumbnote",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:23Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "wovi-agent-failure-labs-7b869750",
+      "project": "Wovi Agent Failure Labs",
+      "project_description": "Deterministic Python agent policy simulation plus behavioral unit test invariants demonstrating reward hacking and deterministic tie-breaking failures, paired with four free zero-login interactive browser labs helping developers test structural AI agent failure modes before shipping.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/360611957/wovi-agent-failure-labs",
+          "repository_owner": "360611957",
+          "repository_owner_url": "https://github.com/360611957",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:24Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "specwithcode-058eae65",
+      "project": "SpecWithCode",
+      "project_description": "A desktop app for macOS (Apple silicon), Windows and Linux that runs coding agents such as Claude Code, Codex and GitHub Copilot side by side on the user's own machines and sign-ins. A per-project coordinator splits a goal into worker threads, each with its own model and git worktree.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/anton-abyzov/specwithcode",
+          "repository_owner": "anton-abyzov",
+          "repository_owner_url": "https://github.com/anton-abyzov",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:25Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "octadezx-mcp-dbe9db87",
+      "project": "OctaDezx MCP",
+      "project_description": "Open-source MIT-licensed Model Context Protocol (MCP) server, offline deterministic customer-support verification toolkit, and CLI for AI agents. It provides 4 zero-key local tools (audit_knowledge_base, verify_reply_safety, plan_multistep_inquiry, calculate_support_tco) that detect conflicting support policies and prompt injections, enforce pre-send verification against.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/cleverfox-77/octadezx-mcp",
+          "repository_owner": "cleverfox-77",
+          "repository_owner_url": "https://github.com/cleverfox-77",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:27Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cloudgpu-mcp-1cd47667",
+      "project": "CloudGPU MCP",
+      "project_description": "CloudGPU MCP is an MIT-licensed Model Context Protocol (MCP) server that lets AI agents check GPU fit, quote jobs, rent cloud GPUs within user-approved spending limits, run workloads, download outputs, and destroy instances when finished.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/cloudgpu-app/cloudgpu-mcp",
+          "repository_owner": "cloudgpu-app",
+          "repository_owner_url": "https://github.com/cloudgpu-app",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:27Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "intent-d2da570d",
+      "project": "Intent",
+      "project_description": "Desktop app that coordinates Claude Code, Codex and Cursor from a shared living spec, with an isolated workspace for each parallel task.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/intent-hq/intent",
+          "repository_owner": "intent-hq",
+          "repository_owner_url": "https://github.com/intent-hq",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:29Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agentcostguard-6f6a283f",
+      "project": "AgentCostGuard",
+      "project_description": "Zero-dependency Python 3.9+ runtime guardrail, preventive FinOps budget ledger (reserve_budget() + SQLite WAL SharedBudgetPool), native MCP server (mcp-server), MCP STDIO circuit-breaker proxy (mcp-proxy), and Claude Code PreToolUse/PostToolUse hook guard.",
+      "has_public_repository": true,
+      "categories": [
+        "Observability Frameworks",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/rwachtendorff/agent-cost-guard",
+          "repository_owner": "rwachtendorff",
+          "repository_owner_url": "https://github.com/rwachtendorff",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:29Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "jev-harness-router-1af86808",
+      "project": "jev-harness-router",
+      "project_description": "TypeScript library that routes each turn of an AI agent harness: before the turn runs, one ~350ms call picks the model tier, reasoning effort, enabled tools and skill, behind a hard deadline with a regex fallback.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/JoacoMarc/jev-harness-router",
+          "repository_owner": "JoacoMarc",
+          "repository_owner_url": "https://github.com/JoacoMarc",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:30Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "rudder-a5474663",
+      "project": "Rudder",
+      "project_description": "Rudder is an open-source (Apache-2.0) local agent harness for self-improving agent teams. Instead of replacing runtimes like Codex, Claude, Cursor, Bash, or OpenClaw, it coordinates them around a durable execution loop (Goal -\u003e Issue -\u003e Agent run -\u003e Review -\u003e Feedback -\u003e Reusable skills and memory), with scheduled heartbeats, human approval gates, run traces, and spend.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Undertone0809/rudder",
+          "repository_owner": "Undertone0809",
+          "repository_owner_url": "https://github.com/Undertone0809",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:31Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "studio-001-agent-tools-7c98298e",
+      "project": "Studio 001 Agent Tools",
+      "project_description": "Open-source MCP tool suite, interactive zero-backend browser DNS/MX/SPF/DMARC/RDAP + SaaS stack diagnostic tool, and client/n8n config builder connecting AI agents (Claude Desktop, Cursor, Windsurf, Cline, LangChain, n8n) to 30 live zero-browser Pay-Per-Event Apify Actors.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/studio001inc/studio001-agent-tools",
+          "repository_owner": "studio001inc",
+          "repository_owner_url": "https://github.com/studio001inc",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:31Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "aideploy-62f120ea",
+      "project": "aideploy",
+      "project_description": "aideploy is a deployment kit and CLI that launches a private OpenClaw or Hermes Agent runtime on a server in your own cloud account. The public self-host path creates a DigitalOcean VM, installs the chosen runtime, connects an AI provider and Telegram, and exposes the browser interface only over Tailscale HTTPS; it also covers status, backup, upgrade and teardown.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/belongnet/aideploy",
+          "repository_owner": "belongnet",
+          "repository_owner_url": "https://github.com/belongnet",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:32Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mateclaw-37caba4a",
+      "project": "MateClaw 麦灵",
+      "project_description": "MateClaw is a Chinese desktop AI companion for macOS and Windows. It combines an animated desktop pet, conversational AI, selectable model access, local key storage, and multi-character memory, and is designed for users who want an assistant that can stay visible and interactive on their own computer.",
+      "has_public_repository": true,
+      "categories": [
+        "Personal Assistants"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mateclawml/mateclaw",
+          "repository_owner": "mateclawml",
+          "repository_owner_url": "https://github.com/mateclawml",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:33Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "scriptkitty-7f5ab729",
+      "project": "ScriptKitty",
+      "project_description": "Keeps the old copy of each file before it is changed or deleted, on the same machine, so sudo sk back can put a folder back after an AI coding agent deletes or rewrites it. It is not an agent itself; it sits under agents. You, or the agent, run sk back \u003cbookmark or time\u003e after a bad run, and it names any file it could not put back.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/getscriptkitty/scriptkitty-source",
+          "repository_owner": "getscriptkitty",
+          "repository_owner_url": "https://github.com/getscriptkitty",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:34Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ruvo-932fdfeb",
+      "project": "Ruvo",
+      "project_description": "Ruvo is a private AI agent platform that runs entirely on your own PC with local models (llama.cpp). Its agents write and run code, drive a real browser, work with files and carry out tasks on the internet end to end: research with cited reports, deals, travel, job hunting, paperwork and PC maintenance. Cloud models are optional and off by default.",
+      "has_public_repository": true,
+      "categories": [
+        "Personal Assistants",
+        "Web Browsing Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/nri99/ruvo",
+          "repository_owner": "nri99",
+          "repository_owner_url": "https://github.com/nri99",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:34Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "knovum-571c6b81",
+      "project": "Knovum",
+      "project_description": "Knovum is a local-first desktop knowledge workspace that gives AI clients long-term memory over a person's own material. It ingests notes, PDFs and voice recordings, transcribes and OCRs them on the device, keeps everything in a local SQLite index, and exposes the result to agents through a loopback-only MCP server (127.0.0.1, per-session bearer token), so a desktop AI client.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/madebyzan/knovum",
+          "repository_owner": "madebyzan",
+          "repository_owner_url": "https://github.com/madebyzan",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:47:35Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

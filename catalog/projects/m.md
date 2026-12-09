@@ -115,6 +115,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/mastra-ai/mastra">github</a></p>
 </div>
 
+### MateClaw 麦灵
+<div><a href="https://github.com/mateclawml/mateclaw"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mateclawml/mateclaw"><img src="https://img.shields.io/github/stars/mateclawml/mateclaw?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/shaoheng7888">@shaoheng7888</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1149">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mateclawml">@mateclawml</a></p>
+<p>👤 Personal Assistants</p>
+
+<p>MateClaw is a Chinese desktop AI companion for macOS and Windows. It combines an animated desktop pet, conversational AI, selectable model access, local key storage, and multi-character memory, and is designed for users who want an assistant that can stay visible and interactive on their own computer.</p>
+
+<p><a href="https://github.com/mateclawml/mateclaw">github</a></p>
+</div>
+
 ### Max CLI
 <div><a href="https://github.com/sortlist/max-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sortlist/max-cli"><img src="https://img.shields.io/github/stars/sortlist/max-cli?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sortlist">@sortlist</a></p>

@@ -79,6 +79,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web UI · REST API · WebRTC</p>
 </div>
 
+### Talos
+<div><a href="https://github.com/juw12/talos"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/juw12/talos"><img src="https://img.shields.io/github/stars/juw12/talos?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/juw12">@juw12</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1118">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/juw12">@juw12</a></p>
+<p>🤖 AI Agents | 💻 Terminal-Friendly</p>
+
+<p>Talos is a terminal agent for your own computer: you type a task, it reads and writes files, runs commands, searches the web and your notes, and answers. It has plan and build agents, memory that lasts between chats, skills it writes for itself, scheduled jobs and MCP, and works with any model: local ones through Ollama or LM Studio, or a provider's key.</p>
+
+<p><a href="https://github.com/juw12/talos">github</a></p>
+</div>
+
 ### Tares
 <div><a href="https://github.com/glassflow/tares"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/glassflow/tares"><img src="https://img.shields.io/github/stars/glassflow/tares?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/PabloPardoGarcia">@PabloPardoGarcia</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/882">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/glassflow">@glassflow</a></p>
@@ -371,6 +381,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>Trek is a free, open-source (Apache-2.0) native desktop app, written in Rust with GPUI, for macOS, Windows and Linux (a preview). It runs coding agents (Claude Code, Codex, OpenCode, Cursor, Copilot, Gemini CLI, Droid and any agent that speaks ACP) with the logins the user already has.</p>
 
 <p><a href="https://github.com/dokyit/Trek">github</a></p>
+</div>
+
+### Troupekit
+<div><a href="https://github.com/ChaoticQubit/troupekit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ChaoticQubit/troupekit"><img src="https://img.shields.io/github/stars/ChaoticQubit/troupekit?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ChaoticQubit">@ChaoticQubit</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1122">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ChaoticQubit">@ChaoticQubit</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>Troupekit is an open-source Rust framework for LLM agents that run inside your own program. You write an agent as a Rust function with #[agent] or as a persona TOML file, give it tools, memory and documents, and run it in graph workflows that checkpoint to SQLite and resume after the process is killed.</p>
+
+<p><a href="https://github.com/ChaoticQubit/troupekit">github</a></p>
 </div>
 
 ### Turnloom

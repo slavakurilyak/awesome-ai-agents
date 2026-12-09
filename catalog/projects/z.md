@@ -19,6 +19,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+### ZaoWu
+<div><a href="https://github.com/wqe1212/zaowu"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/wqe1212/zaowu"><img src="https://img.shields.io/github/stars/wqe1212/zaowu?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/wqe1212">@wqe1212</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1129">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/wqe1212">@wqe1212</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Desktop multi-agent studio for image and video creation, with plain-text workflow files and human review loops.</p>
+
+<p><a href="https://github.com/wqe1212/zaowu">github</a></p>
+</div>
+
 ### Zapier SDK
 <div><a href="https://github.com/zapier/sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zapier/sdk"><img src="https://img.shields.io/github/stars/zapier/sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zapier">@zapier</a></p>
