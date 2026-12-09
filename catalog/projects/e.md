@@ -134,6 +134,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP · CLI</p>
 </div>
 
+### Epistemic Verify
+<div><a href="https://github.com/pjrpjr/academic-sota-falsifier-viral-engine"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pjrpjr/academic-sota-falsifier-viral-engine"><img src="https://img.shields.io/github/stars/pjrpjr/academic-sota-falsifier-viral-engine?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/pjrpjr">@pjrpjr</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1249">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1250">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pjrpjr">@pjrpjr</a></p>
+<p>📊 Evaluation Frameworks | 🔌 MCP Servers</p>
+
+<p>Zero-dependency deterministic verification suite and stdio MCP server for auditing AI evaluation harnesses, scientific papers, and inference benchmarks. It provides exact-rational GRIM and GRIMMER statistical feasibility checks, GPU HBM memory-bandwidth roofline verification, symbolic Z3 metamorphic invariance proofs, exact McNemar testing, a compiled C99 eval-contamination guard, and Python AST scoring-integrity scanning.</p>
+
+<p><a href="https://github.com/pjrpjr/academic-sota-falsifier-viral-engine">github</a></p>
+</div>
+
 ### ESP32 iPhone Agent
 <div><a href="https://github.com/onehumanbeing/esp32-iphone-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/onehumanbeing/esp32-iphone-agent"><img src="https://img.shields.io/github/stars/onehumanbeing/esp32-iphone-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/onehumanbeing">@onehumanbeing</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/764">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/onehumanbeing">@onehumanbeing</a></p>

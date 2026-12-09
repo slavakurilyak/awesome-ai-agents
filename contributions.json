@@ -2535,6 +2535,20 @@
       ]
     },
     {
+      "project_id": "epistemic-verify-260b4c9b",
+      "submitted_by": [
+        {
+          "github_id": 127869239,
+          "login": "pjrpjr",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1249",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1250",
+          "at": "2026-12-09T21:20:43Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "esp32-iphone-agent-4316af20",
       "submitted_by": [
         {
