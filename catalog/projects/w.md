@@ -55,6 +55,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> SDK · MCP</p>
 </div>
 
+### Wery AI API Skill
+<div><a href="https://github.com/WeryAI-Developer/weryai-api-skill"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/WeryAI-Developer/weryai-api-skill"><img src="https://img.shields.io/github/stars/WeryAI-Developer/weryai-api-skill?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/WeryAI-Developer">@WeryAI-Developer</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1208">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1247">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/WeryAI-Developer">@WeryAI-Developer</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Open-source agent skill and workflow reference for OpenClaw, Claude Code, Cursor, and Codex that connects coding agents to Wery multi-agent creative studio workflows for images, video, slides, and documents.</p>
+
+<p><a href="https://github.com/WeryAI-Developer/weryai-api-skill">github</a></p>
+</div>
+
 ### WhyCodes
 <div><a href="https://github.com/whycorporation/whycodes"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/whycorporation/whycodes"><img src="https://img.shields.io/github/stars/whycorporation/whycodes?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mrnasil">@mrnasil</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/912">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/whycorporation">@whycorporation</a></p>

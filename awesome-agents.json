@@ -18146,6 +18146,67 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "nornsclaim-run-ad5b6f14",
+      "project": "nornsclaim-run",
+      "project_description": "nornsclaim-run is an E2E gate for coding agents. A scenario declares a task plus artifact-level assertions, and the runner drives the task through any agent and returns a pass, warn, or block verdict on the produced artifacts, traces, reports, and evidence bundles. It judges artifacts rather than exit codes and fails closed with a tamper-evident evidence bundle.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/LinQLab/nornsclaim-run",
+          "repository_owner": "LinQLab",
+          "repository_owner_url": "https://github.com/LinQLab",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T21:02:55Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "wery-ai-api-skill-9656cc16",
+      "project": "Wery AI API Skill",
+      "project_description": "Open-source agent skill and workflow reference for OpenClaw, Claude Code, Cursor, and Codex that connects coding agents to Wery multi-agent creative studio workflows for images, video, slides, and documents.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/WeryAI-Developer/weryai-api-skill",
+          "repository_owner": "WeryAI-Developer",
+          "repository_owner_url": "https://github.com/WeryAI-Developer",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T21:02:56Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cathedral-1c166697",
+      "project": "Cathedral",
+      "project_description": "Cathedral is an AI agent memory persistence framework. Agents register with a name, receive an API key, and store memories that survive model replacement, context resets, and infrastructure changes, with drift detection, trust scores with temporal decay, and cross-agent obligations.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AILIFE1/Cathedral",
+          "repository_owner": "AILIFE1",
+          "repository_owner_url": "https://github.com/AILIFE1",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T21:02:56Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

@@ -1669,6 +1669,19 @@
       ]
     },
     {
+      "project_id": "cathedral-1c166697",
+      "submitted_by": [
+        {
+          "github_id": 252756658,
+          "login": "AILIFE1",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1218",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1247",
+          "at": "2026-12-08T15:10:18Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "causal-bazaar-30da45ad",
       "submitted_by": [
         {
@@ -4335,6 +4348,20 @@
       ]
     },
     {
+      "project_id": "nornsclaim-run-ad5b6f14",
+      "submitted_by": [
+        {
+          "github_id": 161323702,
+          "login": "LinQLab",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1194",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1247",
+          "at": "2026-12-07T07:53:48Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "nullius-0203c62a",
       "submitted_by": [
         {
@@ -6887,6 +6914,19 @@
           "at": "2026-11-22T21:23:48Z",
           "status": "accepted_submission",
           "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "wery-ai-api-skill-9656cc16",
+      "submitted_by": [
+        {
+          "github_id": 254698481,
+          "login": "WeryAI-Developer",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1208",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1247",
+          "at": "2026-12-08T03:18:10Z",
+          "status": "accepted_submission"
         }
       ]
     },

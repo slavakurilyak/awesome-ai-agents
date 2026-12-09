@@ -184,6 +184,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent plugin</p>
 </div>
 
+### nornsclaim-run
+<div><a href="https://github.com/LinQLab/nornsclaim-run"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LinQLab/nornsclaim-run"><img src="https://img.shields.io/github/stars/LinQLab/nornsclaim-run?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/LinQLab">@LinQLab</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1194">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1247">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/LinQLab">@LinQLab</a></p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>nornsclaim-run is an E2E gate for coding agents. A scenario declares a task plus artifact-level assertions, and the runner drives the task through any agent and returns a pass, warn, or block verdict on the produced artifacts, traces, reports, and evidence bundles. It judges artifacts rather than exit codes and fails closed with a tamper-evident evidence bundle.</p>
+
+<p><a href="https://github.com/LinQLab/nornsclaim-run">github</a></p>
+</div>
+
 ### NotFair
 <div><a href="https://github.com/nowork-studio/notfair-plugin"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nowork-studio/notfair-plugin"><img src="https://img.shields.io/github/stars/nowork-studio/notfair-plugin?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nowork-studio">@nowork-studio</a></p>
