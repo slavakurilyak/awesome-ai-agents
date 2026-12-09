@@ -18207,6 +18207,79 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "aifetchly-8d3f2a1b",
+      "project": "aiFetchly",
+      "project_description": "Open-source, local-first desktop AI agent for business automation: research, document processing, customer communication, scheduled workflows, plugins, and a local knowledge base. Free Community edition; Plus from $10/mo.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "capabilities": [
+        "Local knowledge library RAG",
+        "Outreach automation",
+        "Scheduled workflows"
+      ],
+      "interfaces": [
+        "Desktop app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/robertzengcn/aiFetchly",
+          "repository_owner": "robertzengcn",
+          "repository_owner_url": "https://github.com/robertzengcn",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T21:08:09Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "website",
+          "source_url": "https://www.aifetchly.com",
+          "stars_last_updated": null
+        }
+      ]
+    },
+    {
+      "id": "postkitty-85ad6416",
+      "project": "postkitty",
+      "project_description": "postkitty is a Hermes Agent plugin that turns one draft, photo, or video into upload-ready posts for eight platforms. It rewrites text per platform, keeps faces in frame when cropping photos and video, and checks every file against each platform published limits. It runs locally with no API keys.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mertkayacs/postkitty",
+          "repository_owner": "mertkayacs",
+          "repository_owner_url": "https://github.com/mertkayacs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T21:08:10Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "gitbills-83349e91",
+      "project": "GitBills",
+      "project_description": "GitBills is an MIT-licensed CLI, GitHub Action, Claude Code plugin, and hosted Streamable HTTP MCP server for verifying pull requests written by AI coding agents, with static Security X-Ray rules, base branch policy checks, and sandboxed fail-before to pass-after regression proofs on Linux.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/fitzss/gitbills",
+          "repository_owner": "fitzss",
+          "repository_owner_url": "https://github.com/fitzss",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T21:08:10Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

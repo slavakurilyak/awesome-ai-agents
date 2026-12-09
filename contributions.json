@@ -828,6 +828,22 @@
       ]
     },
     {
+      "project_id": "aifetchly-8d3f2a1b",
+      "submitted_by": [
+        {
+          "github_id": 352814729,
+          "login": "dxshoppingdo",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1119",
+          "additional_evidence_urls": [
+            "https://github.com/slavakurilyak/awesome-ai-agents/pull/680"
+          ],
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1248",
+          "at": "2026-12-02T02:12:24Z",
+          "status": "accepted_submission"
+        }
+      ]
+    },
+    {
       "project_id": "aigen-protocol-0f26fefb",
       "submitted_by": [
         {
@@ -2746,6 +2762,20 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/854",
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1077",
           "at": "2026-10-25T14:34:37Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "gitbills-83349e91",
+      "submitted_by": [
+        {
+          "github_id": 108477283,
+          "login": "fitzss",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1241",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1248",
+          "at": "2026-12-09T19:57:22Z",
           "status": "accepted_submission",
           "founder_team_claim": true
         }
@@ -5104,6 +5134,20 @@
           "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/677",
           "at": "2026-09-30T16:25:21Z",
           "status": "self_reported"
+        }
+      ]
+    },
+    {
+      "project_id": "postkitty-85ad6416",
+      "submitted_by": [
+        {
+          "github_id": 47145541,
+          "login": "mertkayacs",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1240",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1248",
+          "at": "2026-12-09T19:46:14Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
         }
       ]
     },

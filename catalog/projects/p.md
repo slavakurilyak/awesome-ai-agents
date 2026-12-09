@@ -216,6 +216,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP server</p>
 </div>
 
+### postkitty
+<div><a href="https://github.com/mertkayacs/postkitty"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mertkayacs/postkitty"><img src="https://img.shields.io/github/stars/mertkayacs/postkitty?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mertkayacs">@mertkayacs</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1240">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1248">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mertkayacs">@mertkayacs</a></p>
+<p>🤖 AI Agents</p>
+
+<p>postkitty is a Hermes Agent plugin that turns one draft, photo, or video into upload-ready posts for eight platforms. It rewrites text per platform, keeps faces in frame when cropping photos and video, and checks every file against each platform published limits. It runs locally with no API keys.</p>
+
+<p><a href="https://github.com/mertkayacs/postkitty">github</a></p>
+</div>
+
 ### Pots
 <div><a href="https://github.com/Crokily/pi-durable-bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Crokily/pi-durable-bot"><img src="https://img.shields.io/github/stars/Crokily/pi-durable-bot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Crokily">@Crokily</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1188">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Crokily">@Crokily</a></p>
