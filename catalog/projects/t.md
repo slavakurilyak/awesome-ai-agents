@@ -189,6 +189,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> QGIS plugin</p>
 </div>
 
+### The A+ Loop
+<div><a href="https://github.com/IgorGanapolsky/aplus-loop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/IgorGanapolsky/aplus-loop"><img src="https://img.shields.io/github/stars/IgorGanapolsky/aplus-loop?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/IgorGanapolsky">@IgorGanapolsky</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1103">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/IgorGanapolsky">@IgorGanapolsky</a></p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>Zero-dependency Markdown tracker and CLI checker that forces every agent done claim to cite evidence and pass a strict cycle check, with per-row checks and freshness gates.</p>
+
+<p><a href="https://github.com/IgorGanapolsky/aplus-loop">github</a></p>
+</div>
+
 ### The Agentic Leaderboard
 <div><a href="https://github.com/ifyoubuildit/the-agentic-leaderboard-data"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ifyoubuildit/the-agentic-leaderboard-data"><img src="https://img.shields.io/github/stars/ifyoubuildit/the-agentic-leaderboard-data?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ifyoubuildit">@ifyoubuildit</a></p>
@@ -332,6 +342,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · Python library</p>
 </div>
 
+### TraderMarketCap
+<div><a href="https://github.com/tradermarketcap/tradermarketcap-open"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/tradermarketcap/tradermarketcap-open"><img src="https://img.shields.io/github/stars/tradermarketcap/tradermarketcap-open?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Slipway-exchange">@Slipway-exchange</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1111">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/tradermarketcap">@tradermarketcap</a></p>
+<p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
+
+<p>An MCP server and API that give AI agents crypto market data where every number links to its source: prices, market caps, volume, top coins and market overview, with the exchanges and chain endpoints each figure came from. Agents call it directly over MCP.</p>
+
+<p><a href="https://github.com/tradermarketcap/tradermarketcap-open">github</a></p>
+</div>
+
 ### Tree Ring Memory Framework
 <div><a href="https://github.com/TerminallyLazy/Tree-Ring-Memory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TerminallyLazy/Tree-Ring-Memory"><img src="https://img.shields.io/github/stars/TerminallyLazy/Tree-Ring-Memory?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TerminallyLazy">@TerminallyLazy</a></p>
@@ -341,6 +361,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>Tree Ring Memory is a framework-agnostic, local-first memory lifecycle for AI agents, with SQLite search, deliberate forgetting, audit logs, consolidation, and runtime adapters.</p>
 
 <p><a href="https://github.com/TerminallyLazy/Tree-Ring-Memory">github</a></p>
+</div>
+
+### Trek
+<div><a href="https://github.com/dokyit/Trek"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dokyit/Trek"><img src="https://img.shields.io/github/stars/dokyit/Trek?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dokyit">@dokyit</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1089">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dokyit">@dokyit</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Trek is a free, open-source (Apache-2.0) native desktop app, written in Rust with GPUI, for macOS, Windows and Linux (a preview). It runs coding agents (Claude Code, Codex, OpenCode, Cursor, Copilot, Gemini CLI, Droid and any agent that speaks ACP) with the logins the user already has.</p>
+
+<p><a href="https://github.com/dokyit/Trek">github</a></p>
 </div>
 
 ### Turnloom

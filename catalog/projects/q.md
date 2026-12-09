@@ -19,6 +19,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+### Qorx
+<div><a href="https://github.com/bbrainfuckk/qorx"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/bbrainfuckk/qorx"><img src="https://img.shields.io/github/stars/bbrainfuckk/qorx?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/bbrainfuckk">@bbrainfuckk</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1110">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/bbrainfuckk">@bbrainfuckk</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Qorx is an MCP server and CLI for AI coding agents (Claude Code, Codex, OpenCode, Antigravity in beta). It indexes a project on the user's machine, and when the agent needs code it asks Qorx and gets back the few lines that answer the question, each cited by file and line, instead of reading whole files.</p>
+
+<p><a href="https://github.com/bbrainfuckk/qorx">github</a></p>
+</div>
+
 ### Quilzo
 <div><a href="https://github.com/Quilzo/Quilzo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Quilzo/Quilzo"><img src="https://img.shields.io/github/stars/Quilzo/Quilzo?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rsh1k">@rsh1k</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/763">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Quilzo">@Quilzo</a></p>

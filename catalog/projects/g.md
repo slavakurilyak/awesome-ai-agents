@@ -126,6 +126,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP</p>
 </div>
 
+### google-trends-for-agent
+<div><a href="https://github.com/meka-im/google-trends-for-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/meka-im/google-trends-for-agent"><img src="https://img.shields.io/github/stars/meka-im/google-trends-for-agent?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/meka-im">@meka-im</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1106">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/meka-im">@meka-im</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>An open-source (MIT) TypeScript CLI (gtfa) and local MCP server (gtfa-mcp, published on the Official MCP Registry) that gives AI agents direct access to Google Trends data with calibrated absolute daily search volume.</p>
+
+<p><a href="https://github.com/meka-im/google-trends-for-agent">github</a></p>
+</div>
+
 ### GPT Pilot
 <div><a href="https://github.com/Pythagora-io/gpt-pilot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Pythagora-io/gpt-pilot"><img src="https://img.shields.io/github/stars/Pythagora-io/gpt-pilot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Pythagora-io">@Pythagora-io</a></p>

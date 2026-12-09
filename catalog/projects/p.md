@@ -19,6 +19,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+### P-999K
+<div><a href="https://github.com/lazy9sascha/p-999k"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lazy9sascha/p-999k"><img src="https://img.shields.io/github/stars/lazy9sascha/p-999k?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lazy9sascha">@lazy9sascha</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1098">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lazy9sascha">@lazy9sascha</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>P-999K is a local-first Rust + SQLite mailbox hub and MCP server for coordinating coding agents (Orca, Codex CLI, Claude Code, Cursor, Paseo) with external agents that live in their own apps — including Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents.</p>
+
+<p><a href="https://github.com/lazy9sascha/p-999k">github</a></p>
+</div>
+
 ### pando
 <div><a href="https://github.com/xseman/pando"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/xseman/pando"><img src="https://img.shields.io/github/stars/xseman/pando?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/xseman">@xseman</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/921">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/xseman">@xseman</a></p>
@@ -290,6 +300,36 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/provared/provared">github</a></p>
 <p><strong>Interfaces:</strong> MCP · Protocol</p>
+</div>
+
+### prowl-bench
+<div><a href="https://github.com/opcastil11/prowl-bench"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/opcastil11/prowl-bench"><img src="https://img.shields.io/github/stars/opcastil11/prowl-bench?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/opcastil11">@opcastil11</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1108">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/opcastil11">@opcastil11</a></p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>Open-source CLI that benchmarks how usable an API is for an AI agent. Given a URL or OpenAPI spec, it reads the spec, plans test calls, executes real HTTP requests, and has an LLM interpret the results into scores across 8 dimensions (response parseability, first-try auth success, error clarity, token cost of the docs, latency, consistency, and more).</p>
+
+<p><a href="https://github.com/opcastil11/prowl-bench">github</a></p>
+</div>
+
+### Publora MCP Server
+<div><a href="https://github.com/publora/mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/publora/mcp-server"><img src="https://img.shields.io/github/stars/publora/mcp-server?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/publora-team">@publora-team</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1092">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/publora">@publora</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>An MCP server that lets an AI agent (Claude, ChatGPT, Cursor, Codex, Gemini CLI and other MCP clients) draft, schedule and publish social posts on LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram.</p>
+
+<p><a href="https://github.com/publora/mcp-server">github</a></p>
+</div>
+
+### punchtape
+<div><a href="https://github.com/neurophant/punchtape"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/neurophant/punchtape"><img src="https://img.shields.io/github/stars/neurophant/punchtape?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/neurophant">@neurophant</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1088">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/neurophant">@neurophant</a></p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>punchtape is not an agent itself. It is an external state machine that stands beside a project while a coding agent works. The human's words enter verbatim as demands, the agent writes checks beside the code, the machine runs every check itself, and it seals the finish with a checksum only when every check passes.</p>
+
+<p><a href="https://github.com/neurophant/punchtape">github</a></p>
 </div>
 
 ### PushNotif MCP Server

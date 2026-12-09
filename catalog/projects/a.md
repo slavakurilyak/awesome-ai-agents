@@ -259,6 +259,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP · CLI</p>
 </div>
 
+### Agent Hub
+<div><a href="https://github.com/ichikuruma22-star/agent-hub"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ichikuruma22-star/agent-hub"><img src="https://img.shields.io/github/stars/ichikuruma22-star/agent-hub?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ichikuruma22-star">@ichikuruma22-star</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1107">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ichikuruma22-star">@ichikuruma22-star</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>Agent Hub is an open-source (MIT), zero-dependency local multi-agent room and MCP 2026-07-28 + MCP Apps + A2A v1.0 server (Node.js >= 22.13, built-in SQLite WAL + FTS5) that lets separate AI coding apps — including Claude Code, Codex, Antigravity, Gemini CLI, Grok CLI, Qwen Code, Kimi Code, Cursor, Trae, Windsurf, VS Code, Zed, Cline, and OpenCode — plus frontier and local.</p>
+
+<p><a href="https://github.com/ichikuruma22-star/agent-hub">github</a></p>
+</div>
+
 ### Agent Money Bench
 <div><a href="https://github.com/BlockRunAI/agent-money-bench"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/BlockRunAI/agent-money-bench"><img src="https://img.shields.io/github/stars/BlockRunAI/agent-money-bench?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/0xCheetah1">@0xCheetah1</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/922">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/922">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/BlockRunAI">@BlockRunAI</a></p>
@@ -406,6 +416,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/777genius/agent-teams-ai">github</a></p>
 <p><strong>Capabilities:</strong> Coordinate multiple coding agents · Assign and monitor Kanban tasks · Review agent work and activity logs · Manage approvals across agent workflows</p>
 <p><strong>Interfaces:</strong> Desktop UI · Claude · Codex · OpenCode · Cursor</p>
+</div>
+
+### Agent Tree
+<div><a href="https://github.com/MikeGT4/agent-tree"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/MikeGT4/agent-tree"><img src="https://img.shields.io/github/stars/MikeGT4/agent-tree?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/MikeGT4">@MikeGT4</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1097">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MikeGT4">@MikeGT4</a></p>
+<p>👁️ Observability Frameworks</p>
+
+<p>Agent Tree is a side pane for Claude Code that shows the agents of a session as a live tree. For each sub-agent it shows the current step, context use, tokens and cost, and it lets you stop a running agent, send it a correction, or change the model and effort for new agents.</p>
+
+<p><a href="https://github.com/MikeGT4/agent-tree">github</a></p>
 </div>
 
 ### Agent Trust Stack MCP Server
@@ -798,6 +818,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/e2b-dev/fragments">github</a> | <a href="https://www.reddit.com/r/ClaudeAI/comments/1dmy6y2/open_source_version_of_anthropics_artifacts_ui/">reddit announcement</a> | <a href="https://github.com/e2b-dev/fragments">github</a></p>
 </div>
 
+### AI-Driven Dev
+<div><a href="https://github.com/ai-driven-dev/framework"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ai-driven-dev/framework"><img src="https://img.shields.io/github/stars/ai-driven-dev/framework?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alexsoyes">@alexsoyes</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1102">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ai-driven-dev">@ai-driven-dev</a></p>
+<p>⚙️ Development Frameworks | 💻 Terminal-Friendly</p>
+
+<p>AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.</p>
+
+<p><a href="https://github.com/ai-driven-dev/framework">github</a></p>
+</div>
+
 ### AIActGuard
 <div><a href="https://github.com/NavikkumarModi/AIActGuard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NavikkumarModi/AIActGuard"><img src="https://img.shields.io/github/stars/NavikkumarModi/AIActGuard?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/NavikkumarModi">@NavikkumarModi</a></p>
@@ -852,6 +882,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>AIOS by AGI Research is an LLM Agent Operating System which enables an operating system 'with soul' -- an important step towards AGI</p>
 
 <p><a href="https://github.com/agiresearch/AIOS">github</a> | <a href="https://github.com/agiresearch">github profile</a></p>
+</div>
+
+### AIVideoWatch AI Video Pricing Index
+<div><a href="https://github.com/watchingyourback1/ai-video-pricing-index"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/watchingyourback1/ai-video-pricing-index"><img src="https://img.shields.io/github/stars/watchingyourback1/ai-video-pricing-index?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/watchingyourback1">@watchingyourback1</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1114">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/watchingyourback1">@watchingyourback1</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>AIVideoWatch is an open, daily-synced pricing dataset, benchmark, Agent Skill (SKILL.md), and zero-auth Streamable HTTP MCP server (com.aivideowatch/pricing-mcp) for generative AI video models and platforms.</p>
+
+<p><a href="https://github.com/watchingyourback1/ai-video-pricing-index">github</a></p>
 </div>
 
 ### AIWG
@@ -912,6 +952,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/uriva/alice-and-bot">github</a></p>
 <p><strong>Interfaces:</strong> MCP · Web UI</p>
+</div>
+
+### Alook
+<div><a href="https://github.com/alookai/alook"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/alookai/alook"><img src="https://img.shields.io/github/stars/alookai/alook?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/LindsayLiu777">@LindsayLiu777</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1090">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1190">related submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/alookai">@alookai</a></p>
+<p>🤖 AI Agents</p>
+
+<p>It is an open-source group chat where people and AI agents share rooms, channels and DMs. People can address agents by name, and the agents run through coding runtimes on the user's machine. This gives teams a shared place to coordinate work with agents such as Claude Code and Codex.</p>
+
+<p><a href="https://github.com/alookai/alook">github</a></p>
 </div>
 
 ### AlphaSift

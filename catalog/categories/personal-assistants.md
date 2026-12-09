@@ -26,6 +26,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [BAXY](../projects/b.md#baxy) — A Windows voice assistant that uses a local model to interpret requests and operate applications on the user’s computer.
 - [Borg](../projects/b.md#borg) — A self-hosted agent runtime for personal and software tasks with configurable access controls and tool integrations.
 - [Cogito Studio](../projects/c.md#cogito-studio) — Cogito Studio is a cross-platform desktop AI workspace built with Tauri, React, and Rust, offering multi-provider model access, MCP integration, workspace management, and local SQLite storage.
+- [CoWork OS](../projects/c.md#cowork-os) — CoWork OS is a free, open-source (MIT, TypeScript) desktop AI agent for macOS and Windows, with a CLI and headless daemon for Linux. It helps people who want a personal agent that does real work on their own machine: it works with files, the browser and desktop apps, runs scheduled tasks, and keeps memory locally.
 - [ForgeMind](../projects/f.md#forgemind) — An Android workspace for interacting with assistants, connecting tools, and organizing scoped memory and conversations.
 - [Grux](../projects/g.md#grux) — A macOS assistant that can run a local model, keeps a readable activity log, and supports undo for shell changes.
 - [Hermes Agent Chinese Pack](../projects/h.md#hermes-agent-chinese-pack) — A Chinese language and workflow enhancement pack for Hermes Agent desktop, TUI, and CLI, with localized prompts, gateway guidance, pairing approvals, and installation tools.

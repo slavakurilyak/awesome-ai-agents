@@ -44,6 +44,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Desktop app · Go CLI · MCP server</p>
 </div>
 
+### Sage Frontier AI & x402 MCP Gateway
+<div><a href="https://github.com/mazhic87/sage-x402-mcp-tools"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mazhic87/sage-x402-mcp-tools"><img src="https://img.shields.io/github/stars/mazhic87/sage-x402-mcp-tools?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mazhic87">@mazhic87</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1084">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mazhic87">@mazhic87</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>29 pay-per-call Base USDC x402 APIs plus a Streamable-HTTP remote MCP server on Cloudflare Edge covering LLM access, crypto oracles, weather consensus, and prediction and DEX data tools.</p>
+
+<p><a href="https://github.com/mazhic87/sage-x402-mcp-tools">github</a></p>
+</div>
+
 ### Sahkarmi
 <div><a href="https://github.com/ganguydhrubo/Sahkarmi"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ganguydhrubo/Sahkarmi"><img src="https://img.shields.io/github/stars/ganguydhrubo/Sahkarmi?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ganguydhrubo">@ganguydhrubo</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/857">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1083">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ganguydhrubo">@ganguydhrubo</a></p>
@@ -304,6 +314,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/rafsilva85/skillflow-mcp-server">github</a></p>
 <p><strong>Capabilities:</strong> Search and discover skills from the SkillFlow marketplace · Review skill performance and trust metrics</p>
 <p><strong>Interfaces:</strong> MCP server over stdio · Streamable HTTP</p>
+</div>
+
+### SkipCalls Agent Skills
+<div><a href="https://github.com/cail-io/skipcalls-agent-skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cail-io/skipcalls-agent-skills"><img src="https://img.shields.io/github/stars/cail-io/skipcalls-agent-skills?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Hormold">@Hormold</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1101">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cail-io">@cail-io</a></p>
+<p>🔌 MCP Servers | 📞 Phone Calling</p>
+
+<p>Agent skills and a hosted MCP server that let an AI agent (Claude Code, Codex, ChatGPT, Cursor and other MCP clients) run a SkipCalls AI phone receptionist for a small business: connect the MCP server, set up and adjust the receptionist (greeting, business Q&A, transfer rules, calendar booking), read calls and leads, and send texts or place follow-up calls.</p>
+
+<p><a href="https://github.com/cail-io/skipcalls-agent-skills">github</a></p>
 </div>
 
 ### Skyvern
@@ -729,6 +749,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/pungme/superagent-desktop">github</a></p>
 <p><strong>Capabilities:</strong> Browser automation · iOS Simulator interaction · Remote agent supervision</p>
 <p><strong>Interfaces:</strong> macOS desktop app · iOS companion app · Claude Code and Codex</p>
+</div>
+
+### Surface
+<div><a href="https://github.com/Surface-ops/surface"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Surface-ops/surface"><img src="https://img.shields.io/github/stars/Surface-ops/surface?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Surface-ops">@Surface-ops</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/770">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Surface-ops">@Surface-ops</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>URL preflight for AI agents. It checks that a link is safe and live before an agent fetches it, through an MCP tool or a REST endpoint.</p>
+
+<p><a href="https://github.com/Surface-ops/surface">github</a></p>
 </div>
 
 ### SVRF

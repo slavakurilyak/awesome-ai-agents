@@ -32,6 +32,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Huntsman](../projects/h.md#huntsman) — A self-hosted browser extraction service that converts webpages to Markdown through a Firecrawl-compatible API.
 - [Jet Browser](../projects/j.md#jet-browser) — A portable WebKit browser runtime for agent-driven input, screenshots, and structured interaction logs.
 - [Local Agent](../projects/l.md#local-agent) — A browser agent for Apple Silicon that uses a local model to interact with page content and browser controls.
+- [MELRA](../projects/m.md#melra) — MELRA is an open-source local MCP runtime that sits between an AI agent and the real world. Every action (files, terminal, browser, HTTP) is planned, checked against policy, held for human approval when risky, executed once, and verified against evidence such as file hashes, page contents and HTTP checks.
 - [Playwright MCP](../projects/p.md#playwright-mcp) — Microsoft's Playwright MCP server gives agents structured, accessibility-tree-based control of a real browser.
 - [Runi](../projects/r.md#runi) — A browser sidebar assistant that answers questions about open pages, fills forms, and performs page actions using the user’s model credentials.
 - [Skyvern](../projects/s.md#skyvern) — Skyvern automates browser workflows with language models and computer vision, including logging into portals, filling forms, downloading user-requested files, and extracting structured data.

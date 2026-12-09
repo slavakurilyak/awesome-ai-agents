@@ -170,6 +170,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/Mafengwo292/evo-ai">github</a></p>
 </div>
 
+### expert-eval-harness
+<div><a href="https://github.com/sabaazdn73/expert-eval-harness"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sabaazdn73/expert-eval-harness"><img src="https://img.shields.io/github/stars/sabaazdn73/expert-eval-harness?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/sabaazdn73">@sabaazdn73</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1112">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sabaazdn73">@sabaazdn73</a></p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>A small, dependency-free Python harness for evaluating AI agents on expert work. Each task has an answer key written by a domain expert, with scored items, required items and a pass rule. Agents run with tools (a Python sandbox, and optional look-up of the standards a task cites) in the same local environment for every model.</p>
+
+<p><a href="https://github.com/sabaazdn73/expert-eval-harness">github</a></p>
+</div>
+
 ## 🙋‍♂️ Hire Me
 
 Do you want to develop a custom agentic AI solution or looking launch your own AI agent?

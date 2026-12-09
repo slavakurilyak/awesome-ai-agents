@@ -22,6 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [call-me](../projects/c.md#call-me) — A coding-agent plugin that lets an agent contact its user by phone when a workflow needs their attention.
 - [call4me](../projects/c.md#call4me) — call4me is a voice agent that places user-requested phone calls to businesses through an MCP server, navigates phone menus, and returns the call outcome and transcript.
 - [LobbyStack](../projects/l.md#lobbystack) — An AI receptionist that handles calls, messages, and appointment workflows and provides recordings or transcripts for review.
+- [SkipCalls Agent Skills](../projects/s.md#skipcalls-agent-skills) — Agent skills and a hosted MCP server that let an AI agent (Claude Code, Codex, ChatGPT, Cursor and other MCP clients) run a SkipCalls AI phone receptionist for a small business: connect the MCP server, set up and adjust the receptionist (greeting, business Q&A, transfer rules, calendar booking), read calls and leads, and send texts or place follow-up calls.
 
 ## 🙋‍♂️ Hire Me
 

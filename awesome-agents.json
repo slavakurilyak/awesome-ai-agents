@@ -15712,6 +15712,616 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "surface-5372f0c7",
+      "project": "Surface",
+      "project_description": "URL preflight for AI agents. It checks that a link is safe and live before an agent fetches it, through an MCP tool or a REST endpoint.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Surface-ops/surface",
+          "repository_owner": "Surface-ops",
+          "repository_owner_url": "https://github.com/Surface-ops",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:16:25Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ration-0f5f6044",
+      "project": "Ration",
+      "project_description": "Ration is an agentic multi-tenant spend controller for AI agents. A platform issues Airwallex cards to customers against expected deposits, and an LLM driven agent decides whether and how much to bridge fund a card when a deposit is late, inside a deterministic rule envelope with reserve floor checks, velocity caps, and tenant scoped idempotency.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/caelum0x/ration",
+          "repository_owner": "caelum0x",
+          "repository_owner_url": "https://github.com/caelum0x",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:16:32Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "sage-frontier-ai-x402-mcp-gateway-2848a041",
+      "project": "Sage Frontier AI \u0026 x402 MCP Gateway",
+      "project_description": "29 pay-per-call Base USDC x402 APIs plus a Streamable-HTTP remote MCP server on Cloudflare Edge covering LLM access, crypto oracles, weather consensus, and prediction and DEX data tools.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mazhic87/sage-x402-mcp-tools",
+          "repository_owner": "mazhic87",
+          "repository_owner_url": "https://github.com/mazhic87",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:16:38Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "off-grid-ai-desktop-6dc18410",
+      "project": "Off Grid AI Desktop",
+      "project_description": "A private AI assistant for macOS, Windows and Linux that runs models locally. It chats with local GGUF models, calls MCP tools, searches your files, generates images and video, does Whisper speech-to-text and voice mode, and serves an OpenAI-compatible local API for other apps. No cloud and no account. The core is AGPL-3.0; an optional Pro tier is a one-time payment.",
+      "has_public_repository": true,
+      "categories": [
+        "Local Inference",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/off-grid-ai/OGAD",
+          "repository_owner": "off-grid-ai",
+          "repository_owner_url": "https://github.com/off-grid-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:16:53Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "orno-6eee59dc",
+      "project": "orno",
+      "project_description": "orno is a Rust CLI and GitHub Action that runs LLM agent loops under a runtime contract written in YAML. Each agent node gets hard limits on iterations, the tools it may call (builtins, MCP tools, subagents), effects (mutations, network access, allowed and blocked domains), and resources (total tokens, tool calls, subagent depth).",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/DoctorMozg/orno",
+          "repository_owner": "DoctorMozg",
+          "repository_owner_url": "https://github.com/DoctorMozg",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:17:01Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "punchtape-3e7c5695",
+      "project": "punchtape",
+      "project_description": "punchtape is not an agent itself. It is an external state machine that stands beside a project while a coding agent works. The human's words enter verbatim as demands, the agent writes checks beside the code, the machine runs every check itself, and it seals the finish with a checksum only when every check passes.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/neurophant/punchtape",
+          "repository_owner": "neurophant",
+          "repository_owner_url": "https://github.com/neurophant",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:17:07Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "trek-509e8cf7",
+      "project": "Trek",
+      "project_description": "Trek is a free, open-source (Apache-2.0) native desktop app, written in Rust with GPUI, for macOS, Windows and Linux (a preview). It runs coding agents (Claude Code, Codex, OpenCode, Cursor, Copilot, Gemini CLI, Droid and any agent that speaks ACP) with the logins the user already has.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/dokyit/Trek",
+          "repository_owner": "dokyit",
+          "repository_owner_url": "https://github.com/dokyit",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:17:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "alook-4a239b45",
+      "project": "Alook",
+      "project_description": "It is an open-source group chat where people and AI agents share rooms, channels and DMs. People can address agents by name, and the agents run through coding runtimes on the user's machine. This gives teams a shared place to coordinate work with agents such as Claude Code and Codex.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/alookai/alook",
+          "repository_owner": "alookai",
+          "repository_owner_url": "https://github.com/alookai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:17:23Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "publora-mcp-server-21fd2f8b",
+      "project": "Publora MCP Server",
+      "project_description": "An MCP server that lets an AI agent (Claude, ChatGPT, Cursor, Codex, Gemini CLI and other MCP clients) draft, schedule and publish social posts on LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/publora/mcp-server",
+          "repository_owner": "publora",
+          "repository_owner_url": "https://github.com/publora",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:17:31Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "brewpage-mcp-46ba6e66",
+      "project": "BrewPage MCP",
+      "project_description": "An MCP server (brewpage-mcp) that lets AI agents publish what they produce (HTML pages, Markdown, files, multi-file static sites, JSON and key-value data) to BrewPage and get back a shareable HTTPS link, with no sign-up.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/kochetkov-ma/brewpage-openapi",
+          "repository_owner": "kochetkov-ma",
+          "repository_owner_url": "https://github.com/kochetkov-ma",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:17:37Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "100x-engineer-skill-0d00e03f",
+      "project": "100x Engineer Skill",
+      "project_description": "i maintain this one, submitting it myself. it is a skill suite for coding agents (Claude Code, Codex, Cursor and Grok), not an agent on its own, want to be upfront about that. what it gives the agent is a working method: plan before writing code, keep changes small, and before it claims something is done it has to run the smallest real check that could prove the claim wrong.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+          "repository_owner": "DeadInternetStudios",
+          "repository_owner_url": "https://github.com/DeadInternetStudios",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:17:43Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-tree-012f1a62",
+      "project": "Agent Tree",
+      "project_description": "Agent Tree is a side pane for Claude Code that shows the agents of a session as a live tree. For each sub-agent it shows the current step, context use, tokens and cost, and it lets you stop a running agent, send it a correction, or change the model and effort for new agents.",
+      "has_public_repository": true,
+      "categories": [
+        "Observability Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/MikeGT4/agent-tree",
+          "repository_owner": "MikeGT4",
+          "repository_owner_url": "https://github.com/MikeGT4",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:18:09Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "p-999k-3799c81f",
+      "project": "P-999K",
+      "project_description": "P-999K is a local-first Rust + SQLite mailbox hub and MCP server for coordinating coding agents (Orca, Codex CLI, Claude Code, Cursor, Paseo) with external agents that live in their own apps — including Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/lazy9sascha/p-999k",
+          "repository_owner": "lazy9sascha",
+          "repository_owner_url": "https://github.com/lazy9sascha",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:18:42Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "melra-86bd40f5",
+      "project": "MELRA",
+      "project_description": "MELRA is an open-source local MCP runtime that sits between an AI agent and the real world. Every action (files, terminal, browser, HTTP) is planned, checked against policy, held for human approval when risky, executed once, and verified against evidence such as file hashes, page contents and HTTP checks.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers",
+        "Web Browsing Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/XAGI-Lab/melra",
+          "repository_owner": "XAGI-Lab",
+          "repository_owner_url": "https://github.com/XAGI-Lab",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:19:14Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "nia-teams-bot-b82cf9cf",
+      "project": "@nia-teams/bot",
+      "project_description": "An open-source TypeScript agent host runtime for running multi-user AI agents across pluggable workspace providers and chat endpoints (Feishu, Slack, DingTalk, WeChat, and more), with unified session management and tool execution.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/nia-teams/bot",
+          "repository_owner": "nia-teams",
+          "repository_owner_url": "https://github.com/nia-teams",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:19:17Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "skipcalls-agent-skills-017fc1c7",
+      "project": "SkipCalls Agent Skills",
+      "project_description": "Agent skills and a hosted MCP server that let an AI agent (Claude Code, Codex, ChatGPT, Cursor and other MCP clients) run a SkipCalls AI phone receptionist for a small business: connect the MCP server, set up and adjust the receptionist (greeting, business Q\u0026A, transfer rules, calendar booking), read calls and leads, and send texts or place follow-up calls.",
+      "has_public_repository": true,
+      "categories": [
+        "Phone Calling",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/cail-io/skipcalls-agent-skills",
+          "repository_owner": "cail-io",
+          "repository_owner_url": "https://github.com/cail-io",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:19:20Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ai-driven-dev-dbf7da46",
+      "project": "AI-Driven Dev",
+      "project_description": "AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Terminal-Friendly"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ai-driven-dev/framework",
+          "repository_owner": "ai-driven-dev",
+          "repository_owner_url": "https://github.com/ai-driven-dev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:19:23Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "the-a-loop-9338f36f",
+      "project": "The A+ Loop",
+      "project_description": "Zero-dependency Markdown tracker and CLI checker that forces every agent done claim to cite evidence and pass a strict cycle check, with per-row checks and freshness gates.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/IgorGanapolsky/aplus-loop",
+          "repository_owner": "IgorGanapolsky",
+          "repository_owner_url": "https://github.com/IgorGanapolsky",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:19:26Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "content-studio-langchain-ai-design-agent-40794aae",
+      "project": "Content Studio (langchain-ai/design-agent)",
+      "project_description": "Content Studio is the design agent we run at LangChain, now open source. Anyone on a team mentions it in a Slack thread with a brief and whatever files they have, and it posts finished, on-brand files back to the same thread: social graphics, ads in every size, slide decks, diagrams, charts and launch films.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/langchain-ai/design-agent",
+          "repository_owner": "langchain-ai",
+          "repository_owner_url": "https://github.com/langchain-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:19:45Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ramen-agents-b40d72c7",
+      "project": "ramen-agents",
+      "project_description": "An open-source (Apache-2.0) team of five agents plus a Validator for founders and small agencies. The agents look for local businesses with a gap that can be fixed, such as no website, research the market, price an offer and draft the email. A person reviews each draft and sends it.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/reBuzz-llc/ramen-agents",
+          "repository_owner": "reBuzz-llc",
+          "repository_owner_url": "https://github.com/reBuzz-llc",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:19:48Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "google-trends-for-agent-9176cc1a",
+      "project": "google-trends-for-agent",
+      "project_description": "An open-source (MIT) TypeScript CLI (gtfa) and local MCP server (gtfa-mcp, published on the Official MCP Registry) that gives AI agents direct access to Google Trends data with calibrated absolute daily search volume.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/meka-im/google-trends-for-agent",
+          "repository_owner": "meka-im",
+          "repository_owner_url": "https://github.com/meka-im",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:19:51Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-hub-89b3768e",
+      "project": "Agent Hub",
+      "project_description": "Agent Hub is an open-source (MIT), zero-dependency local multi-agent room and MCP 2026-07-28 + MCP Apps + A2A v1.0 server (Node.js \u003e= 22.13, built-in SQLite WAL + FTS5) that lets separate AI coding apps — including Claude Code, Codex, Antigravity, Gemini CLI, Grok CLI, Qwen Code, Kimi Code, Cursor, Trae, Windsurf, VS Code, Zed, Cline, and OpenCode — plus frontier and local.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ichikuruma22-star/agent-hub",
+          "repository_owner": "ichikuruma22-star",
+          "repository_owner_url": "https://github.com/ichikuruma22-star",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:19:55Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "prowl-bench-0917712c",
+      "project": "prowl-bench",
+      "project_description": "Open-source CLI that benchmarks how usable an API is for an AI agent. Given a URL or OpenAPI spec, it reads the spec, plans test calls, executes real HTTP requests, and has an LLM interpret the results into scores across 8 dimensions (response parseability, first-try auth success, error clarity, token cost of the docs, latency, consistency, and more).",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/opcastil11/prowl-bench",
+          "repository_owner": "opcastil11",
+          "repository_owner_url": "https://github.com/opcastil11",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:20:04Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "openradar-live-job-market-data-for-agents-046f0fb2",
+      "project": "OpenRadar — live job-market data for agents",
+      "project_description": "OpenRadar — an open-source job-market observation network. It ingests vacancies and freelance gigs from Telegram channels, ATS boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workable and 80+ vendors) and freelance platforms, deduplicates and scores them, and serves a live public feed plus a citable market-research report.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/MikhailSagalaev/openradar",
+          "repository_owner": "MikhailSagalaev",
+          "repository_owner_url": "https://github.com/MikhailSagalaev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:20:08Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "qorx-6f880d8b",
+      "project": "Qorx",
+      "project_description": "Qorx is an MCP server and CLI for AI coding agents (Claude Code, Codex, OpenCode, Antigravity in beta). It indexes a project on the user's machine, and when the agent needs code it asks Qorx and gets back the few lines that answer the question, each cited by file and line, instead of reading whole files.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/bbrainfuckk/qorx",
+          "repository_owner": "bbrainfuckk",
+          "repository_owner_url": "https://github.com/bbrainfuckk",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:20:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "tradermarketcap-f2c472de",
+      "project": "TraderMarketCap",
+      "project_description": "An MCP server and API that give AI agents crypto market data where every number links to its source: prices, market caps, volume, top coins and market overview, with the exchanges and chain endpoints each figure came from. Agents call it directly over MCP.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Tool Calling (Function Calling)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/tradermarketcap/tradermarketcap-open",
+          "repository_owner": "tradermarketcap",
+          "repository_owner_url": "https://github.com/tradermarketcap",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:20:16Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "expert-eval-harness-f39f494a",
+      "project": "expert-eval-harness",
+      "project_description": "A small, dependency-free Python harness for evaluating AI agents on expert work. Each task has an answer key written by a domain expert, with scored items, required items and a pass rule. Agents run with tools (a Python sandbox, and optional look-up of the standards a task cites) in the same local environment for every model.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/sabaazdn73/expert-eval-harness",
+          "repository_owner": "sabaazdn73",
+          "repository_owner_url": "https://github.com/sabaazdn73",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:20:20Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "aivideowatch-ai-video-pricing-index-21adc938",
+      "project": "AIVideoWatch AI Video Pricing Index",
+      "project_description": "AIVideoWatch is an open, daily-synced pricing dataset, benchmark, Agent Skill (SKILL.md), and zero-auth Streamable HTTP MCP server (com.aivideowatch/pricing-mcp) for generative AI video models and platforms.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/watchingyourback1/ai-video-pricing-index",
+          "repository_owner": "watchingyourback1",
+          "repository_owner_url": "https://github.com/watchingyourback1",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:20:23Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cowork-os-27948b98",
+      "project": "CoWork OS",
+      "project_description": "CoWork OS is a free, open-source (MIT, TypeScript) desktop AI agent for macOS and Windows, with a CLI and headless daemon for Linux. It helps people who want a personal agent that does real work on their own machine: it works with files, the browser and desktop apps, runs scheduled tasks, and keeps memory locally.",
+      "has_public_repository": true,
+      "categories": [
+        "Personal Assistants"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/CoWork-OS/CoWork-OS",
+          "repository_owner": "CoWork-OS",
+          "repository_owner_url": "https://github.com/CoWork-OS",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:20:25Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "factpack-817f2b6a",
+      "project": "FactPack",
+      "project_description": "FactPack is a self-hosted agent that reads about 400 sources each night (news sites, AI lab blogs, Hacker News, GitHub, arXiv and markets), picks the stories that matter and sends one short brief each morning to Discord, Telegram, WhatsApp, Feishu/Lark, WeCom or DingTalk.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Horace-Maxwell/factpack",
+          "repository_owner": "Horace-Maxwell",
+          "repository_owner_url": "https://github.com/Horace-Maxwell",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:20:27Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

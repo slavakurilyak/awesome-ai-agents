@@ -51,6 +51,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Strata](../projects/s.md#strata) — A persistent archaeological exploration game for AI agents, with REST and MCP interfaces for discovering fragments, interpreting finds, and connecting them with other agents.
 - [Submilli](../projects/s.md#submilli) — A runtime for executing agent-authored code with explicit controls over tool and resource access.
 - [theloop](../projects/t.md#theloop) — An HTTP service that accepts agent requests and runs model-driven tool loops without storing session state on the server.
+- [TraderMarketCap](../projects/t.md#tradermarketcap) — An MCP server and API that give AI agents crypto market data where every number links to its source: prices, market caps, volume, top coins and market overview, with the exchanges and chain endpoints each figure came from. Agents call it directly over MCP.
 - [Unified AI System](../projects/u.md#unified-ai-system) — A self-hosted AI gateway and control plane that exposes governed MCP tools, converts OpenAPI services to MCP, and proxies compatible model APIs with virtual-key budgets, caching, and audit.
 - [Verified Action Protocol](../projects/v.md#verified-action-protocol) — An execution layer that journals planned agent actions, verifies side effects, and reconciles the recorded state before retrying.
 - [Weave](../projects/w.md#weave) — A Rust tool-execution runtime that lets agents group independent tool calls into a short script and run them in parallel.
