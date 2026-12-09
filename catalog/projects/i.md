@@ -19,6 +19,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+### iAfri x402 MCP
+<div><a href="https://github.com/hpower2/iafri-x402-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hpower2/iafri-x402-mcp"><img src="https://img.shields.io/github/stars/hpower2/iafri-x402-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hpower2">@hpower2</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1179">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hpower2">@hpower2</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Zero-dependency Python stdio-to-Streamable-HTTP MCP bridge and remote server exposing 74 pay-per-call AI, DeFi, security, web, macro, and dev tools plus keyless LLM inference settled per call in Base and Solana USDC via x402 v2 and MPP.</p>
+
+<p><a href="https://github.com/hpower2/iafri-x402-mcp">github</a></p>
+<p><strong>Interfaces:</strong> MCP server · HTTP API · CLI</p>
+</div>
+
 ### improvemyagent
 <div><a href="https://github.com/AgnostAI/improvemyagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AgnostAI/improvemyagent"><img src="https://img.shields.io/github/stars/AgnostAI/improvemyagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ShubhamPalriwala">@ShubhamPalriwala</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/963">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AgnostAI">@AgnostAI</a></p>

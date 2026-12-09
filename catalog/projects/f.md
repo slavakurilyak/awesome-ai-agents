@@ -31,6 +31,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web UI</p>
 </div>
 
+### FastAgent
+<div><a href="https://github.com/fastagent-sh/fastagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/fastagent-sh/fastagent"><img src="https://img.shields.io/github/stars/fastagent-sh/fastagent?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/kid7st">@kid7st</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1223">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/fastagent-sh">@fastagent-sh</a></p>
+<p>⚙️ Development Frameworks | 📏 Standardization</p>
+
+<p>FastAgent is an open-source TypeScript runtime for building durable AI agents backed by SQLite or PostgreSQL, with built-in human-in-the-loop (HITL) approval pauses, isolated sandboxes, QuickJS-WASM codemode, and MCP, AG-UI 1.0, and A2A 1.0 support.</p>
+
+<p><a href="https://github.com/fastagent-sh/fastagent">github</a></p>
+<p><strong>Capabilities:</strong> Externalize session state in SQLite or PostgreSQL with single-writer isolation and crash recovery · Pause tool execution for human approval or structured input while sleeping at zero idle compute · Run tools inside isolated local OS or cloud sandboxes (E2B, Modal, Cloudflare, Vercel) without leaking secrets · Batch and filter read-only tool calls in a QuickJS-WASM sandbox via codemode · Expose agents over resumable HTTP/SSE streams, Vercel AI SDK useChat(), AG-UI 1.0, A2A 1.0, and MCP</p>
+<p><strong>Interfaces:</strong> TypeScript SDK · CLI · HTTP/SSE API · AG-UI 1.0 · A2A 1.0 · MCP</p>
+</div>
+
 ### Fax for Agents
 <div><a href="https://github.com/faxforagents/mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/faxforagents/mcp"><img src="https://img.shields.io/github/stars/faxforagents/mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/bensynapse">@bensynapse</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/890">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/890">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/faxforagents">@faxforagents</a></p>

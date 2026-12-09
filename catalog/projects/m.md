@@ -56,6 +56,19 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> API</p>
 </div>
 
+### Mao
+<div><a href="https://github.com/DC-ET/mao"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DC-ET/mao"><img src="https://img.shields.io/github/stars/DC-ET/mao?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/DC-ET">@DC-ET</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1168">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DC-ET">@DC-ET</a></p>
+<p>⭐ 30 stars</p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks | 🔌 MCP Servers | 💻 Terminal-Friendly</p>
+
+<p>Self-hosted team-level AI Agent platform: deploy once on your own server and let the whole team share role-based agents (dev/ops/support) from the browser, Feishu, DingTalk, WeChat, CLI or an embed widget. Centralized model keys, RBAC, audit logs, cost budgets and a team experience library; agents run 24/7 in the cloud or in container-isolated / local modes.</p>
+
+<p><a href="https://github.com/DC-ET/mao">github</a></p>
+<p><strong>Capabilities:</strong> Run role-based agents with versioned prompts, skills, MCP tools and HTTP tools from one self-hosted server · Archive solved problems into a team experience library that agents search before acting · Execute in cloud, container-isolated, or local (Electron/CLI) modes with tiered permissions and approval cards · Trigger agents via cron, signal watchers on external APIs, Open API and Webhooks; replay browser operations</p>
+<p><strong>Interfaces:</strong> Web · CLI · Feishu bot · DingTalk bot · WeChat · Embed SDK · Android · Electron desktop</p>
+</div>
+
 ### MarketMirror
 <div><a href="https://github.com/DarkWorldCoder/market-mirror"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DarkWorldCoder/market-mirror"><img src="https://img.shields.io/github/stars/DarkWorldCoder/market-mirror?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/DarkWorldCoder">@DarkWorldCoder</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/852">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DarkWorldCoder">@DarkWorldCoder</a></p>

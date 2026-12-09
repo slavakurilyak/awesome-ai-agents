@@ -24,6 +24,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [LiveKit Agents](../projects/l.md#livekit-agents) — An open-source framework for building real-time, programmable participants that run on servers, enabling easy integration with LiveKit WebRTC sessions for processing or generating audio, video, and data streams
 - [LobbyStack](../projects/l.md#lobbystack) — An AI receptionist that handles calls, messages, and appointment workflows and provides recordings or transcripts for review.
 - [Sayna](../projects/s.md#sayna) — Sayna is a self-hosted real-time voice server that provides speech-to-text and text-to-speech through WebSocket and REST APIs, with provider integrations, LiveKit streaming, and SIP telephony.
+- [TalkAlive](../projects/t.md#talkalive) — Apache-2.0 modular real-time digital human runtime (MuseTalk 1.5 / Wav2Lip / QuickTalk, 25fps WebRTC, ~3.4GB VRAM, 9-state emotion choreography, 60s zero-GPU quickstart).
 - [TEN Framework](../projects/t.md#ten-framework) — TEN is an open-source framework for real-time multimodal conversational AI.
 
 ## 🙋‍♂️ Hire Me

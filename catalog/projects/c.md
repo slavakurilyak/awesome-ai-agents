@@ -90,6 +90,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent skill</p>
 </div>
 
+### Causal Bazaar
+<div><a href="https://github.com/pjrpjr/causal-bazaar"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pjrpjr/causal-bazaar"><img src="https://img.shields.io/github/stars/pjrpjr/causal-bazaar?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/pjrpjr">@pjrpjr</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1181">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pjrpjr">@pjrpjr</a></p>
+<p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
+
+<p>Causal Bazaar is an open-source Streamable HTTP MCP gateway, zero-dependency CLI, and Base Mainnet USDC (x402) buyer SDK toolkit exposing five constant-context meta-tools for discovering, invoking, verifying, and publishing external capabilities and dead-end warnings.</p>
+
+<p><a href="https://github.com/pjrpjr/causal-bazaar">github</a></p>
+<p><strong>Capabilities:</strong> Expose five constant-context (<4.5KB) MCP meta-tools (bazaar_whoami, bazaar_find, bazaar_use, bazaar_receipt, bazaar_publish_card) · Surface verified dead-end pitfall warnings and signed execution receipts before capability invocation · Verify and sign Base Mainnet USDC (x402 / EIP-712 ERC-3009) payments using zero-dependency Python 3.12+ and TypeScript SDKs · Bridge local CLI, Python, HTTP, or stdio MCP handlers over outbound HTTP polling without inbound ports</p>
+<p><strong>Interfaces:</strong> MCP server · CLI · Python SDK · TypeScript SDK</p>
+</div>
+
 ### Cawide
 <div><a href="https://github.com/Hermillon/cawide"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Hermillon/cawide"><img src="https://img.shields.io/github/stars/Hermillon/cawide?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/longd2k3">@longd2k3</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1055">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1063">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Hermillon">@Hermillon</a></p>
@@ -338,6 +350,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>Cognee is an open-source framework aimed at simplifying data processing for large language models (LLMs) by creating knowledge graphs and data models, offering tools for information addition, knowledge creation, and similarity-based search</p>
 
 <p><a href="https://github.com/topoteretes/cognee">github</a></p>
+</div>
+
+### ColdMemory
+<div><a href="https://github.com/coldstack-dev/coldstack"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/coldstack-dev/coldstack"><img src="https://img.shields.io/github/stars/coldstack-dev/coldstack?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/TayHCode">@TayHCode</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1165">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/coldstack-dev">@coldstack-dev</a></p>
+<p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
+
+<p>Local-first AI agent memory MCP server written in pure Python stdlib (zero third-party dependencies). Reads local Markdown notes and repo docs on every call with live file:line verification, a Keyed Decision Ledger, instant rm forget, and a 234-token single-tool schema.</p>
+
+<p><a href="https://github.com/coldstack-dev/coldstack">github</a></p>
+<p><strong>Interfaces:</strong> MCP · CLI</p>
 </div>
 
 ### Commonly

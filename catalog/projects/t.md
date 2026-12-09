@@ -42,6 +42,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/TabbyML/tabby">github</a> | <a href="https://tabby.tabbyml.com/">website</a> | <a href="https://tabby.tabbyml.com/docs">docs</a></p>
 </div>
 
+### TabRetake
+<div><a href="https://github.com/gnawbit/tabretake"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/gnawbit/tabretake"><img src="https://img.shields.io/github/stars/gnawbit/tabretake?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/gnawbit">@gnawbit</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1186">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/gnawbit">@gnawbit</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>Agent skill and local CLI that records web app flows with Playwright and re-renders them as repeatable README GIFs and 9:16 demo videos from editable JSON steps or screen recordings — demos are regenerated after UI changes instead of re-recorded.</p>
+
+<p><a href="https://github.com/gnawbit/tabretake">github</a></p>
+<p><strong>Capabilities:</strong> Record web app flows with Playwright into editable JSON steps · Re-render README GIFs and 9:16 vertical demo videos from one timeline after UI changes · Re-cut existing screen recordings with annotations</p>
+<p><strong>Interfaces:</strong> Agent Skill for Claude Code, Codex, and Cursor · Local CLI (npm)</p>
+</div>
+
 ### Tale
 <div><a href="https://github.com/tale-project/tale"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/tale-project/tale"><img src="https://img.shields.io/github/stars/tale-project/tale?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yannickmonney">@yannickmonney</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/691">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/yannickmonney">@yannickmonney</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/691">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/tale-project">@tale-project</a></p>
@@ -53,6 +65,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/tale-project/tale">github</a></p>
 <p><strong>Capabilities:</strong> Organize projects, tasks, acceptance criteria, and shared context · Delegate tasks to configured agent runtimes in sandbox workspaces · Review agent reports and deliverables collaboratively</p>
 <p><strong>Interfaces:</strong> Web app · REST API · MCP endpoint</p>
+</div>
+
+### TalkAlive
+<div><a href="https://github.com/dingguoliang8-eng/TalkAlive"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dingguoliang8-eng/TalkAlive"><img src="https://img.shields.io/github/stars/dingguoliang8-eng/TalkAlive?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dingguoliang8-eng">@dingguoliang8-eng</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1150">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dingguoliang8-eng">@dingguoliang8-eng</a></p>
+<p>🤖 AI Agents | ⚡ Real-Time</p>
+
+<p>Apache-2.0 modular real-time digital human runtime (MuseTalk 1.5 / Wav2Lip / QuickTalk, 25fps WebRTC, ~3.4GB VRAM, 9-state emotion choreography, 60s zero-GPU quickstart).</p>
+
+<p><a href="https://github.com/dingguoliang8-eng/TalkAlive">github</a></p>
+<p><strong>Capabilities:</strong> Real-time WebRTC audio-video streaming · LLM-driven 9-state emotion choreography · Pluggable ASR, LLM, TTS, LipSync, Knowledge, and Tools slots</p>
+<p><strong>Interfaces:</strong> Web UI · REST API · WebRTC</p>
 </div>
 
 ### Tares
@@ -282,6 +306,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/Djtony707/TITAN">github</a></p>
 <p><strong>Capabilities:</strong> Run and coordinate specialist agents with configurable models and harnesses · Share agent memory and tools across missions · Review agent activity and approve higher-autonomy work</p>
 <p><strong>Interfaces:</strong> CLI · MCP server · Local web interface · npm package</p>
+</div>
+
+### Tivrin MCP Server
+<div><a href="https://github.com/Tivrin/tivrin-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Tivrin/tivrin-mcp-server"><img src="https://img.shields.io/github/stars/Tivrin/tivrin-mcp-server?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/seenmttai">@seenmttai</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1217">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Tivrin">@Tivrin</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Official Model Context Protocol (MCP) server, Streamable HTTP connector, and CLI client providing AI assistants with direct-employer job search across remote, US, UK, UAE/GCC, and India, live stated-pay benchmarks, market salary guides, anonymized candidate demand tiers, and 20-second hiring brief link drafting.</p>
+
+<p><a href="https://github.com/Tivrin/tivrin-mcp-server">github</a> | <a href="https://tivrin.com/connector">website</a></p>
+<p><strong>Capabilities:</strong> Search 600,000+ direct-employer jobs across remote and regional hubs via search_jobs and get_job · Query stated-pay percentile benchmarks and market salary guides via salary_for_role and get_market_salary_guide · Preview anonymized candidate supply and demand tiers via preview_candidate_demand and draft hiring brief links via draft_job_post_link</p>
+<p><strong>Interfaces:</strong> MCP Server · Streamable HTTP · CLI · Node.js package</p>
 </div>
 
 ### TraceTrial-Bench

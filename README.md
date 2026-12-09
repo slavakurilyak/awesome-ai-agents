@@ -19,32 +19,32 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
-- [🤖 AI Agents](catalog/categories/ai-agents.md) (248)
-- [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (39)
-- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (118)
+- [🤖 AI Agents](catalog/categories/ai-agents.md) (250)
+- [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (41)
+- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (121)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (5)
 - [📊 Evaluation Frameworks](catalog/categories/evaluation-frameworks.md) (30)
 - [👁️ Observability Frameworks](catalog/categories/observability-frameworks.md) (21)
 - [📱 Mobile-Friendly Frameworks](catalog/categories/mobile-friendly-frameworks.md) (6)
 - [📞 Phone Calling](catalog/categories/phone-calling.md) (3)
 - [💻 Local Inference](catalog/categories/local-inference.md) (12)
-- [⚡ Real-Time](catalog/categories/real-time.md) (6)
-- [📏 Standardization](catalog/categories/standardization.md) (22)
+- [⚡ Real-Time](catalog/categories/real-time.md) (7)
+- [📏 Standardization](catalog/categories/standardization.md) (23)
 - [₿ Bitcoin](catalog/categories/bitcoin.md) (1)
 - [💻 Operating System (OS)](catalog/categories/operating-system-os.md) (9)
 - [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (52)
 - [🏗️ Structured Outputs](catalog/categories/structured-outputs.md) (6)
 - [🔀 Model Merges](catalog/categories/model-merges.md) (1)
-- [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (34)
+- [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (36)
 - [🖥️ UI Development](catalog/categories/ui-development.md) (13)
 - [✍️ Prompt Engineering](catalog/categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](catalog/categories/llm-friendly-languages.md) (1)
-- [🌐 Web Browsing Frameworks](catalog/categories/web-browsing-frameworks.md) (17)
+- [🌐 Web Browsing Frameworks](catalog/categories/web-browsing-frameworks.md) (18)
 - [🔄 Flow Engineering (Platform Engineering)](catalog/categories/flow-engineering-platform-engineering.md) (34)
-- [💻 Terminal-Friendly](catalog/categories/terminal-friendly.md) (53)
+- [💻 Terminal-Friendly](catalog/categories/terminal-friendly.md) (55)
 - [🤖 Assistants API](catalog/categories/assistants-api.md) (1)
 - [👤 Personal Assistants](catalog/categories/personal-assistants.md) (34)
-- [🔌 MCP Servers](catalog/categories/mcp-servers.md) (73)
+- [🔌 MCP Servers](catalog/categories/mcp-servers.md) (82)
 - [ Function Calling](catalog/categories/function-calling.md) (4)
 
 **Building an AI agent?** [Hire Slava](https://cal.com/slavakurilyak/discovery-call) · [Submit your project with the optional curation skill](https://github.com/slavakurilyak/awesome-ai-agents/tree/main/skills/awesome-ai-agents-curation)
@@ -121,7 +121,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 <li><a href="https://github.com/NousResearch/hermes-agent"><strong>Hermes Agent</strong></a> - 268,156 stars · today +230 stars (+0.1%) · 8d +1,865 stars (+0.7%) · 31d +8,077 stars (+3.1%)<br>Hermes Agent is an open-source agent from Nous Research that runs in a terminal and through messaging platforms, keeps memory and creates skills from experience, and works with the model provider of your choice.</li>
 <li><a href="https://github.com/firecrawl/firecrawl"><strong>Firecrawl</strong></a> - 216,486 stars · today +681 stars (+0.3%) · 8d +6,351 stars (+3.0%) · 31d +18,308 stars (+9.2%)<br>Firecrawl turns websites into Markdown and structured data through crawl, scrape, and extract APIs.</li>
 <li><a href="https://github.com/ollama/ollama"><strong>Ollama</strong></a> - 189,047 stars · today +84 stars (+0.0%) · 8d +822 stars (+0.4%) · 31d +3,241 stars (+1.7%)<br>Ollama is a tool for running large language models locally, offering easy setup for macOS, Windows, Linux, and Docker, along with a library of models and quickstart guides for customization and integration</li>
-<li><a href="https://github.com/Significant-Gravitas/AutoGPT"><strong>AutoGPT</strong></a> - 188,274 stars · today +19 stars (+0.0%) · 8d +74 stars (+0.0%) · 31d +388 stars (+0.2%)<br>AutoGPT provides accessible AI tools for building and using AI agents, offering a comprehensive framework including Forge for agent creation, agbenchmark for performance evaluation, a leaderboard for competition, a user-friendly UI, and CLI for seamless integration and management</li>
+<li><a href="https://github.com/Significant-Gravitas/AutoGPT"><strong>AutoGPT</strong></a> - 188,274 stars · today +19 stars (+0.0%) · 8d +74 stars (+0.0%) · 31d +388 stars (+0.2%)<br>AutoGPT is a platform of specialist AI agents for research, content, sales, and operations, with a lead agent that coordinates them, scheduled routines, connected apps, and a visual workflow builder. It runs as a hosted service or self-hosted with Docker.</li>
 <li><a href="https://github.com/langchain-ai/langchain"><strong>LangChain</strong></a> - 150,371 stars · today +34 stars (+0.0%) · 8d +350 stars (+0.2%) · 31d +1,431 stars (+1.0%)<br>LangChain is a framework enabling context-aware reasoning applications with integrated libraries, templates, and developer tools</li>
 <li><a href="https://github.com/langchain-ai/langchain/"><strong>LangChain Tools</strong></a> - 150,371 stars · today +34 stars (+0.0%) · 8d +350 stars (+0.2%) · 31d +1,431 stars (+1.0%)<br>Langchain integrates various providers like Anthropic, AWS, and OpenAI, and offers tools for components such as LLMs, chat models, and data analysis, supporting functionalities from Alpha Vantage to YouTube</li>
 <li><a href="https://github.com/browser-use/browser-use"><strong>browser-use</strong></a> - 122,714 stars · today +65 stars (+0.1%) · 8d +637 stars (+0.5%) · 31d +2,787 stars (+2.3%)<br>browser-use lets AI agents interact with websites through a browser using page structure and vision.</li>

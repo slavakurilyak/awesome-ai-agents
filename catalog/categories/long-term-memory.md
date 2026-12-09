@@ -25,6 +25,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Axonio (ClawDB engine)](../projects/a.md#axonio-clawdb-engine) — The public ClawDB memory engine used by Axonio. It stores agent memories, supports vector and graph retrieval, and lets agents work with separate branches of memory.
 - [Big Agentic Brain](../projects/b.md#big-agentic-brain) — An agent coordination service with shared memory, reminders, and messages between agents.
 - [ClickHouse Loom](../projects/c.md#clickhouse-loom) — A shared memory and search service for coding agents that links memories and documentation to files and symbols.
+- [ColdMemory](../projects/c.md#coldmemory) — Local-first AI agent memory MCP server written in pure Python stdlib (zero third-party dependencies). Reads local Markdown notes and repo docs on every call with live file:line verification, a Keyed Decision Ledger, instant rm forget, and a 234-token single-tool schema.
 - [ContextStream](../projects/c.md#contextstream) — ContextStream is an MCP server for shared project context and persistent agent memory, with semantic search, traceable sources, and scoped access.
 - [Corellis](../projects/c.md#corellis) — An OpenClaw-based multi-agent workforce framework with shared team memory, goal decomposition, fleet learning, task management, and approval workflows.
 - [Cortex Memory](../projects/c.md#cortex-memory) — A local-first memory tool for AI coding assistants that captures project context and carries it across sessions.
@@ -56,6 +57,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [SourceWeft](../projects/s.md#sourceweft) — A self-hostable AI workspace that connects agents, skills, and MCP tools to knowledge sources with citations.
 - [TeamHero](../projects/t.md#teamhero) — A self-hosted workspace for coordinating AI agent teams with structured tasks, persistent memory, and file-conflict controls.
 - [Tree Ring Memory Framework](../projects/t.md#tree-ring-memory-framework) — Tree Ring Memory is a framework-agnostic, local-first memory lifecycle for AI agents, with SQLite search, deliberate forgetting, audit logs, consolidation, and runtime adapters.
+- [ValorBrain CLI](../projects/v.md#valorbrain-cli) — An open-source CLI and stdio MCP bridge for the hosted ValorBrain memory service, giving coding agents a shared team memory with stable keys, superseded entries, and search.
 - [vidbyte-memory](../projects/v.md#vidbyte-memory) — A template that turns corrections to coding agents into persistent, testable project memory stored in Git.
 - [Zep](../projects/z.md#zep) — Zep is a long-term memory service for AI assistants that enhances recall, understanding, and data extraction from chat histories to power personalized AI experiences
 
