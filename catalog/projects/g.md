@@ -57,6 +57,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web UI</p>
 </div>
 
+### GitBills
+<div><a href="https://github.com/fitzss/gitbills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/fitzss/gitbills"><img src="https://img.shields.io/github/stars/fitzss/gitbills?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/fitzss">@fitzss</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1241">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1248">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/fitzss">@fitzss</a></p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>GitBills is an MIT-licensed CLI, GitHub Action, Claude Code plugin, and hosted Streamable HTTP MCP server for verifying pull requests written by AI coding agents, with static Security X-Ray rules, base branch policy checks, and sandboxed fail-before to pass-after regression proofs on Linux.</p>
+
+<p><a href="https://github.com/fitzss/gitbills">github</a></p>
+</div>
+
 ### GitHub MCP Server
 <div><a href="https://github.com/github/github-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/github/github-mcp-server"><img src="https://img.shields.io/github/stars/github/github-mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/github">@github</a></p>

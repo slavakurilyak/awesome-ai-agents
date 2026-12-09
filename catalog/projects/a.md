@@ -950,6 +950,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/Aider-AI/aider">github</a></p>
 </div>
 
+### aiFetchly
+<div><a href="https://github.com/robertzengcn/aiFetchly"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/robertzengcn/aiFetchly"><img src="https://img.shields.io/github/stars/robertzengcn/aiFetchly?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dxshoppingdo">@dxshoppingdo</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1119">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/680">related submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1248">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/robertzengcn">@robertzengcn</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Open-source, local-first desktop AI agent for business automation: research, document processing, customer communication, scheduled workflows, plugins, and a local knowledge base. Free Community edition; Plus from $10/mo.</p>
+
+<p><a href="https://github.com/robertzengcn/aiFetchly">github</a> | <a href="https://www.aifetchly.com">website</a></p>
+<p><strong>Capabilities:</strong> Local knowledge library RAG · Outreach automation · Scheduled workflows</p>
+<p><strong>Interfaces:</strong> Desktop app</p>
+</div>
+
 ### AIGEN Protocol
 <div><a href="https://github.com/Aigen-Protocol/aigen-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Aigen-Protocol/aigen-protocol"><img src="https://img.shields.io/github/stars/Aigen-Protocol/aigen-protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Aigen-Protocol">@Aigen-Protocol</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/194">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/474">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Aigen-Protocol">@Aigen-Protocol</a></p>
