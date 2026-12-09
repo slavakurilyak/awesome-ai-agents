@@ -205,6 +205,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/simin-yuan/self-auditing-agent">github</a></p>
 </div>
 
+### SensAI GSC
+<div><a href="https://github.com/sensai-academy/sensai-gsc"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sensai-academy/sensai-gsc"><img src="https://img.shields.io/github/stars/sensai-academy/sensai-gsc?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/noodly88">@noodly88</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1224">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sensai-academy">@sensai-academy</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>A free, MIT-licensed MCP server and CLI that gives AI agents (Claude Code, Codex, Cursor and other MCP clients) read-only access to Google Search Console: list properties, query search performance, export performance data to CSV, list and inspect sitemaps, and check the index status of a URL. It runs locally over stdio (Node 18+) and uses only the webmasters.readonly scope.</p>
+
+<p><a href="https://github.com/sensai-academy/sensai-gsc">github</a></p>
+</div>
+
 ### Sentience Governor
 <div><a href="https://github.com/crescerelabs/sentience-governor"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/crescerelabs/sentience-governor"><img src="https://img.shields.io/github/stars/crescerelabs/sentience-governor?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rohynal">@rohynal</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/947">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/crescerelabs">@crescerelabs</a></p>
@@ -795,6 +805,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/sunglasses-dev/sunglasses">github</a></p>
 <p><strong>Capabilities:</strong> Scan text, files, PDFs, images and QR codes locally for prompt injection, credential leaks and data exfiltration patterns · Report findings together with the inputs it could not read, so an agent can decide what to pass onward · Block credential paths and policy violations before a tool runs through a Claude Code hook · Refuse MCP tool calls through a local proxy until a person approves the server at an interactive terminal</p>
 <p><strong>Interfaces:</strong> CLI · Python API · MCP · GitHub Action · Claude Code hook</p>
+</div>
+
+### supacrm
+<div><a href="https://github.com/alexandre-sarfati/supacrm"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/alexandre-sarfati/supacrm"><img src="https://img.shields.io/github/stars/alexandre-sarfati/supacrm?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alexandre-sarfati">@alexandre-sarfati</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1235">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/alexandre-sarfati">@alexandre-sarfati</a></p>
+<p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
+
+<p>supacrm is an open-source CRM (AGPL-3.0) that an AI assistant reads and writes over MCP. It gives an agent a long-term memory for people: one Postgres row per person with every email, number and profile of theirs, everything said with them, and the reminders set.</p>
+
+<p><a href="https://github.com/alexandre-sarfati/supacrm">github</a></p>
 </div>
 
 ### Superagent

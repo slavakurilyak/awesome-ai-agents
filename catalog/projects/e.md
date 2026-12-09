@@ -157,6 +157,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/surlymochan/evalid">github</a></p>
 </div>
 
+### Even
+<div><a href="https://github.com/evenworkspace/even"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/evenworkspace/even"><img src="https://img.shields.io/github/stars/evenworkspace/even?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/leox255">@leox255</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1212">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/evenworkspace">@evenworkspace</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>Desktop app (macOS, Windows, Linux) where Claude Code, Codex and opencode run in real terminal panes, each in its own git worktree. Agents can drive a built-in browser and call SaaS APIs through MCP tools, under deny-by-default capabilities with a hash-chained audit log. It helps developers run several coding agents side by side and watch or take over their work.</p>
+
+<p><a href="https://github.com/evenworkspace/even">github</a></p>
+</div>
+
 ### Evir
 <div><a href="https://github.com/z-Zihan/Evir"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/z-Zihan/Evir"><img src="https://img.shields.io/github/stars/z-Zihan/Evir?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/z-Zihan">@z-Zihan</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/754">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/z-Zihan">@z-Zihan</a></p>

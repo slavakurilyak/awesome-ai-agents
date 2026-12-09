@@ -296,6 +296,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI</p>
 </div>
 
+### Hub
+<div><a href="https://github.com/icons8/hub"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/icons8/hub"><img src="https://img.shields.io/github/stars/icons8/hub?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Hunter3301">@Hunter3301</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1203">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/icons8">@icons8</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Hub is an orchestrator that developers use to run Claude Code and Codex sessions in parallel. You tell a coordinator in everyday words what to do; it starts the session for the job and reports back. Every session is a Claude Code or Codex process you can open yourself. A session stuck on a decision posts a question with buttons on the web page or in Telegram.</p>
+
+<p><a href="https://github.com/icons8/hub">github</a></p>
+</div>
+
 ### Hubzoid
 <div><a href="https://github.com/hubzoid/hubzoid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hubzoid/hubzoid"><img src="https://img.shields.io/github/stars/hubzoid/hubzoid?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hubzoid">@hubzoid</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1017">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hubzoid">@hubzoid</a></p>

@@ -114,6 +114,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web application · REST API · MCP server</p>
 </div>
 
+### Taskdesk
+<div><a href="https://github.com/taskdeskdev/taskdesk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/taskdeskdev/taskdesk"><img src="https://img.shields.io/github/stars/taskdeskdev/taskdesk?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/janik-sauerbier">@janik-sauerbier</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1234">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/taskdeskdev">@taskdeskdev</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Taskdesk runs each task as a real background agent session (Claude Code, Codex, Antigravity or any model you choose) on your own server, so it keeps working while your laptop sleeps. After every stop an orchestrator decides whether to go on, answer the agent itself, or ask you; what reaches you is a card with buttons in one inbox on web, desktop, phone and WhatsApp.</p>
+
+<p><a href="https://github.com/taskdeskdev/taskdesk">github</a></p>
+</div>
+
 ### TealTiger
 <div><a href="https://github.com/agentguard-ai/tealtiger"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agentguard-ai/tealtiger"><img src="https://img.shields.io/github/stars/agentguard-ai/tealtiger?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/agentguard-ai">@agentguard-ai</a></p>
@@ -152,6 +162,26 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web dashboard · Integrated terminal · Claude Code</p>
 </div>
 
+### teamlead
+<div><a href="https://github.com/LittleChenLiya/teamlead"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LittleChenLiya/teamlead"><img src="https://img.shields.io/github/stars/LittleChenLiya/teamlead?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/LittleChenLiya">@LittleChenLiya</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1211">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/LittleChenLiya">@LittleChenLiya</a></p>
+<p>🤖 AI Agents</p>
+
+<p>teamlead is a supervisor for coding agents. You give it one goal; it reads the working directory, splits the goal into task lines that can run in parallel, and hands each line to an agent CLI that is already installed and already signed in on your machine (claude, codex, opencode, or any command that reads a prompt on stdin and writes an answer to stdout).</p>
+
+<p><a href="https://github.com/LittleChenLiya/teamlead">github</a></p>
+</div>
+
+### Teammates.ai
+<div><a href="https://github.com/Teammates-AI/ai-teammates"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Teammates-AI/ai-teammates"><img src="https://img.shields.io/github/stars/Teammates-AI/ai-teammates?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/KareemAyyad">@KareemAyyad</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1198">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Teammates-AI">@Teammates-AI</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Apache-2.0 plugin manifests, Markdown agent skills (SKILL.md), and a zero-dependency live public readiness verifier connecting Claude, ChatGPT, Cursor, Codex, Gemini CLI, and Google Antigravity to autonomous AI teammates over Streamable HTTP OAuth 2.1 MCP.</p>
+
+<p><a href="https://github.com/Teammates-AI/ai-teammates">github</a></p>
+</div>
+
 ### Teamski
 <div><a href="https://github.com/janakrathi/Teamski"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/janakrathi/Teamski"><img src="https://img.shields.io/github/stars/janakrathi/Teamski?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/janakrathi">@janakrathi</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1037">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/janakrathi">@janakrathi</a></p>
@@ -162,6 +192,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/janakrathi/Teamski">github</a></p>
 <p><strong>Interfaces:</strong> Web UI · Team chat</p>
+</div>
+
+### Teleharness
+<div><a href="https://github.com/al3x4kov/teleharness"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/al3x4kov/teleharness"><img src="https://img.shields.io/github/stars/al3x4kov/teleharness?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/al3x4kov">@al3x4kov</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1232">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/al3x4kov">@al3x4kov</a></p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks</p>
+
+<p>Self-hosted web UI and mobile PWA (Node.js, MIT) that runs local coding-agent CLIs (Claude Code, Codex, Gemini/ACP, and opencode) side by side in separate git worktrees on the user's own machine.</p>
+
+<p><a href="https://github.com/al3x4kov/teleharness">github</a></p>
 </div>
 
 ### TEN Framework
@@ -338,6 +378,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/Tivrin/tivrin-mcp-server">github</a> | <a href="https://tivrin.com/connector">website</a></p>
 <p><strong>Capabilities:</strong> Search 600,000+ direct-employer jobs across remote and regional hubs via search_jobs and get_job · Query stated-pay percentile benchmarks and market salary guides via salary_for_role and get_market_salary_guide · Preview anonymized candidate supply and demand tiers via preview_candidate_demand and draft hiring brief links via draft_job_post_link</p>
 <p><strong>Interfaces:</strong> MCP Server · Streamable HTTP · CLI · Node.js package</p>
+</div>
+
+### traceroot
+<div><a href="https://github.com/traceroot-ai/traceroot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/traceroot-ai/traceroot"><img src="https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/TanZeyu">@TanZeyu</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1230">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/traceroot-ai">@traceroot-ai</a></p>
+<p>📊 Evaluation Frameworks | 👁️ Observability Frameworks</p>
+
+<p>traceroot is an open-source observability and evaluation platform for AI agents. It traces each model call, tool call and response in an agent run, runs detectors that flag failing production runs, and runs evals against datasets so a fix can be checked before it ships. It helps teams that run multi-step agents in production find out why a run failed.</p>
+
+<p><a href="https://github.com/traceroot-ai/traceroot">github</a></p>
 </div>
 
 ### TraceTrial-Bench

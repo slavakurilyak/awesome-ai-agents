@@ -21,6 +21,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 - [Agentivity](../projects/a.md#agentivity) — A self-hosted platform for defining teams of AI agents and coordinating them through a web interface.
 - [AGNT](../projects/a.md#agnt) — A desktop platform for building and running agents and connecting their tools through visual workflows.
+- [AI App Builder Open](../projects/a.md#ai-app-builder-open) — An open source (MIT) AI app builder UI. A user describes an app in plain language, a coding agent builds a full-stack Next.js app, shows a live preview and publishes it. The UI is in the repo. The agent, sandboxes, hosting and database run on the Totalum API, which needs an API key (free credits to start).
 - [Anselm](../projects/a.md#anselm) — A workflow platform that lets users describe and schedule work carried out by agents, functions, and automated workflows.
 - [Hubzoid](../projects/h.md#hubzoid) — A self-hostable platform for internal AI assistants that connects team knowledge and tools to chat and workflows.
 - [OpenLeo](../projects/o.md#openleo) — A local task board where agents carry out assigned cards and users track the work.
