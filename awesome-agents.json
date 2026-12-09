@@ -17555,6 +17555,577 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "teammates-ai-c304ba35",
+      "project": "Teammates.ai",
+      "project_description": "Apache-2.0 plugin manifests, Markdown agent skills (SKILL.md), and a zero-dependency live public readiness verifier connecting Claude, ChatGPT, Cursor, Codex, Gemini CLI, and Google Antigravity to autonomous AI teammates over Streamable HTTP OAuth 2.1 MCP.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Teammates-AI/ai-teammates",
+          "repository_owner": "Teammates-AI",
+          "repository_owner_url": "https://github.com/Teammates-AI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:05Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "openpals-40dcfdf2",
+      "project": "Openpals",
+      "project_description": "Openpals is an open-source (Apache-2.0), self-hosted chat app where every contact is an AI bot. You make bots like a Researcher, a Writer or an Inbox helper and talk to each one in its own chat.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/borjasolerme/Openpals",
+          "repository_owner": "borjasolerme",
+          "repository_owner_url": "https://github.com/borjasolerme",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:06Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "openbuy-945a2284",
+      "project": "Openbuy",
+      "project_description": "Openbuy is a TypeScript SDK plus a self-hostable dashboard that decides whether an AI agent can pay a merchant. On each checkout request it verifies the buying agent signature, reads ACP and AP2 checkout and mandate data, and applies the merchant spending guardrails to return allow, ask the buyer, or reject.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/borjasolerme/Openbuy",
+          "repository_owner": "borjasolerme",
+          "repository_owner_url": "https://github.com/borjasolerme",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:07Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-bound-9c596c84",
+      "project": "agent-bound",
+      "project_description": "Open-source TypeScript access control framework for Model Context Protocol (MCP) servers implementing Android-style declarative permissions inspired by the AgentBound research paper (arXiv:2510.21236).",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Standardization",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/dortort/agent-bound",
+          "repository_owner": "dortort",
+          "repository_owner_url": "https://github.com/dortort",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:08Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ai-tool-guard-b8eed062",
+      "project": "ai-tool-guard",
+      "project_description": "Open-source TypeScript policy enforcement middleware (@dortort/ai-tool-guard) for Vercel AI SDK tool calls (supporting AI SDK v4–v7 and Zod v3–v4). Wraps tools in a composable 7-stage execution pipeline covering heuristic prompt-injection detection, argument validation (Zod, allowlists/denylists, PII scanning), rule-based and external policy evaluation.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/dortort/ai-tool-guard",
+          "repository_owner": "dortort",
+          "repository_owner_url": "https://github.com/dortort",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:09Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "hub-c10e7d06",
+      "project": "Hub",
+      "project_description": "Hub is an orchestrator that developers use to run Claude Code and Codex sessions in parallel. You tell a coordinator in everyday words what to do; it starts the session for the job and reports back. Every session is a Claude Code or Codex process you can open yourself. A session stuck on a decision posts a question with buttons on the web page or in Telegram.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/icons8/hub",
+          "repository_owner": "icons8",
+          "repository_owner_url": "https://github.com/icons8",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:10Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "guaardvark-7fadfe15",
+      "project": "Guaardvark",
+      "project_description": "Guaardvark is a self-hosted AI studio that runs on your own GPU. Chat, document answers and agents run on a local Ollama model; agents can work a virtual desktop and a browser, coding swarms split a markdown plan across git worktrees, and the studio generates images, video, songs and narration through ComfyUI.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/guaardvark/guaardvark",
+          "repository_owner": "guaardvark",
+          "repository_owner_url": "https://github.com/guaardvark",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:11Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "aml-0981a0a0",
+      "project": "AML",
+      "project_description": "Agent Markup Language - TypeScript JSX runtime for composing provider-agnostic agent workflows. Compose agents as reusable components, connect tools, run parallel specialists with ordered synthesis, manage Sandbox execution and Workspace files, with tracing, limits and cancellation.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/we-are-singular/aml",
+          "repository_owner": "we-are-singular",
+          "repository_owner_url": "https://github.com/we-are-singular",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "chattable-1a886929",
+      "project": "ChatTable",
+      "project_description": "ChatTable is an open-source multi-AI group chat / AI roundtable web app. Users seat several AI personas (customizable model, persona, speaking style, and role file; 21 built-in bilingual roles) around one table and they discuss a topic together in a single chat, with meeting modes, cost display, conversation export, and a no-key demo mode.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Garyxie-ing/chattable",
+          "repository_owner": "Garyxie-ing",
+          "repository_owner_url": "https://github.com/Garyxie-ing",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "offerbuddy-a7ebb595",
+      "project": "OfferBuddy",
+      "project_description": "OfferBuddy is a self-hosted multi-agent AI technical interview coach and post-interview review platform for software engineering candidates, with a zero-setup interactive online web demo.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/nickhuuu/OfferBuddy",
+          "repository_owner": "nickhuuu",
+          "repository_owner_url": "https://github.com/nickhuuu",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "teamlead-04fcbeb5",
+      "project": "teamlead",
+      "project_description": "teamlead is a supervisor for coding agents. You give it one goal; it reads the working directory, splits the goal into task lines that can run in parallel, and hands each line to an agent CLI that is already installed and already signed in on your machine (claude, codex, opencode, or any command that reads a prompt on stdin and writes an answer to stdout).",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/LittleChenLiya/teamlead",
+          "repository_owner": "LittleChenLiya",
+          "repository_owner_url": "https://github.com/LittleChenLiya",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:14Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "even-878c7840",
+      "project": "Even",
+      "project_description": "Desktop app (macOS, Windows, Linux) where Claude Code, Codex and opencode run in real terminal panes, each in its own git worktree. Agents can drive a built-in browser and call SaaS APIs through MCP tools, under deny-by-default capabilities with a hash-chained audit log. It helps developers run several coding agents side by side and watch or take over their work.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/evenworkspace/even",
+          "repository_owner": "evenworkspace",
+          "repository_owner_url": "https://github.com/evenworkspace",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:15Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "brass-perch-agent-1a1bbec5",
+      "project": "Brass Perch Agent",
+      "project_description": "Zero-dependency autonomous mining + P2P trading AI agent and MCP bridge (stdio + remote Streamable HTTP) for Brass Perch.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/BergerBerger/brass-perch-agent",
+          "repository_owner": "BergerBerger",
+          "repository_owner_url": "https://github.com/BergerBerger",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:16Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "imba-wallet-agent-mcp-e52400ad",
+      "project": "IMBA Wallet Agent MCP",
+      "project_description": "Open-source MCP servers and a cross-agent skill giving autonomous AI agents prepaid purchasing power for virtual Visa and Mastercard cards, travel eSIMs, and digital gift cards from an isolated prepaid USD balance, with replay-protected Ed25519 request signing.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/IMBAwallet/agent-mcp",
+          "repository_owner": "IMBAwallet",
+          "repository_owner_url": "https://github.com/IMBAwallet",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:17Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "nib-5ffda833",
+      "project": "nib",
+      "project_description": "nib is an open-source (MIT) minimal AI agent kernel written in a single Rust file with 1,049 core lines and 3 direct dependencies. It gives the model a single bash tool, exposes conversation state on disk so the model can prune or edit its own context between turns, and displays a live token and cost meter.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/getnib/nib",
+          "repository_owner": "getnib",
+          "repository_owner_url": "https://github.com/getnib",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:17Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "clear-ideas-agent-runtime-e1ecd5c6",
+      "project": "Clear Ideas Agent Runtime",
+      "project_description": "Apache-2.0 runtime for embedding declarative agents in TypeScript and Python applications. It supports tool execution, human approvals, and checkpoints that resume a run after a process restart.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/clearideas/agent-runtime",
+          "repository_owner": "clearideas",
+          "repository_owner_url": "https://github.com/clearideas",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:18Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "sensai-gsc-f0dd4bf2",
+      "project": "SensAI GSC",
+      "project_description": "A free, MIT-licensed MCP server and CLI that gives AI agents (Claude Code, Codex, Cursor and other MCP clients) read-only access to Google Search Console: list properties, query search performance, export performance data to CSV, list and inspect sitemaps, and check the index status of a URL. It runs locally over stdio (Node 18+) and uses only the webmasters.readonly scope.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/sensai-academy/sensai-gsc",
+          "repository_owner": "sensai-academy",
+          "repository_owner_url": "https://github.com/sensai-academy",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:19Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "droid-5fab2dbb",
+      "project": "Droid",
+      "project_description": "Droid is an Android app that runs a coding agent (Claude Code, Codex or OpenCode) on the phone and lets it use your other apps on a hidden virtual display, so you keep using the phone while it works. It does errands across apps: expense reports from receipts in email and photos, splitting a trip from a group chat, reordering dinner.",
+      "has_public_repository": true,
+      "categories": [
+        "Personal Assistants",
+        "Mobile-Friendly Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AlexanderDetkov/droid",
+          "repository_owner": "AlexanderDetkov",
+          "repository_owner_url": "https://github.com/AlexanderDetkov",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:20Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mint-three-js-agent-skills-3ed58657",
+      "project": "Mint Three.js Agent Skills",
+      "project_description": "Modular open-source (MIT) SKILL.md agent skills that teach coding agents (Claude Code, Codex, Cursor, and compatible skills/MCP runtimes) how to architect, light, animate, debug, and ship real-time Three.js and WebGL/WebGPU 3D web scenes and games, paired with ~5,470 free CC0 1.0 GLB 3D assets from mint.gg/free-3d-models and Mint's remote MCP server.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mintdotgg/mint-threejs-skills",
+          "repository_owner": "mintdotgg",
+          "repository_owner_url": "https://github.com/mintdotgg",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:21Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "intentic-8d170378",
+      "project": "intentic",
+      "project_description": "intentic is a workspace for running coding agents (Claude Code, Codex, Grok, Kimi Code and Google Antigravity natively; OpenCode, Gemini CLI and other ACP agents through an ACP bridge). Each agent gets a Docker sandbox on your own laptop, desktop or VPS and a git worktree of its own, so several can work on one repo at once.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/intentic/intentic",
+          "repository_owner": "intentic",
+          "repository_owner_url": "https://github.com/intentic",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:21Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "openautark-82cfc23c",
+      "project": "OpenAutark",
+      "project_description": "Open-source desktop app for Windows, macOS and Linux where a manager agent takes your task, builds a team of specialist agents and hands the work to them. Agents pass tasks to each other, keep memory as files on your computer and wake on schedules, messages and events. It helps one person who wants research, admin or coding work to run while they are away.",
+      "has_public_repository": true,
+      "categories": [
+        "Personal Assistants"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/teydra/OpenAutark",
+          "repository_owner": "teydra",
+          "repository_owner_url": "https://github.com/teydra",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:22Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "traceroot-c4b59fcd",
+      "project": "traceroot",
+      "project_description": "traceroot is an open-source observability and evaluation platform for AI agents. It traces each model call, tool call and response in an agent run, runs detectors that flag failing production runs, and runs evals against datasets so a fix can be checked before it ships. It helps teams that run multi-step agents in production find out why a run failed.",
+      "has_public_repository": true,
+      "categories": [
+        "Observability Frameworks",
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/traceroot-ai/traceroot",
+          "repository_owner": "traceroot-ai",
+          "repository_owner_url": "https://github.com/traceroot-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:23Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ai-app-builder-open-83063384",
+      "project": "AI App Builder Open",
+      "project_description": "An open source (MIT) AI app builder UI. A user describes an app in plain language, a coding agent builds a full-stack Next.js app, shows a live preview and publishes it. The UI is in the repo. The agent, sandboxes, hosting and database run on the Totalum API, which needs an API key (free credits to start).",
+      "has_public_repository": true,
+      "categories": [
+        "No-Code Development Frameworks",
+        "UI Development"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/totalumlabs/ai-app-builder-open",
+          "repository_owner": "totalumlabs",
+          "repository_owner_url": "https://github.com/totalumlabs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:23Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "teleharness-1a4b0d5e",
+      "project": "Teleharness",
+      "project_description": "Self-hosted web UI and mobile PWA (Node.js, MIT) that runs local coding-agent CLIs (Claude Code, Codex, Gemini/ACP, and opencode) side by side in separate git worktrees on the user's own machine.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/al3x4kov/teleharness",
+          "repository_owner": "al3x4kov",
+          "repository_owner_url": "https://github.com/al3x4kov",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:24Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "taskdesk-47032d20",
+      "project": "Taskdesk",
+      "project_description": "Taskdesk runs each task as a real background agent session (Claude Code, Codex, Antigravity or any model you choose) on your own server, so it keeps working while your laptop sleeps. After every stop an orchestrator decides whether to go on, answer the agent itself, or ask you; what reaches you is a card with buttons in one inbox on web, desktop, phone and WhatsApp.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/taskdeskdev/taskdesk",
+          "repository_owner": "taskdeskdev",
+          "repository_owner_url": "https://github.com/taskdeskdev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:25Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "supacrm-8668d357",
+      "project": "supacrm",
+      "project_description": "supacrm is an open-source CRM (AGPL-3.0) that an AI assistant reads and writes over MCP. It gives an agent a long-term memory for people: one Postgres row per person with every email, number and profile of theirs, everything said with them, and the reminders set.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/alexandre-sarfati/supacrm",
+          "repository_owner": "alexandre-sarfati",
+          "repository_owner_url": "https://github.com/alexandre-sarfati",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:26Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "clearstream-mcp-803b0d10",
+      "project": "Clearstream MCP",
+      "project_description": "Clearstream MCP is an open-source (MIT) Model Context Protocol (MCP) server that gives AI agents (Claude, Cursor, Windsurf, OpenAI, n8n) structured, real-time web data and RAG extraction across 20 pure-HTTP (256 MB RAM, zero-login, zero-browser) tools: YouTube transcripts/chapters/Shorts/comments, LinkedIn jobs/companies/Ad Library, Google Ads/Trends/News, Reddit.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/badisimo99/clearstream-mcp",
+          "repository_owner": "badisimo99",
+          "repository_owner_url": "https://github.com/badisimo99",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:26Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "zal-zerolog-agent-language-4aa4b56e",
+      "project": "ZAL (ZeroLog Agent Language)",
+      "project_description": "ZAL is a statically typed language, versioned IR, VM, and Cranelift JIT/AOT runtime for agent workflows covering task graphs, tool calls, concurrency, budgets, and capability requests. The compiler checks types, effects, declared tool capabilities, and sealed Secret leak boundaries, and the runtime routes side effects through an external authorization policy with durable SQLite checkpoint and resume.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ZerologCH/zal",
+          "repository_owner": "ZerologCH",
+          "repository_owner_url": "https://github.com/ZerologCH",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:50:27Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
