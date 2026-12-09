@@ -89,6 +89,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · MCP</p>
 </div>
 
+### Desearch MCP
+<div><a href="https://github.com/Desearch-ai/mcp-desearch"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Desearch-ai/mcp-desearch"><img src="https://img.shields.io/github/stars/Desearch-ai/mcp-desearch?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Chkhikvadze">@Chkhikvadze</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1215">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Desearch-ai">@Desearch-ai</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Search the web and extract content from public pages in MCP clients.</p>
+
+<p><a href="https://github.com/Desearch-ai/mcp-desearch">github</a></p>
+<p><strong>Interfaces:</strong> MCP</p>
+</div>
+
 ### DESIGN:OS Studio
 <div><a href="https://github.com/jangtrinh/design-os-studio"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/jangtrinh/design-os-studio"><img src="https://img.shields.io/github/stars/jangtrinh/design-os-studio?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/jangtrinh">@jangtrinh</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/864">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/864">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/jangtrinh">@jangtrinh</a></p>

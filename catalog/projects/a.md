@@ -295,6 +295,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> HTTP and JSON API · Docker · FastAPI</p>
 </div>
 
+### Agent Primitives (ap)
+<div><a href="https://github.com/xgbtxy/ap"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/xgbtxy/ap"><img src="https://img.shields.io/github/stars/xgbtxy/ap?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/xgbtxy">@xgbtxy</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1166">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1169">related submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/xgbtxy">@xgbtxy</a></p>
+<p>🔌 MCP Servers | 💻 Terminal-Friendly | 🔧 Tool Calling (Function Calling)</p>
+
+<p>Agent Primitives (ap) is an open-source single-binary Rust CLI and 37-tool local stdio MCP server (io.github.xgbtxy/ap) for AI coding agents, providing Tree-sitter AST code navigation, hashline and AST patching, SQLite FTS5/BM25 log compression, 50-slot WAL undo, headless CDP browser verification, and Win32 Job Object process sandboxing.</p>
+
+<p><a href="https://github.com/xgbtxy/ap">github</a></p>
+<p><strong>Capabilities:</strong> Navigate and patch codebases deterministically with Tree-sitter AST slicing, hashline anchors, and 50-slot WAL undo · Compress build and test logs via local SQLite FTS5/BM25 indexing and persist cross-session rules in SQLite · Verify web UIs and HTTP/WS endpoints via headless Chrome/Edge CDP and isolate child processes in Win32 Job Object cages</p>
+<p><strong>Interfaces:</strong> CLI · MCP server · Docker · Antigravity plugin</p>
+</div>
+
 ### Agent QA
 <div><a href="https://github.com/vostride/agent-qa"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vostride/agent-qa"><img src="https://img.shields.io/github/stars/vostride/agent-qa?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vostride">@vostride</a></p>
@@ -1199,7 +1211,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>⭐ 188,274 stars · Growth: today +19 stars (+0.0%) · 8d +74 stars (+0.0%) · 31d +388 stars (+0.2%)</p>
 <p>🤖 AI Agents</p>
 
-<p>AutoGPT provides accessible AI tools for building and using AI agents, offering a comprehensive framework including Forge for agent creation, agbenchmark for performance evaluation, a leaderboard for competition, a user-friendly UI, and CLI for seamless integration and management</p>
+<p>AutoGPT is a platform of specialist AI agents for research, content, sales, and operations, with a lead agent that coordinates them, scheduled routines, connected apps, and a visual workflow builder. It runs as a hosted service or self-hosted with Docker.</p>
 
 <p><a href="https://github.com/Significant-Gravitas/AutoGPT">github</a> | <a href="https://github.com/Significant-Gravitas">github profile</a></p>
 </div>

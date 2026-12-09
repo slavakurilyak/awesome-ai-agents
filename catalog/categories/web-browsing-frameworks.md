@@ -28,6 +28,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Crawl4AI](../projects/c.md#crawl4ai) — Crawl4AI is an open-source web crawler that produces Markdown and structured data for AI applications.
 - [Firecrawl](../projects/f.md#firecrawl) — Firecrawl turns websites into Markdown and structured data through crawl, scrape, and extract APIs.
 - [FSB (Full Self Browsing)](../projects/f.md#fsb-full-self-browsing) — FSB is an open-source Chrome extension and MCP server that lets MCP clients such as Claude Code, Codex, and Cursor drive the user's signed-in Chromium browser by reading the live DOM instead of screenshots.
+- [Grip](../projects/g.md#grip) — Grip is a paid CLI that lets people and AI agents drive a local Chrome or Firefox browser and hand control between them.
 - [Huntsman](../projects/h.md#huntsman) — A self-hosted browser extraction service that converts webpages to Markdown through a Firecrawl-compatible API.
 - [Jet Browser](../projects/j.md#jet-browser) — A portable WebKit browser runtime for agent-driven input, screenshots, and structured interaction logs.
 - [Local Agent](../projects/l.md#local-agent) — A browser agent for Apple Silicon that uses a local model to interact with page content and browser controls.

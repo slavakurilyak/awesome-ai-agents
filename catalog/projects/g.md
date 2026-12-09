@@ -79,6 +79,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/lexifina/global-law">github</a></p>
 </div>
 
+### GlobalVisions Agent Data MCP
+<div><a href="https://github.com/lrnzsp/globalvisions-agent-data-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lrnzsp/globalvisions-agent-data-mcp"><img src="https://img.shields.io/github/stars/lrnzsp/globalvisions-agent-data-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lrnzsp">@lrnzsp</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1170">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1206">related submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lrnzsp">@lrnzsp</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Open-source stdio Model Context Protocol (MCP) server exposing 16 live international data, market intelligence, and EU compliance tools (SEC EDGAR, Polymarket, DeFiLlama, ECB FX, US Treasury, Federal Register, ClinicalTrials, openFDA, EU TED, OSV CVEs, and EU AI Act) to AI agents with a zero-key 3-record live preview mode.</p>
+
+<p><a href="https://github.com/lrnzsp/globalvisions-agent-data-mcp">github</a></p>
+<p><strong>Interfaces:</strong> MCP server · CLI</p>
+</div>
+
 ### GolemCore Bot
 <div><a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/github/stars/alexk-dev/golemcore-bot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/alexk-dev">@alexk-dev</a></p>
@@ -159,6 +170,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>Gradbot is a Rust and Python framework for prototyping voice agents with concurrent speech recognition, LLM inference and speech synthesis, turn-taking, interruptions and tool calling. It uses Gradium for speech and supports OpenAI-compatible LLM endpoints.</p>
 
 <p><a href="https://github.com/gradium-ai/gradbot">github</a></p>
+</div>
+
+### Grip
+<div><a href="https://github.com/DO-SAY-GO/gripui"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DO-SAY-GO/gripui"><img src="https://img.shields.io/github/stars/DO-SAY-GO/gripui?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dosaygocoder4">@dosaygocoder4</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1162">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DO-SAY-GO">@DO-SAY-GO</a></p>
+<p>🌐 Web Browsing Frameworks</p>
+
+<p>Grip is a paid CLI that lets people and AI agents drive a local Chrome or Firefox browser and hand control between them.</p>
+
+<p><a href="https://github.com/DO-SAY-GO/gripui">github</a></p>
 </div>
 
 ### Grux
