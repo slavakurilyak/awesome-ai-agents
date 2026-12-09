@@ -647,7 +647,7 @@
     {
       "id": "autogpt-8b2b6adf",
       "project": "AutoGPT",
-      "project_description": "AutoGPT provides accessible AI tools for building and using AI agents, offering a comprehensive framework including Forge for agent creation, agbenchmark for performance evaluation, a leaderboard for competition, a user-friendly UI, and CLI for seamless integration and management",
+      "project_description": "AutoGPT is a platform of specialist AI agents for research, content, sales, and operations, with a lead agent that coordinates them, scheduled routines, connected apps, and a visual workflow builder. It runs as a hosted service or self-hosted with Docker.",
       "has_public_repository": true,
       "categories": [
         "AI Agents"
@@ -15300,6 +15300,415 @@
           "stars": 4,
           "stars_last_updated": "2026-12-04T06:49:19.861352Z",
           "repository_checked_at": "2026-12-04T06:49:19.861352Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "talkalive-f4f7b345",
+      "project": "TalkAlive",
+      "project_description": "Apache-2.0 modular real-time digital human runtime (MuseTalk 1.5 / Wav2Lip / QuickTalk, 25fps WebRTC, ~3.4GB VRAM, 9-state emotion choreography, 60s zero-GPU quickstart).",
+      "has_public_repository": true,
+      "categories": [
+        "Real-Time",
+        "AI Agents"
+      ],
+      "capabilities": [
+        "Real-time WebRTC audio-video streaming",
+        "LLM-driven 9-state emotion choreography",
+        "Pluggable ASR, LLM, TTS, LipSync, Knowledge, and Tools slots"
+      ],
+      "interfaces": [
+        "Web UI",
+        "REST API",
+        "WebRTC"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/dingguoliang8-eng/TalkAlive",
+          "repository_owner": "dingguoliang8-eng",
+          "repository_owner_url": "https://github.com/dingguoliang8-eng",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:10Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "valorbrain-cli-a8d00fdb",
+      "project": "ValorBrain CLI",
+      "project_description": "An open-source CLI and stdio MCP bridge for the hosted ValorBrain memory service, giving coding agents a shared team memory with stable keys, superseded entries, and search.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "capabilities": [
+        "Create a memory account and MCP token from the terminal with npx, without email or a dashboard",
+        "Store memories under stable keys that revise in place, and mark older memories as superseded",
+        "Search shared memory and bridge stdio MCP clients such as Claude Code, Codex, and Gemini CLI to the hosted server"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP",
+        "npm package"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ValorBrain/valorbrain-cli",
+          "repository_owner": "ValorBrain",
+          "repository_owner_url": "https://github.com/ValorBrain",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:10Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "grip-057a5714",
+      "project": "Grip",
+      "project_description": "Grip is a paid CLI that lets people and AI agents drive a local Chrome or Firefox browser and hand control between them.",
+      "has_public_repository": true,
+      "categories": [
+        "Web Browsing Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/DO-SAY-GO/gripui",
+          "repository_owner": "DO-SAY-GO",
+          "repository_owner_url": "https://github.com/DO-SAY-GO",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:11Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "coldmemory-c19e3b87",
+      "project": "ColdMemory",
+      "project_description": "Local-first AI agent memory MCP server written in pure Python stdlib (zero third-party dependencies). Reads local Markdown notes and repo docs on every call with live file:line verification, a Keyed Decision Ledger, instant rm forget, and a 234-token single-tool schema.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory",
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/coldstack-dev/coldstack",
+          "repository_owner": "coldstack-dev",
+          "repository_owner_url": "https://github.com/coldstack-dev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:12Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mao-09237daa",
+      "project": "Mao",
+      "project_description": "Self-hosted team-level AI Agent platform: deploy once on your own server and let the whole team share role-based agents (dev/ops/support) from the browser, Feishu, DingTalk, WeChat, CLI or an embed widget. Centralized model keys, RBAC, audit logs, cost budgets and a team experience library; agents run 24/7 in the cloud or in container-isolated / local modes.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks",
+        "MCP Servers",
+        "Terminal-Friendly"
+      ],
+      "capabilities": [
+        "Run role-based agents with versioned prompts, skills, MCP tools and HTTP tools from one self-hosted server",
+        "Archive solved problems into a team experience library that agents search before acting",
+        "Execute in cloud, container-isolated, or local (Electron/CLI) modes with tiered permissions and approval cards",
+        "Trigger agents via cron, signal watchers on external APIs, Open API and Webhooks; replay browser operations"
+      ],
+      "interfaces": [
+        "Web",
+        "CLI",
+        "Feishu bot",
+        "DingTalk bot",
+        "WeChat",
+        "Embed SDK",
+        "Android",
+        "Electron desktop"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/DC-ET/mao",
+          "repository_owner": "DC-ET",
+          "repository_owner_url": "https://github.com/DC-ET",
+          "stars": 30,
+          "stars_last_updated": "2026-12-06T00:00:00Z",
+          "repository_checked_at": "2026-12-09T15:08:13Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-primitives-ap-50f28542",
+      "project": "Agent Primitives (ap)",
+      "project_description": "Agent Primitives (ap) is an open-source single-binary Rust CLI and 37-tool local stdio MCP server (io.github.xgbtxy/ap) for AI coding agents, providing Tree-sitter AST code navigation, hashline and AST patching, SQLite FTS5/BM25 log compression, 50-slot WAL undo, headless CDP browser verification, and Win32 Job Object process sandboxing.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Tool Calling (Function Calling)",
+        "Terminal-Friendly"
+      ],
+      "capabilities": [
+        "Navigate and patch codebases deterministically with Tree-sitter AST slicing, hashline anchors, and 50-slot WAL undo",
+        "Compress build and test logs via local SQLite FTS5/BM25 indexing and persist cross-session rules in SQLite",
+        "Verify web UIs and HTTP/WS endpoints via headless Chrome/Edge CDP and isolate child processes in Win32 Job Object cages"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP server",
+        "Docker",
+        "Antigravity plugin"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/xgbtxy/ap",
+          "repository_owner": "xgbtxy",
+          "repository_owner_url": "https://github.com/xgbtxy",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:14Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "shipbastion-mcp-2835df52",
+      "project": "ShipBastion MCP",
+      "project_description": "Zero-dependency MCP server and CLI (plus hosted Streamable HTTP endpoint) that audits web apps before launch for leaked JS secrets, exposed source maps, Supabase RLS, security headers, SPF/DKIM/DMARC email DNS, and /llms.txt AI search visibility.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/zColdWater/shipbastion-mcp",
+          "repository_owner": "shipbastion",
+          "repository_owner_url": "https://github.com/shipbastion",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:15Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "iafri-x402-mcp-fd3602af",
+      "project": "iAfri x402 MCP",
+      "project_description": "Zero-dependency Python stdio-to-Streamable-HTTP MCP bridge and remote server exposing 74 pay-per-call AI, DeFi, security, web, macro, and dev tools plus keyless LLM inference settled per call in Base and Solana USDC via x402 v2 and MPP.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP server",
+        "HTTP API",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/hpower2/iafri-x402-mcp",
+          "repository_owner": "hpower2",
+          "repository_owner_url": "https://github.com/hpower2",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:17Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "causal-bazaar-30da45ad",
+      "project": "Causal Bazaar",
+      "project_description": "Causal Bazaar is an open-source Streamable HTTP MCP gateway, zero-dependency CLI, and Base Mainnet USDC (x402) buyer SDK toolkit exposing five constant-context meta-tools for discovering, invoking, verifying, and publishing external capabilities and dead-end warnings.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Tool Calling (Function Calling)"
+      ],
+      "capabilities": [
+        "Expose five constant-context (\u003c4.5KB) MCP meta-tools (bazaar_whoami, bazaar_find, bazaar_use, bazaar_receipt, bazaar_publish_card)",
+        "Surface verified dead-end pitfall warnings and signed execution receipts before capability invocation",
+        "Verify and sign Base Mainnet USDC (x402 / EIP-712 ERC-3009) payments using zero-dependency Python 3.12+ and TypeScript SDKs",
+        "Bridge local CLI, Python, HTTP, or stdio MCP handlers over outbound HTTP polling without inbound ports"
+      ],
+      "interfaces": [
+        "MCP server",
+        "CLI",
+        "Python SDK",
+        "TypeScript SDK"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/pjrpjr/causal-bazaar",
+          "repository_owner": "pjrpjr",
+          "repository_owner_url": "https://github.com/pjrpjr",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:18Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "tabretake-3b73b6a3",
+      "project": "TabRetake",
+      "project_description": "Agent skill and local CLI that records web app flows with Playwright and re-renders them as repeatable README GIFs and 9:16 demo videos from editable JSON steps or screen recordings — demos are regenerated after UI changes instead of re-recorded.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "capabilities": [
+        "Record web app flows with Playwright into editable JSON steps",
+        "Re-render README GIFs and 9:16 vertical demo videos from one timeline after UI changes",
+        "Re-cut existing screen recordings with annotations"
+      ],
+      "interfaces": [
+        "Agent Skill for Claude Code, Codex, and Cursor",
+        "Local CLI (npm)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/gnawbit/tabretake",
+          "repository_owner": "gnawbit",
+          "repository_owner_url": "https://github.com/gnawbit",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:20Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "globalvisions-agent-data-mcp-c49a3f1f",
+      "project": "GlobalVisions Agent Data MCP",
+      "project_description": "Open-source stdio Model Context Protocol (MCP) server exposing 16 live international data, market intelligence, and EU compliance tools (SEC EDGAR, Polymarket, DeFiLlama, ECB FX, US Treasury, Federal Register, ClinicalTrials, openFDA, EU TED, OSV CVEs, and EU AI Act) to AI agents with a zero-key 3-record live preview mode.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP server",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/lrnzsp/globalvisions-agent-data-mcp",
+          "repository_owner": "lrnzsp",
+          "repository_owner_url": "https://github.com/lrnzsp",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:21Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "desearch-mcp-10cff632",
+      "project": "Desearch MCP",
+      "project_description": "Search the web and extract content from public pages in MCP clients.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Desearch-ai/mcp-desearch",
+          "repository_owner": "Desearch-ai",
+          "repository_owner_url": "https://github.com/Desearch-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:22Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "tivrin-mcp-server-f1c46578",
+      "project": "Tivrin MCP Server",
+      "project_description": "Official Model Context Protocol (MCP) server, Streamable HTTP connector, and CLI client providing AI assistants with direct-employer job search across remote, US, UK, UAE/GCC, and India, live stated-pay benchmarks, market salary guides, anonymized candidate demand tiers, and 20-second hiring brief link drafting.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "capabilities": [
+        "Search 600,000+ direct-employer jobs across remote and regional hubs via search_jobs and get_job",
+        "Query stated-pay percentile benchmarks and market salary guides via salary_for_role and get_market_salary_guide",
+        "Preview anonymized candidate supply and demand tiers via preview_candidate_demand and draft hiring brief links via draft_job_post_link"
+      ],
+      "interfaces": [
+        "MCP Server",
+        "Streamable HTTP",
+        "CLI",
+        "Node.js package"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Tivrin/tivrin-mcp-server",
+          "repository_owner": "Tivrin",
+          "repository_owner_url": "https://github.com/Tivrin",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:23Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "website",
+          "source_url": "https://tivrin.com/connector",
+          "stars_last_updated": null
+        }
+      ]
+    },
+    {
+      "id": "fastagent-61ffa1dd",
+      "project": "FastAgent",
+      "project_description": "FastAgent is an open-source TypeScript runtime for building durable AI agents backed by SQLite or PostgreSQL, with built-in human-in-the-loop (HITL) approval pauses, isolated sandboxes, QuickJS-WASM codemode, and MCP, AG-UI 1.0, and A2A 1.0 support.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Standardization"
+      ],
+      "capabilities": [
+        "Externalize session state in SQLite or PostgreSQL with single-writer isolation and crash recovery",
+        "Pause tool execution for human approval or structured input while sleeping at zero idle compute",
+        "Run tools inside isolated local OS or cloud sandboxes (E2B, Modal, Cloudflare, Vercel) without leaking secrets",
+        "Batch and filter read-only tool calls in a QuickJS-WASM sandbox via codemode",
+        "Expose agents over resumable HTTP/SSE streams, Vercel AI SDK useChat(), AG-UI 1.0, A2A 1.0, and MCP"
+      ],
+      "interfaces": [
+        "TypeScript SDK",
+        "CLI",
+        "HTTP/SSE API",
+        "AG-UI 1.0",
+        "A2A 1.0",
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/fastagent-sh/fastagent",
+          "repository_owner": "fastagent-sh",
+          "repository_owner_url": "https://github.com/fastagent-sh",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T15:08:24Z",
           "repository_status": "active"
         }
       ]
