@@ -19,6 +19,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
+- [OLEG Verification & Security Audit (x402 MCP)](https://github.com/foredstudio/oleg-x402-tools) - Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) offering 173 security, TLS/DNS, smart-contract, and web3 verification tools via HTTP 402 (Base USDC micropayments, `.well-known/x402` & `.well-known/mcp/server-card.json`).
 - [🤖 AI Agents](catalog/categories/ai-agents.md) (248)
 - [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (39)
 - [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (118)
