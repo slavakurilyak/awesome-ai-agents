@@ -44,6 +44,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Desktop UI · CLI · Claude Code · Codex · Gemini CLI · OpenCode</p>
 </div>
 
+### Magi Pact
+<div><a href="https://github.com/Ethan-da-Tech-Wizard/magi_pact"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Ethan-da-Tech-Wizard/magi_pact"><img src="https://img.shields.io/github/stars/Ethan-da-Tech-Wizard/magi_pact?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Ethan-da-Tech-Wizard">@Ethan-da-Tech-Wizard</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1185">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Ethan-da-Tech-Wizard">@Ethan-da-Tech-Wizard</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>File-based multi-human, multi-agent coordination for AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, local models) in a shared Git or Syncthing folder — per-seat state, file claims, GitHub Flow branches, SHA-256 candidate lanes, and a local loopback Herder GUI. Zero pip dependencies (Python 3.9+ stdlib), dual-licensed MIT/Apache-2.0.</p>
+
+<p><a href="https://github.com/Ethan-da-Tech-Wizard/magi_pact">github</a></p>
+</div>
+
 ### Mandare
 <div><a href="https://github.com/mandarelabs/mandare"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mandarelabs/mandare"><img src="https://img.shields.io/github/stars/mandarelabs/mandare?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/art-mandarelabs">@art-mandarelabs</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/774">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mandarelabs">@mandarelabs</a></p>
@@ -148,6 +158,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/RoyAzran/mcp-ads">github</a></p>
 <p><strong>Interfaces:</strong> MCP</p>
+</div>
+
+### MCP Config Guard
+<div><a href="https://github.com/CraftCamp1/mcp-config-guard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CraftCamp1/mcp-config-guard"><img src="https://img.shields.io/github/stars/CraftCamp1/mcp-config-guard?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/CraftCamp1">@CraftCamp1</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1160">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CraftCamp1">@CraftCamp1</a></p>
+<p>🔌 MCP Servers | 🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Zero-dependency MIT-licensed security and reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension that audits MCP server configurations (mcp.json, Claude Desktop, Cursor, VS Code, Windsurf) and AI agent instruction files (AGENTS.md.cursorrules, CLAUDE.md) against 16 deterministic rules.</p>
+
+<p><a href="https://github.com/CraftCamp1/mcp-config-guard">github</a></p>
 </div>
 
 ### mcp-slim
@@ -420,6 +440,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/qybaihe/mu">github</a></p>
 <p><strong>Interfaces:</strong> API</p>
+</div>
+
+### MutuCode
+<div><a href="https://github.com/NeoHotaru/mutucode"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NeoHotaru/mutucode"><img src="https://img.shields.io/github/stars/NeoHotaru/mutucode?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/NeoHotaru">@NeoHotaru</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1180">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/NeoHotaru">@NeoHotaru</a></p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks</p>
+
+<p>MutuCode is a local, open-source (MIT) visual DAG workbench and multi-agent coding orchestrator. It lets developers run single-node multi-model council debates (such as Claude Code, OpenAI Codex, Gemini CLI, and DeepSeek debating in one thread with live mid-run Alt+Enter steering and drag-to-reorder speaker order) and wire arbitrary multi-stage DAG workflows.</p>
+
+<p><a href="https://github.com/NeoHotaru/mutucode">github</a></p>
 </div>
 
 ### MySpec Claude Code Plugins

@@ -19,8 +19,11 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+- [AI voice receptionist](../projects/a.md#ai-voice-receptionist) — A phone receptionist agent for small businesses. It answers calls to a Sent phone number, finds out what the caller wants, offers real free times from the business calendar, books one, confirms the details aloud, hangs up politely and texts the caller a confirmation.
 - [call-me](../projects/c.md#call-me) — A coding-agent plugin that lets an agent contact its user by phone when a workflow needs their attention.
 - [call4me](../projects/c.md#call4me) — call4me is a voice agent that places user-requested phone calls to businesses through an MCP server, navigates phone menus, and returns the call outcome and transcript.
+- [Contractor AI Receptionist Intake Templates (by OnCrew)](../projects/c.md#contractor-ai-receptionist-intake-templates-by-oncrew) — Open-source CC-BY-4.0 intake script templates and safety-first emergency triage specifications for AI voice receptionists handling inbound phone calls for home-service contractors (HVAC, plumbing, electrical, roofing, and related trades).
+- [Linedesk](../projects/l.md#linedesk) — Linedesk is an open-source, self-hostable AI phone receptionist and voice agent for small businesses. It answers incoming or missed phone calls over SIP/LiveKit, books appointments into connected calendars, takes structured messages, transfers urgent callers to a human on call, and delivers every call into a keyboard-first inbox with a summary, next step, transcript, and recording.
 - [LobbyStack](../projects/l.md#lobbystack) — An AI receptionist that handles calls, messages, and appointment workflows and provides recordings or transcripts for review.
 - [SkipCalls Agent Skills](../projects/s.md#skipcalls-agent-skills) — Agent skills and a hosted MCP server that let an AI agent (Claude Code, Codex, ChatGPT, Cursor and other MCP clients) run a SkipCalls AI phone receptionist for a small business: connect the MCP server, set up and adjust the receptionist (greeting, business Q&A, transfer rules, calendar booking), read calls and leads, and send texts or place follow-up calls.
 

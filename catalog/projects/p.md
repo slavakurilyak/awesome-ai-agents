@@ -133,6 +133,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/plumbnote/plumbcheck">github</a></p>
 </div>
 
+### Podcast to Notion Skill
+<div><a href="https://github.com/JinghaoZhao/podcast-to-notion-skill"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/JinghaoZhao/podcast-to-notion-skill"><img src="https://img.shields.io/github/stars/JinghaoZhao/podcast-to-notion-skill?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/JinghaoZhao">@JinghaoZhao</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1191">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/JinghaoZhao">@JinghaoZhao</a></p>
+<p>🤖 AI Agents | 💻 Local Inference</p>
+
+<p>A local-first Apple Silicon AI agent skill and Python CLI that automates end-to-end podcast processing without external ASR or LLM API keys. Given a podcast URL (Xiaoyuzhou, Apple Podcasts, RSS/Atom, Spotify, YouTube) or local audio file, it ingests episode metadata/shownotes, runs 100% local speaker diarization.</p>
+
+<p><a href="https://github.com/JinghaoZhao/podcast-to-notion-skill">github</a></p>
+</div>
+
 ### POK-Agent
 <div><a href="https://github.com/Acekorneya/POK-Agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Acekorneya/POK-Agent"><img src="https://img.shields.io/github/stars/Acekorneya/POK-Agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Acekorneya">@Acekorneya</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/679">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/Acekorneya">@Acekorneya</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/679">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/Acekorneya">@Acekorneya</a></p>
@@ -206,6 +216,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP server</p>
 </div>
 
+### Pots
+<div><a href="https://github.com/Crokily/pi-durable-bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Crokily/pi-durable-bot"><img src="https://img.shields.io/github/stars/Crokily/pi-durable-bot?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Crokily">@Crokily</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1188">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Crokily">@Crokily</a></p>
+<p>👤 Personal Assistants</p>
+
+<p>Pots is a personal agent that runs inside chat apps on the user's existing AI subscription. It joins group chats, listens and speaks up when needed, and sends a screen link when a task needs an action only the user can take.</p>
+
+<p><a href="https://github.com/Crokily/pi-durable-bot">github</a></p>
+</div>
+
 ### PraisonAI
 <div><a href="https://github.com/MervinPraison/PraisonAI/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/MervinPraison/PraisonAI/"><img src="https://img.shields.io/github/stars/MervinPraison/PraisonAI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MervinPraison">@MervinPraison</a></p>
@@ -237,6 +257,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/emreocell/Praxi-Bot">github</a></p>
 <p><strong>Interfaces:</strong> Desktop app</p>
+</div>
+
+### Predict-then-Compile
+<div><a href="https://github.com/sudheervallandas/predict-then-compile"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sudheervallandas/predict-then-compile"><img src="https://img.shields.io/github/stars/sudheervallandas/predict-then-compile?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/sudheervallandas">@sudheervallandas</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1167">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sudheervallandas">@sudheervallandas</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Predict-then-Compile compiles a versioned YAML policy against a typed risk record of an AI agent action and returns a deterministic intervention plus the rules that fired. A perception head maps an agent trajectory to severity, harm domains, and risk drivers.</p>
+
+<p><a href="https://github.com/sudheervallandas/predict-then-compile">github</a></p>
 </div>
 
 ### Prismfy Wizard

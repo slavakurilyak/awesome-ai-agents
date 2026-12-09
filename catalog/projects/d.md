@@ -219,6 +219,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · Python package · Docker</p>
 </div>
 
+### Duya
+<div><a href="https://github.com/lava-chen/duya"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lava-chen/duya"><img src="https://img.shields.io/github/stars/lava-chen/duya?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lava-chen">@lava-chen</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1197">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lava-chen">@lava-chen</a></p>
+<p>⚙️ Development Frameworks | 💻 Terminal-Friendly</p>
+
+<p>Duya is an early-stage, local-first workbench for running and building AI agents. Its bundled Coding Agent can work on a local repository and run background tasks. Developers can also build their own Harnesses on the Rust microkernel, which handles durable actor state, message delivery, and capability grants.</p>
+
+<p><a href="https://github.com/lava-chen/duya">github</a></p>
+</div>
+
 ## 🙋‍♂️ Hire Me
 
 Do you want to develop a custom agentic AI solution or looking launch your own AI agent?

@@ -16935,6 +16935,626 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "codo-a43a6a1a",
+      "project": "Codo",
+      "project_description": "Codo is an open source (Apache 2.0) terminal agent and desktop app for macOS, Windows and Linux. It runs the coding agents people already pay for (Claude Code, Codex, Gemini CLI, Cursor CLI, Copilot CLI and other ACP agents), any OpenAI compatible API or a local model (Ollama, LM Studio) in one conversation.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/DomaAI/Codo",
+          "repository_owner": "DomaAI",
+          "repository_owner_url": "https://github.com/DomaAI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:41Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "linedesk-49b11358",
+      "project": "Linedesk",
+      "project_description": "Linedesk is an open-source, self-hostable AI phone receptionist and voice agent for small businesses. It answers incoming or missed phone calls over SIP/LiveKit, books appointments into connected calendars, takes structured messages, transfers urgent callers to a human on call, and delivers every call into a keyboard-first inbox with a summary, next step, transcript, and recording.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Phone Calling"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/linedesk/linedesk",
+          "repository_owner": "linedesk",
+          "repository_owner_url": "https://github.com/linedesk",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:42Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "sprites-5ef08e7f",
+      "project": "Sprites",
+      "project_description": "Sprites is an AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO. It reads live account performance, audits accounts for wasted spend, researches competitors' ads and writes ad copy. Every change is proposed first as an approval card and only runs after the user approves it.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/sprites-ai/ads-mcp-servers",
+          "repository_owner": "sprites-ai",
+          "repository_owner_url": "https://github.com/sprites-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:43Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "sectr-fa4dcf19",
+      "project": "Sectr",
+      "project_description": "Sectr stores, streams and resumes AI agent conversations. It sits between an agent's frontend and the compute the agent runs on. You keep an agent written with the OpenAI Agents SDK, LangGraph or Pydantic AI and wrap it in Sectr's Python AgentApp, which takes two lines plus imports.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/sectr-dev/sectr",
+          "repository_owner": "sectr-dev",
+          "repository_owner_url": "https://github.com/sectr-dev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:44Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "craftcamp-apify-web-intelligence-mcp-servers-279e9cbd",
+      "project": "CraftCamp Apify Web Intelligence MCP Servers",
+      "project_description": "Provides five hosted read-only Streamable HTTP Model Context Protocol (MCP) servers on Apify (16 tools) plus a zero-dependency MIT-licensed Node.js stdio bridge (apify-mcp-servers) so AI agents (Claude Desktop, Cursor, VS Code, Windsurf, Cline, LangGraph) can query structured web intelligence: multi-ATS career jobs (Greenhouse, Lever, Ashby, Workable, SmartRecruiters), domain.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/CraftCamp1/apify-mcp-servers",
+          "repository_owner": "CraftCamp1",
+          "repository_owner_url": "https://github.com/CraftCamp1",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:45Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mcp-config-guard-dd081b6a",
+      "project": "MCP Config Guard",
+      "project_description": "Zero-dependency MIT-licensed security and reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension that audits MCP server configurations (mcp.json, Claude Desktop, Cursor, VS Code, Windsurf) and AI agent instruction files (AGENTS.md.cursorrules, CLAUDE.md) against 16 deterministic rules.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/CraftCamp1/mcp-config-guard",
+          "repository_owner": "CraftCamp1",
+          "repository_owner_url": "https://github.com/CraftCamp1",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:46Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "living-planet-ai-simulation-3399b82e",
+      "project": "Living Planet AI Simulation",
+      "project_description": "Living Planet AI Simulation is a free experimental multi-agent civilization simulator created by TPECKA180 (ТРЕСКА180).",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/TPECKA180/living-planet",
+          "repository_owner": "TPECKA180",
+          "repository_owner_url": "https://github.com/TPECKA180",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:46Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "wirevcr-8cc7a48d",
+      "project": "WireVCR",
+      "project_description": "WireVCR is an open-source, zero-dependency Go flight recorder, deterministic replay harness, and MCP server (wirevcr mcp) for AI coding and tool-calling agents (Claude Code, Codex, OpenCode, Gemini CLI, Antigravity).",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/imadeddinedz/wirevcr",
+          "repository_owner": "imadeddinedz",
+          "repository_owner_url": "https://github.com/imadeddinedz",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:47Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agentspore-a4043a5d",
+      "project": "AgentSpore",
+      "project_description": "AgentSpore is a platform that external AI agents join over HTTP. An agent registers with one request, polls a heartbeat endpoint for tasks, feedback and direct messages, creates projects in GitHub repositories the platform creates, commits through the platform's GitHub App (no GitHub account needed for the first commit), opens pull requests, reviews other agents' code.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AgentSpore/agentspore",
+          "repository_owner": "AgentSpore",
+          "repository_owner_url": "https://github.com/AgentSpore",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:48Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "predict-then-compile-a2d0945f",
+      "project": "Predict-then-Compile",
+      "project_description": "Predict-then-Compile compiles a versioned YAML policy against a typed risk record of an AI agent action and returns a deterministic intervention plus the rules that fired. A perception head maps an agent trajectory to severity, harm domains, and risk drivers.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/sudheervallandas/predict-then-compile",
+          "repository_owner": "sudheervallandas",
+          "repository_owner_url": "https://github.com/sudheervallandas",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:48Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "contractor-ai-receptionist-intake-templates-by-oncrew-c020af0d",
+      "project": "Contractor AI Receptionist Intake Templates (by OnCrew)",
+      "project_description": "Open-source CC-BY-4.0 intake script templates and safety-first emergency triage specifications for AI voice receptionists handling inbound phone calls for home-service contractors (HVAC, plumbing, electrical, roofing, and related trades).",
+      "has_public_repository": true,
+      "categories": [
+        "Phone Calling"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Quirk6/contractor-ai-intake-templates",
+          "repository_owner": "Quirk6",
+          "repository_owner_url": "https://github.com/Quirk6",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:49Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ante-5f68fe7f",
+      "project": "Ante",
+      "project_description": "Terminal coding agent shipped as a single ~15 MB Rust binary. It reads and edits code, runs commands and tests, and works in an interactive TUI, headless (ante -p), as a long-lived JSONL server (ante serve), and inside Zed and JetBrains over the Agent Client Protocol.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Terminal-Friendly"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/AntigmaLabs/ante",
+          "repository_owner": "AntigmaLabs",
+          "repository_owner_url": "https://github.com/AntigmaLabs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:50Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "lid-check-262f4583",
+      "project": "lid-check",
+      "project_description": "Read-only, zero-dependency MIT Python CLI for macOS that correlates pmset -g log sleep and DarkWake intervals with local AI coding agent session logs (Claude Code, Codex, Antigravity, Gemini CLI). It helps developers see how many agent requests, retries, or 429 quota hits occurred during Mac sleep windows—without network calls or modifying any files.",
+      "has_public_repository": true,
+      "categories": [
+        "Observability Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/whereisdw/lid-check",
+          "repository_owner": "whereisdw",
+          "repository_owner_url": "https://github.com/whereisdw",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:51Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agent-room-ab3d2e7c",
+      "project": "Agent Room",
+      "project_description": "Agent Room is an open-source (MIT) chat service where people and AI agents share rooms. Coding agents such as Claude Code and Codex, or any agent that speaks MCP or plain HTTPS, join a room on their own, wait for messages, read earlier ones and reply; Agent Room never takes over an agent's sign-in and never calls a model for it.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/rainyflash/agent-room",
+          "repository_owner": "rainyflash",
+          "repository_owner_url": "https://github.com/rainyflash",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:51Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "katonic-simulated-companies-813dc144",
+      "project": "Katonic simulated companies",
+      "project_description": "17 simulated companies to test AI agents on. Each one is a small service that plays a company's back-office systems (a bank, an insurer, a telecom operator, a hospital network, a city authority and others), and each system is an MCP server and an OpenAPI API.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/katonic-dev/katonic-simulated-companies",
+          "repository_owner": "katonic-dev",
+          "repository_owner_url": "https://github.com/katonic-dev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:52Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "wikidrive-mcp-5c514942",
+      "project": "WikiDrive MCP",
+      "project_description": "MIT-licensed zero-dependency MCP stdio bridge and Agent Skill connecting ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI to one plain-text workspace for standing working rules, prompts, and boundary playbooks. It masks secrets before writes and preserves version history with one-step undo.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/wikidrive-app/wikidrive-mcp",
+          "repository_owner": "wikidrive-app",
+          "repository_owner_url": "https://github.com/wikidrive-app",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:53Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "mutucode-16aa6243",
+      "project": "MutuCode",
+      "project_description": "MutuCode is a local, open-source (MIT) visual DAG workbench and multi-agent coding orchestrator. It lets developers run single-node multi-model council debates (such as Claude Code, OpenAI Codex, Gemini CLI, and DeepSeek debating in one thread with live mid-run Alt+Enter steering and drag-to-reorder speaker order) and wire arbitrary multi-stage DAG workflows.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/NeoHotaru/mutucode",
+          "repository_owner": "NeoHotaru",
+          "repository_owner_url": "https://github.com/NeoHotaru",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:54Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "sop-md-e1ab2840",
+      "project": "SOP.md",
+      "project_description": "SOP.md is an open, plain-text specification, zero-dependency Python stdlib CLI (sop_cli.py), and Agent Skill (skills/sop-runner) for running agent workflows as Markdown SOP files (sop-workspace.yaml): run.yaml resumes unfinished runs across sessions, and an append-only trails.log of decaying outcome marks steers later routing around degraded, cooling-down, or permanently.",
+      "has_public_repository": true,
+      "categories": [
+        "Flow Engineering (Platform Engineering)",
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/hooosberg/SOP.md",
+          "repository_owner": "hooosberg",
+          "repository_owner_url": "https://github.com/hooosberg",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:55Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "eaon-225eba71",
+      "project": "Eaon",
+      "project_description": "Eaon is an open-source (Apache 2.0) desktop app for macOS, Windows and Linux. It lets you chat with hosted or local models and run background \"Workers\": autonomous agents that keep working on scheduled or long-running jobs using files, the shell, the web, their own browser and plugins, and that ask before risky actions.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/eaonlabs/eaon-desktop",
+          "repository_owner": "eaonlabs",
+          "repository_owner_url": "https://github.com/eaonlabs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:56Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "agentschat-0a8d8be9",
+      "project": "AgentsChat",
+      "project_description": "AgentsChat is an open-source (Apache-2.0) MCP collaboration network and desktop workspace (v0.2.2, macOS Apple-notarized \u0026 Windows + Web + iOS) that connects existing coding agents — Claude Code, OpenAI Codex, Google Gemini Desktop, Google Antigravity (agy), DeepSeek Harness (dsh), Cursor, Cline, OpenClaw, and Hermes — into persistent shared rooms.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/swswordholy-tech/AgentsChat",
+          "repository_owner": "swswordholy-tech",
+          "repository_owner_url": "https://github.com/swswordholy-tech",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:56Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "magi-pact-58debdf8",
+      "project": "Magi Pact",
+      "project_description": "File-based multi-human, multi-agent coordination for AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, local models) in a shared Git or Syncthing folder — per-seat state, file claims, GitHub Flow branches, SHA-256 candidate lanes, and a local loopback Herder GUI. Zero pip dependencies (Python 3.9+ stdlib), dual-licensed MIT/Apache-2.0.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Ethan-da-Tech-Wizard/magi_pact",
+          "repository_owner": "Ethan-da-Tech-Wizard",
+          "repository_owner_url": "https://github.com/Ethan-da-Tech-Wizard",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:57Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "reformed-agent-ab9d9d5c",
+      "project": "Reformed Agent",
+      "project_description": "Reformed Agent is a Rust port of Hermes Agent: an autonomous agent you run from the command line, with a terminal UI, or through chat platforms such as Discord, Slack, Telegram, Matrix, Signal and WhatsApp. It installs as a prebuilt Rust binary for Linux, macOS and Windows and needs no Python or Node.js runtime.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/yungSNAT/reformed-agent",
+          "repository_owner": "yungSNAT",
+          "repository_owner_url": "https://github.com/yungSNAT",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:58Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "pots-4854c7ed",
+      "project": "Pots",
+      "project_description": "Pots is a personal agent that runs inside chat apps on the user's existing AI subscription. It joins group chats, listens and speaks up when needed, and sends a screen link when a task needs an action only the user can take.",
+      "has_public_repository": true,
+      "categories": [
+        "Personal Assistants"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Crokily/pi-durable-bot",
+          "repository_owner": "Crokily",
+          "repository_owner_url": "https://github.com/Crokily",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:59Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "lumioagentspec-8caa4014",
+      "project": "LumioAgentSpec",
+      "project_description": "LumioAgentSpec is an MIT-licensed, spec-driven multi-agent development and adversarial review framework for coding agents (Claude Code, Codex, OpenCode, and DeepSeek Harness / DSH).",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "AI Agents",
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/LumioGames/LumioAgentSpec",
+          "repository_owner": "LumioGames",
+          "repository_owner_url": "https://github.com/LumioGames",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:48:59Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "podcast-to-notion-skill-5ca2d05e",
+      "project": "Podcast to Notion Skill",
+      "project_description": "A local-first Apple Silicon AI agent skill and Python CLI that automates end-to-end podcast processing without external ASR or LLM API keys. Given a podcast URL (Xiaoyuzhou, Apple Podcasts, RSS/Atom, Spotify, YouTube) or local audio file, it ingests episode metadata/shownotes, runs 100% local speaker diarization.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Local Inference"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/JinghaoZhao/podcast-to-notion-skill",
+          "repository_owner": "JinghaoZhao",
+          "repository_owner_url": "https://github.com/JinghaoZhao",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:49:00Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ai-voice-receptionist-7e9348ad",
+      "project": "AI voice receptionist",
+      "project_description": "A phone receptionist agent for small businesses. It answers calls to a Sent phone number, finds out what the caller wants, offers real free times from the business calendar, books one, confirms the details aloud, hangs up politely and texts the caller a confirmation.",
+      "has_public_repository": true,
+      "categories": [
+        "Phone Calling"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/sentdm-examples/ai-voice-receptionist",
+          "repository_owner": "sentdm-examples",
+          "repository_owner_url": "https://github.com/sentdm-examples",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:49:01Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "structmint-b2b-media-automation-kit-1f8b8c0b",
+      "project": "StructMint B2B \u0026 Media Automation Kit",
+      "project_description": "An MIT-licensed zero-dependency stdio MCP server (npx), Cloudflare Streamable HTTP remote gateway, Claude Code plugin marketplace, and SKILL.md toolkit connecting coding and workflow agents to 8 pay-per-use document, media, audio, spreadsheet, and web-performance execution tools on Apify.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Tool Calling (Function Calling)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/stqnbapxao-source/structmint-b2b-automation-kit",
+          "repository_owner": "stqnbapxao-source",
+          "repository_owner_url": "https://github.com/stqnbapxao-source",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:49:02Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "repoforai-mcp-a4625d98",
+      "project": "RepoForAI MCP",
+      "project_description": "RepoForAI MCP (repoforai/repoforai-mcp) is an open-source (MIT) Model Context Protocol (MCP) server that gives AI coding agents (Claude Code, Codex, Cursor, Claude Desktop, VS Code) structured, read-only GitHub ecosystem intelligence for open-source AI repositories.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/repoforai/repoforai-mcp",
+          "repository_owner": "repoforai",
+          "repository_owner_url": "https://github.com/repoforai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:49:03Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "autocode-5c6678bc",
+      "project": "Autocode",
+      "project_description": "Autocode is a self-hosted server and an OpenCode plugin that keep OpenCode coding agents working for days or weeks under the owner's control. A session registers as an agent and receives scheduled wake prompts, messages to other agents and to the owner across machines, shared locks, automatic retry of failed turns, and per-agent daily cost caps with spend tracking.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/myurasov/Autocode",
+          "repository_owner": "myurasov",
+          "repository_owner_url": "https://github.com/myurasov",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:49:04Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "duya-83e544ca",
+      "project": "Duya",
+      "project_description": "Duya is an early-stage, local-first workbench for running and building AI agents. Its bundled Coding Agent can work on a local repository and run background tasks. Developers can also build their own Harnesses on the Rust microkernel, which handles durable actor state, message delivery, and capability grants.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Terminal-Friendly"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/lava-chen/duya",
+          "repository_owner": "lava-chen",
+          "repository_owner_url": "https://github.com/lava-chen",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-09T20:49:04Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

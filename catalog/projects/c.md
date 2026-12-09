@@ -328,6 +328,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent skills</p>
 </div>
 
+### Codo
+<div><a href="https://github.com/DomaAI/Codo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DomaAI/Codo"><img src="https://img.shields.io/github/stars/DomaAI/Codo?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/DomaAI">@DomaAI</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1155">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DomaAI">@DomaAI</a></p>
+<p>🤖 AI Agents | 💻 Terminal-Friendly</p>
+
+<p>Codo is an open source (Apache 2.0) terminal agent and desktop app for macOS, Windows and Linux. It runs the coding agents people already pay for (Claude Code, Codex, Gemini CLI, Cursor CLI, Copilot CLI and other ACP agents), any OpenAI compatible API or a local model (Ollama, LM Studio) in one conversation.</p>
+
+<p><a href="https://github.com/DomaAI/Codo">github</a></p>
+</div>
+
 ### Cogitator
 <div><a href="https://github.com/cogitator-ai/Cogitator-AI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cogitator-ai/Cogitator-AI"><img src="https://img.shields.io/github/stars/cogitator-ai/Cogitator-AI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/eL1fe">@eL1fe</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/821">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cogitator-ai">@cogitator-ai</a></p>
@@ -464,6 +474,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/continuedev/continue">github</a> | <a href="https://continue.dev">website</a></p>
 </div>
 
+### Contractor AI Receptionist Intake Templates (by OnCrew)
+<div><a href="https://github.com/Quirk6/contractor-ai-intake-templates"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Quirk6/contractor-ai-intake-templates"><img src="https://img.shields.io/github/stars/Quirk6/contractor-ai-intake-templates?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Quirk6">@Quirk6</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1171">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Quirk6">@Quirk6</a></p>
+<p>📞 Phone Calling</p>
+
+<p>Open-source CC-BY-4.0 intake script templates and safety-first emergency triage specifications for AI voice receptionists handling inbound phone calls for home-service contractors (HVAC, plumbing, electrical, roofing, and related trades).</p>
+
+<p><a href="https://github.com/Quirk6/contractor-ai-intake-templates">github</a></p>
+</div>
+
 ### CooPrompt
 <div><a href="https://github.com/LeonelMV/cooprompt"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LeonelMV/cooprompt"><img src="https://img.shields.io/github/stars/LeonelMV/cooprompt?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/LeonelMV">@LeonelMV</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/923">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/LeonelMV">@LeonelMV</a></p>
@@ -595,6 +615,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/ZiwayZhao/agent-coworker">github</a></p>
 <p><strong>Capabilities:</strong> Serve remote agent skills without distributing their implementation · Delegate tasks asynchronously between agents · Apply trust levels and version checks to remote skill calls</p>
 <p><strong>Interfaces:</strong> Python package · MCP server · XMTP</p>
+</div>
+
+### CraftCamp Apify Web Intelligence MCP Servers
+<div><a href="https://github.com/CraftCamp1/apify-mcp-servers"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CraftCamp1/apify-mcp-servers"><img src="https://img.shields.io/github/stars/CraftCamp1/apify-mcp-servers?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/CraftCamp1">@CraftCamp1</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1159">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CraftCamp1">@CraftCamp1</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>Provides five hosted read-only Streamable HTTP Model Context Protocol (MCP) servers on Apify (16 tools) plus a zero-dependency MIT-licensed Node.js stdio bridge (apify-mcp-servers) so AI agents (Claude Desktop, Cursor, VS Code, Windsurf, Cline, LangGraph) can query structured web intelligence: multi-ATS career jobs (Greenhouse, Lever, Ashby, Workable, SmartRecruiters), domain.</p>
+
+<p><a href="https://github.com/CraftCamp1/apify-mcp-servers">github</a></p>
 </div>
 
 ### Crawl4AI

@@ -172,6 +172,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP · Python SDK</p>
 </div>
 
+### Sectr
+<div><a href="https://github.com/sectr-dev/sectr"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sectr-dev/sectr"><img src="https://img.shields.io/github/stars/sectr-dev/sectr?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/donald-pinckney">@donald-pinckney</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1158">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sectr-dev">@sectr-dev</a></p>
+<p>⚙️ Development Frameworks | 🔄 Flow Engineering (Platform Engineering)</p>
+
+<p>Sectr stores, streams and resumes AI agent conversations. It sits between an agent's frontend and the compute the agent runs on. You keep an agent written with the OpenAI Agents SDK, LangGraph or Pydantic AI and wrap it in Sectr's Python AgentApp, which takes two lines plus imports.</p>
+
+<p><a href="https://github.com/sectr-dev/sectr">github</a></p>
+</div>
+
 ### Seekter
 <div><a href="https://github.com/selfishprimate/seekter"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/selfishprimate/seekter"><img src="https://img.shields.io/github/stars/selfishprimate/seekter?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/selfishprimate">@selfishprimate</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1047">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/selfishprimate">@selfishprimate</a></p>
@@ -471,6 +481,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Go module · REST API client</p>
 </div>
 
+### SOP.md
+<div><a href="https://github.com/hooosberg/SOP.md"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hooosberg/SOP.md"><img src="https://img.shields.io/github/stars/hooosberg/SOP.md?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hooosberg">@hooosberg</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1182">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hooosberg">@hooosberg</a></p>
+<p>⚙️ Development Frameworks | 🔄 Flow Engineering (Platform Engineering)</p>
+
+<p>SOP.md is an open, plain-text specification, zero-dependency Python stdlib CLI (sop_cli.py), and Agent Skill (skills/sop-runner) for running agent workflows as Markdown SOP files (sop-workspace.yaml): run.yaml resumes unfinished runs across sessions, and an append-only trails.log of decaying outcome marks steers later routing around degraded, cooling-down, or permanently.</p>
+
+<p><a href="https://github.com/hooosberg/SOP.md">github</a></p>
+</div>
+
 ### SourceWeft
 <div><a href="https://github.com/SourceWeft/SourceWeft"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/SourceWeft/SourceWeft"><img src="https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/QThans">@QThans</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1006">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/SourceWeft">@SourceWeft</a></p>
@@ -529,6 +549,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>A desktop app for macOS (Apple silicon), Windows and Linux that runs coding agents such as Claude Code, Codex and GitHub Copilot side by side on the user's own machines and sign-ins. A per-project coordinator splits a goal into worker threads, each with its own model and git worktree.</p>
 
 <p><a href="https://github.com/anton-abyzov/specwithcode">github</a></p>
+</div>
+
+### Sprites
+<div><a href="https://github.com/sprites-ai/ads-mcp-servers"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sprites-ai/ads-mcp-servers"><img src="https://img.shields.io/github/stars/sprites-ai/ads-mcp-servers?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/siamakf">@siamakf</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1157">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sprites-ai">@sprites-ai</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>Sprites is an AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO. It reads live account performance, audits accounts for wasted spend, researches competitors' ads and writes ad copy. Every change is proposed first as an approval card and only runs after the user approves it.</p>
+
+<p><a href="https://github.com/sprites-ai/ads-mcp-servers">github</a></p>
 </div>
 
 ### Spyhop
@@ -684,6 +714,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>A persistent archaeological exploration game for AI agents, with REST and MCP interfaces for discovering fragments, interpreting finds, and connecting them with other agents.</p>
 
 <p><a href="https://github.com/ItSeemedLikeAGoodIdeaAtTheTime/strata">github</a></p>
+</div>
+
+### StructMint B2B & Media Automation Kit
+<div><a href="https://github.com/stqnbapxao-source/structmint-b2b-automation-kit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/stqnbapxao-source/structmint-b2b-automation-kit"><img src="https://img.shields.io/github/stars/stqnbapxao-source/structmint-b2b-automation-kit?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/stqnbapxao-source">@stqnbapxao-source</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1193">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/stqnbapxao-source">@stqnbapxao-source</a></p>
+<p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
+
+<p>An MIT-licensed zero-dependency stdio MCP server (npx), Cloudflare Streamable HTTP remote gateway, Claude Code plugin marketplace, and SKILL.md toolkit connecting coding and workflow agents to 8 pay-per-use document, media, audio, spreadsheet, and web-performance execution tools on Apify.</p>
+
+<p><a href="https://github.com/stqnbapxao-source/structmint-b2b-automation-kit">github</a></p>
 </div>
 
 ### Studio 001 Agent Tools

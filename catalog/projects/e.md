@@ -30,6 +30,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/e2b-dev/E2B">github</a> | <a href="https://github.com/e2b-dev">github profile</a></p>
 </div>
 
+### Eaon
+<div><a href="https://github.com/eaonlabs/eaon-desktop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/eaonlabs/eaon-desktop"><img src="https://img.shields.io/github/stars/eaonlabs/eaon-desktop?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/sanscreates">@sanscreates</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1183">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/eaonlabs">@eaonlabs</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Eaon is an open-source (Apache 2.0) desktop app for macOS, Windows and Linux. It lets you chat with hosted or local models and run background "Workers": autonomous agents that keep working on scheduled or long-running jobs using files, the shell, the web, their own browser and plugins, and that ask before risky actions.</p>
+
+<p><a href="https://github.com/eaonlabs/eaon-desktop">github</a></p>
+</div>
+
 ### EchoOS
 <div><a href="https://github.com/justDance-everybody/EchoOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/justDance-everybody/EchoOS"><img src="https://img.shields.io/github/stars/justDance-everybody/EchoOS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/justDance-everybody">@justDance-everybody</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1032">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/justDance-everybody">@justDance-everybody</a></p>
