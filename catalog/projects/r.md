@@ -31,6 +31,26 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web UI</p>
 </div>
 
+### ramen-agents
+<div><a href="https://github.com/reBuzz-llc/ramen-agents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/reBuzz-llc/ramen-agents"><img src="https://img.shields.io/github/stars/reBuzz-llc/ramen-agents?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/reBuzz-llc">@reBuzz-llc</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1105">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/reBuzz-llc">@reBuzz-llc</a></p>
+<p>🤖 AI Agents</p>
+
+<p>An open-source (Apache-2.0) team of five agents plus a Validator for founders and small agencies. The agents look for local businesses with a gap that can be fixed, such as no website, research the market, price an offer and draft the email. A person reviews each draft and sends it.</p>
+
+<p><a href="https://github.com/reBuzz-llc/ramen-agents">github</a></p>
+</div>
+
+### Ration
+<div><a href="https://github.com/caelum0x/ration"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/caelum0x/ration"><img src="https://img.shields.io/github/stars/caelum0x/ration?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/caelum0x">@caelum0x</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/958">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/caelum0x">@caelum0x</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Ration is an agentic multi-tenant spend controller for AI agents. A platform issues Airwallex cards to customers against expected deposits, and an LLM driven agent decides whether and how much to bridge fund a card when a deposit is late, inside a deterministic rule envelope with reserve floor checks, velocity caps, and tenant scoped idempotency.</p>
+
+<p><a href="https://github.com/caelum0x/ration">github</a></p>
+</div>
+
 ### Raven
 <div><a href="https://github.com/EverMind-AI/Raven"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/EverMind-AI/Raven"><img src="https://img.shields.io/github/stars/EverMind-AI/Raven?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/LivXue">@LivXue</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/635">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/635">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/EverMind-AI">@EverMind-AI</a></p>

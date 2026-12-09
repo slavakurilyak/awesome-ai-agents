@@ -19,6 +19,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+### FactPack
+<div><a href="https://github.com/Horace-Maxwell/factpack"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Horace-Maxwell/factpack"><img src="https://img.shields.io/github/stars/Horace-Maxwell/factpack?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Horace-Maxwell">@Horace-Maxwell</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1116">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Horace-Maxwell">@Horace-Maxwell</a></p>
+<p>🤖 AI Agents</p>
+
+<p>FactPack is a self-hosted agent that reads about 400 sources each night (news sites, AI lab blogs, Hacker News, GitHub, arXiv and markets), picks the stories that matter and sends one short brief each morning to Discord, Telegram, WhatsApp, Feishu/Lark, WeCom or DingTalk.</p>
+
+<p><a href="https://github.com/Horace-Maxwell/factpack">github</a></p>
+</div>
+
 ### Farna Control
 <div><a href="https://github.com/farnalabs/farna-control"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/farnalabs/farna-control"><img src="https://img.shields.io/github/stars/farnalabs/farna-control?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/farnalabs">@farnalabs</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1041">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/farnalabs">@farnalabs</a></p>

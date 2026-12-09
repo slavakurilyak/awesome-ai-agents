@@ -36,6 +36,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [AGiXT](../projects/a.md#agixt) — AGiXT is an advanced AI Automation Platform designed to enhance AI instruction management and task execution across various providers, incorporating features like adaptive memory, smart instruct, and a versatile plugin system to push the boundaries of AI technology towards achieving Artificial General Intelligence (AGI)
 - [Agno](../projects/a.md#agno) — Agno is a model-agnostic framework for building multi-agent systems with memory, knowledge, and reasoning.
 - [AGX](../projects/a.md#agx) — A local workspace for coordinating AI coding agents across tickets, repositories, and pull requests, with project tracking, retained context, and human approval gates.
+- [AI-Driven Dev](../projects/a.md#ai-driven-dev) — AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.
 - [Ailoy](../projects/a.md#ailoy) — An agent SDK that provides isolated virtual machines for running agent tasks and executing code.
 - [AIOS](../projects/a.md#aios) — AIOS by AGI Research is an LLM Agent Operating System which enables an operating system 'with soul' -- an important step towards AGI
 - [AIWG](../projects/a.md#aiwg) — AIWG deploys specialized agents, skills, context, rules, and governed workflows into native project paths across multiple AI coding platforms.

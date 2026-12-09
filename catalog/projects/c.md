@@ -411,6 +411,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI</p>
 </div>
 
+### Content Studio (langchain-ai/design-agent)
+<div><a href="https://github.com/langchain-ai/design-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/design-agent"><img src="https://img.shields.io/github/stars/langchain-ai/design-agent?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/amal-irgashev">@amal-irgashev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1104">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Content Studio is the design agent we run at LangChain, now open source. Anyone on a team mentions it in a Slack thread with a brief and whatever files they have, and it posts finished, on-brand files back to the same thread: social graphics, ads in every size, slide decks, diagrams, charts and launch films.</p>
+
+<p><a href="https://github.com/langchain-ai/design-agent">github</a></p>
+</div>
+
 ### Context7
 <div><a href="https://github.com/upstash/context7"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/upstash/context7"><img src="https://img.shields.io/github/stars/upstash/context7?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/upstash">@upstash</a></p>
@@ -552,6 +562,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>A self-hosted task queue and MCP control plane for coordinating coding agents. It tracks goals, workspaces, and assignments in a local web dashboard.</p>
 
 <p><a href="https://github.com/slashman413/cowork">github</a></p>
+</div>
+
+### CoWork OS
+<div><a href="https://github.com/CoWork-OS/CoWork-OS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CoWork-OS/CoWork-OS"><img src="https://img.shields.io/github/stars/CoWork-OS/CoWork-OS?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AlmarionAI">@AlmarionAI</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1115">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CoWork-OS">@CoWork-OS</a></p>
+<p>👤 Personal Assistants</p>
+
+<p>CoWork OS is a free, open-source (MIT, TypeScript) desktop AI agent for macOS and Windows, with a CLI and headless daemon for Linux. It helps people who want a personal agent that does real work on their own machine: it works with files, the browser and desktop apps, runs scheduled tasks, and keeps memory locally.</p>
+
+<p><a href="https://github.com/CoWork-OS/CoWork-OS">github</a></p>
 </div>
 
 ### CoWorker Protocol

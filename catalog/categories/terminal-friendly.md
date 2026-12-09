@@ -26,6 +26,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [AgentForge Harness](../projects/a.md#agentforge-harness) — A terminal coding-agent harness for studying tool use, agent loops, skills, and persistence. It exposes the runtime so users can inspect its behavior.
 - [AgentTime](../projects/a.md#agenttime) — A local activity ledger that separates coding-agent execution time from time waiting for human review.
 - [AgentTrace](../projects/a.md#agenttrace) — A local-first terminal interface and report generator for reviewing AI coding-agent sessions, usage costs, latency, failures, and run health.
+- [AI-Driven Dev](../projects/a.md#ai-driven-dev) — AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.
 - [Alysis Code](../projects/a.md#alysis-code) — A coding-agent workspace and editor integration that supports interactive coding and delegation to background agents.
 - [ANUS](../projects/a.md#anus) — ANUS is an open-source terminal coding agent that reads code, edits files, runs commands, routes requests to available free models, and retries when a provider is rate-limited.
 - [Apex Verify](../projects/a.md#apex-verify) — A CLI that derives verification checks from coding tasks and records whether changed behavior meets those checks.

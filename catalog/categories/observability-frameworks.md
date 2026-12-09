@@ -21,6 +21,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 - [Agent Express](../projects/a.md#agent-express) — A minimalist TypeScript middleware framework for building AI agents with composable guards, model routing, memory, testing, and observability.
 - [Agent Standup](../projects/a.md#agent-standup) — A desktop and editor view of coding-agent sessions that shows activity, dependencies, and when an agent needs input.
+- [Agent Tree](../projects/a.md#agent-tree) — Agent Tree is a side pane for Claude Code that shows the agents of a session as a live tree. For each sub-agent it shows the current step, context use, tokens and cost, and it lets you stop a running agent, send it a correction, or change the model and effort for new agents.
 - [AgentField](../projects/a.md#agentfield) — An open-source control plane for building and operating AI agents as callable services, with routing, coordination, asynchronous execution, memory, and observability.
 - [AgentTime](../projects/a.md#agenttime) — A local activity ledger that separates coding-agent execution time from time waiting for human review.
 - [AgentTrace](../projects/a.md#agenttrace) — A local-first terminal interface and report generator for reviewing AI coding-agent sessions, usage costs, latency, failures, and run health.

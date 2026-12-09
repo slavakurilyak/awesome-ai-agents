@@ -54,6 +54,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/Muvon/octomind">github</a></p>
 </div>
 
+### Off Grid AI Desktop
+<div><a href="https://github.com/off-grid-ai/OGAD"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/off-grid-ai/OGAD"><img src="https://img.shields.io/github/stars/off-grid-ai/OGAD?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alichherawalla">@alichherawalla</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1085">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/off-grid-ai">@off-grid-ai</a></p>
+<p>💻 Local Inference | 🔌 MCP Servers</p>
+
+<p>A private AI assistant for macOS, Windows and Linux that runs models locally. It chats with local GGUF models, calls MCP tools, searches your files, generates images and video, does Whisper speech-to-text and voice mode, and serves an OpenAI-compatible local API for other apps. No cloud and no account. The core is AGPL-3.0; an optional Pro tier is a one-time payment.</p>
+
+<p><a href="https://github.com/off-grid-ai/OGAD">github</a></p>
+</div>
+
 ### Oh My Hermes
 <div><a href="https://github.com/rlaope/oh-my-hermes"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rlaope/oh-my-hermes"><img src="https://img.shields.io/github/stars/rlaope/oh-my-hermes?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/frirenai">@frirenai</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/830">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rlaope">@rlaope</a></p>
@@ -398,6 +408,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Android app</p>
 </div>
 
+### OpenRadar — live job-market data for agents
+<div><a href="https://github.com/MikhailSagalaev/openradar"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/MikhailSagalaev/openradar"><img src="https://img.shields.io/github/stars/MikhailSagalaev/openradar?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/MikhailSagalaev">@MikhailSagalaev</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1109">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MikhailSagalaev">@MikhailSagalaev</a></p>
+<p>🤖 AI Agents</p>
+
+<p>OpenRadar — an open-source job-market observation network. It ingests vacancies and freelance gigs from Telegram channels, ATS boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workable and 80+ vendors) and freelance platforms, deduplicates and scores them, and serves a live public feed plus a citable market-research report.</p>
+
+<p><a href="https://github.com/MikhailSagalaev/openradar">github</a></p>
+</div>
+
 ### OpenTwins
 <div><a href="https://github.com/Open-Twin/opentwins"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Open-Twin/opentwins"><img src="https://img.shields.io/github/stars/Open-Twin/opentwins?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Open-Twin">@Open-Twin</a></p>
@@ -508,6 +528,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>Orkas is a local-first desktop AI team where a commander coordinates specialist agents and local coding-agent runtimes, with support for user-provided model providers.</p>
 
 <p><a href="https://github.com/Orkas-AI/Orkas">github</a></p>
+</div>
+
+### orno
+<div><a href="https://github.com/DoctorMozg/orno"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DoctorMozg/orno"><img src="https://img.shields.io/github/stars/DoctorMozg/orno?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/DoctorMozg">@DoctorMozg</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1087">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DoctorMozg">@DoctorMozg</a></p>
+<p>🔌 MCP Servers | 🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>orno is a Rust CLI and GitHub Action that runs LLM agent loops under a runtime contract written in YAML. Each agent node gets hard limits on iterations, the tools it may call (builtins, MCP tools, subagents), effects (mutations, network access, allowed and blocked domains), and resources (total tokens, tool calls, subagent depth).</p>
+
+<p><a href="https://github.com/DoctorMozg/orno">github</a></p>
 </div>
 
 ### Outlines

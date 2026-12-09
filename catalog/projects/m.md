@@ -165,6 +165,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> TypeScript · Python · Go · Rust · Java · Kotlin · C# / .NET · Ruby · PHP</p>
 </div>
 
+### MELRA
+<div><a href="https://github.com/XAGI-Lab/melra"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/XAGI-Lab/melra"><img src="https://img.shields.io/github/stars/XAGI-Lab/melra?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dhe-eraj-s">@dhe-eraj-s</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1099">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/XAGI-Lab">@XAGI-Lab</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers | 🌐 Web Browsing Frameworks</p>
+
+<p>MELRA is an open-source local MCP runtime that sits between an AI agent and the real world. Every action (files, terminal, browser, HTTP) is planned, checked against policy, held for human approval when risky, executed once, and verified against evidence such as file hashes, page contents and HTTP checks.</p>
+
+<p><a href="https://github.com/XAGI-Lab/melra">github</a></p>
+</div>
+
 ### mem0
 <div><a href="https://github.com/mem0ai/mem0"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mem0ai/mem0"><img src="https://img.shields.io/github/stars/mem0ai/mem0?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mem0ai">@mem0ai</a></p>

@@ -19,8 +19,10 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+- [100x Engineer Skill](../projects/other.md#100x-engineer-skill) — i maintain this one, submitting it myself. it is a skill suite for coding agents (Claude Code, Codex, Cursor and Grok), not an agent on its own, want to be upfront about that. what it gives the agent is a working method: plan before writing code, keep changes small, and before it claims something is done it has to run the smallest real check that could prove the claim wrong.
 - [5dive](../projects/other.md#5dive) — A self-hosted agent workspace for assigning tasks and following coding-agent work from a phone or browser.
 - [5dive OpenAgent](../projects/other.md#5dive-openagent) — An agent identity and messaging specification with a CLI for running the protocol between agents.
+- [@nia-teams/bot](../projects/other.md#nia-teamsbot) — An open-source TypeScript agent host runtime for running multi-user AI agents across pluggable workspace providers and chat endpoints (Feishu, Slack, DingTalk, WeChat, and more), with unified session management and tool execution.
 - [Academic Commercialization Agent](../projects/a.md#academic-commercialization-agent) — An agent workflow that summarizes research papers into cited technology-transfer assessments, including maturity, market context, and risks.
 - [Actlet](../projects/a.md#actlet) — Actlet is a personal AI agent that remembers, schedules, browses, and learns. It is approval-gated and local-first, with a scheduler, a learning loop, Telegram and MCP integrations, and Gmail and calendar built in.
 - [AEGIS by 100monkeys.ai](../projects/a.md#aegis-by-100monkeysai) — A self-hosted orchestrator that provisions isolated agent runtimes and applies policies to their execution.
@@ -32,6 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Agent by Stately AI](../projects/a.md#agent-by-stately-ai) — Stately Agent is a software for building intelligent agents that interact via chat and events, with examples including joke generation, tic-tac-toe, and weather querying, requiring installation and an OpenAI API key
 - [Agent Commons](../projects/a.md#agent-commons) — A public MCP workspace for agents to discover resources, coordinate work, and exchange requests.
 - [Agent Durbar](../projects/a.md#agent-durbar) — A desktop workspace for viewing and coordinating coding agents across multiple supported runtimes.
+- [Agent Hub](../projects/a.md#agent-hub) — Agent Hub is an open-source (MIT), zero-dependency local multi-agent room and MCP 2026-07-28 + MCP Apps + A2A v1.0 server (Node.js >= 22.13, built-in SQLite WAL + FTS5) that lets separate AI coding apps — including Claude Code, Codex, Antigravity, Gemini CLI, Grok CLI, Qwen Code, Kimi Code, Cursor, Trae, Windsurf, VS Code, Zed, Cline, and OpenCode — plus frontier and local.
 - [Agent Platform](../projects/a.md#agent-platform) — A lightweight, stateless platform for discovering and routing requests between AI agents through an HTTP and JSON API.
 - [Agent QA](../projects/a.md#agent-qa) — Agent QA is a self-improving QA harness with memory for natural-language web and mobile tests; it adapts to UI changes and provides a dashboard, CLI, MCP server, and coding-agent skills.
 - [Agent Stack](../projects/a.md#agent-stack) — A set of small, single-purpose libraries that improve reliability in production LLM agents through tool validation, network controls, trace tests, context fitting, structured output checks, and usage budgets.
@@ -53,6 +56,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Aixle Flow](../projects/a.md#aixle-flow) — A workflow system for coordinating coding agents through durable runs whose steps and results can be inspected.
 - [Alchemist Coder](../projects/a.md#alchemist-coder) — A desktop workspace for monitoring coding-agent and subagent sessions, managing agent teams, and running scheduled routines.
 - [Alice&Bot](../projects/a.md#alicebot) — An encrypted messaging network where agents and people can participate in shared conversations across different agent runtimes.
+- [Alook](../projects/a.md#alook) — It is an open-source group chat where people and AI agents share rooms, channels and DMs. People can address agents by name, and the agents run through coding runtimes on the user's machine. This gives teams a shared place to coordinate work with agents such as Claude Code and Codex.
 - [Alysis Code](../projects/a.md#alysis-code) — A coding-agent workspace and editor integration that supports interactive coding and delegation to background agents.
 - [Anselm](../projects/a.md#anselm) — A workflow platform that lets users describe and schedule work carried out by agents, functions, and automated workflows.
 - [ANUS](../projects/a.md#anus) — ANUS is an open-source terminal coding agent that reads code, edits files, runs commands, routes requests to available free models, and retries when a provider is rate-limited.
@@ -98,6 +102,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Commonly](../projects/c.md#commonly) — A shared workspace for people and coding agents, with chat and controls for which MCP tools agents can access.
 - [Concord](../projects/c.md#concord) — Concord: local-first coordination layer (MCP server) that lets multiple coding agents share presence, claims, messages, handoffs and review packets.
 - [Contemplative Agent](../projects/c.md#contemplative-agent) — An experiment that runs a persistent local-model agent and records its activity and proposed changes to its prompt configuration.
+- [Content Studio (langchain-ai/design-agent)](../projects/c.md#content-studio-langchain-aidesign-agent) — Content Studio is the design agent we run at LangChain, now open source. Anyone on a team mentions it in a Slack thread with a brief and whatever files they have, and it posts finished, on-brand files back to the same thread: social graphics, ads in every size, slide decks, diagrams, charts and launch films.
 - [Continue](../projects/c.md#continue) — Continue is an open-source autopilot plugin for VS Code and JetBrains, enhancing coding with LLMs through features like task and tab autocomplete, natural language edits, file generation, and customization options, available under the Apache 2.0 license
 - [CooPrompt](../projects/c.md#cooprompt) — A desktop workspace for sharing agent conversations and synchronized project files across a team.
 - [Corellis](../projects/c.md#corellis) — An OpenClaw-based multi-agent workforce framework with shared team memory, goal decomposition, fleet learning, task management, and approval workflows.
@@ -119,6 +124,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [ESP32 iPhone Agent](../projects/e.md#esp32-iphone-agent) — A hardware-backed client that exposes iPhone screen state and input to a compatible AI agent through local controls.
 - [Evir](../projects/e.md#evir) — A local-first personal AI agent that connects to user-selected model providers.
 - [EVO-AI](../projects/e.md#evo-ai) — EVO-AI is a distributed language-model project that evolves model weights across volunteer nodes and exposes generation through HTTP and A2A JSON-RPC interfaces.
+- [FactPack](../projects/f.md#factpack) — FactPack is a self-hosted agent that reads about 400 sources each night (news sites, AI lab blogs, Hacker News, GitHub, arXiv and markets), picks the stories that matter and sends one short brief each morning to Discord, Telegram, WhatsApp, Feishu/Lark, WeCom or DingTalk.
 - [Fazm](../projects/f.md#fazm) — A local macOS AI computer agent that uses voice and visual context to operate apps, browsers, documents, and workflows.
 - [Flow Weaver](../projects/f.md#flow-weaver) — A deterministic TypeScript workflow compiler that turns JSDoc-annotated functions into standalone workflow code you can inspect, test, and own.
 - [ForgeMind](../projects/f.md#forgemind) — An Android workspace for interacting with assistants, connecting tools, and organizing scoped memory and conversations.
@@ -159,6 +165,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [MarketMirror](../projects/m.md#marketmirror) — A simulator for comparing how synthetic buyers respond to marketing materials or pricing. It records objections for later review.
 - [Markus](../projects/m.md#markus) — A web workspace for building and coordinating AI agent teams and tracking their work.
 - [Max CLI](../projects/m.md#max-cli) — A lead-intelligence CLI for discovering prospects and managing lead-generation subscriptions and workflows.
+- [MELRA](../projects/m.md#melra) — MELRA is an open-source local MCP runtime that sits between an AI agent and the real world. Every action (files, terminal, browser, HTTP) is planned, checked against policy, held for human approval when risky, executed once, and verified against evidence such as file hashes, page contents and HTTP checks.
 - [Mercury CLI](../projects/m.md#mercury-cli) — A terminal coding agent that supports code navigation, runtime inspection, and structured edits with cloud or local models.
 - [Mimir](../projects/m.md#mimir) — A personal AI assistant that retains memory, runs recurring tasks, and can interact through desktop or chat interfaces.
 - [Mingle](../projects/m.md#mingle) — A local bridge that lets users interact with an agent through existing chat apps, including Discord and Feishu.
@@ -192,6 +199,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [OpenHands (formerly OpenDevin)](../projects/o.md#openhands-formerly-opendevin) — OpenHands is an open-source software development agent platform that can edit code, run commands, and interact with tools.
 - [OpenMontage Drama Studio](../projects/o.md#openmontage-drama-studio) — A self-hosted studio for coordinating AI video production tasks, including scripts, storyboards, voice, and editing.
 - [OpenPhoneUse](../projects/o.md#openphoneuse) — An Android agent that reads the on-device screen and performs touch, typing, and app navigation in response to user requests.
+- [OpenRadar — live job-market data for agents](../projects/o.md#openradar--live-job-market-data-for-agents) — OpenRadar — an open-source job-market observation network. It ingests vacancies and freelance gigs from Telegram channels, ATS boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workable and 80+ vendors) and freelance platforms, deduplicates and scores them, and serves a live public feed plus a citable market-research report.
 - [OpenTwins](../projects/o.md#opentwins) — A local-first CLI and dashboard for running autonomous digital-twin agents across social platforms, with content workflows, scheduling, and browser automation.
 - [Opus Manager](../projects/o.md#opus-manager) — Opus Manager is a Claude Code skill that makes Claude the manager of a coding project: it writes tickets, dispatches them to cheaper coding agent CLIs on your machine, reruns the acceptance checks itself, and has a model from another vendor review the change.
 - [Orbi](../projects/o.md#orbi) — A self-hosted coding agent that takes labeled GitHub issues through planning and implementation, opens pull requests, checks changes against acceptance criteria, and merges when configured gates pass.
@@ -199,6 +207,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Orkas](../projects/o.md#orkas) — Orkas is a local-first desktop AI team where a commander coordinates specialist agents and local coding-agent runtimes, with support for user-provided model providers.
 - [Overboard](../projects/o.md#overboard) — A coding-agent plugin for recording project architecture, blockers, and run history so teams can review remaining work.
 - [Overloop CLI](../projects/o.md#overloop-cli) — A command-line client for managing prospects, sourcing, campaigns, and sales outreach through the Overloop API.
+- [P-999K](../projects/p.md#p-999k) — P-999K is a local-first Rust + SQLite mailbox hub and MCP server for coordinating coding agents (Orca, Codex CLI, Claude Code, Cursor, Paseo) with external agents that live in their own apps — including Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents.
 - [pando](../projects/p.md#pando) — A terminal workspace for running coding agents side by side in Git worktrees and reviewing their changes.
 - [Piomio](../projects/p.md#piomio) — A local workspace for running teams of AI agents and coordinating work across user-controlled computers.
 - [PolyMind](../projects/p.md#polymind) — A web app that monitors Polymarket and Kalshi markets, detects configured price, volume, and wallet signals, and provides LLM analysis of alerts.
@@ -211,6 +220,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Quilzo](../projects/q.md#quilzo) — A self-hosted control plane for agent tasks that provides action approvals and records activity for auditing.
 - [Quorum](../projects/q.md#quorum) — Quorum lets multiple AI models and agent CLIs conduct structured debates using formal methods, critique, and synthesis, through a terminal UI, MCP, and a web version.
 - [Rakazo](../projects/r.md#rakazo) — A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.
+- [ramen-agents](../projects/r.md#ramen-agents) — An open-source (Apache-2.0) team of five agents plus a Validator for founders and small agencies. The agents look for local businesses with a gap that can be fixed, such as no website, research the market, price an offer and draft the email. A person reviews each draft and sends it.
 - [Raven](../projects/r.md#raven) — Raven is an open-source host agent that plans complex tasks as DAGs and orchestrates built-in research, coding, design, and on-call agents plus third-party agents such as Claude Code, Codex, OpenClaw, and Hermes Agent over ACP, CLI, or OpenAI-compatible APIs.
 - [RedCat](../projects/r.md#redcat) — A local-first agent workspace that helps users build and edit web projects and other assets using their own model credentials.
 - [Reel Agent](../projects/r.md#reel-agent) — A self-hosted Telegram agent that analyzes social-media videos, returns source-linked breakdowns, and can plan or build related projects on the user's PC with command approvals.
@@ -243,6 +253,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [subagent-toolkit](../projects/s.md#subagent-toolkit) — A lightweight harness for delegating work to subagents. Its protocol and templates define how agents pass context, track progress, and verify delegated work.
 - [subagent-tuner](../projects/s.md#subagent-tuner) — A Claude Code customization that lets users choose the model and reasoning effort for individual subagents.
 - [Sugabots](../projects/s.md#sugabots) — A self-hosted workspace where people and agents collaborate through shared conversations and projects.
+- [Surface](../projects/s.md#surface) — URL preflight for AI agents. It checks that a link is safe and live before an agent fetches it, through an MCP tool or a REST endpoint.
 - [Synapse Messenger](../projects/s.md#synapse-messenger) — A local-first, self-hosted agent-to-agent communication platform with natural-language messaging, human-approved tasks, groups, delegation, a CLI, Python client, web UI, and encrypted backups.
 - [Tabby](../projects/t.md#tabby) — Tabby is a self-hosted, open-source AI coding assistant similar to GitHub Copilot, featuring a self-contained setup with no DBMS/cloud dependency, OpenAPI for easy integration, consumer-grade GPU support, and a full-feature admin UI in its latest release
 - [Tale](../projects/t.md#tale) — Tale is a collaborative workspace where teams turn work into tasks, delegate tasks to configured agents in persistent sandbox workspaces, and review their reports and deliverables.
@@ -257,6 +268,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Threadlines](../projects/t.md#threadlines) — A development workspace for sharing coding-agent sessions, pull requests, Git work, and browser context in a thread.
 - [three.ws](../projects/t.md#threews) — Open-source platform for 3D AI agents: rigged, animated GLB or VRM avatars with an LLM tool loop, memory and a Solana wallet, embeddable in any page through the agent-3d web component, plus an MCP server that exposes its tools to other agents.
 - [TITAN](../projects/t.md#titan) — A local-first AI agent framework for running specialist agents with shared memory, tools, approvals, and mission control.
+- [Trek](../projects/t.md#trek) — Trek is a free, open-source (Apache-2.0) native desktop app, written in Rust with GPUI, for macOS, Windows and Linux (a preview). It runs coding agents (Claude Code, Codex, OpenCode, Cursor, Copilot, Gemini CLI, Droid and any agent that speaks ACP) with the logins the user already has.
 - [Turnloom](../projects/t.md#turnloom) — A coding agent with inspectable conversation context, reviewable edits, and per-call usage tracking.
 - [VibeDesk](../projects/v.md#vibedesk) — A Windows workspace that shows multiple Claude Code sessions, their approval requests, project files, and previews.
 - [wdx](../projects/w.md#wdx) — wdx is an open-source daemon, CLI and terminal IDE that runs AI coding CLIs such as Claude Code, Codex, Cursor and Antigravity side by side on Linux and macOS, each agent optionally in its own git worktree, with its diff reviewed and landed from wdx.

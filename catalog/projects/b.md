@@ -234,6 +234,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web UI</p>
 </div>
 
+### BrewPage MCP
+<div><a href="https://github.com/kochetkov-ma/brewpage-openapi"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kochetkov-ma/brewpage-openapi"><img src="https://img.shields.io/github/stars/kochetkov-ma/brewpage-openapi?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/kochetkov-ma">@kochetkov-ma</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1093">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kochetkov-ma">@kochetkov-ma</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>An MCP server (brewpage-mcp) that lets AI agents publish what they produce (HTML pages, Markdown, files, multi-file static sites, JSON and key-value data) to BrewPage and get back a shareable HTTPS link, with no sign-up.</p>
+
+<p><a href="https://github.com/kochetkov-ma/brewpage-openapi">github</a></p>
+</div>
+
 ### Brow
 <div><a href="https://github.com/efim0v/brow"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/efim0v/brow"><img src="https://img.shields.io/github/stars/efim0v/brow?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/efim0v">@efim0v</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/765">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/efim0v">@efim0v</a></p>
