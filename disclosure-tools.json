@@ -2,6 +2,7 @@
   "version": 1,
   "custom_tools": [
     "ChatGPT Dot",
+    "Gemini",
     "Gemini CLI",
     "Glinda",
     "Hermes Agent",
@@ -10,6 +11,7 @@
     "Muse Code",
     "Muse Spark",
     "OpenAI Dot",
+    "OpenBot",
     "Qoder",
     "WorkBuddy AI"
   ]
