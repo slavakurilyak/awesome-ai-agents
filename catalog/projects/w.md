@@ -67,6 +67,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Terminal UI</p>
 </div>
 
+### WikiDrive MCP
+<div><a href="https://github.com/wikidrive-app/wikidrive-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/wikidrive-app/wikidrive-mcp"><img src="https://img.shields.io/github/stars/wikidrive-app/wikidrive-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/wikidrive-official">@wikidrive-official</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1177">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/wikidrive-app">@wikidrive-app</a></p>
+<p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
+
+<p>MIT-licensed zero-dependency MCP stdio bridge and Agent Skill connecting ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI to one plain-text workspace for standing working rules, prompts, and boundary playbooks. It masks secrets before writes and preserves version history with one-step undo.</p>
+
+<p><a href="https://github.com/wikidrive-app/wikidrive-mcp">github</a></p>
+</div>
+
 ### WinkTerm
 <div><a href="https://github.com/Cznorth/winkterm"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Cznorth/winkterm"><img src="https://img.shields.io/github/stars/Cznorth/winkterm?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Cznorth">@Cznorth</a></p>
@@ -91,6 +101,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/wippa-studios/wippaAGENT">github</a></p>
 <p><strong>Capabilities:</strong> Install once and point OpenCode's configuration at a primary agent that plans, delegates, and verifies each task · Route every change through audit and review passes, with specialists for research, code, quality, data, docs, and infrastructure · Bound every command the setup runs with timeouts, output caps, and typed failure reasons so verdicts cannot invert on large output</p>
 <p><strong>Interfaces:</strong> CLI · OpenCode</p>
+</div>
+
+### WireVCR
+<div><a href="https://github.com/imadeddinedz/wirevcr"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/imadeddinedz/wirevcr"><img src="https://img.shields.io/github/stars/imadeddinedz/wirevcr?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/imadeddinedz">@imadeddinedz</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1163">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/imadeddinedz">@imadeddinedz</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>WireVCR is an open-source, zero-dependency Go flight recorder, deterministic replay harness, and MCP server (wirevcr mcp) for AI coding and tool-calling agents (Claude Code, Codex, OpenCode, Gemini CLI, Antigravity).</p>
+
+<p><a href="https://github.com/imadeddinedz/wirevcr">github</a></p>
 </div>
 
 ### workkit

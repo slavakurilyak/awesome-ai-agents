@@ -32,6 +32,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Kubernetes Operator · Claw CRD · Go · Docker</p>
 </div>
 
+### Katonic simulated companies
+<div><a href="https://github.com/katonic-dev/katonic-simulated-companies"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/katonic-dev/katonic-simulated-companies"><img src="https://img.shields.io/github/stars/katonic-dev/katonic-simulated-companies?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/premnaraindas">@premnaraindas</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1176">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/katonic-dev">@katonic-dev</a></p>
+<p>📊 Evaluation Frameworks | 🔌 MCP Servers</p>
+
+<p>17 simulated companies to test AI agents on. Each one is a small service that plays a company's back-office systems (a bank, an insurer, a telecom operator, a hospital network, a city authority and others), and each system is an MCP server and an OpenAPI API.</p>
+
+<p><a href="https://github.com/katonic-dev/katonic-simulated-companies">github</a></p>
+</div>
+
 ### KinetAios
 <div><a href="https://github.com/phinn/KinetAios"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/phinn/KinetAios"><img src="https://img.shields.io/github/stars/phinn/KinetAios?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/phinn">@phinn</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/931">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/phinn">@phinn</a></p>

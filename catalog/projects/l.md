@@ -178,6 +178,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> API</p>
 </div>
 
+### lid-check
+<div><a href="https://github.com/whereisdw/lid-check"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/whereisdw/lid-check"><img src="https://img.shields.io/github/stars/whereisdw/lid-check?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/whereisdw">@whereisdw</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1174">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/whereisdw">@whereisdw</a></p>
+<p>👁️ Observability Frameworks</p>
+
+<p>Read-only, zero-dependency MIT Python CLI for macOS that correlates pmset -g log sleep and DarkWake intervals with local AI coding agent session logs (Claude Code, Codex, Antigravity, Gemini CLI). It helps developers see how many agent requests, retries, or 429 quota hits occurred during Mac sleep windows—without network calls or modifying any files.</p>
+
+<p><a href="https://github.com/whereisdw/lid-check">github</a></p>
+</div>
+
 ### life
 <div><a href="https://github.com/mattabate/life-distributable"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mattabate/life-distributable"><img src="https://img.shields.io/github/stars/mattabate/life-distributable?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mattabate">@mattabate</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/842">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mattabate">@mattabate</a></p>
@@ -200,6 +210,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/wanxingai/LightAgent">github</a></p>
 <p><strong>Interfaces:</strong> Python library</p>
+</div>
+
+### Linedesk
+<div><a href="https://github.com/linedesk/linedesk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/linedesk/linedesk"><img src="https://img.shields.io/github/stars/linedesk/linedesk?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/timgutberlet">@timgutberlet</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1156">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/linedesk">@linedesk</a></p>
+<p>🤖 AI Agents | 📞 Phone Calling</p>
+
+<p>Linedesk is an open-source, self-hostable AI phone receptionist and voice agent for small businesses. It answers incoming or missed phone calls over SIP/LiveKit, books appointments into connected calendars, takes structured messages, transfers urgent callers to a human on call, and delivers every call into a keyboard-first inbox with a summary, next step, transcript, and recording.</p>
+
+<p><a href="https://github.com/linedesk/linedesk">github</a></p>
 </div>
 
 ### LiteLLM
@@ -233,6 +253,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>LiveRecall, an open-source alternative to Microsoft's Recall, utilizes semantic search and encryption to capture and retrieve screen snapshots, enabling AI agents to assist creators in researching and augmenting tasks like journaling or blog post creation based on indexed personal activities</p>
 
 <p><a href="https://github.com/VedankPurohit/LiveRecall">github</a></p>
+</div>
+
+### Living Planet AI Simulation
+<div><a href="https://github.com/TPECKA180/living-planet"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TPECKA180/living-planet"><img src="https://img.shields.io/github/stars/TPECKA180/living-planet?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/TPECKA180">@TPECKA180</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1161">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TPECKA180">@TPECKA180</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Living Planet AI Simulation is a free experimental multi-agent civilization simulator created by TPECKA180 (ТРЕСКА180).</p>
+
+<p><a href="https://github.com/TPECKA180/living-planet">github</a></p>
 </div>
 
 ### LlamaIndex Tools
@@ -347,6 +377,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>lucinate is a terminal-native AI chat client for OpenClaw, Hermes Agent, Ollama, and OpenAI-compatible backends, with routines and local skill management.</p>
 
 <p><a href="https://github.com/lucinate-ai/lucinate">github</a></p>
+</div>
+
+### LumioAgentSpec
+<div><a href="https://github.com/LumioGames/LumioAgentSpec"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LumioGames/LumioAgentSpec"><img src="https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Go1c">@Go1c</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1189">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/LumioGames">@LumioGames</a></p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>LumioAgentSpec is an MIT-licensed, spec-driven multi-agent development and adversarial review framework for coding agents (Claude Code, Codex, OpenCode, and DeepSeek Harness / DSH).</p>
+
+<p><a href="https://github.com/LumioGames/LumioAgentSpec">github</a></p>
 </div>
 
 ## 🙋‍♂️ Hire Me

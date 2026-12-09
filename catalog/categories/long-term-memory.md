@@ -62,6 +62,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Tree Ring Memory Framework](../projects/t.md#tree-ring-memory-framework) — Tree Ring Memory is a framework-agnostic, local-first memory lifecycle for AI agents, with SQLite search, deliberate forgetting, audit logs, consolidation, and runtime adapters.
 - [ValorBrain CLI](../projects/v.md#valorbrain-cli) — An open-source CLI and stdio MCP bridge for the hosted ValorBrain memory service, giving coding agents a shared team memory with stable keys, superseded entries, and search.
 - [vidbyte-memory](../projects/v.md#vidbyte-memory) — A template that turns corrections to coding agents into persistent, testable project memory stored in Git.
+- [WikiDrive MCP](../projects/w.md#wikidrive-mcp) — MIT-licensed zero-dependency MCP stdio bridge and Agent Skill connecting ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI to one plain-text workspace for standing working rules, prompts, and boundary playbooks. It masks secrets before writes and preserves version history with one-step undo.
 - [Zep](../projects/z.md#zep) — Zep is a long-term memory service for AI assistants that enhances recall, understanding, and data extraction from chat histories to power personalized AI experiences
 
 ## 🙋‍♂️ Hire Me

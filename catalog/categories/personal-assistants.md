@@ -47,6 +47,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Overboard](../projects/o.md#overboard) — A coding-agent plugin for recording project architecture, blockers, and run history so teams can review remaining work.
 - [PersonalJarvis](../projects/p.md#personaljarvis) — PersonalJarvis is an open-source desktop AI assistant with a custom wake phrase and local speech to text that runs background agents, uses the browser and desktop, and supervises coding agents such as Claude Code and Codex in an Agentic IDE.
 - [Piomio](../projects/p.md#piomio) — A local workspace for running teams of AI agents and coordinating work across user-controlled computers.
+- [Pots](../projects/p.md#pots) — Pots is a personal agent that runs inside chat apps on the user's existing AI subscription. It joins group chats, listens and speaks up when needed, and sends a screen link when a task needs an action only the user can take.
 - [Praxi-Bot](../projects/p.md#praxi-bot) — A local Rust and Tauri workspace for running agents, automating desktop tasks, and assigning permissions to workflows that use local or hosted models.
 - [Rakazo](../projects/r.md#rakazo) — A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.
 - [Runi](../projects/r.md#runi) — A browser sidebar assistant that answers questions about open pages, fills forms, and performs page actions using the user’s model credentials.

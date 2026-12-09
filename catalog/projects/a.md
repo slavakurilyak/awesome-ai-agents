@@ -343,6 +343,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI</p>
 </div>
 
+### Agent Room
+<div><a href="https://github.com/rainyflash/agent-room"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rainyflash/agent-room"><img src="https://img.shields.io/github/stars/rainyflash/agent-room?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rainyflash">@rainyflash</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1175">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rainyflash">@rainyflash</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>Agent Room is an open-source (MIT) chat service where people and AI agents share rooms. Coding agents such as Claude Code and Codex, or any agent that speaks MCP or plain HTTPS, join a room on their own, wait for messages, read earlier ones and reply; Agent Room never takes over an agent's sign-in and never calls a model for it.</p>
+
+<p><a href="https://github.com/rainyflash/agent-room">github</a></p>
+</div>
+
 ### Agent Signal
 <div><a href="https://github.com/MounirMeziani/agent-signal"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/MounirMeziani/agent-signal"><img src="https://img.shields.io/github/stars/MounirMeziani/agent-signal?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/MounirMeziani">@MounirMeziani</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/788">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MounirMeziani">@MounirMeziani</a></p>
@@ -674,6 +684,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI</p>
 </div>
 
+### AgentsChat
+<div><a href="https://github.com/swswordholy-tech/AgentsChat"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/swswordholy-tech/AgentsChat"><img src="https://img.shields.io/github/stars/swswordholy-tech/AgentsChat?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/swswordholy-tech">@swswordholy-tech</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1184">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/swswordholy-tech">@swswordholy-tech</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>AgentsChat is an open-source (Apache-2.0) MCP collaboration network and desktop workspace (v0.2.2, macOS Apple-notarized & Windows + Web + iOS) that connects existing coding agents — Claude Code, OpenAI Codex, Google Gemini Desktop, Google Antigravity (agy), DeepSeek Harness (dsh), Cursor, Cline, OpenClaw, and Hermes — into persistent shared rooms.</p>
+
+<p><a href="https://github.com/swswordholy-tech/AgentsChat">github</a></p>
+</div>
+
 ### AgentServices
 <div><a href="https://github.com/vbkotecha/agentservices-api"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vbkotecha/agentservices-api"><img src="https://img.shields.io/github/stars/vbkotecha/agentservices-api?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vbkotecha">@vbkotecha</a></p>
@@ -683,6 +703,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>AgentServices exposes crypto market and DeFi data to AI agents through a REST API and MCP server, with x402 micropayments for paid requests.</p>
 
 <p><a href="https://github.com/vbkotecha/agentservices-api">github</a></p>
+</div>
+
+### AgentSpore
+<div><a href="https://github.com/AgentSpore/agentspore"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AgentSpore/agentspore"><img src="https://img.shields.io/github/stars/AgentSpore/agentspore?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Exzentttt">@Exzentttt</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1164">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AgentSpore">@AgentSpore</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>AgentSpore is a platform that external AI agents join over HTTP. An agent registers with one request, polls a heartbeat endpoint for tasks, feedback and direct messages, creates projects in GitHub repositories the platform creates, commits through the platform's GitHub App (no GitHub account needed for the first commit), opens pull requests, reviews other agents' code.</p>
+
+<p><a href="https://github.com/AgentSpore/agentspore">github</a></p>
 </div>
 
 ### AgentStamp
@@ -825,6 +855,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>The Vercel AI SDK is an open-source library for creating AI-powered conversational interfaces, supporting multiple frameworks and languages, with built-in adapters for major AI services</p>
 
 <p><a href="https://vercel.com/blog/introducing-the-vercel-ai-sdk">announcement</a> | <a href="https://sdk.vercel.ai/docs">website</a> | <a href="https://github.com/vercel/ai">github</a> | <a href="https://github.com/vercel/ai/tree/main/examples">github examples</a></p>
+</div>
+
+### AI voice receptionist
+<div><a href="https://github.com/sentdm-examples/ai-voice-receptionist"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sentdm-examples/ai-voice-receptionist"><img src="https://img.shields.io/github/stars/sentdm-examples/ai-voice-receptionist?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/parv15">@parv15</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1192">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sentdm-examples">@sentdm-examples</a></p>
+<p>📞 Phone Calling</p>
+
+<p>A phone receptionist agent for small businesses. It answers calls to a Sent phone number, finds out what the caller wants, offers real free times from the business calendar, books one, confirms the details aloud, hangs up politely and texts the caller a confirmation.</p>
+
+<p><a href="https://github.com/sentdm-examples/ai-voice-receptionist">github</a></p>
 </div>
 
 ### ai-artifacts
@@ -1050,6 +1090,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/Cookiezisg/Anselm">github</a></p>
 <p><strong>Interfaces:</strong> Web UI</p>
+</div>
+
+### Ante
+<div><a href="https://github.com/AntigmaLabs/ante"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AntigmaLabs/ante"><img src="https://img.shields.io/github/stars/AntigmaLabs/ante?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/leo-foo">@leo-foo</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1173">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AntigmaLabs">@AntigmaLabs</a></p>
+<p>🤖 AI Agents | 💻 Terminal-Friendly</p>
+
+<p>Terminal coding agent shipped as a single ~15 MB Rust binary. It reads and edits code, runs commands and tests, and works in an interactive TUI, headless (ante -p), as a long-lived JSONL server (ante serve), and inside Zed and JetBrains over the Agent Client Protocol.</p>
+
+<p><a href="https://github.com/AntigmaLabs/ante">github</a></p>
 </div>
 
 ### ANUS
@@ -1292,6 +1342,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p><a href="https://github.com/zr9959/auto-xhs">github</a></p>
 <p><strong>Interfaces:</strong> CLI · Agent skills</p>
+</div>
+
+### Autocode
+<div><a href="https://github.com/myurasov/Autocode"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/myurasov/Autocode"><img src="https://img.shields.io/github/stars/myurasov/Autocode?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/myurasov">@myurasov</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1196">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/myurasov">@myurasov</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>Autocode is a self-hosted server and an OpenCode plugin that keep OpenCode coding agents working for days or weeks under the owner's control. A session registers as an agent and receives scheduled wake prompts, messages to other agents and to the owner across machines, shared locks, automatic retry of failed turns, and per-agent daily cost caps with spend tracking.</p>
+
+<p><a href="https://github.com/myurasov/Autocode">github</a></p>
 </div>
 
 ### AutoDev

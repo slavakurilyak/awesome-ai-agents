@@ -134,6 +134,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Terminal UI · Web UI · CLI · MCP</p>
 </div>
 
+### Reformed Agent
+<div><a href="https://github.com/yungSNAT/reformed-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yungSNAT/reformed-agent"><img src="https://img.shields.io/github/stars/yungSNAT/reformed-agent?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yungSNAT">@yungSNAT</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1187">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/yungSNAT">@yungSNAT</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Reformed Agent is a Rust port of Hermes Agent: an autonomous agent you run from the command line, with a terminal UI, or through chat platforms such as Discord, Slack, Telegram, Matrix, Signal and WhatsApp. It installs as a prebuilt Rust binary for Linux, macOS and Windows and needs no Python or Node.js runtime.</p>
+
+<p><a href="https://github.com/yungSNAT/reformed-agent">github</a></p>
+</div>
+
 ### Remembra
 <div><a href="https://github.com/remembra-ai/remembra"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/remembra-ai/remembra"><img src="https://img.shields.io/github/stars/remembra-ai/remembra?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/remembra-ai">@remembra-ai</a></p>
@@ -145,6 +155,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/remembra-ai/remembra">github</a></p>
 <p><strong>Capabilities:</strong> semantic memory and retrieval · knowledge graph · agent framework integrations</p>
 <p><strong>Interfaces:</strong> API · SDK · MCP</p>
+</div>
+
+### RepoForAI MCP
+<div><a href="https://github.com/repoforai/repoforai-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/repoforai/repoforai-mcp"><img src="https://img.shields.io/github/stars/repoforai/repoforai-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/brysoooooon">@brysoooooon</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1195">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/repoforai">@repoforai</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>RepoForAI MCP (repoforai/repoforai-mcp) is an open-source (MIT) Model Context Protocol (MCP) server that gives AI coding agents (Claude Code, Codex, Cursor, Claude Desktop, VS Code) structured, read-only GitHub ecosystem intelligence for open-source AI repositories.</p>
+
+<p><a href="https://github.com/repoforai/repoforai-mcp">github</a></p>
 </div>
 
 ### Revnu Agent Skills
