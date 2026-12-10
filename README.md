@@ -21,7 +21,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 
 - [🤖 AI Agents](catalog/categories/ai-agents.md) (305)
 - [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (47)
-- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (139)
+- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (138)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (6)
 - [📊 Evaluation Frameworks](catalog/categories/evaluation-frameworks.md) (42)
 - [👁️ Observability Frameworks](catalog/categories/observability-frameworks.md) (25)
@@ -43,7 +43,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [🔄 Flow Engineering (Platform Engineering)](catalog/categories/flow-engineering-platform-engineering.md) (36)
 - [💻 Terminal-Friendly](catalog/categories/terminal-friendly.md) (60)
 - [🤖 Assistants API](catalog/categories/assistants-api.md) (1)
-- [👤 Personal Assistants](catalog/categories/personal-assistants.md) (41)
+- [👤 Personal Assistants](catalog/categories/personal-assistants.md) (40)
 - [🔌 MCP Servers](catalog/categories/mcp-servers.md) (128)
 - [ Function Calling](catalog/categories/function-calling.md) (4)
 
@@ -84,7 +84,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### This Week (7 days)
 
-<p><em>Measured for 223 of 247 eligible projects.</em></p>
+<p><em>Measured for 223 of 246 eligible projects.</em></p>
 <ol>
 <li><a href="https://github.com/usemoss/moss"><strong>Moss</strong></a> - 3,730 stars · 7d +2,545 stars (+214.8%)<br>An open-source semantic search runtime for conversational AI agents, combining vector and keyword retrieval, built-in embeddings, metadata filters, and browser WebAssembly support.</li>
 <li><a href="https://github.com/elie222/rakazo"><strong>Rakazo</strong></a> - 11,554 stars · 7d +670 stars (+6.2%)<br>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</li>
@@ -100,7 +100,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### This Month (30 days)
 
-<p><em>Measured for 1 of 247 eligible projects.</em></p>
+<p><em>Measured for 1 of 246 eligible projects.</em></p>
 <ol>
 <li><a href="https://github.com/TabbyML/tabby"><strong>Tabby</strong></a> - 33,944 stars · 31d +27 stars (+0.1%)<br>Tabby is a self-hosted, open-source AI coding assistant similar to GitHub Copilot, featuring a self-contained setup with no DBMS/cloud dependency, OpenAPI for easy integration, consumer-grade GPU support, and a full-feature admin UI in its latest release</li>
 </ol>

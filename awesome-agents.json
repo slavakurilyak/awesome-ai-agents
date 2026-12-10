@@ -7649,39 +7649,6 @@
       ]
     },
     {
-      "id": "personaljarvis-d9380299",
-      "project": "PersonalJarvis",
-      "project_description": "PersonalJarvis is an open-source desktop AI assistant with a custom wake phrase and local speech to text that runs background agents, uses the browser and desktop, and supervises coding agents such as Claude Code and Codex in an Agentic IDE.",
-      "has_public_repository": true,
-      "categories": [
-        "Personal Assistants"
-      ],
-      "capabilities": [
-        "Answer to a custom wake phrase by voice or chat, with local speech to text",
-        "Run background agents, use the browser and desktop apps, connect MCP servers, keep memory and run scheduled routines",
-        "Run CLI coding agents side by side in terminal panes with Git worktrees, including on remote machines over SSH"
-      ],
-      "interfaces": [
-        "Desktop app",
-        "Voice",
-        "CLI",
-        "MCP"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/PersonalJarvis/PersonalJarvis",
-          "repository_owner": "Dodaios",
-          "repository_owner_url": "https://github.com/Dodaios",
-          "stars": 479,
-          "stars_last_updated": "2026-12-04T06:49:06.91692Z",
-          "repository_checked_at": "2026-12-10T10:08:26.79904Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
-        }
-      ]
-    },
-    {
       "id": "openbot-349a2ca7",
       "project": "OpenBot",
       "project_description": "OpenBot is an open-source self-hosted platform for running a team of persistent AI bots that wake on incoming messages, use shell, HTTP, custom Python and MCP tools, keep long term memory, and pause for human approval.",
@@ -11125,31 +11092,6 @@
           "stars_last_updated": "2026-12-10T10:08:27.232215Z",
           "repository_checked_at": "2026-12-10T10:08:27.232215Z",
           "repository_status": "active"
-        }
-      ]
-    },
-    {
-      "id": "lazybridge-a33879ba",
-      "project": "LazyBridge",
-      "project_description": "A Python library for coordinating Claude Code, Codex, and API-backed models in a shared agent workflow.",
-      "has_public_repository": true,
-      "categories": [
-        "Development Frameworks"
-      ],
-      "interfaces": [
-        "Python library"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/selvaz/LazyBridge",
-          "repository_owner": "selvaz",
-          "repository_owner_url": "https://github.com/selvaz",
-          "stars": 2,
-          "stars_last_updated": "2026-12-04T06:49:30.315121Z",
-          "repository_checked_at": "2026-12-10T10:08:59.207464Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
         }
       ]
     },

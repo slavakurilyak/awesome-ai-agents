@@ -132,18 +132,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP server</p>
 </div>
 
-### LazyBridge
-<div><a href="https://github.com/selvaz/LazyBridge"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/selvaz/LazyBridge"><img src="https://img.shields.io/github/stars/selvaz/LazyBridge?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/selvaz">@selvaz</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/926">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/selvaz">@selvaz</a></p>
-<p>⭐ 2 stars · Growth: today 0 stars (+0.0%)</p>
-<p>⚙️ Development Frameworks</p>
-
-<p>A Python library for coordinating Claude Code, Codex, and API-backed models in a shared agent workflow.</p>
-
-<p><a href="https://github.com/selvaz/LazyBridge">github</a></p>
-<p><strong>Interfaces:</strong> Python library</p>
-</div>
-
 ### LazyMind
 <div><a href="https://github.com/LazyAGI/LazyMind"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LazyAGI/LazyMind"><img src="https://img.shields.io/github/stars/LazyAGI/LazyMind?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/NicoYang1984">@NicoYang1984</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/915">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/LazyAGI">@LazyAGI</a></p>

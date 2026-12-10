@@ -3603,20 +3603,6 @@
       ]
     },
     {
-      "project_id": "lazybridge-a33879ba",
-      "submitted_by": [
-        {
-          "github_id": 32279376,
-          "login": "selvaz",
-          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/926",
-          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1077",
-          "at": "2026-11-05T10:44:52Z",
-          "status": "accepted_submission",
-          "founder_team_claim": true
-        }
-      ]
-    },
-    {
       "project_id": "lazymind-2e4d6297",
       "submitted_by": [
         {
@@ -4981,29 +4967,6 @@
           "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1080",
           "at": "2026-10-24T15:11:45Z",
           "status": "accepted_submission"
-        }
-      ]
-    },
-    {
-      "project_id": "personaljarvis-d9380299",
-      "submitted_by": [
-        {
-          "github_id": 226271791,
-          "login": "rubenluetke10-beep",
-          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/637",
-          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/652",
-          "at": "2026-09-28T18:15:38Z",
-          "status": "accepted_submission",
-          "founder_team_claim": true
-        }
-      ],
-      "maintained_by": [
-        {
-          "github_id": 226271791,
-          "login": "rubenluetke10-beep",
-          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/637",
-          "at": "2026-09-28T18:15:38Z",
-          "status": "self_reported"
         }
       ]
     },
