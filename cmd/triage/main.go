@@ -8,6 +8,7 @@ import (
 	"fmt"
 	"io"
 	"net/http"
+	"net/url"
 	"os"
 	"path/filepath"
 	"regexp"
@@ -21,15 +22,16 @@ import (
 var repoID = regexp.MustCompile(`^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$`)
 
 type candidate struct {
-	Kind      string   `json:"kind"`
-	Number    int      `json:"number"`
-	Title     string   `json:"title"`
-	URL       string   `json:"url"`
-	UpdatedAt string   `json:"updated_at"`
-	Author    string   `json:"author"`
-	AuthorID  int64    `json:"author_id"`
-	Labels    []string `json:"labels"`
-	Body      string   `json:"body"`
+	Kind       string                `json:"kind"`
+	Number     int                   `json:"number"`
+	Title      string                `json:"title"`
+	URL        string                `json:"url"`
+	UpdatedAt  string                `json:"updated_at"`
+	Author     string                `json:"author"`
+	AuthorID   int64                 `json:"author_id"`
+	Labels     []string              `json:"labels"`
+	Body       string                `json:"body"`
+	Disclosure *submissionDisclosure `json:"ai_disclosure,omitempty"`
 }
 
 type triageState struct {
@@ -71,6 +73,10 @@ func fetch(root string) error {
 	if !repoID.MatchString(repository) {
 		return errors.New("GITHUB_REPOSITORY must be owner/repo")
 	}
+	return fetchRepository(root, repository, &http.Client{Timeout: 30 * time.Second}, os.Stdout)
+}
+
+func fetchRepository(root, repository string, client *http.Client, output io.Writer) error {
 	statePath := filepath.Join(root, ".curation-triage-state.json")
 	state := triageState{}
 	if bytes, err := os.ReadFile(statePath); err == nil {
@@ -80,18 +86,33 @@ func fetch(root string) error {
 	} else if !os.IsNotExist(err) {
 		return err
 	}
+	query := url.Values{"state": {"open"}, "per_page": {"100"}, "sort": {"updated"}, "direction": {"asc"}}
+	if state.LastProcessedAt != "" {
+		cursor, err := time.Parse(time.RFC3339, state.LastProcessedAt)
+		if err != nil {
+			return fmt.Errorf("invalid stored triage cursor: %w", err)
+		}
+		state.LastProcessedAt = cursor.UTC().Format(time.RFC3339)
+		query.Set("state", "all")
+		// GitHub's since filter is exclusive. Read the cursor second again
+		// for disclosure capture in case the submission was edited within it.
+		query.Set("since", cursor.Add(-time.Second).UTC().Format(time.RFC3339))
+	}
+
+	var submissions []candidate
 	nextCursor := state.LastProcessedAt
-	client := &http.Client{Timeout: 30 * time.Second}
+	token := projectdata.GitHubToken(root)
 	items := make([]candidate, 0)
 	for page := 1; ; page++ {
-		endpoint := fmt.Sprintf("https://api.github.com/repos/%s/issues?state=open&per_page=100&page=%d", repository, page)
+		query.Set("page", fmt.Sprint(page))
+		endpoint := fmt.Sprintf("https://api.github.com/repos/%s/issues?%s", repository, query.Encode())
 		request, err := http.NewRequest(http.MethodGet, endpoint, nil)
 		if err != nil {
 			return err
 		}
 		request.Header.Set("Accept", "application/vnd.github+json")
 		request.Header.Set("X-GitHub-Api-Version", "2022-11-28")
-		if token := projectdata.GitHubToken(root); token != "" {
+		if token != "" {
 			request.Header.Set("Authorization", "Bearer "+token)
 		}
 		response, err := client.Do(request)
@@ -108,6 +129,7 @@ func fetch(root string) error {
 			Title     string `json:"title"`
 			HTMLURL   string `json:"html_url"`
 			UpdatedAt string `json:"updated_at"`
+			State     string `json:"state"`
 			Body      string `json:"body"`
 			Pull      *any   `json:"pull_request"`
 			User      struct {
@@ -124,7 +146,7 @@ func fetch(root string) error {
 			return err
 		}
 		for _, item := range pageItems {
-			if state.LastProcessedAt != "" && item.UpdatedAt <= state.LastProcessedAt {
+			if state.LastProcessedAt != "" && item.UpdatedAt < state.LastProcessedAt {
 				continue
 			}
 			if item.UpdatedAt > nextCursor {
@@ -138,11 +160,23 @@ func fetch(root string) error {
 			for _, label := range item.Labels {
 				labels = append(labels, label.Name)
 			}
-			items = append(items, candidate{Kind: kind, Number: item.Number, Title: item.Title, URL: item.HTMLURL, UpdatedAt: item.UpdatedAt, Author: item.User.Login, AuthorID: item.User.ID, Labels: labels, Body: item.Body})
+			submission := candidate{
+				Kind: kind, Number: item.Number, Title: item.Title, URL: item.HTMLURL,
+				UpdatedAt: item.UpdatedAt, Author: item.User.Login, AuthorID: item.User.ID, Labels: labels, Body: item.Body,
+			}
+			assessment := assessSubmissionDisclosure(item.Body)
+			submission.Disclosure = &assessment
+			submissions = append(submissions, submission)
+			if item.State == "open" && item.UpdatedAt > state.LastProcessedAt {
+				items = append(items, submission)
+			}
 		}
 		if len(pageItems) < 100 {
 			break
 		}
+	}
+	if err := mergeDisclosureLedger(filepath.Join(root, disclosureLedgerFile), repository, submissions); err != nil {
+		return fmt.Errorf("update disclosure ledger: %w", err)
 	}
 	sort.Slice(items, func(i, j int) bool {
 		if items[i].UpdatedAt == items[j].UpdatedAt {
@@ -150,7 +184,7 @@ func fetch(root string) error {
 		}
 		return items[i].UpdatedAt < items[j].UpdatedAt
 	})
-	return json.NewEncoder(os.Stdout).Encode(map[string]any{
+	return json.NewEncoder(output).Encode(map[string]any{
 		"repository": repository, "previous_cursor": state.LastProcessedAt,
 		"next_cursor": nextCursor, "open_items": items,
 	})

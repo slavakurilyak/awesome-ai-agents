@@ -18,14 +18,14 @@ const disclosureModule = "github.com/chaoss/disclosure@v1.0.1-0.20261111125907-7
 
 func disclosure(root string, args []string) error {
 	if len(args) == 0 {
-		return errors.New("usage: go run ./cmd/triage disclosure {text [login...]|pr-body [login...]|scan BASE..HEAD repo-path [login...]}")
+		return errors.New("usage: go run ./cmd/triage disclosure {text [login...]|issue-body [login...]|pr-body [login...]|scan BASE..HEAD repo-path [login...]}")
 	}
 
 	var scannerArgs []string
 	logins := args[1:]
 	var disputes []string
 	switch args[0] {
-	case "text", "pr-body":
+	case "text", "issue-body", "pr-body":
 		scannerArgs = []string{"text", "--format=json", "--custom-tools=" + filepath.Join(root, "disclosure-tools.json")}
 		if args[0] == "pr-body" {
 			scannerArgs = append(scannerArgs, "--enable-checkbox-detection", "--cb-disclosed-ai=AI was used", "--cb-disclosed-noai=AI was not used")
@@ -37,7 +37,7 @@ func disclosure(root string, args []string) error {
 		scannerArgs = []string{"scan", "--format=json", "--range=" + args[1], "--", args[2]}
 		logins = args[3:]
 	default:
-		return fmt.Errorf("unknown disclosure mode %q; expected text, pr-body, or scan", args[0])
+		return fmt.Errorf("unknown disclosure mode %q; expected text, issue-body, pr-body, or scan", args[0])
 	}
 
 	// Maintainers provide contrary statements after reviewing the author's discussion.
@@ -77,13 +77,13 @@ func disclosure(root string, args []string) error {
 
 	scanner := exec.Command(filepath.Join(installDir, "disclosure"), scannerArgs...)
 	scanner.Stdin = os.Stdin
-	var prBody []byte
-	if args[0] == "pr-body" {
-		prBody, err = io.ReadAll(os.Stdin)
+	var submissionBody []byte
+	if args[0] == "issue-body" || args[0] == "pr-body" {
+		submissionBody, err = io.ReadAll(os.Stdin)
 		if err != nil {
-			return fmt.Errorf("read pull request body: %w", err)
+			return fmt.Errorf("read submission body: %w", err)
 		}
-		scanner.Stdin = bytes.NewReader(prBody)
+		scanner.Stdin = bytes.NewReader(submissionBody)
 	}
 	scanner.Stderr = os.Stderr
 	output, err := scanner.Output()
@@ -100,9 +100,14 @@ func disclosure(root string, args []string) error {
 		museCode:    {},
 		hermesAgent: {},
 	}
+	var declared *submissionDisclosure
 	switch args[0] {
-	case "pr-body":
-		collectPRDisclosures(string(prBody), findings)
+	case "issue-body", "pr-body":
+		assessment := assessSubmissionDisclosure(string(submissionBody))
+		declared = &assessment
+		if args[0] == "pr-body" {
+			collectPRDisclosures(string(submissionBody), findings)
+		}
 	case "scan":
 		if err := collectCommitDisclosures(args[2], output, findings); err != nil {
 			return err
@@ -110,19 +115,21 @@ func disclosure(root string, args []string) error {
 	}
 
 	return json.NewEncoder(os.Stdout).Encode(struct {
-		CHAOSS              json.RawMessage      `json:"chaoss"`
-		OpenAIDotFindings   []agentDisclosure    `json:"openai_dot_findings"`
-		MuseCodeFindings    []agentDisclosure    `json:"muse_code_findings"`
-		HermesAgentFindings []agentDisclosure    `json:"hermes_agent_findings"`
-		MatchedLogins       []string             `json:"matched_logins"`
-		DotLoginAssumptions []dotLoginAssumption `json:"dot_login_assumptions"`
+		SubmissionDisclosure *submissionDisclosure `json:"ai_disclosure,omitempty"`
+		CHAOSS               json.RawMessage       `json:"chaoss"`
+		OpenAIDotFindings    []agentDisclosure     `json:"openai_dot_findings"`
+		MuseCodeFindings     []agentDisclosure     `json:"muse_code_findings"`
+		HermesAgentFindings  []agentDisclosure     `json:"hermes_agent_findings"`
+		MatchedLogins        []string              `json:"matched_logins"`
+		DotLoginAssumptions  []dotLoginAssumption  `json:"dot_login_assumptions"`
 	}{
-		CHAOSS:              output,
-		OpenAIDotFindings:   findings[openAIDot],
-		MuseCodeFindings:    findings[museCode],
-		HermesAgentFindings: findings[hermesAgent],
-		MatchedLogins:       matchedDisclosureLogins(logins),
-		DotLoginAssumptions: dotLoginAssumptions(logins, disputes),
+		SubmissionDisclosure: declared,
+		CHAOSS:               output,
+		OpenAIDotFindings:    findings[openAIDot],
+		MuseCodeFindings:     findings[museCode],
+		HermesAgentFindings:  findings[hermesAgent],
+		MatchedLogins:        matchedDisclosureLogins(logins),
+		DotLoginAssumptions:  dotLoginAssumptions(logins, disputes),
 	})
 }
 

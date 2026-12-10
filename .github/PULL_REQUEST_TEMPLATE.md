@@ -17,12 +17,20 @@ Describe the change and link any related issue.
 
 We ask for AI disclosure so the community can understand how submissions were prepared. Projects are evaluated by the same criteria regardless of whether AI helped prepare the submission.
 
-Select exactly one option. If you used AI to prepare this pull request, list the tools and explain how you used them.
+<!--
+Select exactly one option. If you select "AI was used", list one tool and model
+per line in the format Tool | Model. Use "model not shown" if the tool did not
+display a model. You can add how you used it as a third field.
+
+Use this format:
+<Tool name> | <Model name>
+<Tool name> | model not shown
+-->
 
 - [ ] AI was used
 - [ ] AI was not used
 
-<!-- If you used AI, describe the tools and how you used them here. -->
+<!-- If you used AI, add your tool and model lines here. -->
 
 ## Evidence
 

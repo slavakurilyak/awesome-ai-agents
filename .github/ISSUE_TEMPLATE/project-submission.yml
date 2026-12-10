@@ -67,7 +67,14 @@ body:
     id: ai_disclosure_details
     attributes:
       label: AI disclosure details
-      description: If you used AI, list the tools and explain how you used them to prepare this submission.
+      description: >-
+        Required if you selected "AI was used". List one tool and model per line
+        in the format Tool | Model. Use "model not shown" if the tool did not
+        display a model. You can add how you used it as a third field. Leave this
+        blank if you selected "AI was not used".
+      placeholder: |
+        OpenCode | meta/muse-ember-1.1:free
+        Cursor | model not shown
   - type: input
     id: categories
     attributes:

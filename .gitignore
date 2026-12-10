@@ -4,3 +4,5 @@
 venv
 .curation-triage-state.json
 .env
+submission-disclosures.json.lock
+.submission-disclosures-*

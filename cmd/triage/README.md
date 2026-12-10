@@ -3,16 +3,27 @@
 Use the disclosure command during review of items returned by `go run ./cmd/triage fetch`. Contributors answer the disclosure question in GitHub.
 
 ```sh
+go run ./cmd/triage disclosure issue-body "$submitter_login" < issue-body.md
 go run ./cmd/triage disclosure pr-body "$submitter_login" < pr-body.md
 go run ./cmd/triage disclosure text "$comment_author_login" < comment.md
 go run ./cmd/triage disclosure scan "$base..$head" "$review_repo" "$commit_author_login" "$commit_committer_login"
 ```
 
-- Use `pr-body` for PR descriptions. Use `text` for issue bodies, comments, and PR reviews. Read the issue form's explicit disclosure answer directly. Before accepting a submission, ask the contributor to clarify any missing, conflicting, or incomplete disclosure.
+- Use `issue-body` for issues and `pr-body` for PR descriptions. Both include the explicit answer in `ai_disclosure`. Use `text` for comments and reviews. For each open item with `ai_disclosure.status` set to `needs_follow_up`, review the body and ask the contributor to update the original submission with the answer or details listed in `follow_up`. The command does not post replies.
 - Use `scan` against a local review repository that already contains the required commit metadata. Supply the PR's commit range or the submitted project's relevant default-branch range. Use read-only forge views for candidate evidence and avoid acquiring candidate binaries or using submitted code. Report commit scanning as unverified if the required local metadata is unavailable.
 - Pass forge-provided submitter, author, or committer logins that correspond to the evidence being reviewed. Treat a supplied login ending in `-dot` as an OpenAI Dot contribution unless that author or contributor states otherwise. The wrapper reports this as an assumption based on the login. Check the author’s statements in the submission and discussion, and pass `--dot-author-disputes=LOGIN` alongside the same login if they state otherwise. Report their statement and its source. Record matching logins, explicit disclosures, and CHAOSS findings with the source link and confidence when available. Review the underlying evidence before deciding whether a commit counts toward recent maintenance.
-- The command builds the pinned CHAOSS Disclosure revision in a temporary directory. The text modes load `disclosure-tools.json` from the project root. The JSON output includes the CHAOSS report, matching logins, `dot_login_assumptions` with either `assumed_openai_dot` or `author_disputes`, and separate arrays for OpenAI Dot, Muse Code, and Hermes Agent disclosures. The option applies to the named login in all three modes. The wrapper does not fetch discussion or interpret contrary statements automatically. A scanner error means the evidence is unverified.
+- The command builds the pinned CHAOSS Disclosure revision in a temporary directory. The text modes load `disclosure-tools.json` from the project root. The JSON output includes the CHAOSS report, matching logins, `dot_login_assumptions` with either `assumed_openai_dot` or `author_disputes`, and separate arrays for OpenAI Dot, Muse Code, and Hermes Agent disclosures. The option applies to the named login in all modes. The wrapper does not fetch discussion or interpret contrary statements automatically. A scanner error means the evidence is unverified.
 - `disclosure-tools.json` supplements the CHAOSS built-in tool and model names with custom names missing from the built-in list, including the OpenAI Dot, Muse Code, and Hermes Agent names handled by this wrapper and other agent names appearing in disclosures reviewed for this repository. The CHAOSS statement detector requires a named tool on a line with disclosure wording, so a generic statement such as "drafted with AI assistance" scores zero in the deterministic scan. Read the disclosure answer in the submission directly before asking the contributor for a missing disclosure, including freeform submissions that use bold labels or heading levels other than the issue template.
+
+## Contribution graph data
+
+`go run ./cmd/triage fetch` records observations in the repository-root [`submission-disclosures.json`](../../submission-disclosures.json). Each key is the lowercase repository name followed by `#` and the GitHub submission number. The record includes the kind, GitHub author and account ID, submission URL, last update time, and explicit assessment. An issue and a pull request have independent records even when one accepts the other. The ledger can be versioned to carry observations across checkouts.
+
+Build tool and model edges from records where `ai_disclosure.status` is `complete` and `ai_disclosure.ai_used` is true. Every `tools` entry contains a tool and model from the contributor's body, with an optional description of use. Keep `model not shown` as an unavailable model value. Complete no-AI answers have `ai_used: false`. Incomplete or ambiguous answers, including freeform responses that need manual review, have status `needs_follow_up` and yield no attribution edges. CHAOSS findings and account signals are independent of this ledger.
+
+A fetch with no cursor starts with the open backlog. Incremental fetches also record issues and PRs that GitHub reports as updated since the saved cursor, including submissions closed between polls. The `open_items` output still contains only newly opened or changed open items for review. The ledger stores the latest observed declaration for each submission. If a contributor removes or changes details, the next observation replaces the previous declaration even when the new one needs follow-up. Earlier closed history and intermediate edits between polls are outside the ledger's coverage. Ask contributors to edit the issue or PR body to record clarifications.
+
+## Scanner evidence
 
 These PR statements and Git co-author trailers show what was disclosed. Establishing account identity requires independent evidence.
 

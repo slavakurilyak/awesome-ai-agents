@@ -6,7 +6,14 @@ Thanks for helping people discover useful open-source AI agent projects. Project
 
 We ask for AI disclosure so the community can understand how submissions were prepared. Projects are evaluated by the same criteria regardless of whether AI helped prepare the submission.
 
-Every project submission issue and pull request requires an explicit answer about whether you used AI to prepare the contribution. Select one answer. If you used AI, name the tools and describe how you used them.
+Select one answer when opening an issue or pull request. If you select **AI was used**, give each tool and its model on its own line. List a tool twice if you used two models with it. If the interface did not display the model, enter `model not shown`. You can add a third field describing how you used the tool.
+
+```text
+OpenCode | meta/muse-ember-1.1:free | Drafted the project description
+Cursor | model not shown
+```
+
+If you select **AI was not used**, leave the details blank. For freeform submissions, put the answer and any tool and model lines under an **AI disclosure** heading. If a submission's disclosure is missing, conflicting, or incomplete, the maintainer will ask the contributor to update the submission. The issue and its accepting pull request each disclose the tools used to prepare that specific contribution.
 
 ## Recommend a project
 
