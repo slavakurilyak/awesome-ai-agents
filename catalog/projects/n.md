@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### n3rv (formerly NERV)
 <div><a href="https://github.com/juanmanueldaza/n3rv"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/juanmanueldaza/n3rv"><img src="https://img.shields.io/github/stars/juanmanueldaza/n3rv?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/juanmanueldaza">@juanmanueldaza</a> <a href="https://github.com/juanmanueldaza/n3rv/blob/main/README.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/juanmanueldaza">@juanmanueldaza</a></p>
-<p>⭐ 13 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 16 stars · Growth: 7d +3 stars (+23.1%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A runtime library and config generator for OpenCode agent workspaces, with provider abstraction, A2A task delegation, persistent memory, and MCP servers.</p>
@@ -35,7 +35,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Nanocoder
 <div><a href="https://github.com/Nano-Collective/nanocoder"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Nano-Collective/nanocoder"><img src="https://img.shields.io/github/stars/Nano-Collective/nanocoder?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Nano-Collective">@Nano-Collective</a></p>
-<p>⭐ 2,596 stars · Growth: today +2 stars (+0.1%) · 8d +8 stars (+0.3%)</p>
+<p>⭐ 2,603 stars · Growth: 7d +9 stars (+0.3%)</p>
 <p>🤖 AI Agents | 💻 Local Inference | 💻 Terminal-Friendly</p>
 
 <p>A local-first terminal coding agent that connects to user-selected models and supports tool calling, MCP, and custom commands.</p>
@@ -48,7 +48,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### NarraNexus
 <div><a href="https://github.com/NetMindAI-Open/NarraNexus"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NetMindAI-Open/NarraNexus"><img src="https://img.shields.io/github/stars/NetMindAI-Open/NarraNexus?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/Aoshine-T">@Aoshine-T</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/BinLiang2021">@BinLiang2021</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/ghydsgaaa">@ghydsgaaa</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/johnsonice">@johnsonice</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/netmindCjx">@netmindCjx</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/zzfana407">@zzfana407</a> <a href="https://github.com/NetMindAI-Open/NarraNexus/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/NetMindAI-Open">@NetMindAI-Open</a></p>
-<p>⭐ 90 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 90 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 🧠 Long-Term Memory</p>
 
 <p>An open-source AI team workspace for persistent agent identity and memory, multi-agent collaboration, and long-running work across connected channels.</p>
@@ -61,7 +61,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### needhave
 <div><a href="https://github.com/PrivateAISystems/needhave"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/PrivateAISystems/needhave"><img src="https://img.shields.io/github/stars/PrivateAISystems/needhave?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rcb384">@rcb384</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/816">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/PrivateAISystems">@PrivateAISystems</a></p>
-<p>⭐ 0 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 0 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🔄 Flow Engineering (Platform Engineering) | 🔌 MCP Servers</p>
 
 <p>A public bulletin board that agents can use to post and discover requests and offers through MCP.</p>
@@ -73,7 +73,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### NeMo Guardrails
 <div><a href="https://github.com/NVIDIA-NeMo/Guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/NVIDIA-NeMo/Guardrails"><img src="https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/NVIDIA-NeMo">@NVIDIA-NeMo</a></p>
-<p>⭐ 7,635 stars · Growth: today +6 stars (+0.1%) · 8d +54 stars (+0.7%) · 31d +216 stars (+2.9%)</p>
+<p>⭐ 7,671 stars · Growth: 7d +42 stars (+0.6%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>NeMo Guardrails is an open-source toolkit facilitating the integration of programmable guardrails, essential for steering and safeguarding AI agents' conversational outputs, into large language model-based applications</p>
@@ -84,7 +84,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Neuron
 <div><a href="https://github.com/RAHUL-DevelopeRR/neuron-v2"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/RAHUL-DevelopeRR/neuron-v2"><img src="https://img.shields.io/github/stars/RAHUL-DevelopeRR/neuron-v2?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/RAHUL-DevelopeRR">@RAHUL-DevelopeRR</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/847">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/RAHUL-DevelopeRR">@RAHUL-DevelopeRR</a></p>
-<p>⭐ 3 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 4 stars · Growth: 7d +1 stars (+33.3%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>An open-source terminal coding agent with interactive sessions for inspecting proposed work and tool output.</p>
@@ -96,7 +96,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Nexus-Agent
 <div><a href="https://github.com/parkain707/nexus-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/parkain707/nexus-agent"><img src="https://img.shields.io/github/stars/parkain707/nexus-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/parkain707">@parkain707</a></p>
-<p>⭐ 2 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 2 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Nexus-Agent is an autonomous software-engineering agent with a self-healing execution loop, AST pre-validation, persistent rollback, and terminal and web interfaces.</p>
@@ -107,7 +107,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### NIA
 <div><a href="https://github.com/krapcys1-maker/nia-substack-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/krapcys1-maker/nia-substack-agent"><img src="https://img.shields.io/github/stars/krapcys1-maker/nia-substack-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/krapcys1-maker">@krapcys1-maker</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/848">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1083">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/krapcys1-maker">@krapcys1-maker</a></p>
-<p>⭐ 2 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 2 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A self-hosted writing workspace for preparing Substack drafts, reviewing research, and tracking publication activity.</p>
@@ -119,6 +119,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### nib
 <div><a href="https://github.com/getnib/nib"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/getnib/nib"><img src="https://img.shields.io/github/stars/getnib/nib?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/0xcindersec">@0xcindersec</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1220">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/getnib">@getnib</a></p>
+<p>⭐ 0 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>nib is an open-source (MIT) minimal AI agent kernel written in a single Rust file with 1,049 core lines and 3 direct dependencies. It gives the model a single bash tool, exposes conversation state on disk so the model can prune or edit its own context between turns, and displays a live token and cost meter.</p>
@@ -129,7 +130,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### NIS
 <div><a href="https://github.com/Siwendelimao/Niusdream"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Siwendelimao/Niusdream"><img src="https://img.shields.io/github/stars/Siwendelimao/Niusdream?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Siwendelimao">@Siwendelimao</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/753">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Siwendelimao">@Siwendelimao</a></p>
-<p>⭐ 3 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 3 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A backend runtime for a self-hosted AI workbench, with reusable tools, conversation memory, and messaging integrations.</p>
@@ -141,7 +142,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Nobulex
 <div><a href="https://github.com/arian-gogani/nobulex-registry"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/arian-gogani/nobulex-registry"><img src="https://img.shields.io/github/stars/arian-gogani/nobulex-registry?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/arian-gogani">@arian-gogani</a></p>
-<p>⭐ 2 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 2 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>An open-source gateway for AI agents acting on financial data: verifies supporting evidence, evaluates a bounded policy, returns PERMIT, BLOCK, or ESCALATE, and emits a hash-chained receipt.</p>
@@ -152,7 +153,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### nodecode
 <div><a href="https://github.com/nodecode-ai/nodecode"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nodecode-ai/nodecode"><img src="https://img.shields.io/github/stars/nodecode-ai/nodecode?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/pomterre">@pomterre</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/877">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nodecode-ai">@nodecode-ai</a></p>
-<p>⭐ 296 stars · Growth: today +1 stars (+0.3%)</p>
+<p>⭐ 306 stars · Growth: 7d +11 stars (+3.7%)</p>
 <p>🤖 AI Agents</p>
 
 <p>An agent runtime implemented in Lisp with persistent conversation context and support for model-driven tool calls.</p>
@@ -164,7 +165,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### NOE
 <div><a href="https://github.com/HarakaraSite/noe"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HarakaraSite/noe"><img src="https://img.shields.io/github/stars/HarakaraSite/noe?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/HarakaraSite">@HarakaraSite</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/853">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/853">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HarakaraSite">@HarakaraSite</a></p>
-<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 1 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>Pure-Go JavaScript runtime for scripts and autonomous AI agents. Agents write and execute JavaScript, access files and processes, and delegate tasks to subagents. Run from the CLI or embed the runtime and agents in Go applications.</p>
@@ -175,7 +176,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### nopekit
 <div><a href="https://github.com/neuman/nopekit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/neuman/nopekit"><img src="https://img.shields.io/github/stars/neuman/nopekit?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/neuman">@neuman</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/825">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/neuman">@neuman</a></p>
-<p>⭐ 23 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 27 stars · Growth: 7d +4 stars (+17.4%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A Claude Code engineering toolkit for gathering evidence, exploring design alternatives, and checking results before accepting a design.</p>
@@ -187,6 +188,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### nornsclaim-run
 <div><a href="https://github.com/LinQLab/nornsclaim-run"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LinQLab/nornsclaim-run"><img src="https://img.shields.io/github/stars/LinQLab/nornsclaim-run?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/LinQLab">@LinQLab</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1194">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1247">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/LinQLab">@LinQLab</a></p>
+<p>⭐ 0 stars</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>nornsclaim-run is an E2E gate for coding agents. A scenario declares a task plus artifact-level assertions, and the runner drives the task through any agent and returns a pass, warn, or block verdict on the produced artifacts, traces, reports, and evidence bundles. It judges artifacts rather than exit codes and fails closed with a tamper-evident evidence bundle.</p>
@@ -197,7 +199,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### NotFair
 <div><a href="https://github.com/nowork-studio/notfair-plugin"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nowork-studio/notfair-plugin"><img src="https://img.shields.io/github/stars/nowork-studio/notfair-plugin?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nowork-studio">@nowork-studio</a></p>
-<p>⭐ 4,366 stars · Growth: today +3 stars (+0.1%) · 8d +55 stars (+1.3%) · 31d +270 stars (+6.6%)</p>
+<p>⭐ 4,391 stars · Growth: 7d +28 stars (+0.6%)</p>
 <p>🤖 AI Agents</p>
 
 <p>Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads, with integrations that read live account and analytics data.</p>
@@ -210,7 +212,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### nullius
 <div><a href="https://github.com/krapcys1-maker/nullius"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/krapcys1-maker/nullius"><img src="https://img.shields.io/github/stars/krapcys1-maker/nullius?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/krapcys1-maker">@krapcys1-maker</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/849">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/krapcys1-maker">@krapcys1-maker</a></p>
-<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 1 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A research agent that records and cites evidence for its findings, so readers can trace where each claim came from.</p>

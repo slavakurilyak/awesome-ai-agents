@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### uAgents by Fetch AI
 <div><a href="https://github.com/fetchai/uAgents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/fetchai/uAgents"><img src="https://img.shields.io/github/stars/fetchai/uAgents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/fetchai">@fetchai</a></p>
-<p>⭐ 1,648 stars · Growth: today +1 stars (+0.1%) · 8d +5 stars (+0.3%)</p>
+<p>⭐ 1,649 stars · Growth: 7d +2 stars (+0.1%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>uAgents is a Python library by Fetch AI for creating autonomous AI agents with features like easy creation, blockchain network connectivity, and cryptographic security</p>
@@ -33,7 +33,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### UIZZE
 <div><a href="https://github.com/uizze/uizze"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/uizze/uizze"><img src="https://img.shields.io/github/stars/uizze/uizze?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/uizze">@uizze</a></p>
-<p>⭐ 168 stars · Growth: today +2 stars (+1.2%)</p>
+<p>⭐ 365 stars · Growth: 7d +199 stars (+119.9%)</p>
 <p>🖥️ UI Development</p>
 
 <p>UIZZE provides design skills and a free GitHub Action for coding agents: its skills guide product-specific interface design, and the PR check flags common UI issues in changed source. An optional paid MCP server provides web and iOS design references.</p>
@@ -46,7 +46,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Unified AI System
 <div><a href="https://github.com/happy520ai/unified-ai-system"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/happy520ai/unified-ai-system"><img src="https://img.shields.io/github/stars/happy520ai/unified-ai-system?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/happy520ai">@happy520ai</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/583">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/621">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/happy520ai">@happy520ai</a></p>
-<p>⭐ 11 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 11 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A self-hosted AI gateway and control plane that exposes governed MCP tools, converts OpenAPI services to MCP, and proxies compatible model APIs with virtual-key budgets, caching, and audit.</p>
@@ -59,7 +59,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Upload-Post MCP
 <div><a href="https://github.com/Upload-Post/upload-post-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Upload-Post/upload-post-mcp"><img src="https://img.shields.io/github/stars/Upload-Post/upload-post-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/victorcavero14">@victorcavero14</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/630">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/650">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Upload-Post">@Upload-Post</a></p>
-<p>⭐ 24 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 24 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>Upload-Post MCP is an open-source TypeScript MCP server that lets AI agents publish, schedule and manage social media posts, analytics, comments and messages across many platforms through the Upload-Post API.</p>
@@ -72,7 +72,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Upsonic
 <div><a href="https://github.com/Upsonic/Upsonic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Upsonic/Upsonic"><img src="https://img.shields.io/github/stars/Upsonic/Upsonic?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Upsonic">@Upsonic</a></p>
-<p>⭐ 7,971 stars · Growth: today 0 stars (+0.0%) · 8d +2 stars (+0.0%) · 31d +1 stars (+0.0%)</p>
+<p>⭐ 7,973 stars · Growth: 7d +2 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Upsonic is a Python framework for building autonomous AI agents, with tools for workflows, MCP, and agent evaluation.</p>

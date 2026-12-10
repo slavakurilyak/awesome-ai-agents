@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Landed MCP
 <div><a href="https://github.com/landedjobs/landed-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/landedjobs/landed-mcp"><img src="https://img.shields.io/github/stars/landedjobs/landed-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/landedjobs">@landedjobs</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/981">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/landedjobs">@landedjobs</a></p>
-<p>⭐ 4 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 4 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>An MCP server for finding AI-related jobs and preparing applications and interview materials through Landed.</p>
@@ -34,7 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangChain
 <div><a href="https://github.com/langchain-ai/langchain"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchain"><img src="https://img.shields.io/github/stars/langchain-ai/langchain?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 150,371 stars · Growth: today +34 stars (+0.0%) · 8d +350 stars (+0.2%) · 31d +1,431 stars (+1.0%)</p>
+<p>⭐ 150,606 stars · Growth: 7d +269 stars (+0.2%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangChain is a framework enabling context-aware reasoning applications with integrated libraries, templates, and developer tools</p>
@@ -45,7 +45,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangChain JS
 <div><a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/github/stars/langchain-ai/langchainjs?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 18,381 stars · Growth: today +2 stars (+0.0%) · 8d +9 stars (+0.0%) · 31d +63 stars (+0.3%)</p>
+<p>⭐ 18,393 stars · Growth: 7d +14 stars (+0.1%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangChain JS is a framework for developing applications powered by language models, enabling context-aware and reasoning-based applications through composable tools and off-the-shelf chains, with seamless integration with the LangChain Python package</p>
@@ -56,7 +56,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangChain JS Tools
 <div><a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchainjs"><img src="https://img.shields.io/github/stars/langchain-ai/langchainjs?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 18,381 stars · Growth: today +2 stars (+0.0%) · 8d +9 stars (+0.0%) · 31d +63 stars (+0.3%)</p>
+<p>⭐ 18,393 stars · Growth: 7d +14 stars (+0.1%)</p>
 <p> Function Calling</p>
 
 <p>Langchain features VectorDBQAChain, which integrates LLMs and vector databases into agent tools for enhanced question-answering capabilities by leveraging data ingested into vector stores</p>
@@ -67,7 +67,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangChain Tools
 <div><a href="https://github.com/langchain-ai/langchain/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langchain/"><img src="https://img.shields.io/github/stars/langchain-ai/langchain?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 150,371 stars · Growth: today +34 stars (+0.0%) · 8d +350 stars (+0.2%) · 31d +1,431 stars (+1.0%)</p>
+<p>⭐ 150,606 stars · Growth: 7d +269 stars (+0.2%)</p>
 <p> Function Calling</p>
 
 <p>Langchain integrates various providers like Anthropic, AWS, and OpenAI, and offers tools for components such as LLMs, chat models, and data analysis, supporting functionalities from Alpha Vantage to YouTube</p>
@@ -78,7 +78,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangFuse
 <div><a href="https://github.com/langfuse/langfuse"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langfuse/langfuse"><img src="https://img.shields.io/github/stars/langfuse/langfuse?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langfuse">@langfuse</a></p>
-<p>⭐ 38,198 stars · Growth: today +38 stars (+0.1%) · 8d +319 stars (+0.8%) · 31d +1,253 stars (+3.4%)</p>
+<p>⭐ 38,451 stars · Growth: 7d +291 stars (+0.8%)</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>Langfuse, an open-source LLM engineering platform, offers debugging, prompt management, metrics for LLM apps improvement, and won the #1 Golden Kitty in the AI Infra Category from Product Hunt</p>
@@ -89,7 +89,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangGraph
 <div><a href="https://github.com/langchain-ai/langgraph"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langgraph"><img src="https://img.shields.io/github/stars/langchain-ai/langgraph?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 45,798 stars · Growth: today +37 stars (+0.1%) · 8d +325 stars (+0.7%) · 31d +1,391 stars (+3.1%)</p>
+<p>⭐ 46,081 stars · Growth: 7d +320 stars (+0.7%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangGraph is a Python library facilitating the construction of stateful, multi-actor applications with LLMs, enabling cyclic coordination across multiple computation steps, particularly suited for agent-like behaviors, while also providing streaming support, and various guides and examples for implementation and usage</p>
@@ -100,7 +100,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangGraph.js
 <div><a href="https://github.com/langchain-ai/langgraphjs"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langgraphjs"><img src="https://img.shields.io/github/stars/langchain-ai/langgraphjs?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 3,441 stars · Growth: today +3 stars (+0.1%) · 31d +47 stars (+1.4%)</p>
+<p>⭐ 3,455 stars · Growth: 7d +17 stars (+0.5%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LangGraph.js is a TypeScript and JavaScript library enabling the development of stateful, multi-actor applications with LLMs, featuring capabilities to construct cyclic coordination across multiple computation steps for complex agent-like behaviors, with support for conditional edges and cycles, not limited to DAGs, and extensive documentation with examples on implementation</p>
@@ -111,7 +111,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LangSmith by LangChain
 <div><a href="https://github.com/langchain-ai/langsmith-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/langsmith-python"><img src="https://img.shields.io/github/stars/langchain-ai/langsmith-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 32 stars · Growth: today +2 stars (+6.7%)</p>
+<p>⭐ 34 stars · Growth: 7d +4 stars (+13.3%)</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>LangSmith provides tools for debugging, testing, evaluating, and monitoring LLM applications. Its official Python and JavaScript client SDKs are maintained in separate repositories. The displayed star count is for the Python SDK.</p>
@@ -122,7 +122,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Lantern Works
 <div><a href="https://github.com/connormatthewdouglas/agent-work-stack-deals"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/connormatthewdouglas/agent-work-stack-deals"><img src="https://img.shields.io/github/stars/connormatthewdouglas/agent-work-stack-deals?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/connormatthewdouglas">@connormatthewdouglas</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/990">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/990">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/connormatthewdouglas">@connormatthewdouglas</a></p>
-<p>⭐ 3 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 3 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>Lantern Works is a free MCP server that compares cloud GPU rental prices, reports price changes, and lists deals. The local uvx package is read-only; the hosted endpoint adds optional price watches and alerts. Agents can use the hosted Streamable HTTP endpoint with no API key, or run it locally with uvx lantern-works-deals-mcp.</p>
@@ -133,7 +133,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### LazyBridge
-<div><a href="https://github.com/selvaz/LazyBridge"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/selvaz/LazyBridge"><img src="https://img.shields.io/github/stars/selvaz/LazyBridge?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/selvaz/LazyBridge"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/selvaz/LazyBridge"><img src="https://img.shields.io/github/stars/selvaz/LazyBridge?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/selvaz">@selvaz</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/926">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/selvaz">@selvaz</a></p>
 <p>⭐ 2 stars · Growth: today 0 stars (+0.0%)</p>
 <p>⚙️ Development Frameworks</p>
@@ -147,7 +147,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LazyMind
 <div><a href="https://github.com/LazyAGI/LazyMind"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LazyAGI/LazyMind"><img src="https://img.shields.io/github/stars/LazyAGI/LazyMind?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/NicoYang1984">@NicoYang1984</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/915">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/LazyAGI">@LazyAGI</a></p>
-<p>⭐ 996 stars · Growth: today +19 stars (+1.9%) · 8d +114 stars (+12.9%)</p>
+<p>⭐ 1,063 stars · Growth: 7d +86 stars (+8.8%)</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A runtime for organizing and running reusable AI skills, with a chat interface for inspecting and directing the work.</p>
@@ -159,6 +159,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### leaktap
 <div><a href="https://github.com/vssinghh/leaktap"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vssinghh/leaktap"><img src="https://img.shields.io/github/stars/vssinghh/leaktap?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/vssinghh">@vssinghh</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1131">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vssinghh">@vssinghh</a></p>
+<p>⭐ 5 stars</p>
 <p>🔌 MCP Servers | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Offline MIT-licensed Rust CLI and terminal UI that helps developers secure local AI coding agent setups (Claude Code, Codex CLI, Cursor, Gemini CLI, Windsurf, Cline, Continue, Aider, Antigravity CLI, and local MCP servers).</p>
@@ -169,7 +170,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LedgerGuard
 <div><a href="https://github.com/Val1-IT/Arvanta-Ledgerguard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Val1-IT/Arvanta-Ledgerguard"><img src="https://img.shields.io/github/stars/Val1-IT/Arvanta-Ledgerguard?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Val1-IT">@Val1-IT</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/722">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Val1-IT">@Val1-IT</a></p>
-<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 2 stars · Growth: 7d +1 stars (+100.0%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>A policy layer for agent access to Postgres that logs actions and can require human approval for selected changes.</p>
@@ -181,6 +182,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### lid-check
 <div><a href="https://github.com/whereisdw/lid-check"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/whereisdw/lid-check"><img src="https://img.shields.io/github/stars/whereisdw/lid-check?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/whereisdw">@whereisdw</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1174">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/whereisdw">@whereisdw</a></p>
+<p>⭐ 0 stars</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>Read-only, zero-dependency MIT Python CLI for macOS that correlates pmset -g log sleep and DarkWake intervals with local AI coding agent session logs (Claude Code, Codex, Antigravity, Gemini CLI). It helps developers see how many agent requests, retries, or 429 quota hits occurred during Mac sleep windows—without network calls or modifying any files.</p>
@@ -191,7 +193,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### life
 <div><a href="https://github.com/mattabate/life-distributable"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mattabate/life-distributable"><img src="https://img.shields.io/github/stars/mattabate/life-distributable?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mattabate">@mattabate</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/842">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mattabate">@mattabate</a></p>
-<p>⭐ 489 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 507 stars · Growth: 7d +18 stars (+3.7%)</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A self-hosted personal assistant workspace built around Claude Code, with setup and management tools for running agents on a user’s Mac.</p>
@@ -203,7 +205,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LightAgent
 <div><a href="https://github.com/wanxingai/LightAgent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/wanxingai/LightAgent"><img src="https://img.shields.io/github/stars/wanxingai/LightAgent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/wxai-space">@wxai-space</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/942">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/wanxingai">@wanxingai</a></p>
-<p>⭐ 1,253 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 1,256 stars · Growth: 7d +3 stars (+0.2%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A Python framework for building OpenAI-compatible agents with tools, memory, tracing, and workflows for coordinating multiple agents.</p>
@@ -215,6 +217,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Linedesk
 <div><a href="https://github.com/linedesk/linedesk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/linedesk/linedesk"><img src="https://img.shields.io/github/stars/linedesk/linedesk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/timgutberlet">@timgutberlet</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1156">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/linedesk">@linedesk</a></p>
+<p>⭐ 34 stars</p>
 <p>🤖 AI Agents | 📞 Phone Calling</p>
 
 <p>Linedesk is an open-source, self-hostable AI phone receptionist and voice agent for small businesses. It answers incoming or missed phone calls over SIP/LiveKit, books appointments into connected calendars, takes structured messages, transfers urgent callers to a human on call, and delivers every call into a keyboard-first inbox with a summary, next step, transcript, and recording.</p>
@@ -225,7 +228,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LiteLLM
 <div><a href="https://github.com/BerriAI/litellm"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/BerriAI/litellm"><img src="https://img.shields.io/github/stars/BerriAI/litellm?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/BerriAI">@BerriAI</a></p>
-<p>⭐ 64,460 stars · Growth: today +68 stars (+0.1%) · 8d +544 stars (+0.9%) · 31d +1,836 stars (+2.9%)</p>
+<p>⭐ 64,885 stars · Growth: 7d +493 stars (+0.8%)</p>
 <p>🤖 Assistants API</p>
 
 <p>LiteLLM has added support for the OpenAI Assistants API, enabling seamless integration of stateful operations and automatic RAG pipelines into existing chatbots</p>
@@ -236,7 +239,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LiveKit Agents
 <div><a href="https://github.com/livekit/agents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/livekit/agents"><img src="https://img.shields.io/github/stars/livekit/agents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/livekit">@livekit</a></p>
-<p>⭐ 15,467 stars · Growth: today +14 stars (+0.1%) · 8d +121 stars (+0.8%) · 31d +397 stars (+2.6%)</p>
+<p>⭐ 15,544 stars · Growth: 7d +91 stars (+0.6%)</p>
 <p>⚡ Real-Time</p>
 
 <p>An open-source framework for building real-time, programmable participants that run on servers, enabling easy integration with LiveKit WebRTC sessions for processing or generating audio, video, and data streams</p>
@@ -247,7 +250,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LiveRecall
 <div><a href="https://github.com/VedankPurohit/LiveRecall"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VedankPurohit/LiveRecall"><img src="https://img.shields.io/github/stars/VedankPurohit/LiveRecall?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VedankPurohit">@VedankPurohit</a></p>
-<p>⭐ 167 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 167 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>👤 Personal Assistants</p>
 
 <p>LiveRecall, an open-source alternative to Microsoft's Recall, utilizes semantic search and encryption to capture and retrieve screen snapshots, enabling AI agents to assist creators in researching and augmenting tasks like journaling or blog post creation based on indexed personal activities</p>
@@ -258,6 +261,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Living Planet AI Simulation
 <div><a href="https://github.com/TPECKA180/living-planet"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TPECKA180/living-planet"><img src="https://img.shields.io/github/stars/TPECKA180/living-planet?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/TPECKA180">@TPECKA180</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1161">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TPECKA180">@TPECKA180</a></p>
+<p>⭐ 8 stars</p>
 <p>🤖 AI Agents</p>
 
 <p>Living Planet AI Simulation is a free experimental multi-agent civilization simulator created by TPECKA180 (ТРЕСКА180).</p>
@@ -268,7 +272,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LlamaIndex Tools
 <div><a href="https://github.com/run-llama/llama_index"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/run-llama/llama_index"><img src="https://img.shields.io/github/stars/run-llama/llama_index?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/run-llama">@run-llama</a></p>
-<p>⭐ 53,132 stars · Growth: today +14 stars (+0.0%) · 8d +115 stars (+0.2%) · 31d +337 stars (+0.6%)</p>
+<p>⭐ 53,203 stars · Growth: 7d +85 stars (+0.2%)</p>
 <p> Function Calling</p>
 
 <p>LlamaIndex offers a variety of tools for building data agents, with top downloads including IonicShoppingToolSpec, OpenAPIToolSpec, WikipediaToolSpec, GmailToolSpec, and GoogleCalendarToolSpec, enabling seamless integration with user-defined functions, query engines, and third-party services</p>
@@ -279,6 +283,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### llm-api-purity-check
 <div><a href="https://github.com/yiios/llm-api-purity-check"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yiios/llm-api-purity-check"><img src="https://img.shields.io/github/stars/yiios/llm-api-purity-check?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yiios">@yiios</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1130">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/yiios">@yiios</a></p>
+<p>⭐ 2 stars</p>
 <p>📊 Evaluation Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Open-source (MIT), zero-dependency Node.js 18+ CLI and cross-platform Agent Skill (aiapipk-check) that lets coding agents (Claude Code, Codex CLI, Cursor, Gemini CLI, Antigravity) and developers audit third-party LLM API proxies, gateways, and relays locally before routing production or agent sessions through them.</p>
@@ -289,7 +294,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LLMSlim
 <div><a href="https://github.com/Thanatos9404/llmslim"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Thanatos9404/llmslim"><img src="https://img.shields.io/github/stars/Thanatos9404/llmslim?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Thanatos9404">@Thanatos9404</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/819">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Thanatos9404">@Thanatos9404</a></p>
-<p>⭐ 27 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 27 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
 
 <p>A local context and memory toolkit that lets agents store and retrieve memory through an MCP server and Claude Code plugin.</p>
@@ -301,7 +306,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LobbyStack
 <div><a href="https://github.com/lobbystack/lobbystack"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lobbystack/lobbystack"><img src="https://img.shields.io/github/stars/lobbystack/lobbystack?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lobbystack">@lobbystack</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/961">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lobbystack">@lobbystack</a></p>
-<p>⭐ 75 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 86 stars · Growth: 7d +11 stars (+14.7%)</p>
 <p>📞 Phone Calling | ⚡ Real-Time</p>
 
 <p>An AI receptionist that handles calls, messages, and appointment workflows and provides recordings or transcripts for review.</p>
@@ -313,7 +318,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Lobe Chat
 <div><a href="https://github.com/lobehub/lobehub"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lobehub/lobehub"><img src="https://img.shields.io/github/stars/lobehub/lobehub?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/arvinxx">@arvinxx</a> <a href="https://github.com/lobehub/lobehub/blob/canary/README.md">evidence</a>, <a href="https://github.com/canisminor1990">@canisminor1990</a> <a href="https://github.com/lobehub/lobehub/blob/canary/README.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/lobehub">@lobehub</a></p>
-<p>⭐ 86,419 stars · Growth: today +23 stars (+0.0%) · 8d +240 stars (+0.3%) · 31d +2,653 stars (+3.2%)</p>
+<p>⭐ 86,574 stars · Growth: 7d +178 stars (+0.2%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Lobe Chat is an open-source UI framework for building ChatGPT/LLM-based chat applications, featuring modern design, speech synthesis, multi-modal support, extensible plugins, and free one-click deployment for various AI agents</p>
@@ -324,7 +329,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Local Agent
 <div><a href="https://github.com/nicedreamzapp/browser-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nicedreamzapp/browser-agent"><img src="https://img.shields.io/github/stars/nicedreamzapp/browser-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nicedreamzapp">@nicedreamzapp</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/778">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nicedreamzapp">@nicedreamzapp</a></p>
-<p>⭐ 30 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 30 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 💻 Local Inference | 🔧 Tool Calling (Function Calling) | 🌐 Web Browsing Frameworks</p>
 
 <p>A browser agent for Apple Silicon that uses a local model to interact with page content and browser controls.</p>
@@ -336,7 +341,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LocalGPT
 <div><a href="https://github.com/PromtEngineer/localGPT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/PromtEngineer/localGPT"><img src="https://img.shields.io/github/stars/PromtEngineer/localGPT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/PromtEngineer">@PromtEngineer</a></p>
-<p>⭐ 22,183 stars · Growth: today -1 stars (-0.0%) · 8d -8 stars (-0.0%) · 31d -19 stars (-0.1%)</p>
+<p>⭐ 22,187 stars · Growth: 7d +3 stars (+0.0%)</p>
 <p>💻 Local Inference</p>
 
 <p>LocalGPT is an open-source project for secure, private interactions with documents locally, featuring comprehensive model support, embeddings, API for RAG applications, and GUI options, with a focus on privacy and local data processing</p>
@@ -347,7 +352,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LoopGPT
 <div><a href="https://github.com/farizrahman4u/loopgpt"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/farizrahman4u/loopgpt"><img src="https://img.shields.io/github/stars/farizrahman4u/loopgpt?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vitalops">@vitalops</a></p>
-<p>⭐ 1,452 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 1,453 stars · Growth: 7d +1 stars (+0.1%)</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>LoopGPT is a modular auto-GPT framework with features such as a 'Plug N Play' API, GPT 3.5 compatibility, minimal prompt overhead, human-in-the-loop capability, and full state serialization, facilitating easy installation and usage through Python code, CLI, or Docker, with the ability to add custom tools and course correction, along with saving and loading agent state, requiring Python 3.8+ and an OpenAI API Key, and optional setup for Google search support</p>
@@ -358,7 +363,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LoopTroop
 <div><a href="https://github.com/looptroop-ai/LoopTroop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/looptroop-ai/LoopTroop"><img src="https://img.shields.io/github/stars/looptroop-ai/LoopTroop?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/looptroop-ai">@looptroop-ai</a></p>
-<p>⭐ 183 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 186 stars · Growth: 7d +3 stars (+1.6%)</p>
 <p>🤖 AI Agents</p>
 
 <p>LoopTroop is a local AI coding orchestrator that plans work with an LLM council, runs tasks in isolated Git worktrees, and retries failures with fresh context.</p>
@@ -371,7 +376,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### lucinate
 <div><a href="https://github.com/lucinate-ai/lucinate"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lucinate-ai/lucinate"><img src="https://img.shields.io/github/stars/lucinate-ai/lucinate?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lucinate-ai">@lucinate-ai</a></p>
-<p>⭐ 14 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⭐ 14 stars · Growth: 7d 0 stars (+0.0%)</p>
 <p>💻 Terminal-Friendly</p>
 
 <p>lucinate is a terminal-native AI chat client for OpenClaw, Hermes Agent, Ollama, and OpenAI-compatible backends, with routines and local skill management.</p>
@@ -382,6 +387,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### LumioAgentSpec
 <div><a href="https://github.com/LumioGames/LumioAgentSpec"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LumioGames/LumioAgentSpec"><img src="https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Go1c">@Go1c</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1189">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/LumioGames">@LumioGames</a></p>
+<p>⭐ 17 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>LumioAgentSpec is an MIT-licensed, spec-driven multi-agent development and adversarial review framework for coding agents (Claude Code, Codex, OpenCode, and DeepSeek Harness / DSH).</p>
