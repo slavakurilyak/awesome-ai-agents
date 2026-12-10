@@ -143,3 +143,23 @@ func TestPRTemplateInstructionsAreNotDisclosures(t *testing.T) {
 		})
 	}
 }
+
+func TestSeparateHarnessAndModel(t *testing.T) {
+	const choice = "### AI disclosure\nAI was used\n"
+	const model = "meta/muse-ember-1.1:free"
+	for _, details := range []string{
+		"### AI disclosure harness\nOpenCode CLI\n### AI disclosure model\n" + model + "\n### AI disclosure details\n",
+		"Harness: OpenCode CLI\nModel: " + model + "\n",
+	} {
+		got := assessSubmissionDisclosure(choice + details + "Harness: Cursor\nModel: model not shown\nUse: reviewed changes")
+		want := []declaredToolUse{{Tool: "OpenCode CLI", Model: model}, {Tool: "Cursor", Model: modelNotShown, Use: "reviewed changes"}}
+		if got.Status != disclosureComplete || !reflect.DeepEqual(got.Tools, want) {
+			t.Fatalf("unexpected disclosure: %+v", got)
+		}
+	}
+	for _, details := range []string{"Harness: Cursor", "Model: model not shown", "Harness: Cursor\nHarness: OpenCode\nModel: example", "### AI disclosure harness\n_No response_\n### AI disclosure model\nexample"} {
+		if got := assessSubmissionDisclosure(choice + details); got.Status != disclosurePending || len(got.Tools) != 0 {
+			t.Fatalf("unpaired values accepted: %+v", got)
+		}
+	}
+}

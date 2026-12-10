@@ -63,18 +63,26 @@ body:
         - AI was not used
     validations:
       required: true
+  - type: input
+    id: ai_disclosure_harness
+    attributes:
+      label: AI disclosure harness
+      description: If you used AI, name the app or command-line tool you used.
+      placeholder: OpenCode CLI
+  - type: input
+    id: ai_disclosure_model
+    attributes:
+      label: AI disclosure model
+      description: Copy the model name or ID shown in that harness. Enter "model not shown" if none was displayed.
+      placeholder: DeepSeek V4.1 Flash
   - type: textarea
     id: ai_disclosure_details
     attributes:
       label: AI disclosure details
-      description: >-
-        Required if you selected "AI was used". List one tool and model per line
-        in the format Tool | Model. Use "model not shown" if the tool did not
-        display a model. You can add how you used it as a third field. Leave this
-        blank if you selected "AI was not used".
+      description: If you used more harness and model combinations, add a Harness line and a Model line for each. You can describe their use on a Use line.
       placeholder: |
-        OpenCode | meta/muse-ember-1.1:free
-        Cursor | model not shown
+        Harness: Codex macOS app
+        Model: GPT-6.2 Astra Medium
   - type: input
     id: categories
     attributes:

@@ -14,7 +14,7 @@ const (
 )
 
 var (
-	disclosureHeading = regexp.MustCompile(`(?i)^(?:#{1,6}\s+)?(?:\*\*|__)?AI disclosure( details| \(required\))?(?:\*\*|__)?\s*:?(?:\*\*|__)?(?:\s+(.*))?$`)
+	disclosureHeading = regexp.MustCompile(`(?i)^(?:#{1,6}\s+)?(?:\*\*|__)?AI disclosure( harness| model| details| \(required\))?(?:\*\*|__)?\s*:?(?:\*\*|__)?(?:\s+(.*))?$`)
 	markdownHeading   = regexp.MustCompile(`^#{1,6}\s+`)
 	disclosureChoice  = regexp.MustCompile(`(?i)^(?:(?:[-*+]\s+)?\[([ x])\]\s+)?(AI was (?:not )?used)[.!]?$`)
 	disclosureBullet  = regexp.MustCompile(`^[-*+]\s+`)
@@ -42,8 +42,8 @@ func assessSubmissionDisclosure(body string) submissionDisclosure {
 	for _, line := range visibleMarkdownLines(body) {
 		if match := disclosureHeading.FindStringSubmatch(line); match != nil {
 			section = "choice"
-			if strings.EqualFold(match[1], " details") {
-				section = "details"
+			if field := strings.TrimSpace(strings.ToLower(match[1])); field == "details" || field == "harness" || field == "model" {
+				section = field
 			}
 			line = strings.TrimSpace(match[2])
 		} else if markdownHeading.MatchString(line) {
@@ -57,6 +57,9 @@ func assessSubmissionDisclosure(body string) submissionDisclosure {
 				choices = append(choices, strings.EqualFold(match[2], "AI was used"))
 			}
 			continue
+		}
+		if section == "harness" || section == "model" {
+			line = section + ": " + line
 		}
 		rows = append(rows, line)
 	}
@@ -85,10 +88,12 @@ func assessSubmissionDisclosure(body string) submissionDisclosure {
 	}
 
 	var tools []declaredToolUse
-	for i, row := range rows {
-		tool, ok := parseToolUse(row)
+	for i := 0; i < len(rows); i++ {
+		lineNumber := i + 1
+		tool, consumed, ok := readToolUse(rows[i:])
+		i += consumed - 1
 		if !ok {
-			result.FollowUp = append(result.FollowUp, fmt.Sprintf("Give disclosure detail line %d a tool and a model (or model not shown).", i+1))
+			result.FollowUp = append(result.FollowUp, fmt.Sprintf("Give disclosure detail line %d a Harness and matching Model (or model not shown).", lineNumber))
 			continue
 		}
 		if !slices.Contains(tools, tool) {
@@ -102,6 +107,37 @@ func assessSubmissionDisclosure(body string) submissionDisclosure {
 	return result
 }
 
+// readToolUse consumes one labeled pair or a legacy pipe-delimited row.
+func readToolUse(rows []string) (declaredToolUse, int, bool) {
+	harness, labeled := disclosureField(rows[0], "Harness")
+	if !labeled {
+		for _, label := range []string{"Model", "Use"} {
+			if _, orphan := disclosureField(rows[0], label); orphan {
+				return declaredToolUse{}, 1, false
+			}
+		}
+		tool, ok := parseToolUse(rows[0])
+		return tool, 1, ok
+	}
+	if len(rows) < 2 {
+		return declaredToolUse{}, 1, false
+	}
+	model, paired := disclosureField(rows[1], "Model")
+	if !paired {
+		return declaredToolUse{}, 1, false
+	}
+	var use string
+	consumed := 2
+	if len(rows) > 2 {
+		if description, present := disclosureField(rows[2], "Use"); present {
+			use = description
+			consumed++
+		}
+	}
+	tool, ok := validatedToolUse(harness, model, use)
+	return tool, consumed, ok
+}
+
 func parseToolUse(row string) (declaredToolUse, bool) {
 	row = disclosureBullet.ReplaceAllString(row, "")
 	if strings.HasPrefix(strings.ToLower(row), "prepared with ") {
@@ -111,23 +147,30 @@ func parseToolUse(row string) (declaredToolUse, bool) {
 	if len(parts) < 2 {
 		return declaredToolUse{}, false
 	}
-	for i := range parts {
-		parts[i] = strings.TrimSpace(strings.Trim(strings.TrimSpace(parts[i]), "`"))
-		if i < 2 && missingDetail(parts[i]) {
-			return declaredToolUse{}, false
-		}
+	var use string
+	if len(parts) == 3 {
+		use = parts[2]
 	}
-	if strings.EqualFold(parts[1], modelNotShown) {
-		parts[1] = modelNotShown
+	return validatedToolUse(parts[0], parts[1], use)
+}
+
+func disclosureField(row, label string) (string, bool) {
+	key, value, found := strings.Cut(disclosureBullet.ReplaceAllString(row, ""), ":")
+	return strings.TrimSpace(value), found && strings.EqualFold(strings.TrimSpace(key), label)
+}
+
+func validatedToolUse(harness, model, use string) (declaredToolUse, bool) {
+	clean := func(value string) string {
+		return strings.TrimSpace(strings.Trim(strings.TrimSpace(value), "`"))
 	}
-	if strings.EqualFold(parts[0], modelNotShown) {
+	harness, model = clean(harness), clean(model)
+	if missingDetail(harness) || missingDetail(model) || strings.EqualFold(harness, modelNotShown) {
 		return declaredToolUse{}, false
 	}
-	tool := declaredToolUse{Tool: parts[0], Model: parts[1]}
-	if len(parts) == 3 {
-		tool.Use = parts[2]
+	if strings.EqualFold(model, modelNotShown) {
+		model = modelNotShown
 	}
-	return tool, true
+	return declaredToolUse{Tool: harness, Model: model, Use: clean(use)}, true
 }
 
 func legacyDisclosureInstructions(line string) bool {

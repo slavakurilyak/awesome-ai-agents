@@ -18,13 +18,12 @@ Describe the change and link any related issue.
 We ask for AI disclosure so the community can understand how submissions were prepared. Projects are evaluated by the same criteria regardless of whether AI helped prepare the submission.
 
 <!--
-Select exactly one option. If you select "AI was used", list one tool and model
-per line in the format Tool | Model. Use "model not shown" if the tool did not
-display a model. You can add how you used it as a third field.
+Select exactly one option. If AI was used, copy the two lines below outside this comment.
+Repeat both lines for each combination you used. If the harness did not display a model,
+enter "model not shown". You may add a Use line describing its role.
 
-Use this format:
-<Tool name> | <Model name>
-<Tool name> | model not shown
+Harness: <app or CLI>
+Model: <model name or ID>
 -->
 
 - [ ] AI was used
