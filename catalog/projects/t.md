@@ -31,17 +31,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Protocol · SDK</p>
 </div>
 
-### Tabby
-<div><a href="https://github.com/TabbyML/tabby"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TabbyML/tabby"><img src="https://img.shields.io/github/stars/TabbyML/tabby?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TabbyML">@TabbyML</a></p>
-<p>⭐ 33,944 stars · Growth: today +3 stars (+0.0%) · 8d 0 stars (+0.0%) · 31d +27 stars (+0.1%)</p>
-<p>🤖 AI Agents</p>
-
-<p>Tabby is a self-hosted, open-source AI coding assistant similar to GitHub Copilot, featuring a self-contained setup with no DBMS/cloud dependency, OpenAPI for easy integration, consumer-grade GPU support, and a full-feature admin UI in its latest release</p>
-
-<p><a href="https://github.com/TabbyML/tabby">github</a> | <a href="https://tabby.tabbyml.com/">website</a> | <a href="https://tabby.tabbyml.com/docs">docs</a></p>
-</div>
-
 ### TabRetake
 <div><a href="https://github.com/gnawbit/tabretake"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/gnawbit/tabretake"><img src="https://img.shields.io/github/stars/gnawbit/tabretake?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/gnawbit">@gnawbit</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1186">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/gnawbit">@gnawbit</a></p>

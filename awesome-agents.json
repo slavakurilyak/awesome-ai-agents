@@ -723,37 +723,6 @@
       ]
     },
     {
-      "id": "tabby-5a836f68",
-      "project": "Tabby",
-      "project_description": "Tabby is a self-hosted, open-source AI coding assistant similar to GitHub Copilot, featuring a self-contained setup with no DBMS/cloud dependency, OpenAPI for easy integration, consumer-grade GPU support, and a full-feature admin UI in its latest release",
-      "has_public_repository": true,
-      "categories": [
-        "AI Agents"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/TabbyML/tabby",
-          "repository_owner": "TabbyML",
-          "repository_owner_url": "https://github.com/TabbyML",
-          "stars": 33944,
-          "stars_last_updated": "2026-12-10T10:09:25.895609Z",
-          "repository_checked_at": "2026-12-10T10:09:25.895609Z",
-          "repository_status": "archived"
-        },
-        {
-          "source": "website",
-          "source_url": "https://tabby.tabbyml.com/",
-          "stars_last_updated": null
-        },
-        {
-          "source": "docs",
-          "source_url": "https://tabby.tabbyml.com/docs",
-          "stars_last_updated": null
-        }
-      ]
-    },
-    {
       "id": "continue-343afdd8",
       "project": "Continue",
       "project_description": "Continue is an open-source autopilot plugin for VS Code and JetBrains, enhancing coding with LLMs through features like task and tab autocomplete, natural language edits, file generation, and customization options, available under the Apache 2.0 license",
