@@ -18353,6 +18353,35 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "SI",
+      "project_description": "SI is an open-source Linux desktop app that keeps Claude Code, Codex and Gemini CLI sessions in one window, each running in tmux, and runs Claude Code as a main agent that reads the other sessions' terminals and transcripts and starts and steers them.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "capabilities": [
+        "Show each Claude Code, Codex, Gemini CLI or shell session as a chat or as its real terminal, with the files it changed",
+        "Turn an agent's permission and multiple-choice questions into buttons",
+        "Let a main Claude Code agent see, start and steer the other sessions through an si command",
+        "Share one list of MCP connectors with every agent, start sessions on a schedule and write a morning briefing",
+        "Keep short memory notes on how the user works and on each project, all visible to the user"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "CLI",
+        "Android app"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/DevCrazyCube/super-intelligence",
+          "repository_status": "active",
+          "repository_checked_at": "<set by forge verifier>",
+          "stars_last_updated": null
+        }
+      ]
     }
   ],
   "categories": [
