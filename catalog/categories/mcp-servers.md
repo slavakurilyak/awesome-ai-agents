@@ -19,6 +19,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+- [A7s.ai (A7s Analytics)](../projects/a.md#a7sai-a7s-analytics) — MIT-licensed Agent Skills suite, zero-dependency offline telemetry and AI crawler auditors, and remote Streamable HTTP MCP server (https://a7s.ai/mcp, 41 native MCP tools, Official MCP Registry ai.a7s/a7s) for A7s.ai (A7s Analytics). Enables coding agents to install the 1.95 KB tracker, run two-stage migrations from GA4/Plausible/Umami/Fathom/Matomo, audit robots.txt/llms.txt and 25+ AI crawlers and GEO, inspect Google Search Console SEO radars and Cloudflare edge errors, and attribute net revenue across Stripe, Creem, Waffo, and Dodo Payments (free tier up to 5 sites / 100K human PV).
 - [AdaptOrch MCP](../projects/a.md#adaptorch-mcp) — An MCP client-side integration for AdaptOrch, with a CLI and Python SDK for submitting multi-model workflows and retrieving execution receipts.
 - [Agent First Browse](../projects/a.md#agent-first-browse) — A browser agent that navigates webpages and interacts with page elements through MCP or command-line controls.
 - [Agent Hub](../projects/a.md#agent-hub) — Agent Hub is an open-source (MIT), zero-dependency local multi-agent room and MCP 2026-07-28 + MCP Apps + A2A v1.0 server (Node.js >= 22.13, built-in SQLite WAL + FTS5) that lets separate AI coding apps — including Claude Code, Codex, Antigravity, Gemini CLI, Grok CLI, Qwen Code, Kimi Code, Cursor, Trae, Windsurf, VS Code, Zed, Cline, and OpenCode — plus frontier and local.
