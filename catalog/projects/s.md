@@ -78,6 +78,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/0000F8/salt-mcp">github</a></p>
 </div>
 
+### SameDayDesk Gateway
+<div><a href="https://github.com/epistemedeus/x402-url-extractor"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/epistemedeus/x402-url-extractor"><img src="https://img.shields.io/github/stars/epistemedeus/x402-url-extractor?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/epistemedeus">@epistemedeus</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Reads and extracts public web pages for AI agents over Streamable HTTP at https://agents.samedaydesk.com/mcp. Calls are priced in USDC.</p>
+
+<p><a href="https://github.com/epistemedeus/x402-url-extractor">github</a></p>
+</div>
+
 ### SandBase Harness
 <div><a href="https://github.com/sandbaseai/sandbase-harness"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sandbaseai/sandbase-harness"><img src="https://img.shields.io/github/stars/sandbaseai/sandbase-harness?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sandbaseai">@sandbaseai</a></p>
