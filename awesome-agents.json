@@ -18353,6 +18353,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "agent-skills-mcp-security-hub-63217637",
+      "project": "Agent Skills \u0026 MCP Security Hub",
+      "project_description": "Security-audited catalog and zero-dependency Python CLI (hub.py) for 715+ AI Agent Skills and MCP server configurations across four locales, enforcing SHA-256 checksum verification, static security preflight checks, and pinned role-based starter packs for Claude Code, Codex, Cursor, and Cline.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Terminal-Friendly"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/IteraCompute/agent-skills-mcp",
+          "repository_owner": "IteraCompute",
+          "repository_owner_url": "https://github.com/IteraCompute",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-11T02:22:16Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
