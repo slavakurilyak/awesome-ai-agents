@@ -1685,19 +1685,6 @@
       ]
     },
     {
-      "project_id": "cathedral-1c166697",
-      "submitted_by": [
-        {
-          "github_id": 252756658,
-          "login": "AILIFE1",
-          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1218",
-          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1247",
-          "at": "2026-12-08T15:10:18Z",
-          "status": "accepted_submission"
-        }
-      ]
-    },
-    {
       "project_id": "causal-bazaar-30da45ad",
       "submitted_by": [
         {
@@ -4497,22 +4484,6 @@
           "at": "2026-10-13T14:52:21Z",
           "status": "accepted_submission",
           "founder_team_claim": true
-        }
-      ]
-    },
-    {
-      "project_id": "oleg-x402-audit-tools-e32651d5",
-      "submitted_by": [
-        {
-          "github_id": 59582103,
-          "login": "foredstudio",
-          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1221",
-          "additional_evidence_urls": [
-            "https://github.com/slavakurilyak/awesome-ai-agents/issues/1239"
-          ],
-          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1246",
-          "at": "2026-12-08T17:51:23Z",
-          "status": "accepted_submission"
         }
       ]
     },

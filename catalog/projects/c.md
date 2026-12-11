@@ -90,17 +90,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent skill</p>
 </div>
 
-### Cathedral
-<div><a href="https://github.com/AILIFE1/Cathedral"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/AILIFE1/Cathedral"><img src="https://img.shields.io/github/stars/AILIFE1/Cathedral?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AILIFE1">@AILIFE1</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1218">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1247">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AILIFE1">@AILIFE1</a></p>
-<p>⭐ 11 stars</p>
-<p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
-
-<p>Cathedral is an AI agent memory persistence framework. Agents register with a name, receive an API key, and store memories that survive model replacement, context resets, and infrastructure changes, with drift detection, trust scores with temporal decay, and cross-agent obligations.</p>
-
-<p><a href="https://github.com/AILIFE1/Cathedral">github</a></p>
-</div>
-
 ### Causal Bazaar
 <div><a href="https://github.com/pjrpjr/causal-bazaar"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pjrpjr/causal-bazaar"><img src="https://img.shields.io/github/stars/pjrpjr/causal-bazaar?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/pjrpjr">@pjrpjr</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1181">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pjrpjr">@pjrpjr</a></p>
