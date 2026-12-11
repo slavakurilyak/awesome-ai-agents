@@ -9758,6 +9758,26 @@
       ]
     },
     {
+      "id": "samedaydesk-gateway-c8bfdeda",
+      "project": "SameDayDesk Gateway",
+      "project_description": "Reads and extracts public web pages for AI agents over Streamable HTTP at https://agents.samedaydesk.com/mcp. Calls are priced in USDC.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/epistemedeus/x402-url-extractor",
+          "repository_owner": "epistemedeus",
+          "repository_owner_url": "https://github.com/epistemedeus",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-11T17:39:16Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "echoos-26089de9",
       "project": "EchoOS",
       "project_description": "A voice-native runtime that connects speech-to-speech models to MCP services and can require a spoken confirmation before write actions.",
