@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ValorBrain CLI
 <div><a href="https://github.com/ValorBrain/valorbrain-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ValorBrain/valorbrain-cli"><img src="https://img.shields.io/github/stars/ValorBrain/valorbrain-cli?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/agentxagi">@agentxagi</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1153">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ValorBrain">@ValorBrain</a></p>
-<p>⭐ 1 stars</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>An open-source CLI and stdio MCP bridge for the hosted ValorBrain memory service, giving coding agents a shared team memory with stable keys, superseded entries, and search.</p>
@@ -35,7 +35,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Verified Action Protocol
 <div><a href="https://github.com/arajgor1/verified-action-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/arajgor1/verified-action-protocol"><img src="https://img.shields.io/github/stars/arajgor1/verified-action-protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/arajgor1">@arajgor1</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/886">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/arajgor1">@arajgor1</a></p>
-<p>⭐ 0 stars · Growth: 7d 0 stars (+0.0%)</p>
+<p>⭐ 0 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding) | 📏 Standardization | 🔧 Tool Calling (Function Calling)</p>
 
 <p>An execution layer that journals planned agent actions, verifies side effects, and reconciles the recorded state before retrying.</p>
@@ -47,7 +47,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### VibeDesk
 <div><a href="https://github.com/fxd-gif/vibedesk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/fxd-gif/vibedesk"><img src="https://img.shields.io/github/stars/fxd-gif/vibedesk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/fxd-gif">@fxd-gif</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/862">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/fxd-gif">@fxd-gif</a></p>
-<p>⭐ 1 stars · Growth: 7d +1 stars (+0.0%)</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%) · 7d +1 stars (+0.0%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A Windows workspace that shows multiple Claude Code sessions, their approval requests, project files, and previews.</p>
@@ -59,7 +59,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### vidbyte-memory
 <div><a href="https://github.com/cerredz/vidbyte-memory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cerredz/vidbyte-memory"><img src="https://img.shields.io/github/stars/cerredz/vidbyte-memory?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/cerredz">@cerredz</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/893">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cerredz">@cerredz</a></p>
-<p>⭐ 2 stars · Growth: 7d 0 stars (+0.0%)</p>
+<p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>A template that turns corrections to coding agents into persistent, testable project memory stored in Git.</p>
@@ -71,7 +71,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### VoltageGPU CLI
 <div><a href="https://github.com/VoltageGPU/VOLTAGEGPU-CLI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VoltageGPU/VOLTAGEGPU-CLI"><img src="https://img.shields.io/github/stars/VoltageGPU/VOLTAGEGPU-CLI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Jabsama">@Jabsama</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/873">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VoltageGPU">@VoltageGPU</a></p>
-<p>⭐ 1 stars · Growth: 7d 0 stars (+0.0%)</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>🔌 MCP Servers | 💻 Terminal-Friendly</p>
 
 <p>A CLI, SDK, and MCP integration for managing VoltageGPU compute resources and accessing the service’s inference interface.</p>
@@ -83,7 +83,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### vulnify-examples
 <div><a href="https://github.com/vulnify/vulnify-examples"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vulnify/vulnify-examples"><img src="https://img.shields.io/github/stars/vulnify/vulnify-examples?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/giozadi">@giozadi</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/797">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vulnify">@vulnify</a></p>
-<p>⭐ 0 stars · Growth: 7d 0 stars (+0.0%)</p>
+<p>⭐ 0 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Runnable SDK examples that show how to check and review proposed agent tool calls before execution.</p>

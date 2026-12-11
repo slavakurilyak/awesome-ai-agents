@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### XAgent
 <div><a href="https://github.com/OpenBMB/XAgent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenBMB/XAgent"><img src="https://img.shields.io/github/stars/OpenBMB/XAgent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OpenBMB">@OpenBMB</a></p>
-<p>⭐ 8,544 stars · Growth: 7d +2 stars (+0.0%)</p>
+<p>⭐ 8,543 stars · Growth: today -1 stars (-0.0%) · 7d +1 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>XAgent is an open-source, experimental Large Language Model-driven autonomous agent designed to autonomously solve a wide range of tasks with features like autonomy, safety, extensibility, a GUI for easy interaction, and the ability to cooperate with humans</p>
@@ -33,7 +33,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### XMACNA Funcionario Digital AgentGet Pack
 <div><a href="https://github.com/xmacna/funcionario-digital-agentget"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/xmacna/funcionario-digital-agentget"><img src="https://img.shields.io/github/stars/xmacna/funcionario-digital-agentget?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/xmacna">@xmacna</a></p>
-<p>⭐ 1 stars · Growth: 7d 0 stars (+0.0%)</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>An installable AgentGet knowledge pack and Claude Code agent for designing AI sales workflows, including WhatsApp lead qualification, CRM hygiene, and supervised business automation.</p>
@@ -46,7 +46,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### xmcp Docs
 <div><a href="https://github.com/basementstudio/xmcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/basementstudio/xmcp"><img src="https://img.shields.io/github/stars/basementstudio/xmcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ragojose">@ragojose</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1005">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1069">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/basementstudio">@basementstudio</a></p>
-<p>⭐ 1,360 stars · Growth: 7d +3 stars (+0.2%)</p>
+<p>⭐ 1,360 stars · Growth: today 0 stars (+0.0%) · 7d +2 stars (+0.1%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>A documentation MCP server for the xmcp TypeScript framework. It lets agents search the docs, list pages, and retrieve individual pages.</p>
