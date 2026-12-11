@@ -368,6 +368,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> SDK examples</p>
 </div>
 
+### Agent Skills & MCP Security Hub
+<div><a href="https://github.com/IteraCompute/agent-skills-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/IteraCompute/agent-skills-mcp"><img src="https://img.shields.io/github/stars/IteraCompute/agent-skills-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/IteraCompute">@IteraCompute</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding) | 💻 Terminal-Friendly</p>
+
+<p>Security-audited catalog and zero-dependency Python CLI (hub.py) for 715+ AI Agent Skills and MCP server configurations across four locales, enforcing SHA-256 checksum verification, static security preflight checks, and pinned role-based starter packs for Claude Code, Codex, Cursor, and Cline.</p>
+
+<p><a href="https://github.com/IteraCompute/agent-skills-mcp">github</a></p>
+</div>
+
 ### Agent Skills Runtime (ORCA)
 <div><a href="https://github.com/gfernandf/agent-skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/gfernandf/agent-skills"><img src="https://img.shields.io/github/stars/gfernandf/agent-skills?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/gfernandf">@gfernandf</a></p>
