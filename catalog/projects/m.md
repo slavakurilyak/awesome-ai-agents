@@ -185,6 +185,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP · CLI</p>
 </div>
 
+### MCPMails
+<div><a href="https://github.com/FlicLabs/mcpmails-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/FlicLabs/mcpmails-mcp"><img src="https://img.shields.io/github/stars/FlicLabs/mcpmails-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/FlicLabs">@FlicLabs</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>MIT-licensed Agent Skills suite (mcpmails-physical, mcpmails-hyper-abm, mcpmails-bespoke-negotiator) and remote Streamable HTTP MCP server (https://mcpmails.com/mcp, Official MCP Registry com.mcpmails/mcpmails v1.4.3) for autonomous physical USPS mail and custom-domain agent email. Supports 4x6/6x9 photo postcards (from $1.49), First-Class letters (from $1.87), USPS Certified Mail with Electronic Return Receipt ($12.99), MICR checks, bulk CSV campaigns, and USPS EDDM drops, settled via Stripe Checkout or HTTP x402 USDC on Base Mainnet (https://mcpmails.com/api/physical/x402/pay).</p>
+
+<p><a href="https://github.com/FlicLabs/mcpmails-mcp">github</a></p>
+<p><strong>Interfaces:</strong> MCP</p>
+</div>
+
 ### Melaya SDKs
 <div><a href="https://github.com/melaya-labs/melaya"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/melaya-labs/melaya"><img src="https://img.shields.io/github/stars/melaya-labs/melaya?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/melaya-labs">@melaya-labs</a></p>
