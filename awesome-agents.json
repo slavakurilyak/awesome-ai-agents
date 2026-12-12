@@ -9014,13 +9014,13 @@
       ],
       "sources": [
         {
-          "source": "github",
-          "source_url": "https://github.com/azmartone67/dchub-mcp-server",
-          "repository_owner": "azmartone67",
-          "repository_owner_url": "https://github.com/azmartone67",
-          "stars": 3,
-          "stars_last_updated": "2026-12-11T11:06:01.097663Z",
-          "repository_checked_at": "2026-12-11T11:06:01.097663Z",
+          "source": "gitlab",
+          "source_url": "https://gitlab.com/azmartone671/dchub-mcp-server",
+          "repository_owner": "azmartone671",
+          "repository_owner_url": "https://gitlab.com/groups/azmartone671",
+          "stars": 0,
+          "stars_last_updated": "2026-12-12T00:54:18Z",
+          "repository_checked_at": "2026-12-12T00:54:18Z",
           "repository_status": "active"
         }
       ]
