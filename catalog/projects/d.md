@@ -43,14 +43,13 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### DC Hub
-<div><a href="https://github.com/azmartone67/dchub-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/azmartone67/dchub-mcp-server"><img src="https://img.shields.io/github/stars/azmartone67/dchub-mcp-server?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/azmartone67">@azmartone67</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/813">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/813">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/azmartone67">@azmartone67</a></p>
-<p>⭐ 3 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
+<div><a href="https://gitlab.com/azmartone671/dchub-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> </div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/azmartone67">@azmartone67</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/813">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/813">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://gitlab.com/groups/azmartone671">@azmartone671</a></p>
 <p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
 
 <p>DC Hub is the live data layer for data-center site selection. Its Data Center Power Index (DCPI) is a daily score of where data centers can get grid power, across 300+ markets. Its hosted remote MCP server at https://dchub.cloud/mcp lets agents query grid, interconnection-queue, market and fiber data, with an as-of timestamp and a citation line on answers.</p>
 
-<p><a href="https://github.com/azmartone67/dchub-mcp-server">github</a></p>
+<p><a href="https://gitlab.com/azmartone671/dchub-mcp-server">gitlab</a></p>
 </div>
 
 ### Deedglass
