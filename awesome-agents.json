@@ -18310,6 +18310,29 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "mcpmails-d577121e",
+      "project": "MCPMails",
+      "project_description": "MIT-licensed Agent Skills suite (mcpmails-physical, mcpmails-hyper-abm, mcpmails-bespoke-negotiator) and remote Streamable HTTP MCP server (https://mcpmails.com/mcp, Official MCP Registry com.mcpmails/mcpmails v1.4.3) for autonomous physical USPS mail and custom-domain agent email. Supports 4x6/6x9 photo postcards (from $1.49), First-Class letters (from $1.87), USPS Certified Mail with Electronic Return Receipt ($12.99), MICR checks, bulk CSV campaigns, and USPS EDDM drops, settled via Stripe Checkout or HTTP x402 USDC on Base Mainnet (https://mcpmails.com/api/physical/x402/pay).",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/FlicLabs/mcpmails-mcp",
+          "repository_owner": "FlicLabs",
+          "repository_owner_url": "https://github.com/FlicLabs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-12T04:33:34Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
