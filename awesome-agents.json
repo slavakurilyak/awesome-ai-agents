@@ -18310,6 +18310,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "TulipFarm",
+      "project_description": "A self-hostable workspace where AI agents work from shared business tables, files and integrations, proposing changes that people approve.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "No-Code Development Frameworks"
+      ],
+      "interfaces": [
+        "Web UI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/TulipFarm/tulipfarm",
+          "repository_status": "active",
+          "stars_last_updated": null
+        }
+      ]
     }
   ],
   "categories": [
