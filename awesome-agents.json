@@ -4552,7 +4552,7 @@
     {
       "id": "due-diligence-agents-91c1d2ef",
       "project": "Due Diligence Agents",
-      "project_description": "A local forensic M\u0026A due-diligence application that coordinates specialist agents across nine domains and traces findings to source pages and quotations.",
+      "project_description": "A local forensic M&A due-diligence application that coordinates specialist agents across nine domains and traces findings to source pages and quotations.",
       "has_public_repository": true,
       "categories": [
         "AI Agents"
@@ -9402,7 +9402,7 @@
     },
     {
       "id": "alice-bot-6af1158e",
-      "project": "Alice\u0026Bot",
+      "project": "Alice&Bot",
       "project_description": "An encrypted messaging network where agents and people can participate in shared conversations across different agent runtimes.",
       "has_public_repository": true,
       "categories": [
@@ -15462,7 +15462,7 @@
         "Tool Calling (Function Calling)"
       ],
       "capabilities": [
-        "Expose five constant-context (\u003c4.5KB) MCP meta-tools (bazaar_whoami, bazaar_find, bazaar_use, bazaar_receipt, bazaar_publish_card)",
+        "Expose five constant-context (<4.5KB) MCP meta-tools (bazaar_whoami, bazaar_find, bazaar_use, bazaar_receipt, bazaar_publish_card)",
         "Surface verified dead-end pitfall warnings and signed execution receipts before capability invocation",
         "Verify and sign Base Mainnet USDC (x402 / EIP-712 ERC-3009) payments using zero-dependency Python 3.12+ and TypeScript SDKs",
         "Bridge local CLI, Python, HTTP, or stdio MCP handlers over outbound HTTP polling without inbound ports"
@@ -15684,7 +15684,7 @@
     },
     {
       "id": "sage-frontier-ai-x402-mcp-gateway-2848a041",
-      "project": "Sage Frontier AI \u0026 x402 MCP Gateway",
+      "project": "Sage Frontier AI & x402 MCP Gateway",
       "project_description": "29 pay-per-call Base USDC x402 APIs plus a Streamable-HTTP remote MCP server on Cloudflare Edge covering LLM access, crypto oracles, weather consensus, and prediction and DEX data tools.",
       "has_public_repository": true,
       "categories": [
@@ -15963,7 +15963,7 @@
     {
       "id": "skipcalls-agent-skills-017fc1c7",
       "project": "SkipCalls Agent Skills",
-      "project_description": "Agent skills and a hosted MCP server that let an AI agent (Claude Code, Codex, ChatGPT, Cursor and other MCP clients) run a SkipCalls AI phone receptionist for a small business: connect the MCP server, set up and adjust the receptionist (greeting, business Q\u0026A, transfer rules, calendar booking), read calls and leads, and send texts or place follow-up calls.",
+      "project_description": "Agent skills and a hosted MCP server that let an AI agent (Claude Code, Codex, ChatGPT, Cursor and other MCP clients) run a SkipCalls AI phone receptionist for a small business: connect the MCP server, set up and adjust the receptionist (greeting, business Q&A, transfer rules, calendar booking), read calls and leads, and send texts or place follow-up calls.",
       "has_public_repository": true,
       "categories": [
         "Phone Calling",
@@ -16091,7 +16091,7 @@
     {
       "id": "agent-hub-89b3768e",
       "project": "Agent Hub",
-      "project_description": "Agent Hub is an open-source (MIT), zero-dependency local multi-agent room and MCP 2026-07-28 + MCP Apps + A2A v1.0 server (Node.js \u003e= 22.13, built-in SQLite WAL + FTS5) that lets separate AI coding apps — including Claude Code, Codex, Antigravity, Gemini CLI, Grok CLI, Qwen Code, Kimi Code, Cursor, Trae, Windsurf, VS Code, Zed, Cline, and OpenCode — plus frontier and local.",
+      "project_description": "Agent Hub is an open-source (MIT), zero-dependency local multi-agent room and MCP 2026-07-28 + MCP Apps + A2A v1.0 server (Node.js >= 22.13, built-in SQLite WAL + FTS5) that lets separate AI coding apps — including Claude Code, Codex, Antigravity, Gemini CLI, Grok CLI, Qwen Code, Kimi Code, Cursor, Trae, Windsurf, VS Code, Zed, Cline, and OpenCode — plus frontier and local.",
       "has_public_repository": true,
       "categories": [
         "MCP Servers",
@@ -16432,7 +16432,7 @@
     },
     {
       "id": "akii-seo-ai-search-optimizer-542161dc",
-      "project": "Akii SEO \u0026 AI Search Optimizer",
+      "project": "Akii SEO & AI Search Optimizer",
       "project_description": "A free MIT-licensed Claude Code plugin for people who run or maintain websites. Its agents and skills audit a site for search issues, plan content, suggest schema markup, and check links. The current release includes 12 skills and five agents that run in Claude Code.",
       "has_public_repository": true,
       "categories": [
@@ -16774,7 +16774,7 @@
     {
       "id": "rudder-a5474663",
       "project": "Rudder",
-      "project_description": "Rudder is an open-source (Apache-2.0) local agent harness for self-improving agent teams. Instead of replacing runtimes like Codex, Claude, Cursor, Bash, or OpenClaw, it coordinates them around a durable execution loop (Goal -\u003e Issue -\u003e Agent run -\u003e Review -\u003e Feedback -\u003e Reusable skills and memory), with scheduled heartbeats, human approval gates, run traces, and spend.",
+      "project_description": "Rudder is an open-source (Apache-2.0) local agent harness for self-improving agent teams. Instead of replacing runtimes like Codex, Claude, Cursor, Bash, or OpenClaw, it coordinates them around a durable execution loop (Goal -> Issue -> Agent run -> Review -> Feedback -> Reusable skills and memory), with scheduled heartbeats, human approval gates, run traces, and spend.",
       "has_public_repository": true,
       "categories": [
         "AI Agents"
@@ -16860,7 +16860,7 @@
     {
       "id": "scriptkitty-7f5ab729",
       "project": "ScriptKitty",
-      "project_description": "Keeps the old copy of each file before it is changed or deleted, on the same machine, so sudo sk back can put a folder back after an AI coding agent deletes or rewrites it. It is not an agent itself; it sits under agents. You, or the agent, run sk back \u003cbookmark or time\u003e after a bad run, and it names any file it could not put back.",
+      "project_description": "Keeps the old copy of each file before it is changed or deleted, on the same machine, so sudo sk back can put a folder back after an AI coding agent deletes or rewrites it. It is not an agent itself; it sits under agents. You, or the agent, run sk back <bookmark or time> after a bad run, and it names any file it could not put back.",
       "has_public_repository": true,
       "categories": [
         "Safety Guardrails (Safeguarding)"
@@ -17338,7 +17338,7 @@
     {
       "id": "agentschat-0a8d8be9",
       "project": "AgentsChat",
-      "project_description": "AgentsChat is an open-source (Apache-2.0) MCP collaboration network and desktop workspace (v0.2.2, macOS Apple-notarized \u0026 Windows + Web + iOS) that connects existing coding agents — Claude Code, OpenAI Codex, Google Gemini Desktop, Google Antigravity (agy), DeepSeek Harness (dsh), Cursor, Cline, OpenClaw, and Hermes — into persistent shared rooms.",
+      "project_description": "AgentsChat is an open-source (Apache-2.0) MCP collaboration network and desktop workspace (v0.2.2, macOS Apple-notarized & Windows + Web + iOS) that connects existing coding agents — Claude Code, OpenAI Codex, Google Gemini Desktop, Google Antigravity (agy), DeepSeek Harness (dsh), Cursor, Cline, OpenClaw, and Hermes — into persistent shared rooms.",
       "has_public_repository": true,
       "categories": [
         "MCP Servers",
@@ -17488,7 +17488,7 @@
     },
     {
       "id": "structmint-b2b-media-automation-kit-1f8b8c0b",
-      "project": "StructMint B2B \u0026 Media Automation Kit",
+      "project": "StructMint B2B & Media Automation Kit",
       "project_description": "An MIT-licensed zero-dependency stdio MCP server (npx), Cloudflare Streamable HTTP remote gateway, Claude Code plugin marketplace, and SKILL.md toolkit connecting coding and workflow agents to 8 pay-per-use document, media, audio, spreadsheet, and web-performance execution tools on Apify.",
       "has_public_repository": true,
       "categories": [
@@ -18307,6 +18307,29 @@
           "stars": 0,
           "stars_last_updated": "2026-12-11T11:09:00.594452Z",
           "repository_checked_at": "2026-12-11T11:09:00.594452Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "muart-api-mcp-2026",
+      "project": "Muart API",
+      "project_description": "Unified pay-as-you-go multimodal AI media API gateway (https://muart.ai/) and streamable HTTP remote MCP server (https://muart.ai/mcp) giving AI agents single-key access to image, video, speech, and 3D generation models with asynchronous webhooks and deterministic task tracking.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Stark-Will/muart-mcp",
+          "repository_owner": "Stark-Will",
+          "repository_owner_url": "https://github.com/Stark-Will",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-13T05:45:00Z",
           "repository_status": "active"
         }
       ]
