@@ -59,7 +59,7 @@ According to [Andrew Ng (@andrewyng)](https://github.com/andrewyng):
 
 ## 📈 Star Growth
 
-Projects are ranked by stars gained in each window; the percentage shows growth relative to the starting star count. “Today” ranks gains since the previous saved update; each entry labels the actual comparison interval when updates are more than a day apart. If no positive gains can be measured, it lists the current top projects by stars. Growth rankings exclude the top 10 projects by total stars and projects with fewer than 100 stars. The 7d and 30d rankings use rolling windows; unavailable windows show the recorded snapshot dates and the baseline needed for comparison.
+Projects are ranked by net stars gained between recorded totals. Percentages show growth relative to the starting count. “Since Last Update” shows the actual interval between snapshots. If no positive gains can be measured, it lists the current top projects by stars. Growth rankings exclude the top 10 projects by total stars and projects with fewer than 100 stars. The 7d and 30d rankings use rolling windows.
 
 The November 3 and November 26, 2026 baselines use recorded GitHub star totals. Each observation links to its source in [the snapshot history](github-stars-history.json).
 
@@ -67,7 +67,9 @@ Sources include [StarDay](https://github.day/methodology), [Tools Trends](https:
 
 Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology), [whatstrending.ai](https://whatstrending.ai/repos), and [whichlib](https://github.com/josifb/whichlib).
 
-### Today
+### Since Last Update
+
+**Stars created on 2026-12-12.** GitHub reported activity for 242 of 242 eligible repositories. The most new stars went to [usemoss/moss](https://github.com/usemoss/moss) (783), [deadinternetstudios/100x-engineer-skill](https://github.com/deadinternetstudios/100x-engineer-skill) (362), [upstash/context7](https://github.com/upstash/context7) (68). [GitHub’s daily counts](https://docs.github.com/en/rest/activity/starring#get-repository-star-history) exclude unstars and may use different day boundaries from UTC.
 
 <ol>
 <li><a href="https://github.com/usemoss/moss"><strong>Moss</strong></a> - 5,419 stars · 2d +1,158 stars (+27.2%)<br>An open-source semantic search runtime for conversational AI agents, combining vector and keyword retrieval, built-in embeddings, metadata filters, and browser WebAssembly support.</li>

@@ -27,7 +27,7 @@ func main() {
 }
 func run() error {
 	check := flag.Bool("check", false, "check today's saved snapshot without making requests")
-	retry := flag.Bool("retry-missing", false, "refresh only repositories missing a completed snapshot today")
+	retry := flag.Bool("retry-missing", false, "retry missing snapshots today and recover recent gaps in star activity")
 	flag.Parse()
 	if flag.NArg() != 0 || (*check && *retry) {
 		return fmt.Errorf("use either --check or --retry-missing")
@@ -100,7 +100,14 @@ func refresh(root string, check, retry bool, client *http.Client) error {
 		if len(completed) != len(keys) {
 			return fmt.Errorf("snapshot is incomplete")
 		}
+		if gaps := activityGaps(history, today, keys); len(gaps) > 0 {
+			fmt.Printf("Star activity gaps for %d repositories. Run --retry-missing to recover them.\n", len(gaps))
+		}
 		return nil
+	}
+	if retry && len(completed) == len(keys) {
+		fmt.Printf("Snapshot date: %s; completed: %d; missing: 0\n", today, len(completed))
+		return recoverActivity(client, root, histPath, history, today, keys)
 	}
 	failures := 0
 	for _, key := range keys {
@@ -110,16 +117,7 @@ func refresh(root string, check, retry bool, client *http.Client) error {
 		if time.Now().UTC().Format("2006-01-02") != today {
 			return fmt.Errorf("UTC date changed during refresh; run again for the new day")
 		}
-		req, e := http.NewRequest(http.MethodGet, "https://api.github.com/repos/"+key, nil)
-		if e != nil {
-			return e
-		}
-		req.Header.Set("Accept", "application/vnd.github+json")
-		req.Header.Set("X-GitHub-Api-Version", "2022-11-28")
-		if t := projectdata.GitHubToken(root); t != "" {
-			req.Header.Set("Authorization", "Bearer "+t)
-		}
-		resp, e := client.Do(req)
+		resp, e := getGitHub(client, root, key)
 		if e != nil {
 			failures++
 			setFailure(repos[key], "check_failed", fmt.Sprintf("GitHub API request failed: %v; retry next run.", e))
@@ -219,8 +217,22 @@ func refresh(root string, check, retry bool, client *http.Client) error {
 	if failures > 0 {
 		return fmt.Errorf("%d repository checks failed", failures)
 	}
-	return nil
+	return recoverActivity(client, root, histPath, history, today, keys)
 }
+
+func getGitHub(client *http.Client, root, path string) (*http.Response, error) {
+	req, err := http.NewRequest(http.MethodGet, "https://api.github.com/repos/"+path, nil)
+	if err != nil {
+		return nil, err
+	}
+	req.Header.Set("Accept", "application/vnd.github+json")
+	req.Header.Set("X-GitHub-Api-Version", "2022-11-28")
+	if token := projectdata.GitHubToken(root); token != "" {
+		req.Header.Set("Authorization", "Bearer "+token)
+	}
+	return client.Do(req)
+}
+
 func setFailure(sources []*projectdata.Source, status, detail string) {
 	for _, s := range sources {
 		s.RepositoryStatus = status

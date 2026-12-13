@@ -33,7 +33,7 @@ According to [Andrew Ng (@andrewyng)](https://github.com/andrewyng):
 
 ## 📈 Star Growth
 
-Projects are ranked by stars gained in each window; the percentage shows growth relative to the starting star count. “Today” ranks gains since the previous saved update; each entry labels the actual comparison interval when updates are more than a day apart. If no positive gains can be measured, it lists the current top projects by stars. Growth rankings exclude the top 10 projects by total stars and projects with fewer than 100 stars. The 7d and 30d rankings use rolling windows; unavailable windows show the recorded snapshot dates and the baseline needed for comparison.
+Projects are ranked by net stars gained between recorded totals. Percentages show growth relative to the starting count. “Since Last Update” shows the actual interval between snapshots. If no positive gains can be measured, it lists the current top projects by stars. Growth rankings exclude the top 10 projects by total stars and projects with fewer than 100 stars. The 7d and 30d rankings use rolling windows.
 
 The November 3 and November 26, 2026 baselines use recorded GitHub star totals. Each observation links to its source in [the snapshot history](github-stars-history.json).
 
@@ -41,9 +41,9 @@ Sources include [StarDay](https://github.day/methodology), [Tools Trends](https:
 
 Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology), [whatstrending.ai](https://whatstrending.ai/repos), and [whichlib](https://github.com/josifb/whichlib).
 
-### Today
+### Since Last Update
 
-${RISING_1D}
+${STAR_ACTIVITY}${RISING_1D}
 
 ### This Week (7 days)
 

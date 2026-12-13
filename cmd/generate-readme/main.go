@@ -62,7 +62,11 @@ func run() error {
 	if e != nil {
 		return e
 	}
-	hist := loadHistory(root + "/github-stars-history.json")
+	var history projectdata.History
+	if err := projectdata.ReadJSON(root+"/github-stars-history.json", &history); err != nil && !os.IsNotExist(err) {
+		return err
+	}
+	hist := indexHistory(history)
 	if e = writeCatalog(root, data, emojis, hist, credits, categoriesForCatalog(root), string(template)); e != nil {
 		return e
 	}
@@ -75,6 +79,7 @@ func run() error {
 	content := strings.ReplaceAll(string(template), "${CATEGORY_LEGEND}", legend)
 	content = strings.ReplaceAll(content, "${SECTIONS}", "[Browse the full catalog](catalog/README.md)")
 	content = strings.ReplaceAll(content, "${TOP_STARRED_PROJECTS}", renderList(top, hist))
+	content = strings.ReplaceAll(content, "${STAR_ACTIVITY}", renderActivity(data, history, top))
 	for _, window := range []int{1, 7, 30} {
 		content = strings.ReplaceAll(content, growthPlaceholder(window), renderGrowthList(data, top, hist, window))
 	}
@@ -330,11 +335,7 @@ func loadEmojis(path string) (map[string]string, error) {
 	}
 	return out, nil
 }
-func loadHistory(path string) map[string][]projectdata.HistoryRow {
-	var h projectdata.History
-	if projectdata.ReadJSON(path, &h) != nil {
-		return nil
-	}
+func indexHistory(h projectdata.History) map[string][]projectdata.HistoryRow {
 	m := map[string][]projectdata.HistoryRow{}
 	for _, r := range h.Snapshots {
 		if r.Stars != nil && (r.Status == "active" || (r.Status == "" && r.SourceURL != "")) {
@@ -347,6 +348,66 @@ func loadHistory(path string) map[string][]projectdata.HistoryRow {
 	}
 	return m
 }
+
+// Show the missing day's GitHub activity alongside the longer net comparison.
+func renderActivity(data projectdata.Data, history projectdata.History, top []item) string {
+	var latest string
+	for _, row := range history.Snapshots {
+		if row.SourceURL == "" && row.Status == "active" && row.Date > latest {
+			latest = row.Date
+		}
+	}
+	end, err := time.Parse(time.DateOnly, latest)
+	if err != nil {
+		return ""
+	}
+	day := end.AddDate(0, 0, -1).Format(time.DateOnly)
+	counts := history.GitHubStarsCreated[day]
+	if len(counts) == 0 {
+		return ""
+	}
+	type result struct {
+		repo  string
+		count int
+	}
+	var leaders []result
+	excluded := make(map[string]bool)
+	for _, entry := range top {
+		excluded[repoKey(github(entry.Project).SourceURL)] = true
+	}
+	eligible, covered := 0, 0
+	for _, project := range data.Agents {
+		if stars(project) < 100 {
+			continue
+		}
+		key := repoKey(github(project).SourceURL)
+		if excluded[key] {
+			continue
+		}
+		excluded[key] = true
+		eligible++
+		if count, ok := counts[key]; ok {
+			covered++
+			if count > 0 {
+				leaders = append(leaders, result{key, count})
+			}
+		}
+	}
+	if covered == 0 {
+		return ""
+	}
+	sort.SliceStable(leaders, func(i, j int) bool { return leaders[i].count > leaders[j].count })
+	var links []string
+	for _, entry := range leaders[:min(3, len(leaders))] {
+		links = append(links, fmt.Sprintf("[%s](https://github.com/%s) (%s)", entry.repo, entry.repo, comma(entry.count)))
+	}
+	summary := fmt.Sprintf("**Stars created on %s.** GitHub reported activity for %d of %d eligible repositories.", day, covered, eligible)
+	if len(links) > 0 {
+		summary += " The most new stars went to " + strings.Join(links, ", ") + "."
+	}
+	return summary + " [GitHub’s daily counts](https://docs.github.com/en/rest/activity/starring#get-repository-star-history) exclude unstars and may use different day boundaries from UTC.\n\n"
+}
+
 func github(p projectdata.Project) *projectdata.Source {
 	for i := range p.Sources {
 		if p.Sources[i].Source == "github" {

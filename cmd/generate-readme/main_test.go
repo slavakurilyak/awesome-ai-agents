@@ -38,7 +38,11 @@ func TestRecordedBackfillSupportsRollingWindows(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	history := loadHistory(path)
+	var saved projectdata.History
+	if err := projectdata.ReadJSON(path, &saved); err != nil {
+		t.Fatal(err)
+	}
+	history := indexHistory(saved)
 	for _, test := range []struct{ window, days, gain int }{
 		{latestGrowthWindow, 59, 100}, {7, 7, 25}, {30, 30, 50},
 	} {
@@ -178,5 +182,39 @@ func TestCatalogFrameUsesSharedContentAndAdjustsContributionLink(t *testing.T) {
 	}
 	if _, _, err := catalogFrame("missing markers"); err == nil {
 		t.Fatal("expected an error when template markers are missing")
+	}
+}
+
+func TestRecoveredActivityIsSeparateFromNetGrowth(t *testing.T) {
+	before, after := 125, 130
+	project := projectdata.Project{Project: "Agent", Sources: []projectdata.Source{{
+		Source: "github", SourceURL: "https://github.com/Example/Agent", Stars: &after,
+	}}}
+	data := projectdata.Data{Agents: []projectdata.Project{project, project}}
+	history := projectdata.History{Snapshots: []projectdata.HistoryRow{
+		{Repository: "example/agent", Date: "2026-12-11", Status: "active", Stars: &before},
+		{Repository: "example/agent", Date: "2026-12-13", Status: "active", Stars: &after},
+	}}
+	if got := renderActivity(data, history, nil); got != "" {
+		t.Fatalf("unexpected activity for legacy snapshots: %s", got)
+	}
+	history.GitHubStarsCreated = map[string]map[string]int{
+		"2026-12-12": {"example/agent": 15},
+	}
+	text := renderActivity(data, history, nil)
+	for _, want := range []string{"2026-12-12", "1 of 1", "(15)", "UTC"} {
+		if !strings.Contains(text, want) {
+			t.Errorf("missing %q in %s", want, text)
+		}
+	}
+	rows := indexHistory(history)
+	if got := projectGrowth(project, rows, latestGrowthWindow); got == nil || got.Days != 2 || got.Delta != 5 {
+		t.Fatalf("unexpected net growth: %+v", got)
+	}
+	if projectGrowth(project, rows, 1) != nil {
+		t.Fatal("activity created a spurious one-day baseline")
+	}
+	if got := renderActivity(data, history, []item{{Project: project}}); got != "" {
+		t.Fatalf("included a top repository: %s", got)
 	}
 }

@@ -36,6 +36,19 @@ saved history and repository metadata. The check lists missing repositories
 and exits nonzero if incomplete. It also lists archived and not-found
 repositories for review. Retries preserve completed checks, including 404s.
 
+After today's snapshot succeeds, both the normal update and `--retry-missing`
+recover gaps in the preceding 30 days between a repository's first active
+snapshot and today. The updater requests six weeks of
+[GitHub star history](https://docs.github.com/en/rest/activity/starring#get-repository-star-history)
+once per repository with missing days. It saves the daily counts in
+`github-stars-history.json` under `github_stars_created[date][repository]`.
+GitHub counts stars created, and its calendar days can differ from UTC.
+Only recorded cumulative totals in `snapshots` determine net growth.
+
+If GitHub omits a day or a request fails, rerun `--retry-missing` to resume.
+`--check` reports outstanding activity gaps separately from today's snapshot
+and makes no network requests.
+
 ## Generate README
 
 Uses `awesome-agents.json`, `awesome-categories.yaml`, `github-stars-history.json`, and `README.template.md` to generate `README.md`, including top starred and seven-day rising projects.
