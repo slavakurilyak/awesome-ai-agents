@@ -468,6 +468,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/NeoHotaru/mutucode">github</a></p>
 </div>
 
+### MOSS
+<div><a href="https://github.com/Evergre7n/moss-configs"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Evergre7n/moss-configs"><img src="https://img.shields.io/github/stars/Evergre7n/moss-configs?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Evergre7n">@Evergre7n</a> · <strong>Maintained by:</strong> <a href="https://github.com/Evergre7n">@Evergre7n</a> · <strong>Repository owner:</strong> <a href="https://github.com/Evergre7n">@Evergre7n</a></p>
+<p>⭐ 0 stars · Growth: today 0 stars (+0.0%)</p>
+<p>⚙️ Development Frameworks</p>
+
+<p>MOSS is an OpenAI/Anthropic-compatible API gateway for 42 production models under their real names; one key for Claude Code, Cursor, Cline and other clients, with cached input at a lower rate and no request/response body persistence.</p>
+
+<p><a href="https://github.com/Evergre7n/moss-configs">github</a> · <a href="https://www.moss.online/go/nav">website</a></p>
+<p><strong>Interfaces:</strong> API · OpenAI-compatible · Anthropic-compatible</p>
+</div>
+
 ### MySpec Claude Code Plugins
 <div><a href="https://github.com/myspecs/claude-plugins"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/myspecs/claude-plugins"><img src="https://img.shields.io/github/stars/myspecs/claude-plugins?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/myspec-dev1">@myspec-dev1</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/692">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/696">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/myspecs">@myspecs</a></p>
