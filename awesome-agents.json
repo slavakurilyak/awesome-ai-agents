@@ -2267,10 +2267,7 @@
         {
           "source": "github examples",
           "source_url": "https://github.com/vercel/ai/tree/main/examples",
-          "stars_last_updated": null,
-          "repository_checked_at": "2026-09-24T12:50:51Z",
-          "repository_status": "check_failed",
-          "repository_status_detail": "unsupported forge \"github.com\""
+          "stars_last_updated": null
         }
       ]
     },
