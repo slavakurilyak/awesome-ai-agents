@@ -23,6 +23,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/e2b-dev/E2B"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/e2b-dev/E2B"><img src="https://img.shields.io/github/stars/e2b-dev/E2B?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/e2b-dev">@e2b-dev</a></p>
 <p>⭐ 15,220 stars · Growth: 9d +96 stars (+0.6%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-12 · ▅▅▅▆▆▆▅▆▅█▇▆</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>E2B Sandbox offers secure cloud environments tailored for AI agents and apps, facilitating long-running sessions with various tools and can be integrated with any large language model</p>
@@ -34,6 +35,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/eaonlabs/eaon-desktop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/eaonlabs/eaon-desktop"><img src="https://img.shields.io/github/stars/eaonlabs/eaon-desktop?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/sanscreates">@sanscreates</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1183">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/eaonlabs">@eaonlabs</a></p>
 <p>⭐ 66 stars</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-12 · ▁▂▁█▃</p>
 <p>🤖 AI Agents</p>
 
 <p>Eaon is an open-source (Apache 2.0) desktop app for macOS, Windows and Linux. It lets you chat with hosted or local models and run background "Workers": autonomous agents that keep working on scheduled or long-running jobs using files, the shell, the web, their own browser and plugins, and that ask before risky actions.</p>
@@ -45,6 +47,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/justDance-everybody/EchoOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/justDance-everybody/EchoOS"><img src="https://img.shields.io/github/stars/justDance-everybody/EchoOS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/justDance-everybody">@justDance-everybody</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1032">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/justDance-everybody">@justDance-everybody</a></p>
 <p>⭐ 0 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-12 · ▁▁▁▁▁▁▁▁▁▁▁▁</p>
 <p>⚡ Real-Time | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>A voice-native runtime that connects speech-to-speech models to MCP services and can require a spoken confirmation before write actions.</p>
@@ -57,6 +60,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/paperandbeyond23-gif/edgrapi-skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/paperandbeyond23-gif/edgrapi-skills"><img src="https://img.shields.io/github/stars/paperandbeyond23-gif/edgrapi-skills?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/paperandbeyond23-gif">@paperandbeyond23-gif</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/322">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/463">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/paperandbeyond23-gif">@paperandbeyond23-gif</a></p>
 <p>⭐ 1 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-12 · ▁▁█▁▁</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p>Open-source agent skills and a lightweight MCP stdio bridge for Edgrapi’s hosted API, which returns normalized SEC and US government data as JSON.</p>
@@ -80,6 +84,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/vakandi/EliaAgent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vakandi/EliaAgent"><img src="https://img.shields.io/github/stars/vakandi/EliaAgent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/vakandi">@vakandi</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/678">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/696">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/vakandi">@vakandi</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/678">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/vakandi">@vakandi</a></p>
 <p>⭐ 3 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 7 consecutive 30-day periods through 2026-12-12 · ▁▁▁██▁█</p>
 <p>🤖 AI Agents | 🧠 Long-Term Memory</p>
 
 <p>An OpenCode-based runtime for scheduled, persistent subagents, each with an isolated workspace, plus fleet status, streaming logs, retries, and restart handling.</p>
@@ -91,6 +96,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/CosmoBlk/email-marketing-bible"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CosmoBlk/email-marketing-bible"><img src="https://img.shields.io/github/stars/CosmoBlk/email-marketing-bible?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/CosmoBlk">@CosmoBlk</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/714">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CosmoBlk">@CosmoBlk</a></p>
 <p>⭐ 397 stars · Growth: 9d +5 stars (+1.3%)</p>
+<p>Stars created in 10 consecutive 30-day periods through 2026-12-12 · ▆█▄▄▃▂▄▅▄▃</p>
 <p>🤖 AI Agents</p>
 
 <p>An agent skill for planning, drafting, and reviewing email campaigns with explicit approval steps for sending.</p>
@@ -115,6 +121,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/Metaverse-Cloud/engagelab-email-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Metaverse-Cloud/engagelab-email-mcp"><img src="https://img.shields.io/github/stars/Metaverse-Cloud/engagelab-email-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/R1ghtHereWaiting">@R1ghtHereWaiting</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1001">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Metaverse-Cloud">@Metaverse-Cloud</a></p>
 <p>⭐ 0 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-12 · ▁▁▁</p>
 <p>🔌 MCP Servers</p>
 
 <p>An MCP server that lets agents work with email through the EngageLab service.</p>
@@ -150,6 +157,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/onehumanbeing/esp32-iphone-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/onehumanbeing/esp32-iphone-agent"><img src="https://img.shields.io/github/stars/onehumanbeing/esp32-iphone-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/onehumanbeing">@onehumanbeing</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/764">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/onehumanbeing">@onehumanbeing</a></p>
 <p>⭐ 6,137 stars · Growth: 9d +278 stars (+4.7%)</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-12 · █▃</p>
 <p>🤖 AI Agents | 📱 Mobile-Friendly Frameworks</p>
 
 <p>A hardware-backed client that exposes iPhone screen state and input to a compatible AI agent through local controls.</p>
@@ -162,6 +170,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/surlymochan/evalid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/surlymochan/evalid"><img src="https://img.shields.io/github/stars/surlymochan/evalid?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/surlymochan">@surlymochan</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/875">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/875">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/surlymochan">@surlymochan</a></p>
 <p>⭐ 9 stars · Growth: 9d +1 stars (+12.5%)</p>
+<p>Stars created in 6 consecutive 30-day periods through 2026-12-12 · ▁▁▁▁▅█</p>
 <p>🔄 Flow Engineering (Platform Engineering) | 💻 Terminal-Friendly</p>
 
 <p>A CLI for verifying coding-agent work. It records test runs and the workspace snapshot, replays tests from a clean copy, and compares the results with the original run.</p>
@@ -184,6 +193,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/z-Zihan/Evir"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/z-Zihan/Evir"><img src="https://img.shields.io/github/stars/z-Zihan/Evir?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/z-Zihan">@z-Zihan</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/754">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/z-Zihan">@z-Zihan</a></p>
 <p>⭐ 11 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-12 · ▁█▁▁</p>
 <p>🤖 AI Agents</p>
 
 <p>A local-first personal AI agent that connects to user-selected model providers.</p>
@@ -196,6 +206,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/Mafengwo292/evo-ai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Mafengwo292/evo-ai"><img src="https://img.shields.io/github/stars/Mafengwo292/evo-ai?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Mafengwo292">@Mafengwo292</a></p>
 <p>⭐ 1 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-12 · ▁▁</p>
 <p>🤖 AI Agents</p>
 
 <p>EVO-AI is a distributed language-model project that evolves model weights across volunteer nodes and exposes generation through HTTP and A2A JSON-RPC interfaces.</p>

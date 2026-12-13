@@ -34,6 +34,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/5dive-ai/5dive"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/5dive-ai/5dive"><img src="https://img.shields.io/github/stars/5dive-ai/5dive?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lodar">@lodar</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/710">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/5dive-ai">@5dive-ai</a></p>
 <p>⭐ 146 stars · Growth: 9d +5 stars (+3.5%)</p>
+<p>Stars created in 7 consecutive 30-day periods through 2026-12-12 · ▂▂▅▂▃█▆</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A self-hosted agent workspace for assigning tasks and following coding-agent work from a phone or browser.</p>
@@ -46,6 +47,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/5dive-ai/openagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/5dive-ai/openagent"><img src="https://img.shields.io/github/stars/5dive-ai/openagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/atorn8">@atorn8</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/823">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/5dive-ai">@5dive-ai</a></p>
 <p>⭐ 2 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-12 · ▁▁▁▁▁</p>
 <p>🤖 AI Agents | 📏 Standardization</p>
 
 <p>An agent identity and messaging specification with a CLI for running the protocol between agents.</p>

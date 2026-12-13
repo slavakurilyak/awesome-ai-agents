@@ -23,6 +23,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/Prismer-AI/k8s4claw"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Prismer-AI/k8s4claw"><img src="https://img.shields.io/github/stars/Prismer-AI/k8s4claw?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Prismer-AI">@Prismer-AI</a></p>
 <p>⭐ 11 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-12 · ███▁▁▁▄▄▁</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>A Kubernetes operator for deploying and managing AI agent runtimes, with bounded self-healing that keeps LLMs out of the cluster's workload write path.</p>
@@ -47,6 +48,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/phinn/KinetAios"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/phinn/KinetAios"><img src="https://img.shields.io/github/stars/phinn/KinetAios?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/phinn">@phinn</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/931">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/phinn">@phinn</a></p>
 <p>⭐ 17 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-12 · █▂▄▄▄</p>
 <p>🤖 AI Agents</p>
 
 <p>A local dashboard for running multiple coding-agent engines, loading skills and MCP tools, and viewing agent activity in a shared workspace.</p>
@@ -59,6 +61,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/zenml-io/kitaru"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zenml-io/kitaru"><img src="https://img.shields.io/github/stars/zenml-io/kitaru?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zenml-io">@zenml-io</a></p>
 <p>⭐ 336 stars · Growth: 9d +9 stars (+2.8%)</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-12 · █▇▃▃▃▅▃▁▂</p>
 <p>📊 Evaluation Frameworks | 👁️ Observability Frameworks</p>
 
 <p>An open-source replay-based evaluation toolkit for AI agents that records or imports production traces as sessions and reruns them against model, prompt, or code changes.</p>
@@ -72,6 +75,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/theNamek/kith"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/theNamek/kith"><img src="https://img.shields.io/github/stars/theNamek/kith?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/theNamek">@theNamek</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/682">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/theNamek">@theNamek</a></p>
 <p>⭐ 0 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-12 · ▁▁▁▁</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>kith gives multi-agent systems relationship memory: agents record scoped observations and derive trust, reliability, sentiment, and capability views with provenance.</p>
@@ -85,6 +89,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/madebyzan/knovum"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/madebyzan/knovum"><img src="https://img.shields.io/github/stars/madebyzan/knovum?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/madebyzan">@madebyzan</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1154">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/madebyzan">@madebyzan</a></p>
 <p>⭐ 202 stars</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-12 · ▁▃█</p>
 <p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
 
 <p>Knovum is a local-first desktop knowledge workspace that gives AI clients long-term memory over a person's own material. It ingests notes, PDFs and voice recordings, transcribes and OCRs them on the device, keeps everything in a local SQLite index, and exposes the result to agents through a loopback-only MCP server (127.0.0.1, per-session bearer token), so a desktop AI client.</p>
@@ -107,6 +112,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/ikamensh/kodo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ikamensh/kodo"><img src="https://img.shields.io/github/stars/ikamensh/kodo?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ikamensh">@ikamensh</a></p>
 <p>⭐ 140 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-12 · █▇▃▂▃▁▁▁▁</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>An autonomous multi-agent coding orchestrator that runs coding agents through work cycles with independent verification.</p>
@@ -120,6 +126,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/kortix-ai/CompanyOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kortix-ai/CompanyOS"><img src="https://img.shields.io/github/stars/kortix-ai/CompanyOS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ArtemShatokhin">@ArtemShatokhin</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/824">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kortix-ai">@kortix-ai</a></p>
 <p>⭐ 20,906 stars · Growth: 9d +49 stars (+0.2%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-12 · ▆▄▃▃▃▃▃▃▃▂█▄</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A self-hostable workspace for coordinating AI agents across company workflows and connected data sources.</p>
@@ -132,6 +139,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/itsOmidKarami/kraft"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/itsOmidKarami/kraft"><img src="https://img.shields.io/github/stars/itsOmidKarami/kraft?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/itsOmidKarami">@itsOmidKarami</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/955">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/itsOmidKarami">@itsOmidKarami</a></p>
 <p>⭐ 16 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-12 · ▁█▂</p>
 <p>⚙️ Development Frameworks | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A local orchestrator for taking coding-agent work from a specification to a pull request, with pauses for decisions that need human input.</p>
@@ -144,6 +152,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/kubestellar/console"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kubestellar/console"><img src="https://img.shields.io/github/stars/kubestellar/console?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/clubanderson">@clubanderson</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/eeshaanSA">@eeshaanSA</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/MikeSpreitzer">@MikeSpreitzer</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/Nupurshivani">@Nupurshivani</a> <a href="https://github.com/kubestellar/console/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/kubestellar">@kubestellar</a></p>
 <p>⭐ 157 stars · Growth: 9d +1 stars (+0.6%)</p>
+<p>Stars created in 11 consecutive 30-day periods through 2026-12-12 · ▁▃▄█▃▁▂▂▂▂▂</p>
 <p>🤖 AI Agents | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A self-hosted multi-cluster Kubernetes dashboard with an AI operations agent that connects language models to live clusters through MCP.</p>
@@ -157,6 +166,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/KuudoAI/skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/KuudoAI/skills"><img src="https://img.shields.io/github/stars/KuudoAI/skills?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/tspicer">@tspicer</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/800">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/KuudoAI">@KuudoAI</a></p>
 <p>⭐ 5 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-12 · ▃█▃</p>
 <p>🤖 AI Agents</p>
 
 <p>Agent skills that guide recurring Amazon Ads and Seller workflows, including campaign and listing tasks.</p>

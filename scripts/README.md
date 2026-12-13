@@ -38,7 +38,7 @@ repositories for review. Retries preserve completed checks, including 404s.
 
 After today's snapshot succeeds, both the normal update and `--retry-missing`
 recover gaps in the preceding 30 days between a repository's first active
-snapshot and today. The updater requests six weeks of
+snapshot and today, including days that have cumulative snapshots. The updater requests six weeks of
 [GitHub star history](https://docs.github.com/en/rest/activity/starring#get-repository-star-history)
 once per repository with missing days. It saves the daily counts in
 `github-stars-history.json` under `github_stars_created[date][repository]`.
@@ -48,6 +48,22 @@ Only recorded cumulative totals in `snapshots` determine net growth.
 If GitHub omits a day or a request fails, rerun `--retry-missing` to resume.
 `--check` reports outstanding activity gaps separately from today's snapshot
 and makes no network requests.
+
+The separate `github-star-activity.json` archive contains daily star activity
+from January 15, 2024 or the repository's creation date through the archive's
+recorded end date. Its arrays contain one count per calendar day from each
+repository's `start`. The archive records GitHub repository IDs and creation
+times. To rebuild it, use a persistent directory for resumable results:
+
+```shell
+python3 scripts/backfill-github-star-activity.py --work-dir /path/to/checkpoints
+```
+
+The command uses `GITHUB_TOKEN` or `gh auth token`, saves each completed
+repository in the checkpoint directory, and writes the archive only when all
+repositories succeed. Re-run it with the same directory to retry failures.
+The generator combines the archive with newer daily activity and only ranks
+projects with complete data for the requested period.
 
 ## Generate README
 

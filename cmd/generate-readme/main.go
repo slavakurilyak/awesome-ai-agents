@@ -67,7 +67,23 @@ func run() error {
 		return err
 	}
 	hist := indexHistory(history)
-	if e = writeCatalog(root, data, emojis, hist, credits, categoriesForCatalog(root), string(template)); e != nil {
+	var archive activityArchive
+	if err := projectdata.ReadJSON(root+"/github-star-activity.json", &archive); err != nil && !os.IsNotExist(err) {
+		return err
+	}
+	activity, err := indexActivity(archive, history)
+	if err != nil {
+		return err
+	}
+	snapshot, err := latestSnapshot(history)
+	if err != nil {
+		snapshot = time.Time{}
+	}
+	activityEnd := snapshot
+	if !snapshot.IsZero() {
+		activityEnd = snapshot.AddDate(0, 0, -1)
+	}
+	if e = writeCatalog(root, data, emojis, hist, activity, activityEnd, credits, categoriesForCatalog(root), string(template)); e != nil {
 		return e
 	}
 	categories, e := loadCategories(root + "/awesome-categories.yaml")
@@ -79,9 +95,8 @@ func run() error {
 	content := strings.ReplaceAll(string(template), "${CATEGORY_LEGEND}", legend)
 	content = strings.ReplaceAll(content, "${SECTIONS}", "[Browse the full catalog](catalog/README.md)")
 	content = strings.ReplaceAll(content, "${TOP_STARRED_PROJECTS}", renderList(top, hist))
-	content = strings.ReplaceAll(content, "${STAR_ACTIVITY}", renderActivity(data, history, top))
 	for _, window := range []int{1, 7, 30} {
-		content = strings.ReplaceAll(content, growthPlaceholder(window), renderGrowthList(data, top, hist, window))
+		content = strings.ReplaceAll(content, growthPlaceholder(window), renderActivityRanking(data, activity, top, activityEnd, window))
 	}
 	if e = writeMarkdown(root+"/README.md", content); e != nil {
 		return e
@@ -207,7 +222,7 @@ func projectPage(name string) string {
 	return "other"
 }
 
-func writeCatalog(root string, d projectdata.Data, em map[string]string, h map[string][]projectdata.HistoryRow, credits contributions.Data, categories []categoryInfo, template string) error {
+func writeCatalog(root string, d projectdata.Data, em map[string]string, h map[string][]projectdata.HistoryRow, activity activityIndex, activityEnd time.Time, credits contributions.Data, categories []categoryInfo, template string) error {
 	header, footer, err := catalogFrame(template)
 	if err != nil {
 		return err
@@ -245,7 +260,7 @@ func writeCatalog(root string, d projectdata.Data, em map[string]string, h map[s
 			seenSlugs[slug]++
 			anchors[name] = anchor
 		}
-		content := header + "## Projects " + strings.ToUpper(key) + "\n\n[Catalog index](../README.md)\n\n" + renderSections(group, em, h, credits) + "\n\n" + catalogFooter(footer, "../../")
+		content := header + "## Projects " + strings.ToUpper(key) + "\n\n[Catalog index](../README.md)\n\n" + renderSections(group, em, h, activity, activityEnd, credits) + "\n\n" + catalogFooter(footer, "../../")
 		if err := writeMarkdown(base+"/projects/"+key+".md", content); err != nil {
 			return err
 		}
@@ -347,65 +362,6 @@ func indexHistory(h projectdata.History) map[string][]projectdata.HistoryRow {
 		sort.Slice(m[k], func(i, j int) bool { return m[k][i].Date < m[k][j].Date })
 	}
 	return m
-}
-
-// Show the missing day's GitHub activity alongside the longer net comparison.
-func renderActivity(data projectdata.Data, history projectdata.History, top []item) string {
-	var latest string
-	for _, row := range history.Snapshots {
-		if row.SourceURL == "" && row.Status == "active" && row.Date > latest {
-			latest = row.Date
-		}
-	}
-	end, err := time.Parse(time.DateOnly, latest)
-	if err != nil {
-		return ""
-	}
-	day := end.AddDate(0, 0, -1).Format(time.DateOnly)
-	counts := history.GitHubStarsCreated[day]
-	if len(counts) == 0 {
-		return ""
-	}
-	type result struct {
-		repo  string
-		count int
-	}
-	var leaders []result
-	excluded := make(map[string]bool)
-	for _, entry := range top {
-		excluded[repoKey(github(entry.Project).SourceURL)] = true
-	}
-	eligible, covered := 0, 0
-	for _, project := range data.Agents {
-		if stars(project) < 100 {
-			continue
-		}
-		key := repoKey(github(project).SourceURL)
-		if excluded[key] {
-			continue
-		}
-		excluded[key] = true
-		eligible++
-		if count, ok := counts[key]; ok {
-			covered++
-			if count > 0 {
-				leaders = append(leaders, result{key, count})
-			}
-		}
-	}
-	if covered == 0 {
-		return ""
-	}
-	sort.SliceStable(leaders, func(i, j int) bool { return leaders[i].count > leaders[j].count })
-	var links []string
-	for _, entry := range leaders[:min(3, len(leaders))] {
-		links = append(links, fmt.Sprintf("[%s](https://github.com/%s) (%s)", entry.repo, entry.repo, comma(entry.count)))
-	}
-	summary := fmt.Sprintf("**Stars created on %s.** GitHub reported activity for %d of %d eligible repositories.", day, covered, eligible)
-	if len(links) > 0 {
-		summary += " The most new stars went to " + strings.Join(links, ", ") + "."
-	}
-	return summary + " [GitHub’s daily counts](https://docs.github.com/en/rest/activity/starring#get-repository-star-history) exclude unstars and may use different day boundaries from UTC.\n\n"
 }
 
 func github(p projectdata.Project) *projectdata.Source {
@@ -651,7 +607,7 @@ func renderMissingGrowthBaseline(data projectdata.Data, history map[string][]pro
 		days, earliest.Format("2006-01-02"), latest.Format("2006-01-02"), latest.Format("2006-01-02"), baseline)
 }
 
-func renderSections(d projectdata.Data, em map[string]string, h map[string][]projectdata.HistoryRow, credits contributions.Data) string {
+func renderSections(d projectdata.Data, em map[string]string, h map[string][]projectdata.HistoryRow, activity activityIndex, activityEnd time.Time, credits contributions.Data) string {
 	type agg struct {
 		p    projectdata.Project
 		cats map[string]bool
@@ -715,6 +671,9 @@ func renderSections(d projectdata.Data, em map[string]string, h map[string][]pro
 				fmt.Fprintf(&out, " · Growth: %s", strings.Join(growthLabels, " · "))
 			}
 			fmt.Fprintln(&out, "</p>")
+			if chart, periods := sparkline(activity, repoKey(s.SourceURL), activityEnd); chart != "" {
+				fmt.Fprintf(&out, "<p>Stars created in %d consecutive 30-day periods through %s · %s</p>\n", periods, activityEnd.Format(time.DateOnly), chart)
+			}
 		}
 		cats := []string{}
 		for c := range a.cats {

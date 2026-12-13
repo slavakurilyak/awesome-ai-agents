@@ -23,6 +23,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/elie222/rakazo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/elie222/rakazo"><img src="https://img.shields.io/github/stars/elie222/rakazo?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/elie222">@elie222</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1013">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/elie222">@elie222</a></p>
 <p>⭐ 11,765 stars · Growth: 9d +802 stars (+7.3%)</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-12 · ▄▃█▇</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</p>
@@ -35,6 +36,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/reBuzz-llc/ramen-agents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/reBuzz-llc/ramen-agents"><img src="https://img.shields.io/github/stars/reBuzz-llc/ramen-agents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/reBuzz-llc">@reBuzz-llc</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1105">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/reBuzz-llc">@reBuzz-llc</a></p>
 <p>⭐ 0 stars</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-12 · ▁▁</p>
 <p>🤖 AI Agents</p>
 
 <p>An open-source (Apache-2.0) team of five agents plus a Validator for founders and small agencies. The agents look for local businesses with a gap that can be fixed, such as no website, research the market, price an offer and draft the email. A person reviews each draft and sends it.</p>
@@ -57,6 +59,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/EverMind-AI/Raven"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/EverMind-AI/Raven"><img src="https://img.shields.io/github/stars/EverMind-AI/Raven?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/LivXue">@LivXue</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/635">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/635">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/EverMind-AI">@EverMind-AI</a></p>
 <p>⭐ 6,485 stars · Growth: 9d +70 stars (+1.1%)</p>
+<p>Stars created in 6 consecutive 30-day periods through 2026-12-12 · █▇▂▇▃▂</p>
 <p>🤖 AI Agents</p>
 
 <p>Raven is an open-source host agent that plans complex tasks as DAGs and orchestrates built-in research, coding, design, and on-call agents plus third-party agents such as Claude Code, Codex, OpenClaw, and Hermes Agent over ACP, CLI, or OpenAI-compatible APIs.</p>
@@ -70,6 +73,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/fainir/recall"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/fainir/recall"><img src="https://img.shields.io/github/stars/fainir/recall?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/fainir">@fainir</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/881">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/fainir">@fainir</a></p>
 <p>⭐ 3 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 6 consecutive 30-day periods through 2026-12-12 · ▁▁▁▁█▁</p>
 <p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
 
 <p>An MCP server and library that expose Claude Code’s persistent memory as searchable Markdown for other agent runtimes.</p>
@@ -82,6 +86,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/Recallic/Recallic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Recallic/Recallic"><img src="https://img.shields.io/github/stars/Recallic/Recallic?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AyishikD">@AyishikD</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1127">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Recallic">@Recallic</a></p>
 <p>⭐ 1 stars</p>
+<p>Stars created in 7 consecutive 30-day periods through 2026-12-12 · ▁▁▁▁▁▁█</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>Self-hosted long-term memory for AI agents. It stores what each user tells an agent and recalls what is relevant to the current question, using small local models with no LLM calls. It keeps facts current when they change, and when nothing stored answers a question it returns an explicit "no record" instead of near-misses, so the agent says "I don't know" rather than guessing.</p>
@@ -93,6 +98,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/recued/recued"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/recued/recued"><img src="https://img.shields.io/github/stars/recued/recued?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/recued">@recued</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/884">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/recued">@recued</a></p>
 <p>⭐ 3 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-12 · ▁▁▄█▁</p>
 <p>🔌 MCP Servers | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>A self-hosted gateway that gives agents scoped tools for connected accounts while keeping credentials in the gateway and requiring approvals for configured actions.</p>
@@ -117,6 +123,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/HNF-FRN/Reel-watcher-telegram-Agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HNF-FRN/Reel-watcher-telegram-Agent"><img src="https://img.shields.io/github/stars/HNF-FRN/Reel-watcher-telegram-Agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/HNF-FRN">@HNF-FRN</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/438">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/455">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HNF-FRN">@HNF-FRN</a></p>
 <p>⭐ 5 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-12 · ▁▁</p>
 <p>🤖 AI Agents</p>
 
 <p>A self-hosted Telegram agent that analyzes social-media videos, returns source-linked breakdowns, and can plan or build related projects on the user's PC with command approvals.</p>
@@ -128,6 +135,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/mertkayacs/reevesagents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mertkayacs/reevesagents"><img src="https://img.shields.io/github/stars/mertkayacs/reevesagents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mertkayacs">@mertkayacs</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/729">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/729">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/EschatiaLabs">@EschatiaLabs</a></p>
 <p>⭐ 118 stars · Growth: 9d +6 stars (+5.4%)</p>
+<p>Stars created in 7 consecutive 30-day periods through 2026-12-12 · ▅▃▂▆█▂▅</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>reevesagents is an open-source workspace that runs AI coding CLIs such as Claude Code, Codex, Kimi, OpenCode, Qwen and Hermes side by side, each in its own tmux window, controlled from a terminal UI, a local web UI, a command line or an MCP server.</p>
@@ -152,6 +160,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/remembra-ai/remembra"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/remembra-ai/remembra"><img src="https://img.shields.io/github/stars/remembra-ai/remembra?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/remembra-ai">@remembra-ai</a></p>
 <p>⭐ 17 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-12 · █▂▂▂▁▁▂▁▂</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>Remembra is a self-hosted semantic memory system for AI agents, with persistent memory, retrieval, knowledge graph features, and integrations for agent frameworks and MCP.</p>
@@ -176,6 +185,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/revnu-app/revnu-plugin"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/revnu-app/revnu-plugin"><img src="https://img.shields.io/github/stars/revnu-app/revnu-plugin?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/georgejeffers">@georgejeffers</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/776">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1083">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/revnu-app">@revnu-app</a></p>
 <p>⭐ 4 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-12 · ▃█</p>
 <p>🤖 AI Agents</p>
 
 <p>Public agent skills and plugins for research, outreach planning, and reviewing growth work through Revnu integrations.</p>
@@ -188,6 +198,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/shyringo/revo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/shyringo/revo"><img src="https://img.shields.io/github/stars/shyringo/revo?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/shyringo">@shyringo</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/935">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/shyringo">@shyringo</a></p>
 <p>⭐ 0 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-12 · ▁▁▁</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A terminal agent with persistent memory that can resume work across sessions using an OpenAI-compatible model provider.</p>
@@ -212,6 +223,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/rocketride-org/rocketride-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rocketride-org/rocketride-server"><img src="https://img.shields.io/github/stars/rocketride-org/rocketride-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mithileshgau">@mithileshgau</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1030">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rocketride-org">@rocketride-org</a></p>
 <p>⭐ 19,879 stars · Growth: 9d -59 stars (-0.3%)</p>
+<p>Stars created in 10 consecutive 30-day periods through 2026-12-12 · ▁▂▁▁▁▁▂█▂▁</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A runtime for building and deploying agent workflows, with tooling to configure pipelines and inspect their execution.</p>
@@ -224,6 +236,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/wiltodelta/rota"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/wiltodelta/rota"><img src="https://img.shields.io/github/stars/wiltodelta/rota?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/wiltodelta">@wiltodelta</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1014">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/wiltodelta">@wiltodelta</a></p>
 <p>⭐ 1 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-12 · ▁█</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A macOS menu bar app for scheduling coding-agent and shell routines, reviewing results, and resuming agent sessions.</p>
@@ -236,6 +249,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/trevhud/rote"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/trevhud/rote"><img src="https://img.shields.io/github/stars/trevhud/rote?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/trevhud">@trevhud</a></p>
 <p>⭐ 9 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 8 consecutive 30-day periods through 2026-12-12 · ▄▁█▁██▁█</p>
 <p>🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>rote compiles proven agent skills into typed, deterministic Python or TypeScript pipelines, with tests for fixed steps and typed LLM-judge signatures for work requiring judgment.</p>
@@ -247,6 +261,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/nikoSchoinas/routeweiler-python-sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nikoSchoinas/routeweiler-python-sdk"><img src="https://img.shields.io/github/stars/nikoSchoinas/routeweiler-python-sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nikoSchoinas">@nikoSchoinas</a></p>
 <p>⭐ 34 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 7 consecutive 30-day periods through 2026-12-12 · █▁▁▁▁▁▁</p>
 <p>🤖 AI Agents | 🔧 Tool Calling (Function Calling)</p>
 
 <p>An async HTTP client for autonomous agents that handles HTTP 402 payments across multiple payment rails, enforces spend policies, recovers credentials, and emits audit traces.</p>
@@ -260,6 +275,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/Undertone0809/rudder"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Undertone0809/rudder"><img src="https://img.shields.io/github/stars/Undertone0809/rudder?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Undertone0809">@Undertone0809</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1145">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Undertone0809">@Undertone0809</a></p>
 <p>⭐ 306 stars</p>
+<p>Stars created in 8 consecutive 30-day periods through 2026-12-12 · ▂█▃▃▁▁▁▁</p>
 <p>🤖 AI Agents</p>
 
 <p>Rudder is an open-source (Apache-2.0) local agent harness for self-improving agent teams. Instead of replacing runtimes like Codex, Claude, Cursor, Bash, or OpenClaw, it coordinates them around a durable execution loop (Goal -> Issue -> Agent run -> Review -> Feedback -> Reusable skills and memory), with scheduled heartbeats, human approval gates, run traces, and spend.</p>
@@ -271,6 +287,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/OmniMindNB/ai-assistant-for-browsers"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OmniMindNB/ai-assistant-for-browsers"><img src="https://img.shields.io/github/stars/OmniMindNB/ai-assistant-for-browsers?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/cache1990">@cache1990</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/805">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OmniMindNB">@OmniMindNB</a></p>
 <p>⭐ 1 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 6 consecutive 30-day periods through 2026-12-12 · ▁▁█▁▁▁</p>
 <p>🤖 AI Agents | 👤 Personal Assistants | 🌐 Web Browsing Frameworks</p>
 
 <p>A browser sidebar assistant that answers questions about open pages, fills forms, and performs page actions using the user’s model credentials.</p>
@@ -283,6 +300,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/yanghao1143/rust-norion"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yanghao1143/rust-norion"><img src="https://img.shields.io/github/stars/yanghao1143/rust-norion?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yanghao1143">@yanghao1143</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/319">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/464">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/yanghao1143">@yanghao1143</a></p>
 <p>⭐ 20 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-12 · ▁██▁█</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>A Rust research prototype for LLM runtime and agent control, with routing, memory, runtime adapters, rollback, tracing, and gated self-evolution.</p>

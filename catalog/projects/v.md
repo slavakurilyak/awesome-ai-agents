@@ -23,6 +23,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/ValorBrain/valorbrain-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ValorBrain/valorbrain-cli"><img src="https://img.shields.io/github/stars/ValorBrain/valorbrain-cli?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/agentxagi">@agentxagi</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1153">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ValorBrain">@ValorBrain</a></p>
 <p>⭐ 1 stars</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-12 · ▁▁█</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>An open-source CLI and stdio MCP bridge for the hosted ValorBrain memory service, giving coding agents a shared team memory with stable keys, superseded entries, and search.</p>
@@ -48,6 +49,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/fxd-gif/vibedesk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/fxd-gif/vibedesk"><img src="https://img.shields.io/github/stars/fxd-gif/vibedesk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/fxd-gif">@fxd-gif</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/862">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/fxd-gif">@fxd-gif</a></p>
 <p>⭐ 1 stars · Growth: 9d +1 stars (+0.0%)</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-12 · ▁█</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A Windows workspace that shows multiple Claude Code sessions, their approval requests, project files, and previews.</p>
@@ -72,6 +74,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/VoltageGPU/VOLTAGEGPU-CLI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VoltageGPU/VOLTAGEGPU-CLI"><img src="https://img.shields.io/github/stars/VoltageGPU/VOLTAGEGPU-CLI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Jabsama">@Jabsama</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/873">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VoltageGPU">@VoltageGPU</a></p>
 <p>⭐ 1 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 11 consecutive 30-day periods through 2026-12-12 · ▁▁▁▁▁▁▁▁▁█▁</p>
 <p>🔌 MCP Servers | 💻 Terminal-Friendly</p>
 
 <p>A CLI, SDK, and MCP integration for managing VoltageGPU compute resources and accessing the service’s inference interface.</p>

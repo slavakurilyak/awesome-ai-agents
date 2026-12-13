@@ -41,7 +41,7 @@ func activityGaps(history projectdata.History, today string, keys []string) map[
 				break
 			}
 			_, recovered := history.GitHubStarsCreated[day][key]
-			if !observed[key][day] && !recovered {
+			if !recovered {
 				gaps[key] = append(gaps[key], day)
 			}
 		}

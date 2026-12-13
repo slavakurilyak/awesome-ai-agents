@@ -45,6 +45,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/zapier/sdk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zapier/sdk"><img src="https://img.shields.io/github/stars/zapier/sdk?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zapier">@zapier</a></p>
 <p>⭐ 271 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 8 consecutive 30-day periods through 2026-12-12 · ▁█▁▁▁▁▁▁</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>The Zapier SDK is a TypeScript SDK and CLI for building agent tools and integrations against Zapier’s connection layer, giving coding agents programmatic access to Zapier’s app catalog and action library.</p>
@@ -58,6 +59,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/100monkeys-ai/zaru-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/100monkeys-ai/zaru-cli"><img src="https://img.shields.io/github/stars/100monkeys-ai/zaru-cli?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Theaxiom">@Theaxiom</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/626">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/656">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/100monkeys-ai">@100monkeys-ai</a></p>
 <p>⭐ 2 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-12 · █▁▁</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>Zaru is a pre-alpha open-source Rust terminal harness for LLM agents that runs the tools a model asks for under a permission model and records every step in a transcript.</p>
@@ -71,6 +73,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/getzep/zep/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/getzep/zep/"><img src="https://img.shields.io/github/stars/getzep/zep?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/getzep">@getzep</a></p>
 <p>⭐ 5,046 stars · Growth: 9d +11 stars (+0.2%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-12 · ▄▄▇█▅▄▃▃▃▂▂▂</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>Zep is a long-term memory service for AI assistants that enhances recall, understanding, and data extraction from chat histories to power personalized AI experiences</p>
@@ -82,6 +85,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/ZHangZHengEric/Sage"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZHangZHengEric/Sage"><img src="https://img.shields.io/github/stars/ZHangZHengEric/Sage?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ZHangZHengEric">@ZHangZHengEric</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/809">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ZHangZHengEric">@ZHangZHengEric</a></p>
 <p>⭐ 1,226 stars · Growth: 9d -2 stars (-0.2%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-12 · ▂▁▁█▃▂▁▁▁▁▁▁</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A Python runtime for running and evaluating agents with tools, skills, persistent state, and desktop or web interfaces.</p>
@@ -94,6 +98,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/ZeroPointRepo/zillow-skills"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZeroPointRepo/zillow-skills"><img src="https://img.shields.io/github/stars/ZeroPointRepo/zillow-skills?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ZeroPointRepo">@ZeroPointRepo</a></p>
 <p>⭐ 8 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 7 consecutive 30-day periods through 2026-12-12 · ▁▃▃█▃▃▁</p>
 <p>🔧 Tool Calling (Function Calling)</p>
 
 <p>MIT-0 agent skills for querying Zillow property data through Zillapi’s hosted API; the repository contains client skills, while the MCP server is hosted.</p>
@@ -105,6 +110,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/zooid-ai/zooid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zooid-ai/zooid"><img src="https://img.shields.io/github/stars/zooid-ai/zooid?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/benocodes">@benocodes</a></p>
 <p>⭐ 73 stars · Growth: 9d 0 stars (+0.0%)</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-12 · ▁▁▃█▇▆█▃▅</p>
 <p>🖥️ UI Development</p>
 
 <p>Zooid is a self-hostable team-chat surface built on Matrix where people supervise AI agents running as teammates with approval cards, tool calls, and live plans.</p>
