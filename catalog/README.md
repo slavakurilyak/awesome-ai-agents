@@ -31,7 +31,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [📞 Phone Calling](categories/phone-calling.md) (7)
 - [💻 Local Inference](categories/local-inference.md) (14)
 - [⚡ Real-Time](categories/real-time.md) (7)
-- [📏 Standardization](categories/standardization.md) (24)
+- [📏 Standardization](categories/standardization.md) (25)
 - [₿ Bitcoin](categories/bitcoin.md) (1)
 - [💻 Operating System (OS)](categories/operating-system-os.md) (9)
 - [🛡️ Safety Guardrails (Safeguarding)](categories/safety-guardrails-safeguarding.md) (64)
@@ -46,7 +46,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [💻 Terminal-Friendly](categories/terminal-friendly.md) (60)
 - [🤖 Assistants API](categories/assistants-api.md) (1)
 - [👤 Personal Assistants](categories/personal-assistants.md) (40)
-- [🔌 MCP Servers](categories/mcp-servers.md) (126)
+- [🔌 MCP Servers](categories/mcp-servers.md) (127)
 - [ Function Calling](categories/function-calling.md) (4)
 
 ## 🙋‍♂️ Hire Me
