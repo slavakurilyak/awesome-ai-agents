@@ -9755,6 +9755,38 @@
       ]
     },
     {
+      "id": "next-vibe-4de982de",
+      "project": "next-vibe",
+      "project_description": "next-vibe is an open-source, self-hostable TypeScript agent and SaaS framework where a single endpoint definition generates a web UI, CLI command, MCP tool, AI-callable tool, native screen, and cron job. It includes a multi-model AI agent loop, skill system, and persistent memory/file layer, and powers unbottled.ai.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Development Frameworks"
+      ],
+      "capabilities": [
+        "Define an endpoint once with Zod schemas and expose it automatically as an AI tool, MCP tool, CLI command, web UI, and cron job",
+        "Run multi-model AI agent loops with tool execution, subagent delegation, skills, and persistent memory",
+        "Self-host locally with PGlite or on PostgreSQL with real-time WebSocket updates and cross-instance sync"
+      ],
+      "interfaces": [
+        "Web UI",
+        "CLI",
+        "MCP server",
+        "REST API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/techfreaque/next-vibe",
+          "repository_owner": "techfreaque",
+          "repository_owner_url": "https://github.com/techfreaque",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-14T04:18:01Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "echoos-26089de9",
       "project": "EchoOS",
       "project_description": "A voice-native runtime that connects speech-to-speech models to MCP services and can require a spoken confirmation before write actions.",

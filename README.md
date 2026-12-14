@@ -19,9 +19,9 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
-- [🤖 AI Agents](catalog/categories/ai-agents.md) (304)
+- [🤖 AI Agents](catalog/categories/ai-agents.md) (305)
 - [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (46)
-- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (138)
+- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (139)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (6)
 - [📊 Evaluation Frameworks](catalog/categories/evaluation-frameworks.md) (42)
 - [👁️ Observability Frameworks](catalog/categories/observability-frameworks.md) (25)
