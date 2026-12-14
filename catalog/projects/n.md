@@ -98,6 +98,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Terminal UI</p>
 </div>
 
+### next-vibe
+<div><a href="https://github.com/techfreaque/next-vibe"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/techfreaque/next-vibe"><img src="https://img.shields.io/github/stars/techfreaque/next-vibe?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/techfreaque">@techfreaque</a></p>
+<p>🤖 AI Agents | ⚙️ Development Frameworks</p>
+
+<p>next-vibe is an open-source, self-hostable TypeScript agent and SaaS framework where a single endpoint definition generates a web UI, CLI command, MCP tool, AI-callable tool, native screen, and cron job. It includes a multi-model AI agent loop, skill system, and persistent memory/file layer, and powers unbottled.ai.</p>
+
+<p><a href="https://github.com/techfreaque/next-vibe">github</a></p>
+<p><strong>Capabilities:</strong> Define an endpoint once with Zod schemas and expose it automatically as an AI tool, MCP tool, CLI command, web UI, and cron job · Run multi-model AI agent loops with tool execution, subagent delegation, skills, and persistent memory · Self-host locally with PGlite or on PostgreSQL with real-time WebSocket updates and cross-instance sync</p>
+<p><strong>Interfaces:</strong> Web UI · CLI · MCP server · REST API</p>
+</div>
+
 ### Nexus-Agent
 <div><a href="https://github.com/parkain707/nexus-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/parkain707/nexus-agent"><img src="https://img.shields.io/github/stars/parkain707/nexus-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/parkain707">@parkain707</a></p>
