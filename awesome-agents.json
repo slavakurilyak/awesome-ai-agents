@@ -18275,6 +18275,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "autotouch-mcp-7ad8b2c6",
+      "project": "Autotouch MCP",
+      "project_description": "Official hosted Streamable HTTP MCP server with OAuth for Autotouch AI (https://www.autotouch.ai) that lets AI clients find B2B companies and prospects, build Research Tables, run account and contact enrichment, review buying-signal Actions, manage sales tasks, and run multichannel sequences with human-in-the-loop approval.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Autotouch-AI/autotouch-mcp",
+          "repository_owner": "Autotouch-AI",
+          "repository_owner_url": "https://github.com/Autotouch-AI",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-15T01:45:49Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

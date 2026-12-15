@@ -1564,6 +1564,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Desktop app</p>
 </div>
 
+### Autotouch MCP
+<div><a href="https://github.com/Autotouch-AI/autotouch-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Autotouch-AI/autotouch-mcp"><img src="https://img.shields.io/github/stars/Autotouch-AI/autotouch-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Autotouch-AI">@Autotouch-AI</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Official hosted Streamable HTTP MCP server with OAuth for Autotouch AI (https://www.autotouch.ai) that lets AI clients find B2B companies and prospects, build Research Tables, run account and contact enrichment, review buying-signal Actions, manage sales tasks, and run multichannel sequences with human-in-the-loop approval.</p>
+
+<p><a href="https://github.com/Autotouch-AI/autotouch-mcp">github</a></p>
+</div>
+
 ### Awesome Embodied AI Safety
 <div><a href="https://github.com/x-zheng16/Awesome-Embodied-AI-Safety"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/x-zheng16/Awesome-Embodied-AI-Safety"><img src="https://img.shields.io/github/stars/x-zheng16/Awesome-Embodied-AI-Safety?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/x-zheng16">@x-zheng16</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/176">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/475">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/x-zheng16">@x-zheng16</a></p>
