@@ -18275,6 +18275,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "agent-harness-starter-4a717f2e",
+      "project": "Agent Harness Starter",
+      "project_description": "Zero-dependency MIT-licensed Agent Harness starter kit for Git repositories featuring a concise AGENTS.md index, structured JSON feature contracts, fail-closed OS sandbox configs (bubblewrap/Seatbelt/Codex), PreToolUse/Stop guard hooks, and SHA-256 anti-reward-hacking checks for Claude Code and Codex CLI.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Terminal-Friendly"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/hippo0913/agent-harness-starter",
+          "repository_owner": "hippo0913",
+          "repository_owner_url": "https://github.com/hippo0913",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-14T12:41:13Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

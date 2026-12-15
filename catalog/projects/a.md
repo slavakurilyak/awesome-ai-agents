@@ -275,6 +275,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP · CLI</p>
 </div>
 
+### Agent Harness Starter
+<div><a href="https://github.com/hippo0913/agent-harness-starter"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hippo0913/agent-harness-starter"><img src="https://img.shields.io/github/stars/hippo0913/agent-harness-starter?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hippo0913">@hippo0913</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding) | 💻 Terminal-Friendly</p>
+
+<p>Zero-dependency MIT-licensed Agent Harness starter kit for Git repositories featuring a concise AGENTS.md index, structured JSON feature contracts, fail-closed OS sandbox configs (bubblewrap/Seatbelt/Codex), PreToolUse/Stop guard hooks, and SHA-256 anti-reward-hacking checks for Claude Code and Codex CLI.</p>
+
+<p><a href="https://github.com/hippo0913/agent-harness-starter">github</a></p>
+</div>
+
 ### Agent Hub
 <div><a href="https://github.com/ichikuruma22-star/agent-hub"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ichikuruma22-star/agent-hub"><img src="https://img.shields.io/github/stars/ichikuruma22-star/agent-hub?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ichikuruma22-star">@ichikuruma22-star</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1107">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ichikuruma22-star">@ichikuruma22-star</a></p>
