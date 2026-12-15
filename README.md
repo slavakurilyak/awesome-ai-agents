@@ -56,6 +56,7 @@ AI agents outperform traditional LLMs
 According to [Andrew Ng (@andrewyng)](https://github.com/andrewyng):
 
 > "GPT-3.5 with an agentic workflow actually outperforms GPT-4"
+- [Teleion Org Brain](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin) - Revision-locked remote OAuth 2.1 MCP Org Brain (`https://app.teleionlabs.com/mcp/v1`) with deterministic `HOLD_PENDING_DRAFT` safety gates, `-96.6%` token compression, and 150 MIT business packs.
 
 ## 📈 Trending Projects
 
