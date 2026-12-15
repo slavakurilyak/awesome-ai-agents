@@ -59,7 +59,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/WeryAI-Developer/weryai-api-skill"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/WeryAI-Developer/weryai-api-skill"><img src="https://img.shields.io/github/stars/WeryAI-Developer/weryai-api-skill?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/WeryAI-Developer">@WeryAI-Developer</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1208">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1247">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/WeryAI-Developer">@WeryAI-Developer</a></p>
 <p>⭐ 1 stars · Growth: today 0 stars (+0.0%)</p>
-<p>Stars created in 8 consecutive 30-day periods through 2026-12-13 · ▁█▁▁▁▁▁▁</p>
+<p>Stars created in 8 consecutive 30-day periods through 2026-12-14 · ▁█▁▁▁▁▁▁</p>
 <p>🤖 AI Agents</p>
 
 <p>Open-source agent skill and workflow reference for OpenClaw, Claude Code, Cursor, and Codex that connects coding agents to Wery multi-agent creative studio workflows for images, video, slides, and documents.</p>
@@ -71,7 +71,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/whycorporation/whycodes"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/whycorporation/whycodes"><img src="https://img.shields.io/github/stars/whycorporation/whycodes?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mrnasil">@mrnasil</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/912">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/whycorporation">@whycorporation</a></p>
 <p>⭐ 30 stars · Growth: today 0 stars (+0.0%)</p>
-<p>Stars created in 5 consecutive 30-day periods through 2026-12-13 · ▁█▂▄▁</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-14 · ▁█▃▃▁</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A terminal coding agent written in Rust that connects to multiple model providers.</p>
@@ -95,7 +95,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/Cznorth/winkterm"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Cznorth/winkterm"><img src="https://img.shields.io/github/stars/Cznorth/winkterm?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Cznorth">@Cznorth</a></p>
 <p>⭐ 32 stars · Growth: today 0 stars (+0.0%)</p>
-<p>Stars created in 8 consecutive 30-day periods through 2026-12-13 · ▁█▃▁▂▂▃▃</p>
+<p>Stars created in 8 consecutive 30-day periods through 2026-12-14 · ▁█▃▁▂▂▃▃</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A self-hosted AI terminal that shares the user's PTY, drafts commands in the terminal input for review, and supports SSH and agent integrations.</p>
@@ -133,7 +133,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/itw-creative-works/workkit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/itw-creative-works/workkit"><img src="https://img.shields.io/github/stars/itw-creative-works/workkit?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ianwieds">@ianwieds</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/736">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/itw-creative-works">@itw-creative-works</a></p>
 <p>⭐ 4 stars · Growth: today 0 stars (+0.0%)</p>
-<p>Stars created in 4 consecutive 30-day periods through 2026-12-13 · ▃█▁▁</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-14 · ▃█▁▁</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A Claude Code plugin for moving GitHub issues through a structured workflow with labels, role assignments, and guard hooks.</p>
@@ -146,7 +146,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/worktable/worktable-dev"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/worktable/worktable-dev"><img src="https://img.shields.io/github/stars/worktable/worktable-dev?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/obkaro">@obkaro</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/974">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1071">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/worktable">@worktable</a></p>
 <p>⭐ 9 stars · Growth: today 0 stars (+0.0%)</p>
-<p>Stars created in 6 consecutive 30-day periods through 2026-12-13 · ▁▂▁█▃▂</p>
+<p>Stars created in 6 consecutive 30-day periods through 2026-12-14 · ▁▂▁█▃▂</p>
 <p>🤖 AI Agents | 🖥️ UI Development</p>
 
 <p>A local-first workspace where people and agents work with documents, interactive tools, and structured records stored in files.</p>
@@ -170,7 +170,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/Writbase/writbase"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Writbase/writbase"><img src="https://img.shields.io/github/stars/Writbase/writbase?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Writbase">@Writbase</a></p>
 <p>⭐ 12 stars · Growth: today 0 stars (+0.0%)</p>
-<p>Stars created in 9 consecutive 30-day periods through 2026-12-13 · █▁▁▃▃▁▂▁▂</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-14 · █▁▁▃▃▁▂▁▂</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>An MCP-native task control plane for AI agent teams, with persistent tasks, scoped permissions, delegation, and provenance.</p>
