@@ -18275,6 +18275,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "meetspot-75ffa8a4",
+      "project": "MeetSpot",
+      "project_description": "Open-source fair meeting point AI agent combining deterministic geographic midpoint and travel-time fairness checks with LLM preference parsing and explainable venue recommendations.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/calderbuild/MeetSpot",
+          "repository_owner": "calderbuild",
+          "repository_owner_url": "https://github.com/calderbuild",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-15T09:50:41Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
