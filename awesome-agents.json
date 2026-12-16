@@ -18275,6 +18275,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "purr-4bfb8039",
+      "project": "purr",
+      "project_description": "Local-first desktop agent for Linux, Windows and macOS with chat, local PDF/DOCX/XLSX/CSV parsing, and a coding agent that uses file tools and git and can undo its changes in one click. Tuned for 7B-32B local models served by Ollama, llama.cpp, LM Studio, vLLM or any OpenAI-compatible server; cloud APIs work with your own key. No account and no telemetry.",
+      "has_public_repository": true,
+      "categories": [
+        "Local Inference",
+        "Personal Assistants"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/axiads/purr",
+          "repository_owner": "axiads",
+          "repository_owner_url": "https://github.com/axiads",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-16T17:59:28Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
