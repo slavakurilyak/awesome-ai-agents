@@ -1,6 +1,46 @@
 {
   "agents": [
     {
+      "id": "agentpool-e0ac0d2f",
+      "project": "AgentPool",
+      "project_description": "AgentPool (formerly LLMling-Agent) is an open-source Python framework that configures different kinds of AI agents in one YAML file: its own PydanticAI-based agents, Claude Code, Codex, external ACP agents such as Goose, and AG-UI agents. The agents can delegate to each other and work in teams, and one command serves them to clients over ACP, AG-UI, MCP, an OpenCode-compatible server or an OpenAI-compatible API.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks",
+        "Terminal-Friendly"
+      ],
+      "capabilities": [
+        "Configure native PydanticAI agents, Claude Code, Codex, external ACP agents and AG-UI agents side by side in one YAML file",
+        "Let agents delegate to each other and combine them into teams",
+        "Serve the configured agents to editors and other clients such as Zed and the OpenCode TUI"
+      ],
+      "interfaces": [
+        "CLI",
+        "Python package",
+        "ACP",
+        "AG-UI 1.0",
+        "MCP server",
+        "OpenCode",
+        "OpenAI-compatible REST API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/phil65/agentpool",
+          "repository_owner": "phil65",
+          "repository_owner_url": "https://github.com/phil65",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-16T21:56:02Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "website",
+          "source_url": "https://phil65.github.io/agentpool/",
+          "stars_last_updated": null
+        }
+      ]
+    },
+    {
       "id": "bello-5f3bb42a",
       "project": "Bello",
       "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
