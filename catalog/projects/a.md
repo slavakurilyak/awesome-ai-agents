@@ -720,6 +720,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/smartcomputer-ai/agent-os">github</a></p>
 </div>
 
+### AgentPool
+<div><a href="https://github.com/phil65/agentpool"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/phil65/agentpool"><img src="https://img.shields.io/github/stars/phil65/agentpool?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/phil65">@phil65</a></p>
+<p>⚙️ Development Frameworks | 💻 Terminal-Friendly</p>
+
+<p>AgentPool (formerly LLMling-Agent) is an open-source Python framework that configures different kinds of AI agents in one YAML file: its own PydanticAI-based agents, Claude Code, Codex, external ACP agents such as Goose, and AG-UI agents. The agents can delegate to each other and work in teams, and one command serves them to clients over ACP, AG-UI, MCP, an OpenCode-compatible server or an OpenAI-compatible API.</p>
+
+<p><a href="https://github.com/phil65/agentpool">github</a> | <a href="https://phil65.github.io/agentpool/">website</a></p>
+<p><strong>Capabilities:</strong> Configure native PydanticAI agents, Claude Code, Codex, external ACP agents and AG-UI agents side by side in one YAML file · Let agents delegate to each other and combine them into teams · Serve the configured agents to editors and other clients such as Zed and the OpenCode TUI</p>
+<p><strong>Interfaces:</strong> CLI · Python package · ACP · AG-UI 1.0 · MCP server · OpenCode · OpenAI-compatible REST API</p>
+</div>
+
 ### Agentry
 <div><a href="https://github.com/dortort/agentry"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dortort/agentry"><img src="https://img.shields.io/github/stars/dortort/agentry?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dortort">@dortort</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1025">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1072">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dortort">@dortort</a></p>
