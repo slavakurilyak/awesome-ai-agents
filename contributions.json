@@ -6401,20 +6401,6 @@
       ]
     },
     {
-      "project_id": "talos-127bfe6a",
-      "submitted_by": [
-        {
-          "github_id": 73946469,
-          "login": "juw12",
-          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1118",
-          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1243",
-          "at": "2026-12-02T02:08:21Z",
-          "status": "accepted_submission",
-          "founder_team_claim": true
-        }
-      ]
-    },
-    {
       "project_id": "tares-b8e801ed",
       "submitted_by": [
         {
