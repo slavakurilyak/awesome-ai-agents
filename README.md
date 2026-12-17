@@ -21,7 +21,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 
 - [🤖 AI Agents](catalog/categories/ai-agents.md) (303)
 - [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (46)
-- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (137)
+- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (139)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (6)
 - [📊 Evaluation Frameworks](catalog/categories/evaluation-frameworks.md) (42)
 - [👁️ Observability Frameworks](catalog/categories/observability-frameworks.md) (25)
@@ -35,7 +35,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (64)
 - [🏗️ Structured Outputs](catalog/categories/structured-outputs.md) (6)
 - [🔀 Model Merges](catalog/categories/model-merges.md) (1)
-- [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (37)
+- [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (38)
 - [🖥️ UI Development](catalog/categories/ui-development.md) (14)
 - [✍️ Prompt Engineering](catalog/categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](catalog/categories/llm-friendly-languages.md) (1)

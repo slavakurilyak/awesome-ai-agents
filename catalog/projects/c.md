@@ -222,6 +222,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · Browser integration</p>
 </div>
 
+### cjson-context
+<div><a href="https://github.com/Benyamine511/cjson-context"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Benyamine511/cjson-context"><img src="https://img.shields.io/github/stars/Benyamine511/cjson-context?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Benyamine511">@Benyamine511</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>cjson-context is an Apache-2.0 Python library for stateful context engineering between agents. Agents contribute changes to a shared JSON state that is synchronized as deltas, sessions are isolated with optional HMAC authentication, and each agent receives a context projection limited to the keys it declared and to a token budget.</p>
+
+<p><a href="https://github.com/Benyamine511/cjson-context">github</a></p>
+<p><strong>Capabilities:</strong> Synchronize shared JSON state between agents as deltas or snapshots · Isolate sessions and optionally authenticate frames with HMAC-SHA256 · Project a per-agent context under a strict token budget</p>
+<p><strong>Interfaces:</strong> Python library</p>
+</div>
+
 ### Claude Agent SDK
 <div><a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/github/stars/anthropics/claude-agent-sdk-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/anthropics">@anthropics</a></p>
