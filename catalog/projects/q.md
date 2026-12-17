@@ -58,6 +58,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · MCP · Web UI</p>
 </div>
 
+### QuorumProof Verify
+<div><a href="https://github.com/Quorum-Proof/quorumproof-verify"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Quorum-Proof/quorumproof-verify"><img src="https://img.shields.io/github/stars/Quorum-Proof/quorumproof-verify?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Quorum-Proof">@Quorum-Proof</a></p>
+<p>⭐ 0 stars</p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>MIT Python 3.10+ offline CLI that verifies SHA-256 file manifests and evidence bundles using only the standard library, with optional Ed25519 signature checks (cryptography extra), plus a C# vs SQL Server decimal rounding parity check.</p>
+
+<p><a href="https://github.com/Quorum-Proof/quorumproof-verify">github</a></p>
+</div>
+
 ## 🙋‍♂️ Hire Me
 
 Do you want to develop a custom agentic AI solution or looking launch your own AI agent?
