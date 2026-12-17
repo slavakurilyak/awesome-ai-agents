@@ -110,6 +110,8 @@ type HistoryRow struct {
 }
 type History struct {
 	Snapshots []HistoryRow `json:"snapshots"`
+	// Stars created by GitHub calendar date and repository, independent of UTC totals.
+	GitHubStarsCreated map[string]map[string]int `json:"github_stars_created,omitempty"`
 }
 
 func Root() string {

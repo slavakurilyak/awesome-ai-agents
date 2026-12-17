@@ -54,6 +54,9 @@ func TestRetryCompletesOnlyFailedRepositories(t *testing.T) {
 	if err := refresh(root, true, false, client); err != nil {
 		t.Fatalf("check after retry: %v", err)
 	}
+	if err := refresh(root, false, true, client); err != nil {
+		t.Fatalf("retry on a complete day: %v", err)
+	}
 	if requests["/repos/example/one"] != 1 || requests["/repos/example/two"] != 2 {
 		t.Fatalf("unexpected request counts: %v", requests)
 	}

@@ -65,11 +65,19 @@ func runWithClient(root, projectName string, fullAudit bool, client *http.Client
 	for _, i := range projectIndexes {
 		project := &data.Agents[i]
 		projectdata.EnsureProjectID(project)
+		// Prefer the explicit repository source even when an examples or docs link comes first.
+		listedRepos := make(map[string]bool)
+		for _, source := range project.Sources {
+			forge, _, canonical, ok := projectdata.ForgeRepository(source.SourceURL)
+			if ok && source.Source == forge {
+				listedRepos[strings.ToLower(canonical)] = true
+			}
+		}
 		found := false
 		for j := range project.Sources {
 			source := &project.Sources[j]
 			forge, repo, canonical, ok := projectdata.ForgeRepository(source.SourceURL)
-			if !ok {
+			if !ok || (source.Source != forge && listedRepos[strings.ToLower(canonical)]) {
 				continue
 			}
 			checked++
