@@ -38,7 +38,11 @@ func TestRecordedBackfillSupportsRollingWindows(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	history := loadHistory(path)
+	var saved projectdata.History
+	if err := projectdata.ReadJSON(path, &saved); err != nil {
+		t.Fatal(err)
+	}
+	history := indexHistory(saved)
 	for _, test := range []struct{ window, days, gain int }{
 		{latestGrowthWindow, 59, 100}, {7, 7, 25}, {30, 30, 50},
 	} {

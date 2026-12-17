@@ -62,8 +62,28 @@ func run() error {
 	if e != nil {
 		return e
 	}
-	hist := loadHistory(root + "/github-stars-history.json")
-	if e = writeCatalog(root, data, emojis, hist, credits, categoriesForCatalog(root), string(template)); e != nil {
+	var history projectdata.History
+	if err := projectdata.ReadJSON(root+"/github-stars-history.json", &history); err != nil && !os.IsNotExist(err) {
+		return err
+	}
+	hist := indexHistory(history)
+	var archive activityArchive
+	if err := projectdata.ReadJSON(root+"/github-star-activity.json", &archive); err != nil && !os.IsNotExist(err) {
+		return err
+	}
+	activity, err := indexActivity(archive, history)
+	if err != nil {
+		return err
+	}
+	snapshot, err := latestSnapshot(history)
+	if err != nil {
+		snapshot = time.Time{}
+	}
+	activityEnd := snapshot
+	if !snapshot.IsZero() {
+		activityEnd = snapshot.AddDate(0, 0, -1)
+	}
+	if e = writeCatalog(root, data, emojis, hist, activity, activityEnd, credits, categoriesForCatalog(root), string(template)); e != nil {
 		return e
 	}
 	categories, e := loadCategories(root + "/awesome-categories.yaml")
@@ -76,7 +96,7 @@ func run() error {
 	content = strings.ReplaceAll(content, "${SECTIONS}", "[Browse the full catalog](catalog/README.md)")
 	content = strings.ReplaceAll(content, "${TOP_STARRED_PROJECTS}", renderList(top, hist))
 	for _, window := range []int{1, 7, 30} {
-		content = strings.ReplaceAll(content, growthPlaceholder(window), renderGrowthList(data, top, hist, window))
+		content = strings.ReplaceAll(content, growthPlaceholder(window), renderActivityRanking(data, activity, top, activityEnd, window))
 	}
 	if e = writeMarkdown(root+"/README.md", content); e != nil {
 		return e
@@ -202,7 +222,7 @@ func projectPage(name string) string {
 	return "other"
 }
 
-func writeCatalog(root string, d projectdata.Data, em map[string]string, h map[string][]projectdata.HistoryRow, credits contributions.Data, categories []categoryInfo, template string) error {
+func writeCatalog(root string, d projectdata.Data, em map[string]string, h map[string][]projectdata.HistoryRow, activity activityIndex, activityEnd time.Time, credits contributions.Data, categories []categoryInfo, template string) error {
 	header, footer, err := catalogFrame(template)
 	if err != nil {
 		return err
@@ -240,7 +260,7 @@ func writeCatalog(root string, d projectdata.Data, em map[string]string, h map[s
 			seenSlugs[slug]++
 			anchors[name] = anchor
 		}
-		content := header + "## Projects " + strings.ToUpper(key) + "\n\n[Catalog index](../README.md)\n\n" + renderSections(group, em, h, credits) + "\n\n" + catalogFooter(footer, "../../")
+		content := header + "## Projects " + strings.ToUpper(key) + "\n\n[Catalog index](../README.md)\n\n" + renderSections(group, em, h, activity, activityEnd, credits) + "\n\n" + catalogFooter(footer, "../../")
 		if err := writeMarkdown(base+"/projects/"+key+".md", content); err != nil {
 			return err
 		}
@@ -330,11 +350,7 @@ func loadEmojis(path string) (map[string]string, error) {
 	}
 	return out, nil
 }
-func loadHistory(path string) map[string][]projectdata.HistoryRow {
-	var h projectdata.History
-	if projectdata.ReadJSON(path, &h) != nil {
-		return nil
-	}
+func indexHistory(h projectdata.History) map[string][]projectdata.HistoryRow {
 	m := map[string][]projectdata.HistoryRow{}
 	for _, r := range h.Snapshots {
 		if r.Stars != nil && (r.Status == "active" || (r.Status == "" && r.SourceURL != "")) {
@@ -347,6 +363,7 @@ func loadHistory(path string) map[string][]projectdata.HistoryRow {
 	}
 	return m
 }
+
 func github(p projectdata.Project) *projectdata.Source {
 	for i := range p.Sources {
 		if p.Sources[i].Source == "github" {
@@ -590,7 +607,7 @@ func renderMissingGrowthBaseline(data projectdata.Data, history map[string][]pro
 		days, earliest.Format("2006-01-02"), latest.Format("2006-01-02"), latest.Format("2006-01-02"), baseline)
 }
 
-func renderSections(d projectdata.Data, em map[string]string, h map[string][]projectdata.HistoryRow, credits contributions.Data) string {
+func renderSections(d projectdata.Data, em map[string]string, h map[string][]projectdata.HistoryRow, activity activityIndex, activityEnd time.Time, credits contributions.Data) string {
 	type agg struct {
 		p    projectdata.Project
 		cats map[string]bool
@@ -654,6 +671,9 @@ func renderSections(d projectdata.Data, em map[string]string, h map[string][]pro
 				fmt.Fprintf(&out, " · Growth: %s", strings.Join(growthLabels, " · "))
 			}
 			fmt.Fprintln(&out, "</p>")
+			if chart, periods := sparkline(activity, repoKey(s.SourceURL), activityEnd); chart != "" {
+				fmt.Fprintf(&out, "<p>Stars created in %d consecutive 30-day periods through %s · %s</p>\n", periods, activityEnd.Format(time.DateOnly), chart)
+			}
 		}
 		cats := []string{}
 		for c := range a.cats {
