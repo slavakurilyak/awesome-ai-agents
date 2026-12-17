@@ -19,15 +19,15 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
-### A7s.ai (A7s Analytics)
+### A7s Analytics (A7s.ai)
 <div><a href="https://github.com/A7s-AI/a7s"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/A7s-AI/a7s"><img src="https://img.shields.io/github/stars/A7s-AI/a7s?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/A7s-AI">@A7s-AI</a></p>
-<p>🔌 MCP Servers</p>
+<p>📊 Evaluation Frameworks</p>
 
-<p>MIT-licensed Agent Skills suite, zero-dependency offline telemetry and AI crawler auditors, and remote Streamable HTTP MCP server (https://a7s.ai/mcp, 41 native MCP tools, Official MCP Registry ai.a7s/a7s) for A7s.ai (A7s Analytics). Enables coding agents to install the 1.95 KB tracker, run two-stage migrations from GA4/Plausible/Umami/Fathom/Matomo, audit robots.txt/llms.txt and 25+ AI crawlers and GEO, inspect Google Search Console SEO radars and Cloudflare edge errors, and attribute net revenue across Stripe, Creem, Waffo, and Dodo Payments (free tier up to 5 sites / 100K human PV).</p>
+<p>MIT-licensed offline static audit skills and zero-dependency Node.js CLI scripts for web telemetry, privacy, and AI crawler readiness. Includes audit-telemetry.js (flags duplicate script mounts, PII in tracking events, exposed secrets, passive bounce-rate traps, and proxy/CSP mismatches with optional --json output), audit-ai-crawlers.mjs (checks local robots.txt, llms.txt, sitemap.xml, and 10 AI search/training crawler policies), and inventory-analytics.mjs (read-only analytics stack inventory) — all runnable locally with no network access or account.</p>
 
 <p><a href="https://github.com/A7s-AI/a7s">github</a></p>
-<p><strong>Interfaces:</strong> MCP</p>
+<p><strong>Interfaces:</strong> Agent Skills · CLI</p>
 </div>
 
 ### aaf-gate
