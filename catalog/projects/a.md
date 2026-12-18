@@ -72,11 +72,10 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### AEGIS by 100monkeys.ai
 <div><a href="https://github.com/100monkeys-ai/aegis-orchestrator"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/100monkeys-ai/aegis-orchestrator"><img src="https://img.shields.io/github/stars/100monkeys-ai/aegis-orchestrator?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Theaxiom">@Theaxiom</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/872">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/100monkeys-ai">@100monkeys-ai</a></p>
-<p>⭐ 0 stars · Growth: today -1 stars (-100.0%) · 7d -1 stars (-100.0%)</p>
-<p>Stars created in 10 consecutive 30-day periods through 2026-12-17 · ▁▁▁▁▁▁▁▁▁▁</p>
+<p>⭐ 0 stars</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
 
-<p>A self-hosted orchestrator that provisions isolated agent runtimes and applies policies to their execution.</p>
+<p>A self-hosted orchestrator that provisions isolated agent runtimes and applies policies to their execution. The 100monkeys.ai team publishes its official GitHub mirror from Carbon Forge.</p>
 
 <p><a href="https://github.com/100monkeys-ai/aegis-orchestrator">github</a></p>
 <p><strong>Interfaces:</strong> API · CLI</p>

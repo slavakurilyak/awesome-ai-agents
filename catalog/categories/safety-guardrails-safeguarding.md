@@ -20,7 +20,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 [Catalog index](../README.md)
 
 - [aaf-gate](../projects/a.md#aaf-gate) — A deterministic policy gate for agent runtimes. It checks tool calls against rules and limits, provides a kill switch, and records decisions in an audit log.
-- [AEGIS by 100monkeys.ai](../projects/a.md#aegis-by-100monkeysai) — A self-hosted orchestrator that provisions isolated agent runtimes and applies policies to their execution.
+- [AEGIS by 100monkeys.ai](../projects/a.md#aegis-by-100monkeysai) — A self-hosted orchestrator that provisions isolated agent runtimes and applies policies to their execution. The 100monkeys.ai team publishes its official GitHub mirror from Carbon Forge.
 - [Aegis Shellguard](../projects/a.md#aegis-shellguard) — Shell policy hooks for coding agents that pause recognized destructive commands for approval and take a best-effort snapshot for rollback.
 - [Agent Express](../projects/a.md#agent-express) — A minimalist TypeScript middleware framework for building AI agents with composable guards, model routing, memory, testing, and observability.
 - [Agent Signal](../projects/a.md#agent-signal) — Starter projects for pausing agent workflows before sensitive tool calls and resuming after human approval.

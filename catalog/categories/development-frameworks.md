@@ -19,7 +19,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
-- [AEGIS by 100monkeys.ai](../projects/a.md#aegis-by-100monkeysai) — A self-hosted orchestrator that provisions isolated agent runtimes and applies policies to their execution.
+- [AEGIS by 100monkeys.ai](../projects/a.md#aegis-by-100monkeysai) — A self-hosted orchestrator that provisions isolated agent runtimes and applies policies to their execution. The 100monkeys.ai team publishes its official GitHub mirror from Carbon Forge.
 - [AGBoss](../projects/a.md#agboss) — AGBoss is an open-source TypeScript framework for building multi-agent workflows on top of LangGraph with constructor dependency injection, declarative typed workflow routing, compile-time structural graph verification (agboss check), and deterministic isolated unit testing.
 - [Agency Swarm by VRSEN](../projects/a.md#agency-swarm-by-vrsen) — Agency Swarm is a framework designed to automate AI agencies by creating a swarm of collaborative agents with customizable roles and functionalities, aiming to simplify the agent creation process and make automation more intuitive
 - [Agent Barn](../projects/a.md#agent-barn) — A self-hosted platform for running agents on Kubernetes with per-agent usage tracking, access controls, and audit logs.

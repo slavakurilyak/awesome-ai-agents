@@ -13912,7 +13912,7 @@
     {
       "id": "aegis-by-100monkeys-ai-90780ec1",
       "project": "AEGIS by 100monkeys.ai",
-      "project_description": "A self-hosted orchestrator that provisions isolated agent runtimes and applies policies to their execution.",
+      "project_description": "A self-hosted orchestrator that provisions isolated agent runtimes and applies policies to their execution. The 100monkeys.ai team publishes its official GitHub mirror from Carbon Forge.",
       "has_public_repository": true,
       "categories": [
         "AI Agents",
