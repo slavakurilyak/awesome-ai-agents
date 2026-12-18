@@ -181,6 +181,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/repoforai/repoforai-mcp">github</a></p>
 </div>
 
+### ReviewRouter
+<div><a href="https://github.com/777genius/review-router-ai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/777genius/review-router-ai"><img src="https://img.shields.io/github/stars/777genius/review-router-ai?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/777genius">@777genius</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Open-source AI code review that is free to start and self-hostable. It runs parallel reviewers across many AI providers and models, and posts inline review comments on pull requests. A dashboard manages review memory, skills, MCP tools and statistics. Its engine is OpenCodeReview, whose upstream benchmark reports up to 9.5x faster reviews and 14.7x fewer tokens than a general-purpose agent.</p>
+
+<p><a href="https://github.com/777genius/review-router-ai">github</a></p>
+</div>
+
 ### Revnu Agent Skills
 <div><a href="https://github.com/revnu-app/revnu-plugin"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/revnu-app/revnu-plugin"><img src="https://img.shields.io/github/stars/revnu-app/revnu-plugin?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/georgejeffers">@georgejeffers</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/776">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1083">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/revnu-app">@revnu-app</a></p>
