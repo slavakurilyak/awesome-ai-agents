@@ -521,7 +521,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### agent-manager
-<div><a href="https://github.com/YoanWai/agent-manager"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/YoanWai/agent-manager"><img src="https://img.shields.io/github/stars/YoanWai/agent-manager?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/wainmann/agent-manager"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/wainmann/agent-manager"><img src="https://img.shields.io/github/stars/wainmann/agent-manager?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/YoanWai">@YoanWai</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/647">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/660">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/YoanWai">@YoanWai</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/647">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/wainmann">@wainmann</a></p>
 <p>⭐ 739 stars · Growth: today +1 stars (+0.1%) · 7d +7 stars (+1.0%)</p>
 <p>Stars created in 5 consecutive 30-day periods through 2026-12-17 · █▃▃▃▁</p>
@@ -529,7 +529,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p>agent-manager is an open-source terminal UI that runs coding agent CLIs such as Claude Code, Codex, OpenCode and Gemini CLI unmodified, each in its own persistent tmux session, with a git worktree per session and diff review comments sent back to the agent.</p>
 
-<p><a href="https://github.com/YoanWai/agent-manager">github</a></p>
+<p><a href="https://github.com/wainmann/agent-manager">github</a></p>
 <p><strong>Capabilities:</strong> Run the user's own installed coding agent CLIs unmodified, each in a persistent tmux session, so their login, config and MCP servers carry over · Show the live status of every session in one list, with an optional git worktree per session · Show a full file diff whose line comments go back to the agent as one review prompt · Let an agent spawn another session, message it and wait until it finishes through a built in MCP server</p>
 <p><strong>Interfaces:</strong> Terminal UI · CLI · MCP</p>
 </div>
@@ -1258,20 +1258,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p>Terminal coding agent shipped as a single ~15 MB Rust binary. It reads and edits code, runs commands and tests, and works in an interactive TUI, headless (ante -p), as a long-lived JSONL server (ante serve), and inside Zed and JetBrains over the Agent Client Protocol.</p>
 
 <p><a href="https://github.com/AntigmaLabs/ante">github</a></p>
-</div>
-
-### ANUS
-<div><a href="https://github.com/anus-dev/anus"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anus-dev/anus"><img src="https://img.shields.io/github/stars/anus-dev/anus?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/eugeneshilow">@eugeneshilow</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/672">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/eugeneshilow">@eugeneshilow</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/672">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/janus-sh">@janus-sh</a></p>
-<p>⭐ 6,562 stars · Growth: today 0 stars (+0.0%) · 7d -2 stars (-0.0%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-17 · ▂▁▁▁▇█▃▆▁▂▂▂</p>
-<p>🤖 AI Agents | 💻 Terminal-Friendly</p>
-
-<p>ANUS is an open-source terminal coding agent that reads code, edits files, runs commands, routes requests to available free models, and retries when a provider is rate-limited.</p>
-
-<p><a href="https://github.com/anus-dev/anus">github</a></p>
-<p><strong>Capabilities:</strong> Read code, edit files, and run shell commands · Route requests to available free models · Retry on provider rate limits and show model availability</p>
-<p><strong>Interfaces:</strong> Terminal UI · CLI</p>
 </div>
 
 ### AnyModelBot

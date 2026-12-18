@@ -360,15 +360,15 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### LoopGPT
-<div><a href="https://github.com/farizrahman4u/loopgpt"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/farizrahman4u/loopgpt"><img src="https://img.shields.io/github/stars/farizrahman4u/loopgpt?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/vitalops/openvibe"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vitalops/openvibe"><img src="https://img.shields.io/github/stars/vitalops/openvibe?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vitalops">@vitalops</a></p>
 <p>⭐ 1,454 stars · Growth: today 0 stars (+0.0%) · 7d +1 stars (+0.1%)</p>
 <p>Stars created in 12 consecutive 30-day periods through 2026-12-17 · ▁▂▂▂▂█▁▁▂▅▅▅</p>
 <p>⚙️ Development Frameworks</p>
 
-<p>LoopGPT is a modular auto-GPT framework with features such as a 'Plug N Play' API, GPT 3.5 compatibility, minimal prompt overhead, human-in-the-loop capability, and full state serialization, facilitating easy installation and usage through Python code, CLI, or Docker, with the ability to add custom tools and course correction, along with saving and loading agent state, requiring Python 3.8+ and an OpenAI API Key, and optional setup for Google search support</p>
+<p>The openvibe repository hosts LoopGPT on its loopgpt branch. LoopGPT is a modular auto-GPT framework with features such as a 'Plug N Play' API, GPT 3.5 compatibility, minimal prompt overhead, human-in-the-loop capability, and full state serialization, facilitating easy installation and usage through Python code, CLI, or Docker, with the ability to add custom tools and course correction, along with saving and loading agent state, requiring Python 3.8+ and an OpenAI API Key, and optional setup for Google search support.</p>
 
-<p><a href="https://github.com/farizrahman4u/loopgpt">github</a> | <a href="https://github.com/farizrahman4u">github profile</a></p>
+<p><a href="https://github.com/vitalops/openvibe">github</a> | <a href="https://github.com/farizrahman4u">github profile</a></p>
 </div>
 
 ### LoopTroop

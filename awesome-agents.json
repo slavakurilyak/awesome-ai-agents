@@ -1396,7 +1396,7 @@
     {
       "id": "loopgpt-343a6ac4",
       "project": "LoopGPT",
-      "project_description": "LoopGPT is a modular auto-GPT framework with features such as a 'Plug N Play' API, GPT 3.5 compatibility, minimal prompt overhead, human-in-the-loop capability, and full state serialization, facilitating easy installation and usage through Python code, CLI, or Docker, with the ability to add custom tools and course correction, along with saving and loading agent state, requiring Python 3.8+ and an OpenAI API Key, and optional setup for Google search support",
+      "project_description": "The openvibe repository hosts LoopGPT on its loopgpt branch. LoopGPT is a modular auto-GPT framework with features such as a 'Plug N Play' API, GPT 3.5 compatibility, minimal prompt overhead, human-in-the-loop capability, and full state serialization, facilitating easy installation and usage through Python code, CLI, or Docker, with the ability to add custom tools and course correction, along with saving and loading agent state, requiring Python 3.8+ and an OpenAI API Key, and optional setup for Google search support.",
       "has_public_repository": true,
       "categories": [
         "Development Frameworks"
@@ -1404,7 +1404,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/farizrahman4u/loopgpt",
+          "source_url": "https://github.com/vitalops/openvibe",
           "repository_owner": "vitalops",
           "repository_owner_url": "https://github.com/vitalops",
           "stars": 1454,
@@ -3024,7 +3024,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/douglasborthwick-crypto/mcp-server-insumer",
+          "source_url": "https://github.com/insumerapi/mcp-server-insumer",
           "repository_owner": "insumerapi",
           "repository_owner_url": "https://github.com/insumerapi",
           "stars": 2,
@@ -3034,7 +3034,7 @@
         },
         {
           "source": "github",
-          "source_url": "https://github.com/douglasborthwick-crypto/langchain-insumer",
+          "source_url": "https://github.com/insumerapi/langchain-insumer",
           "repository_owner": "insumerapi",
           "repository_owner_url": "https://github.com/insumerapi",
           "stars": 1,
@@ -4090,7 +4090,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/zooid-ai/zooid",
+          "source_url": "https://github.com/benocodes/zooid",
           "repository_owner": "benocodes",
           "repository_owner_url": "https://github.com/benocodes",
           "stars": 73,
@@ -7817,7 +7817,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/YoanWai/agent-manager",
+          "source_url": "https://github.com/wainmann/agent-manager",
           "repository_owner": "wainmann",
           "repository_owner_url": "https://github.com/wainmann",
           "stars": 739,
@@ -8238,8 +8238,8 @@
     },
     {
       "id": "anus-08571b9e",
-      "project": "ANUS",
-      "project_description": "ANUS is an open-source terminal coding agent that reads code, edits files, runs commands, routes requests to available free models, and retries when a provider is rate-limited.",
+      "project": "Janus",
+      "project_description": "Janus is an open-source terminal coding agent that reads code, edits files, runs commands, routes requests to available free models, and retries when a provider is rate-limited.",
       "has_public_repository": true,
       "categories": [
         "AI Agents",
@@ -8257,7 +8257,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/anus-dev/anus",
+          "source_url": "https://github.com/janus-sh/Janus",
           "repository_owner": "janus-sh",
           "repository_owner_url": "https://github.com/janus-sh",
           "stars": 6562,
@@ -8756,7 +8756,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/mertkayacs/reevesagents",
+          "source_url": "https://github.com/EschatiaLabs/reevesagents",
           "repository_owner": "EschatiaLabs",
           "repository_owner_url": "https://github.com/EschatiaLabs",
           "stars": 239,
@@ -15381,7 +15381,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/zColdWater/shipbastion-mcp",
+          "source_url": "https://github.com/shipbastion/shipbastion-mcp",
           "repository_owner": "shipbastion",
           "repository_owner_url": "https://github.com/shipbastion",
           "stars": 0,
@@ -18083,7 +18083,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/badisimo99/clearstream-mcp",
+          "source_url": "https://github.com/clearstream-api/clearstream-mcp",
           "repository_owner": "clearstream-api",
           "repository_owner_url": "https://github.com/clearstream-api",
           "stars": 0,

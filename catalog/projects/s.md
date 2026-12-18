@@ -282,14 +282,14 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### ShipBastion MCP
-<div><a href="https://github.com/zColdWater/shipbastion-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zColdWater/shipbastion-mcp"><img src="https://img.shields.io/github/stars/zColdWater/shipbastion-mcp?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/shipbastion/shipbastion-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/shipbastion/shipbastion-mcp"><img src="https://img.shields.io/github/stars/shipbastion/shipbastion-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/zColdWater">@zColdWater</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1172">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/shipbastion">@shipbastion</a></p>
 <p>⭐ 0 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>Zero-dependency MCP server and CLI (plus hosted Streamable HTTP endpoint) that audits web apps before launch for leaked JS secrets, exposed source maps, Supabase RLS, security headers, SPF/DKIM/DMARC email DNS, and /llms.txt AI search visibility.</p>
 
-<p><a href="https://github.com/zColdWater/shipbastion-mcp">github</a></p>
+<p><a href="https://github.com/shipbastion/shipbastion-mcp">github</a></p>
 <p><strong>Interfaces:</strong> MCP · CLI</p>
 </div>
 

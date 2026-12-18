@@ -31,6 +31,20 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/janhq/jan">github</a> | <a href="https://github.com/janhq">github profile</a></p>
 </div>
 
+### Janus
+<div><a href="https://github.com/janus-sh/Janus"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/janus-sh/Janus"><img src="https://img.shields.io/github/stars/janus-sh/Janus?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/eugeneshilow">@eugeneshilow</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/672">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/eugeneshilow">@eugeneshilow</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/672">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/janus-sh">@janus-sh</a></p>
+<p>⭐ 6,562 stars · Growth: today 0 stars (+0.0%) · 7d -2 stars (-0.0%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-17 · ▂▁▁▁▇█▃▆▁▂▂▂</p>
+<p>🤖 AI Agents | 💻 Terminal-Friendly</p>
+
+<p>Janus is an open-source terminal coding agent that reads code, edits files, runs commands, routes requests to available free models, and retries when a provider is rate-limited.</p>
+
+<p><a href="https://github.com/janus-sh/Janus">github</a></p>
+<p><strong>Capabilities:</strong> Read code, edit files, and run shell commands · Route requests to available free models · Retry on provider rate limits and show model availability</p>
+<p><strong>Interfaces:</strong> Terminal UI · CLI</p>
+</div>
+
 ### JDE (Jeb Decision Engine)
 <div><a href="https://github.com/Titanium-Devops/jde"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Titanium-Devops/jde"><img src="https://img.shields.io/github/stars/Titanium-Devops/jde?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/webdevtodayjason">@webdevtodayjason</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1009">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Titanium-Devops">@Titanium-Devops</a></p>

@@ -81,7 +81,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### InsumerAPI Agent Tools
-<div><a href="https://github.com/douglasborthwick-crypto/mcp-server-insumer"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/douglasborthwick-crypto/mcp-server-insumer"><img src="https://img.shields.io/github/stars/douglasborthwick-crypto/mcp-server-insumer?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/insumerapi/mcp-server-insumer"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/insumerapi/mcp-server-insumer"><img src="https://img.shields.io/github/stars/insumerapi/mcp-server-insumer?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/douglasborthwick-crypto">@douglasborthwick-crypto</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/70">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/482">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/insumerapi">@insumerapi</a></p>
 <p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>Stars created in 9 consecutive 30-day periods through 2026-12-17 · ▁▁▁█▁▁█▁▁</p>
@@ -89,7 +89,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p>Open-source MCP and LangChain integrations for calling Insumer’s hosted service to verify on-chain wallet conditions and return signed attestations.</p>
 
-<p><a href="https://github.com/douglasborthwick-crypto/mcp-server-insumer">github</a> | <a href="https://github.com/douglasborthwick-crypto/langchain-insumer">github</a></p>
+<p><a href="https://github.com/insumerapi/mcp-server-insumer">github</a> | <a href="https://github.com/insumerapi/langchain-insumer">github</a></p>
 <p><strong>Capabilities:</strong> On-chain wallet condition verification · Cryptographically signed attestations · Privacy-preserving balance checks</p>
 <p><strong>Interfaces:</strong> MCP server · LangChain toolkit</p>
 </div>

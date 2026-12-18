@@ -286,14 +286,14 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### Clearstream MCP
-<div><a href="https://github.com/badisimo99/clearstream-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/badisimo99/clearstream-mcp"><img src="https://img.shields.io/github/stars/badisimo99/clearstream-mcp?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/clearstream-api/clearstream-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/clearstream-api/clearstream-mcp"><img src="https://img.shields.io/github/stars/clearstream-api/clearstream-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/badisimo99">@badisimo99</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1236">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/clearstream-api">@clearstream-api</a></p>
 <p>⭐ 0 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>Clearstream MCP is an open-source (MIT) Model Context Protocol (MCP) server that gives AI agents (Claude, Cursor, Windsurf, OpenAI, n8n) structured, real-time web data and RAG extraction across 20 pure-HTTP (256 MB RAM, zero-login, zero-browser) tools: YouTube transcripts/chapters/Shorts/comments, LinkedIn jobs/companies/Ad Library, Google Ads/Trends/News, Reddit.</p>
 
-<p><a href="https://github.com/badisimo99/clearstream-mcp">github</a></p>
+<p><a href="https://github.com/clearstream-api/clearstream-mcp">github</a></p>
 </div>
 
 ### ClickHouse Loom

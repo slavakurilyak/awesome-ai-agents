@@ -107,7 +107,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### Zooid
-<div><a href="https://github.com/zooid-ai/zooid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zooid-ai/zooid"><img src="https://img.shields.io/github/stars/zooid-ai/zooid?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/benocodes/zooid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/benocodes/zooid"><img src="https://img.shields.io/github/stars/benocodes/zooid?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/benocodes">@benocodes</a></p>
 <p>⭐ 73 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>Stars created in 10 consecutive 30-day periods through 2026-12-17 · █▁▁▃▆▄▄▅▂▄</p>
@@ -115,7 +115,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p>Zooid is a self-hostable team-chat surface built on Matrix where people supervise AI agents running as teammates with approval cards, tool calls, and live plans.</p>
 
-<p><a href="https://github.com/zooid-ai/zooid">github</a></p>
+<p><a href="https://github.com/benocodes/zooid">github</a></p>
 </div>
 
 ## 🙋‍♂️ Hire Me

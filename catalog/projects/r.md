@@ -133,7 +133,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### reevesagents
-<div><a href="https://github.com/mertkayacs/reevesagents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mertkayacs/reevesagents"><img src="https://img.shields.io/github/stars/mertkayacs/reevesagents?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/EschatiaLabs/reevesagents"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/EschatiaLabs/reevesagents"><img src="https://img.shields.io/github/stars/EschatiaLabs/reevesagents?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mertkayacs">@mertkayacs</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/729">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/729">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/EschatiaLabs">@EschatiaLabs</a></p>
 <p>⭐ 239 stars · Growth: today 0 stars (+0.0%) · 7d +121 stars (+102.5%)</p>
 <p>Stars created in 7 consecutive 30-day periods through 2026-12-17 · ▁▁▁▁▂▁█</p>
@@ -141,7 +141,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p>reevesagents is an open-source workspace that runs AI coding CLIs such as Claude Code, Codex, Kimi, OpenCode, Qwen and Hermes side by side, each in its own tmux window, controlled from a terminal UI, a local web UI, a command line or an MCP server.</p>
 
-<p><a href="https://github.com/mertkayacs/reevesagents">github</a></p>
+<p><a href="https://github.com/EschatiaLabs/reevesagents">github</a></p>
 <p><strong>Capabilities:</strong> Start a run of several coding agent CLIs with one task each, every agent in its own tmux window so it keeps running when the interface closes · Read each agent's output and send it text, keys or an interrupt from the terminal UI, a loopback-only web UI or the command line · Let one trusted host CLI start, read, steer and stop the other agents through an opt-in stdio MCP server, with approval requests for sensitive actions · Save a run as a preset and start it again later, with run state stored as JSON on the user's machine</p>
 <p><strong>Interfaces:</strong> Terminal UI · Web UI · CLI · MCP</p>
 </div>
