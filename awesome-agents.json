@@ -18253,6 +18253,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "reviewrouter-66e21e80",
+      "project": "ReviewRouter",
+      "project_description": "Open-source AI code review that is free to start and self-hostable. It runs parallel reviewers across many AI providers and models, and posts inline review comments on pull requests. A dashboard manages review memory, skills, MCP tools and statistics. Its engine is OpenCodeReview, whose upstream benchmark reports up to 9.5x faster reviews and 14.7x fewer tokens than a general-purpose agent.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/777genius/review-router-ai",
+          "repository_owner": "777genius",
+          "repository_owner_url": "https://github.com/777genius",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-18T01:47:25Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
