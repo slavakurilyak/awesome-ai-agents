@@ -99,17 +99,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web application · REST API · MCP server</p>
 </div>
 
-### Taskdesk
-<div><a href="https://github.com/taskdeskdev/taskdesk"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/taskdeskdev/taskdesk"><img src="https://img.shields.io/github/stars/taskdeskdev/taskdesk?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/janik-sauerbier">@janik-sauerbier</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1234">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dreamshiftdev">@dreamshiftdev</a></p>
-<p>⭐ 206 stars · Growth: today +18 stars (+9.6%) · 7d +174 stars (+543.8%)</p>
-<p>🤖 AI Agents</p>
-
-<p>Taskdesk runs each task as a real background agent session (Claude Code, Codex, Antigravity or any model you choose) on your own server, so it keeps working while your laptop sleeps. After every stop an orchestrator decides whether to go on, answer the agent itself, or ask you; what reaches you is a card with buttons in one inbox on web, desktop, phone and WhatsApp.</p>
-
-<p><a href="https://github.com/taskdeskdev/taskdesk">github</a></p>
-</div>
-
 ### TealTiger
 <div><a href="https://github.com/agentguard-ai/tealtiger"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agentguard-ai/tealtiger"><img src="https://img.shields.io/github/stars/agentguard-ai/tealtiger?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/agentguard-ai">@agentguard-ai</a></p>

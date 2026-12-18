@@ -18031,8 +18031,8 @@
     },
     {
       "id": "taskdesk-47032d20",
-      "project": "Taskdesk",
-      "project_description": "Taskdesk runs each task as a real background agent session (Claude Code, Codex, Antigravity or any model you choose) on your own server, so it keeps working while your laptop sleeps. After every stop an orchestrator decides whether to go on, answer the agent itself, or ask you; what reaches you is a card with buttons in one inbox on web, desktop, phone and WhatsApp.",
+      "project": "Dreamshift",
+      "project_description": "Dreamshift runs each task as a real background agent session (Claude Code, Codex, Antigravity or any model you choose) on your own server, so it keeps working while your laptop sleeps. After every stop an orchestrator decides whether to go on, answer the agent itself, or ask you; what reaches you is a card with buttons in one inbox on web, desktop, phone and WhatsApp.",
       "has_public_repository": true,
       "categories": [
         "AI Agents"
@@ -18040,7 +18040,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/taskdeskdev/taskdesk",
+          "source_url": "https://github.com/dreamshiftdev/dreamshift",
           "repository_owner": "dreamshiftdev",
           "repository_owner_url": "https://github.com/dreamshiftdev",
           "stars": 206,

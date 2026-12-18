@@ -194,6 +194,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent plugins</p>
 </div>
 
+### Dreamshift
+<div><a href="https://github.com/dreamshiftdev/dreamshift"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dreamshiftdev/dreamshift"><img src="https://img.shields.io/github/stars/dreamshiftdev/dreamshift?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/janik-sauerbier">@janik-sauerbier</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1234">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dreamshiftdev">@dreamshiftdev</a></p>
+<p>⭐ 206 stars · Growth: today +18 stars (+9.6%) · 7d +174 stars (+543.8%)</p>
+<p>🤖 AI Agents</p>
+
+<p>Dreamshift runs each task as a real background agent session (Claude Code, Codex, Antigravity or any model you choose) on your own server, so it keeps working while your laptop sleeps. After every stop an orchestrator decides whether to go on, answer the agent itself, or ask you; what reaches you is a card with buttons in one inbox on web, desktop, phone and WhatsApp.</p>
+
+<p><a href="https://github.com/dreamshiftdev/dreamshift">github</a></p>
+</div>
+
 ### Droid
 <div><a href="https://github.com/AlexanderDetkov/droid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AlexanderDetkov/droid"><img src="https://img.shields.io/github/stars/AlexanderDetkov/droid?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AlexanderDetkov">@AlexanderDetkov</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1225">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AlexanderDetkov">@AlexanderDetkov</a></p>
