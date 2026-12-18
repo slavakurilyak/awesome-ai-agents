@@ -21,7 +21,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse projects by category. Project details include contribution credit and source links.
 
-- [🤖 AI Agents](categories/ai-agents.md) (302)
+- [🤖 AI Agents](categories/ai-agents.md) (300)
 - [🧠 Long-Term Memory](categories/long-term-memory.md) (46)
 - [⚙️ Development Frameworks](categories/development-frameworks.md) (137)
 - [🚫💻 No-Code Development Frameworks](categories/no-code-development-frameworks.md) (6)

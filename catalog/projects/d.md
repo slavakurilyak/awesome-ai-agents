@@ -116,18 +116,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/jangtrinh/design-os-studio">github</a></p>
 </div>
 
-### Devid by Agency Swarm
-<div><a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/Devid"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/Devid"><img src="https://img.shields.io/github/stars/VRSEN/agency-swarm?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VRSEN">@VRSEN</a></p>
-<p>⭐ 4,659 stars · Growth: today +3 stars (+0.1%) · 7d +6 stars (+0.1%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-17 · ▁▂▆▆█▂▂▂▂▂▂▂</p>
-<p>🤖 AI Agents</p>
-
-<p>Devid Agent, a new AI software development tool, has been integrated into the Agency Swarm framework to enhance automated AI agency operations, alternative to Cognition AI's Devin</p>
-
-<p><a href="https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/Devid">github</a> | <a href="https://www.youtube.com/watch?v=BEpDRj9H3zE">video</a></p>
-</div>
-
 ### DevIntern
 <div><a href="https://github.com/getdevintern/devintern"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/getdevintern/devintern"><img src="https://img.shields.io/github/stars/getdevintern/devintern?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/danii1">@danii1</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/870">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/getdevintern">@getdevintern</a></p>

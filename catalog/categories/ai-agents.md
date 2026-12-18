@@ -96,7 +96,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Breatic](../projects/b.md#breatic) — A collaborative workspace that lets creative teams use AI tools and work on shared projects in real time.
 - [Brow](../projects/b.md#brow) — A macOS utility for viewing coding-agent session workspaces and Claude Code usage and reset times.
 - [Browsentic](../projects/b.md#browsentic) — A browser extension that lets users connect an AI agent to an existing browser session and interact with pages from a side panel.
-- [BrowsingAgent by Agency Swarm](../projects/b.md#browsingagent-by-agency-swarm) — BrowsingAgent, an AI web navigation tool, has been integrated into the Agency Swarm framework to enable human-like browsing capabilities for automated AI operations
 - [Bunkhouse](../projects/b.md#bunkhouse) — A workspace for running business-assistant agents and reviewing their work through shared inboxes and task views.
 - [CareJobs.Now Agent Skill](../projects/c.md#carejobsnow-agent-skill) — A public agent skill for searching U.S. healthcare job listings and distinguishing advertised pay from typical employer pay estimates.
 - [CAYW (Code As You Wish)](../projects/c.md#cayw-code-as-you-wish) — A coding-agent workspace that tracks agent sessions and exposes their activity through a shared interface.
@@ -123,7 +122,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [CryptoGuard](../projects/c.md#cryptoguard) — A pre-transaction safety hook for AI agents that assesses crypto contract and token risks using security-oracle data and bytecode analysis.
 - [Cycles](../projects/c.md#cycles) — A self-hosted runtime authority for AI agents that enforces budgets, risk limits, and tool-action policies before execution through a concurrency-safe reservation lifecycle.
 - [Deep Research Studio](../projects/d.md#deep-research-studio) — A local-first research workspace that runs research tasks using the user’s chosen model and organizes the resulting material for review.
-- [Devid by Agency Swarm](../projects/d.md#devid-by-agency-swarm) — Devid Agent, a new AI software development tool, has been integrated into the Agency Swarm framework to enhance automated AI agency operations, alternative to Cognition AI's Devin
 - [DevIntern](../projects/d.md#devintern) — A self-hosted worker that turns issue-tracker assignments into coding-agent work and handles follow-up from PR feedback.
 - [Dex](../projects/d.md#dex) — A set of coding-agent skills for exploring, maintaining, and transforming analytics projects.
 - [Dorothy](../projects/d.md#dorothy) — A desktop workspace for orchestrating, monitoring, and automating multiple AI coding agents.

@@ -284,58 +284,6 @@
       ]
     },
     {
-      "id": "devid-by-agency-swarm-dd69538c",
-      "project": "Devid by Agency Swarm",
-      "project_description": "Devid Agent, a new AI software development tool, has been integrated into the Agency Swarm framework to enhance automated AI agency operations, alternative to Cognition AI's Devin",
-      "has_public_repository": true,
-      "categories": [
-        "AI Agents"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/Devid",
-          "repository_owner": "VRSEN",
-          "repository_owner_url": "https://github.com/VRSEN",
-          "stars": 4659,
-          "stars_last_updated": "2026-12-18T15:21:15.893366833Z",
-          "repository_checked_at": "2026-12-18T15:21:15.893366833Z",
-          "repository_status": "active"
-        },
-        {
-          "source": "video",
-          "source_url": "https://www.youtube.com/watch?v=BEpDRj9H3zE",
-          "stars_last_updated": null
-        }
-      ]
-    },
-    {
-      "id": "browsingagent-by-agency-swarm-6a4c6704",
-      "project": "BrowsingAgent by Agency Swarm",
-      "project_description": "BrowsingAgent, an AI web navigation tool, has been integrated into the Agency Swarm framework to enable human-like browsing capabilities for automated AI operations",
-      "has_public_repository": true,
-      "categories": [
-        "AI Agents"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/VRSEN/agency-swarm/tree/main/agency_swarm/agents/BrowsingAgent",
-          "repository_owner": "VRSEN",
-          "repository_owner_url": "https://github.com/VRSEN",
-          "stars": 4659,
-          "stars_last_updated": "2026-12-18T15:21:15.893366833Z",
-          "repository_checked_at": "2026-12-18T15:21:15.893366833Z",
-          "repository_status": "active"
-        },
-        {
-          "source": "video",
-          "source_url": "https://www.youtube.com/watch?v=Yidy_ePo7pE",
-          "stars_last_updated": null
-        }
-      ]
-    },
-    {
       "id": "openhands-formerly-opendevin-84fe3a04",
       "project": "OpenHands (formerly OpenDevin)",
       "project_description": "OpenHands is an open-source software development agent platform that can edit code, run commands, and interact with tools.",
