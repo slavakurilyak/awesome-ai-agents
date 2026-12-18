@@ -18253,6 +18253,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "podgents-5735a3b8",
+      "project": "PodGents",
+      "project_description": "Self-hosted, source-available multi-agent workspace turning 31+ coding CLIs (Claude Code, Codex, Gemini CLI, OpenCode, etc.) into a team with a spatial console, multi-cluster Kubernetes delivery, and 24/7 Auto-Ops on a single Go binary + PostgreSQL 16.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/podgents/podgents",
+          "repository_owner": "podgents",
+          "repository_owner_url": "https://github.com/podgents",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-18T06:22:16Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

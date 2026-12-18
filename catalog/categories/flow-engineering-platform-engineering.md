@@ -45,6 +45,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [O9-RD-MAO-Governance](../projects/o.md#o9-rd-mao-governance) — A CLI and workflow specification for coordinating software engineering agents. It checks stage transitions, validates baseline hashes, and guides review and quality assurance.
 - [OpenLeo](../projects/o.md#openleo) — A local task board where agents carry out assigned cards and users track the work.
 - [Orchestrator](../projects/o.md#orchestrator) — A workspace for planning and supervising multiple coding agents, with task status and Git review through desktop and mobile interfaces.
+- [PodGents](../projects/p.md#podgents) — Self-hosted, source-available multi-agent workspace turning 31+ coding CLIs (Claude Code, Codex, Gemini CLI, OpenCode, etc.) into a team with a spatial console, multi-cluster Kubernetes delivery, and 24/7 Auto-Ops on a single Go binary + PostgreSQL 16.
 - [rewindable](../projects/r.md#rewindable) — A workflow library that records model and tool calls as steps so an agent run can resume or replay from its journal.
 - [Rota](../projects/r.md#rota) — A macOS menu bar app for scheduling coding-agent and shell routines, reviewing results, and resuming agent sessions.
 - [rote](../projects/r.md#rote) — rote compiles proven agent skills into typed, deterministic Python or TypeScript pipelines, with tests for fixed steps and typed LLM-judge signatures for work requiring judgment.

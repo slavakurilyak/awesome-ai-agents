@@ -241,6 +241,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [pando](../projects/p.md#pando) — A terminal workspace for running coding agents side by side in Git worktrees and reviewing their changes.
 - [Piomio](../projects/p.md#piomio) — A local workspace for running teams of AI agents and coordinating work across user-controlled computers.
 - [Podcast to Notion Skill](../projects/p.md#podcast-to-notion-skill) — A local-first Apple Silicon AI agent skill and Python CLI that automates end-to-end podcast processing without external ASR or LLM API keys. Given a podcast URL (Xiaoyuzhou, Apple Podcasts, RSS/Atom, Spotify, YouTube) or local audio file, it ingests episode metadata/shownotes, runs 100% local speaker diarization.
+- [PodGents](../projects/p.md#podgents) — Self-hosted, source-available multi-agent workspace turning 31+ coding CLIs (Claude Code, Codex, Gemini CLI, OpenCode, etc.) into a team with a spatial console, multi-cluster Kubernetes delivery, and 24/7 Auto-Ops on a single Go binary + PostgreSQL 16.
 - [PolyMind](../projects/p.md#polymind) — A web app that monitors Polymarket and Kalshi markets, detects configured price, volume, and wallet signals, and provides LLM analysis of alerts.
 - [Ponder](../projects/p.md#ponder) — A deliberation workflow for coding agents that records planning and review passes in an append-only ledger.
 - [Pontia](../projects/p.md#pontia) — A self-hosted control plane for running and coordinating coding agents on your own computers from a desktop or mobile browser.
