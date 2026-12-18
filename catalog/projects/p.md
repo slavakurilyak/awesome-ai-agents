@@ -410,6 +410,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/neurophant/punchtape">github</a></p>
 </div>
 
+### purr
+<div><a href="https://github.com/axiads/purr"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/axiads/purr"><img src="https://img.shields.io/github/stars/axiads/purr?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/axiads">@axiads</a></p>
+<p>💻 Local Inference | 👤 Personal Assistants</p>
+
+<p>Local-first desktop agent for Linux, Windows and macOS with chat, local PDF/DOCX/XLSX/CSV parsing, and a coding agent that uses file tools and git and can undo its changes in one click. Tuned for 7B-32B local models served by Ollama, llama.cpp, LM Studio, vLLM or any OpenAI-compatible server; cloud APIs work with your own key. No account and no telemetry.</p>
+
+<p><a href="https://github.com/axiads/purr">github</a></p>
+</div>
+
 ### PushNotif MCP Server
 <div><a href="https://github.com/AarsyDesign/pushnotif-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AarsyDesign/pushnotif-mcp"><img src="https://img.shields.io/github/stars/AarsyDesign/pushnotif-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AarsyDesign">@AarsyDesign</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/851">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AarsyDesign">@AarsyDesign</a></p>

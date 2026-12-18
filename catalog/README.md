@@ -29,7 +29,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [👁️ Observability Frameworks](categories/observability-frameworks.md) (25)
 - [📱 Mobile-Friendly Frameworks](categories/mobile-friendly-frameworks.md) (7)
 - [📞 Phone Calling](categories/phone-calling.md) (7)
-- [💻 Local Inference](categories/local-inference.md) (14)
+- [💻 Local Inference](categories/local-inference.md) (15)
 - [⚡ Real-Time](categories/real-time.md) (7)
 - [📏 Standardization](categories/standardization.md) (24)
 - [₿ Bitcoin](categories/bitcoin.md) (1)
@@ -45,7 +45,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [🔄 Flow Engineering (Platform Engineering)](categories/flow-engineering-platform-engineering.md) (36)
 - [💻 Terminal-Friendly](categories/terminal-friendly.md) (59)
 - [🤖 Assistants API](categories/assistants-api.md) (1)
-- [👤 Personal Assistants](categories/personal-assistants.md) (40)
+- [👤 Personal Assistants](categories/personal-assistants.md) (41)
 - [🔌 MCP Servers](categories/mcp-servers.md) (126)
 - [ Function Calling](categories/function-calling.md) (4)
 
