@@ -39,7 +39,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [🖥️ UI Development](catalog/categories/ui-development.md) (14)
 - [✍️ Prompt Engineering](catalog/categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](catalog/categories/llm-friendly-languages.md) (1)
-- [🌐 Web Browsing Frameworks](catalog/categories/web-browsing-frameworks.md) (21)
+- [🌐 Web Browsing Frameworks](catalog/categories/web-browsing-frameworks.md) (22)
 - [🔄 Flow Engineering (Platform Engineering)](catalog/categories/flow-engineering-platform-engineering.md) (36)
 - [💻 Terminal-Friendly](catalog/categories/terminal-friendly.md) (59)
 - [🤖 Assistants API](catalog/categories/assistants-api.md) (1)
