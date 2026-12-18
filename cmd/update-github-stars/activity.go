@@ -115,6 +115,9 @@ func recoverActivity(client *http.Client, root, path string, history projectdata
 			continue
 		}
 		counts, err := fetchActivity(client, root, key)
+		if err == errRateLimit {
+			return err
+		}
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "WARN %s star history: %v\n", key, err)
 			missing += len(days)
