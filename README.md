@@ -32,7 +32,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [📏 Standardization](catalog/categories/standardization.md) (24)
 - [₿ Bitcoin](catalog/categories/bitcoin.md) (1)
 - [💻 Operating System (OS)](catalog/categories/operating-system-os.md) (9)
-- [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (64)
+- [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (65)
 - [🏗️ Structured Outputs](catalog/categories/structured-outputs.md) (6)
 - [🔀 Model Merges](catalog/categories/model-merges.md) (1)
 - [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (37)

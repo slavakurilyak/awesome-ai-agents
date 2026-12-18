@@ -81,6 +81,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Submilli](../projects/s.md#submilli) — A runtime for executing agent-authored code with explicit controls over tool and resource access.
 - [SUNGLASSES](../projects/s.md#sunglasses) — SUNGLASSES is an open-source local input firewall for AI agents that scans text and files for prompt injection, credential leaks and data exfiltration, and reports both what it matched and what it could not read.
 - [TealTiger](../projects/t.md#tealtiger) — An open-source security and governance SDK for AI applications, providing deterministic policy enforcement, guardrails, cost tracking, and audit evidence.
+- [Tessera](../projects/t.md#tessera) — An Apache-2.0 policy broker and verifier for AI agent actions that enforces per-action policy, mints scoped credentials, and records EIP-712 signed action receipts that verify offline.
 - [Verified Action Protocol](../projects/v.md#verified-action-protocol) — An execution layer that journals planned agent actions, verifies side effects, and reconciles the recorded state before retrying.
 - [vulnify-examples](../projects/v.md#vulnify-examples) — Runnable SDK examples that show how to check and review proposed agent tool calls before execution.
 
