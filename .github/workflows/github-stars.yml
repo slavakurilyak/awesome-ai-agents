@@ -47,3 +47,20 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Refresh GitHub stars for $(date -u +%F)"
           git push origin HEAD:main
+
+  health:
+    name: Repository health
+    needs: refresh
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Check repositories and linked paths
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/check-repository-health.py
