@@ -697,32 +697,6 @@
       ]
     },
     {
-      "id": "cal-ai-9068fda9",
-      "project": "Cal.ai",
-      "project_description": "Cal.ai is an open-source AI scheduling assistant that manages email communications for booking, rearranging, and inquiring about meetings, leveraging a LangChain Agent Executor and MailParser for efficient scheduling without API key exposure",
-      "has_public_repository": true,
-      "categories": [
-        "AI Agents"
-      ],
-      "sources": [
-        {
-          "source": "website",
-          "source_url": "https://cal.com/ai",
-          "stars_last_updated": null
-        },
-        {
-          "source": "github",
-          "source_url": "https://github.com/calcom/cal.com/tree/main/apps/ai",
-          "repository_owner": "calcom",
-          "repository_owner_url": "https://github.com/calcom",
-          "stars": 50937,
-          "stars_last_updated": "2026-12-18T15:17:55.513430094Z",
-          "repository_checked_at": "2026-12-18T15:17:55.513430094Z",
-          "repository_status": "active"
-        }
-      ]
-    },
-    {
       "id": "continue-343afdd8",
       "project": "Continue",
       "project_description": "Continue is an open-source autopilot plugin for VS Code and JetBrains, enhancing coding with LLMs through features like task and tab autocomplete, natural language edits, file generation, and customization options, available under the Apache 2.0 license",

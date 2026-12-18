@@ -19,7 +19,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
-- [🤖 AI Agents](catalog/categories/ai-agents.md) (303)
+- [🤖 AI Agents](catalog/categories/ai-agents.md) (302)
 - [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (46)
 - [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (137)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (6)
@@ -69,7 +69,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### Trending Yesterday
 
-<p><em>Measured for 246 of 246 eligible repositories through 2026-12-17.</em></p>
+<p><em>Measured for 245 of 245 eligible repositories through 2026-12-17.</em></p>
 <ol>
 <li><a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><strong>100x Engineer Skill</strong></a> · 168 stars created<br>i maintain this one, submitting it myself. it is a skill suite for coding agents (Claude Code, Codex, Cursor and Grok), not an agent on its own, want to be upfront about that. what it gives the agent is a working method: plan before writing code, keep changes small, and before it claims something is done it has to run the smallest real check that could prove the claim wrong.</li>
 <li><a href="https://github.com/usemoss/moss"><strong>Moss</strong></a> · 101 stars created<br>An open-source semantic search runtime for conversational AI agents, combining vector and keyword retrieval, built-in embeddings, metadata filters, and browser WebAssembly support.</li>
@@ -85,7 +85,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### Trending This Week
 
-<p><em>Measured for 246 of 246 eligible repositories through 2026-12-17.</em></p>
+<p><em>Measured for 245 of 245 eligible repositories through 2026-12-17.</em></p>
 <ol>
 <li><a href="https://github.com/usemoss/moss"><strong>Moss</strong></a> · 2,010 stars created<br>An open-source semantic search runtime for conversational AI agents, combining vector and keyword retrieval, built-in embeddings, metadata filters, and browser WebAssembly support.</li>
 <li><a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><strong>100x Engineer Skill</strong></a> · 1,657 stars created<br>i maintain this one, submitting it myself. it is a skill suite for coding agents (Claude Code, Codex, Cursor and Grok), not an agent on its own, want to be upfront about that. what it gives the agent is a working method: plan before writing code, keep changes small, and before it claims something is done it has to run the smallest real check that could prove the claim wrong.</li>
@@ -101,7 +101,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### Trending This Month
 
-<p><em>Measured for 235 of 246 eligible repositories through 2026-12-17.</em></p>
+<p><em>Measured for 234 of 245 eligible repositories through 2026-12-17.</em></p>
 <ol>
 <li><a href="https://github.com/usemoss/moss"><strong>Moss</strong></a> · 5,378 stars created<br>An open-source semantic search runtime for conversational AI agents, combining vector and keyword retrieval, built-in embeddings, metadata filters, and browser WebAssembly support.</li>
 <li><a href="https://github.com/elie222/rakazo"><strong>Rakazo</strong></a> · 3,085 stars created<br>A personal agent that can connect to a chosen model and sandbox, retain conversation context, and use tools to carry out tasks.</li>
