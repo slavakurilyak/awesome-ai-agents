@@ -128,14 +128,14 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### Podcast to Notion Skill
-<div><a href="https://github.com/JinghaoZhao/podcast-to-notion-skill"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/JinghaoZhao/podcast-to-notion-skill"><img src="https://img.shields.io/github/stars/JinghaoZhao/podcast-to-notion-skill?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/JinghaoZhao/podcast-agent-skill"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/JinghaoZhao/podcast-agent-skill"><img src="https://img.shields.io/github/stars/JinghaoZhao/podcast-agent-skill?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/JinghaoZhao">@JinghaoZhao</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1191">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/JinghaoZhao">@JinghaoZhao</a></p>
 <p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>🤖 AI Agents | 💻 Local Inference</p>
 
 <p>A local-first Apple Silicon AI agent skill and Python CLI that automates end-to-end podcast processing without external ASR or LLM API keys. Given a podcast URL (Xiaoyuzhou, Apple Podcasts, RSS/Atom, Spotify, YouTube) or local audio file, it ingests episode metadata/shownotes, runs 100% local speaker diarization.</p>
 
-<p><a href="https://github.com/JinghaoZhao/podcast-to-notion-skill">github</a></p>
+<p><a href="https://github.com/JinghaoZhao/podcast-agent-skill">github</a></p>
 </div>
 
 ### POK-Agent

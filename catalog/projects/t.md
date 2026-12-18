@@ -126,7 +126,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### TeamHero
-<div><a href="https://github.com/sagiyaacoby/TeamHero"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sagiyaacoby/TeamHero"><img src="https://img.shields.io/github/stars/sagiyaacoby/TeamHero?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/sagiyaacoby/Orchivra"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sagiyaacoby/Orchivra"><img src="https://img.shields.io/github/stars/sagiyaacoby/Orchivra?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sagiyaacoby">@sagiyaacoby</a></p>
 <p>⭐ 38 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>Stars created in 9 consecutive 30-day periods through 2026-12-17 · █▄▂▁▂▁▁▁▁</p>
@@ -134,7 +134,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p>A self-hosted workspace for coordinating AI agent teams with structured tasks, persistent memory, and file-conflict controls.</p>
 
-<p><a href="https://github.com/sagiyaacoby/TeamHero">github</a></p>
+<p><a href="https://github.com/sagiyaacoby/Orchivra">github</a></p>
 <p><strong>Capabilities:</strong> Plan, assign, review, and track agent tasks and deliverables · Maintain persistent memory and a shared knowledge base for agent teams · Coordinate file ownership to prevent conflicting edits</p>
 <p><strong>Interfaces:</strong> Web dashboard · Integrated terminal · Claude Code</p>
 </div>
@@ -335,7 +335,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### Thursday
-<div><a href="https://github.com/cgoinglove/thursday"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cgoinglove/thursday"><img src="https://img.shields.io/github/stars/cgoinglove/thursday?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/cgoinglove/thursday-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cgoinglove/thursday-agent"><img src="https://img.shields.io/github/stars/cgoinglove/thursday-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/cgoinglove">@cgoinglove</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/480">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/484">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cgoinglove">@cgoinglove</a></p>
 <p>⭐ 60 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>Stars created in 3 consecutive 30-day periods through 2026-12-17 · █▁▁</p>
@@ -343,7 +343,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p>Thursday is an open-source personal voice assistant that runs on your computer and delegates longer tasks to background AI agents using a real browser, shell, files, Agent Skills, and MCP servers. It keeps the live call available while work runs and returns results as local files; it uses hosted model providers rather than local inference.</p>
 
-<p><a href="https://github.com/cgoinglove/thursday">github</a></p>
+<p><a href="https://github.com/cgoinglove/thursday-agent">github</a></p>
 <p><strong>Capabilities:</strong> Voice-based task delegation · Background browser and shell agents · Local file creation</p>
 <p><strong>Interfaces:</strong> Voice call · Desktop app · MCP</p>
 </div>

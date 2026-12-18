@@ -450,14 +450,14 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### Sol Next
-<div><a href="https://github.com/chongyangzhang92-hub/Sol-Next"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/chongyangzhang92-hub/Sol-Next"><img src="https://img.shields.io/github/stars/chongyangzhang92-hub/Sol-Next?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/chongyangzhang92-hub/codex-go"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/chongyangzhang92-hub/codex-go"><img src="https://img.shields.io/github/stars/chongyangzhang92-hub/codex-go?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/chongyangzhang92-hub">@chongyangzhang92-hub</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1059">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1062">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/chongyangzhang92-hub">@chongyangzhang92-hub</a></p>
 <p>⭐ 137 stars · Growth: today +1 stars (+0.7%) · 7d +4 stars (+3.0%)</p>
 <p>🤖 AI Agents | 📱 Mobile-Friendly Frameworks</p>
 
 <p>An Android AI agent for running scheduled and on-demand tasks across apps. It uses a Rust runtime and Kotlin Android app with a managed background display.</p>
 
-<p><a href="https://github.com/chongyangzhang92-hub/Sol-Next">github</a></p>
+<p><a href="https://github.com/chongyangzhang92-hub/codex-go">github</a></p>
 <p><strong>Interfaces:</strong> Android app</p>
 </div>
 
@@ -591,14 +591,14 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### SpecWithCode
-<div><a href="https://github.com/anton-abyzov/specwithcode"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anton-abyzov/specwithcode"><img src="https://img.shields.io/github/stars/anton-abyzov/specwithcode?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/anton-abyzov/persi"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anton-abyzov/persi"><img src="https://img.shields.io/github/stars/anton-abyzov/persi?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/anton-abyzov">@anton-abyzov</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1137">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/anton-abyzov">@anton-abyzov</a></p>
 <p>⭐ 31 stars · Growth: today +1 stars (+3.3%) · 7d +1 stars (+3.3%)</p>
 <p>🤖 AI Agents</p>
 
 <p>A desktop app for macOS (Apple silicon), Windows and Linux that runs coding agents such as Claude Code, Codex and GitHub Copilot side by side on the user's own machines and sign-ins. A per-project coordinator splits a goal into worker threads, each with its own model and git worktree.</p>
 
-<p><a href="https://github.com/anton-abyzov/specwithcode">github</a></p>
+<p><a href="https://github.com/anton-abyzov/persi">github</a></p>
 </div>
 
 ### Sprites
