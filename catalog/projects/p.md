@@ -68,6 +68,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/developersdigest/llm-answer-engine">github</a> | <a href="https://github.com/developersdigest">github profile</a></p>
 </div>
 
+### petri-decide
+<div><a href="https://github.com/Benyamine511/petri-decide"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Benyamine511/petri-decide"><img src="https://img.shields.io/github/stars/Benyamine511/petri-decide?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Benyamine511">@Benyamine511</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>petri-decide is an Apache-2.0 Python framework for verifiable agent orchestration. Workflows are Petri nets that are formally verified before execution, routing is decided by a local non-generative classifier with conformal calibration behind a decision gate, a PII and egress guard inspects data before it leaves, and every step is recorded in an HMAC-signed audit trail.</p>
+
+<p><a href="https://github.com/Benyamine511/petri-decide">github</a></p>
+<p><strong>Capabilities:</strong> Formally verify the Petri net workflow before execution · Route requests with a local, non-generative classifier behind a decision gate · Check data and executor outputs with a PII and egress guard · Record each step in a chained, HMAC-signed audit trail · Integrate with Pydantic AI through an optional adapter</p>
+<p><strong>Interfaces:</strong> Python library · CLI</p>
+</div>
+
 ### Pilot Protocol
 <div><a href="https://github.com/pilot-protocol/pilotprotocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pilot-protocol/pilotprotocol"><img src="https://img.shields.io/github/stars/pilot-protocol/pilotprotocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pilot-protocol">@pilot-protocol</a></p>
