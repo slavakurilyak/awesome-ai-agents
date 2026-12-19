@@ -18177,8 +18177,10 @@
       ]
     },
     {
+      "id": "notchi",
       "project": "Notchi",
-      "description": "Local-first personal AI for Mac that lives in the notch/menu bar, with one continuing conversation, memory, reminders, web search, and connectors for Gmail, Calendar, Slack, Notion, GitHub, and 50+ other apps; chats stay on your Mac with no account, using managed models or BYOK.",
+      "project_description": "Local-first personal AI for Mac that lives in the notch/menu bar, with one continuing conversation, memory, reminders, web search, and connectors for Gmail, Calendar, Slack, Notion, GitHub, and 50+ other apps; chats stay on your Mac with no account, using managed models or BYOK.",
+      "has_public_repository": true,
       "categories": [
         "Personal Assistants"
       ],
