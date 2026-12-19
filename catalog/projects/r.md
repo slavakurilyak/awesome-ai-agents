@@ -220,6 +220,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Python library</p>
 </div>
 
+### Ringwall
+<div><a href="https://github.com/yadriworks/ringwall"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yadriworks/ringwall"><img src="https://img.shields.io/github/stars/yadriworks/ringwall?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/yadriworks">@yadriworks</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding) | 💻 Terminal-Friendly</p>
+
+<p>Ringwall is an open-source, local runtime guardrail that checks an AI agent's shell, file and MCP tool calls against a local policy before they run and blocks denied calls. It fails closed, redacts secrets in denial logs, and writes every decision to a hash-chained, signed receipt journal that ringwall verify checks offline. It runs without a cloud service, account or LLM call, works with Claude Code through a PreToolUse hook, and works with other agents that route tool calls through ringwall check.</p>
+
+<p><a href="https://github.com/yadriworks/ringwall">github</a></p>
+<p><strong>Capabilities:</strong> Check shell, file and MCP tool calls against a local policy before execution and block denied calls · Install a Claude Code PreToolUse hook, or put a stdio MCP server behind a local gateway with ringwall mcp protect · Redact secrets in denial logs · Record each decision in a hash-chained, signed receipt journal that can be verified offline</p>
+<p><strong>Interfaces:</strong> CLI · Claude Code hook · MCP gateway</p>
+</div>
+
 ### RocketRide
 <div><a href="https://github.com/rocketride-org/rocketride-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rocketride-org/rocketride-server"><img src="https://img.shields.io/github/stars/rocketride-org/rocketride-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mithileshgau">@mithileshgau</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1030">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rocketride-org">@rocketride-org</a></p>
