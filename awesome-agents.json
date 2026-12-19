@@ -18175,6 +18175,41 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "points-stays-mcp-a438cce5",
+      "project": "Points \u0026 Stays MCP",
+      "project_description": "Zero-auth Streamable HTTP and stdio MCP server exposing six read-only travel fine-print and points math tools backed by daily-verified CC BY 4.0 datasets (live transfer bonuses, expiring card credits, Mexico \u0026 Caribbean tourist taxes, airline bag/DOT refund rules, hotel resort-fee waivers, and Q1 2027 all-inclusive pricing windows).",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "MCP",
+        "REST API"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/DPWonder/pointsandstays-mcp",
+          "repository_owner": "DPWonder",
+          "repository_owner_url": "https://github.com/DPWonder",
+          "stars": 0,
+          "stars_last_updated": "2026-12-19T22:00:00Z",
+          "repository_checked_at": "2026-12-19T22:00:00Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "website",
+          "source_url": "https://pointsandstays.com/",
+          "stars_last_updated": null
+        },
+        {
+          "source": "docs",
+          "source_url": "https://pointsandstays.com/llms.txt",
+          "stars_last_updated": null
+        }
+      ]
     }
   ],
   "categories": [
