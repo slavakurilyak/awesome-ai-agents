@@ -19,6 +19,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+### A7s Analytics (A7s.ai)
+<div><a href="https://github.com/A7s-AI/a7s"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/A7s-AI/a7s"><img src="https://img.shields.io/github/stars/A7s-AI/a7s?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/A7s-AI">@A7s-AI</a></p>
+<p>📊 Evaluation Frameworks</p>
+
+<p>MIT-licensed offline static audit skills and zero-dependency Node.js CLI scripts for web telemetry, privacy, and AI crawler readiness. Includes audit-telemetry.js (flags duplicate script mounts, PII in tracking events, exposed secrets, passive bounce-rate traps, and proxy/CSP mismatches with optional --json output), audit-ai-crawlers.mjs (checks local robots.txt, llms.txt, sitemap.xml, and 10 AI search/training crawler policies), and inventory-analytics.mjs (read-only analytics stack inventory) — all runnable locally with no network access or account.</p>
+
+<p><a href="https://github.com/A7s-AI/a7s">github</a></p>
+<p><strong>Interfaces:</strong> Agent Skills · CLI</p>
+</div>
+
 ### aaf-gate
 <div><a href="https://github.com/buberlo/aaf-gate"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/buberlo/aaf-gate"><img src="https://img.shields.io/github/stars/buberlo/aaf-gate?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/buberlo">@buberlo</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1020">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/buberlo">@buberlo</a></p>
