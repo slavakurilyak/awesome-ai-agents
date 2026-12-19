@@ -18175,6 +18175,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "holosol-78b34973",
+      "project": "Holosol",
+      "project_description": "Zero-signup 14-chain Solana and EVM JSON-RPC, WebSocket, Yellowstone gRPC, and 10G snapshot gateway with dynamic break-even pay-per-call pricing over x402 v2, Streamable HTTP MCP (xyz.holosol/superrpc), and an A2A agent card.",
+      "has_public_repository": true,
+      "categories": [
+        "Standardization",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/staccDOTsol/holosol-iaas",
+          "repository_owner": "staccDOTsol",
+          "repository_owner_url": "https://github.com/staccDOTsol",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-13T05:40:48Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
