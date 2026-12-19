@@ -1,6 +1,38 @@
 {
   "agents": [
     {
+      "id": "ringwall-568e1144",
+      "project": "Ringwall",
+      "project_description": "Ringwall is an open-source, local runtime guardrail that checks an AI agent's shell, file and MCP tool calls against a local policy before they run and blocks denied calls. It fails closed, redacts secrets in denial logs, and writes every decision to a hash-chained, signed receipt journal that ringwall verify checks offline. It runs without a cloud service, account or LLM call, works with Claude Code through a PreToolUse hook, and works with other agents that route tool calls through ringwall check.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "Terminal-Friendly"
+      ],
+      "capabilities": [
+        "Check shell, file and MCP tool calls against a local policy before execution and block denied calls",
+        "Install a Claude Code PreToolUse hook, or put a stdio MCP server behind a local gateway with ringwall mcp protect",
+        "Redact secrets in denial logs",
+        "Record each decision in a hash-chained, signed receipt journal that can be verified offline"
+      ],
+      "interfaces": [
+        "CLI",
+        "Claude Code hook",
+        "MCP gateway"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/yadriworks/ringwall",
+          "repository_owner": "yadriworks",
+          "repository_owner_url": "https://github.com/yadriworks",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-19T14:45:49Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "bello-5f3bb42a",
       "project": "Bello",
       "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
