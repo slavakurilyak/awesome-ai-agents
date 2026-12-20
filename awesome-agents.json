@@ -18175,6 +18175,38 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "remynd-mcp-a468ea50",
+      "project": "ReMynd MCP",
+      "project_description": "ReMynd MCP is a local photographic memory MCP server and CLI for Claude Code, Codex, and MCP clients that lets agents search screen history, recent context, and local call transcripts on macOS and Windows. It runs from the ReMynd desktop app.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Long-Term Memory",
+        "Personal Assistants"
+      ],
+      "capabilities": [
+        "Searchable screen history for AI agents",
+        "Recent context lookup",
+        "Local call transcript search"
+      ],
+      "interfaces": [
+        "MCP",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/move37-com/remynd-mcp",
+          "repository_owner": "move37-com",
+          "repository_owner_url": "https://github.com/move37-com",
+          "stars": 0,
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-20T01:47:25Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
