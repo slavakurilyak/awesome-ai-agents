@@ -1,6 +1,36 @@
 {
   "agents": [
     {
+      "id": "mcp-use-f4539eed",
+      "project": "mcp-use",
+      "project_description": "mcp-use is a TypeScript framework for building and testing MCP servers and ChatGPT plugin extensions. It builds on the official MCP TypeScript SDK v2 and adds React views bound directly to tools, a bundled Inspector for invoking tools and validating inputs in the browser or headlessly, and agent-first CLI scaffolding.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Development Frameworks",
+        "UI Development"
+      ],
+      "capabilities": [
+        "Scaffold an MCP server with a single create command and serve the endpoint in development mode",
+        "Bind React views to tools so interactive MCP Apps ship without custom extension wiring",
+        "Invoke tools, validate inputs and inspect views in a built-in Inspector, in the browser or via the CLI",
+        "Open a tunnel from the Inspector to test a local server against ChatGPT and Claude before deployment"
+      ],
+      "interfaces": [
+        "CLI",
+        "TypeScript package",
+        "ChatGPT plugin extension",
+        "MCP server framework"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mcp-use/mcp-use",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "bello-5f3bb42a",
       "project": "Bello",
       "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
