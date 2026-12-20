@@ -171,6 +171,19 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> API · SDK · MCP</p>
 </div>
 
+### ReMynd MCP
+<div><a href="https://github.com/move37-com/remynd-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/move37-com/remynd-mcp"><img src="https://img.shields.io/github/stars/move37-com/remynd-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/move37-com">@move37-com</a></p>
+<p>⭐ 0 stars</p>
+<p>🤖 AI Agents | 🧠 Long-Term Memory | 👤 Personal Assistants</p>
+
+<p>ReMynd MCP is a local photographic memory MCP server and CLI for Claude Code, Codex, and MCP clients that lets agents search screen history, recent context, and local call transcripts on macOS and Windows. It runs from the ReMynd desktop app.</p>
+
+<p><a href="https://github.com/move37-com/remynd-mcp">github</a></p>
+<p><strong>Capabilities:</strong> Searchable screen history for AI agents · Recent context lookup · Local call transcript search</p>
+<p><strong>Interfaces:</strong> MCP · CLI</p>
+</div>
+
 ### RepoForAI MCP
 <div><a href="https://github.com/repoforai/repoforai-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/repoforai/repoforai-mcp"><img src="https://img.shields.io/github/stars/repoforai/repoforai-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/brysoooooon">@brysoooooon</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1195">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/repoforai">@repoforai</a></p>
