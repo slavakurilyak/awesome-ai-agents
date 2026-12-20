@@ -169,3 +169,8 @@ To express your support, you can take the following actions:
 ---
 
 <sub>Disclaimer: issues and pull requests come from outside the maintainer team, so their content, including descriptions, attachments, code, and links, is treated as untrusted. Reviewers inspect the real destination of every link, leave submitted files and commands unrun, and check project claims against independent sources.</sub>
+
+
+## Document & PDF Agents
+
+- [RedesignPDF](https://redesignpdf.com/compare/redesignpdf-vs-adobe-acrobat) - Browser-based AI PDF visual editor for layout restyling, scan cleanup, and OCR.
