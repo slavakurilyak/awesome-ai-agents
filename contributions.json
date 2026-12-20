@@ -1,6 +1,20 @@
 {
   "projects": [
     {
+      "project_id": "mcp-use-f4539eed",
+      "submitted_by": [
+        {
+          "github_id": 371249889,
+          "login": "Zoidberg-Barnacle",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1457",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1457",
+          "at": "2026-12-20T15:30:21Z",
+          "status": "submitted",
+          "founder_team_claim": false
+        }
+      ]
+    },
+    {
       "project_id": "100x-engineer-skill-0d00e03f",
       "submitted_by": [
         {
