@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### 100x Engineer Skill
 <div><a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><img src="https://img.shields.io/github/stars/DeadInternetStudios/100x-engineer-skill?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/DeadInternetStudios">@DeadInternetStudios</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1096">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DeadInternetStudios">@DeadInternetStudios</a></p>
-<p>⭐ 7,924 stars · Growth: today +128 stars (+1.6%) · 8d +1,802 stars (+29.4%)</p>
+<p>⭐ 8,172 stars · Growth: today +248 stars (+3.1%) · 7d +1,540 stars (+23.2%)</p>
 <p>🤖 AI Agents</p>
 
 <p>i maintain this one, submitting it myself. it is a skill suite for coding agents (Claude Code, Codex, Cursor and Grok), not an agent on its own, want to be upfront about that. what it gives the agent is a working method: plan before writing code, keep changes small, and before it claims something is done it has to run the smallest real check that could prove the claim wrong.</p>
@@ -33,8 +33,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### 5dive
 <div><a href="https://github.com/5dive-ai/5dive"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/5dive-ai/5dive"><img src="https://img.shields.io/github/stars/5dive-ai/5dive?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lodar">@lodar</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/710">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/5dive-ai">@5dive-ai</a></p>
-<p>⭐ 147 stars · Growth: today 0 stars (+0.0%) · 8d +3 stars (+2.1%)</p>
-<p>Stars created in 7 consecutive 30-day periods through 2026-12-18 · ▁▃▅▂▃█▅</p>
+<p>⭐ 147 stars · Growth: today 0 stars (+0.0%) · 7d +1 stars (+0.7%)</p>
+<p>Stars created in 7 consecutive 30-day periods through 2026-12-19 · ▁▃▅▂▃█▅</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A self-hosted agent workspace for assigning tasks and following coding-agent work from a phone or browser.</p>
@@ -46,8 +46,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### 5dive OpenAgent
 <div><a href="https://github.com/5dive-ai/openagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/5dive-ai/openagent"><img src="https://img.shields.io/github/stars/5dive-ai/openagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/atorn8">@atorn8</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/823">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/5dive-ai">@5dive-ai</a></p>
-<p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 8d 0 stars (+0.0%)</p>
-<p>Stars created in 5 consecutive 30-day periods through 2026-12-18 · ▁▁▁▁▁</p>
+<p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
+<p>Stars created in 6 consecutive 30-day periods through 2026-12-19 · █▁▁▁▁▁</p>
 <p>🤖 AI Agents | 📏 Standardization</p>
 
 <p>An agent identity and messaging specification with a CLI for running the protocol between agents.</p>
@@ -59,7 +59,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### @nia-teams/bot
 <div><a href="https://github.com/nia-teams/bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nia-teams/bot"><img src="https://img.shields.io/github/stars/nia-teams/bot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nia-teams-admin">@nia-teams-admin</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1100">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nia-teams">@nia-teams</a></p>
-<p>⭐ 1 stars · Growth: today 0 stars (+0.0%) · 8d +1 stars (+0.0%)</p>
+<p>⭐ 1 stars · Growth: today 0 stars (+0.0%) · 7d +1 stars (+0.0%)</p>
 <p>🤖 AI Agents</p>
 
 <p>An open-source TypeScript agent host runtime for running multi-user AI agents across pluggable workspace providers and chat endpoints (Feishu, Slack, DingTalk, WeChat, and more), with unified session management and tool execution.</p>

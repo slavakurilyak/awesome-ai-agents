@@ -22,8 +22,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Qorx
 <div><a href="https://github.com/bbrainfuckk/qorx"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/bbrainfuckk/qorx"><img src="https://img.shields.io/github/stars/bbrainfuckk/qorx?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/bbrainfuckk">@bbrainfuckk</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1110">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/bbrainfuckk">@bbrainfuckk</a></p>
-<p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 8d 0 stars (+0.0%)</p>
-<p>Stars created in 6 consecutive 30-day periods through 2026-12-18 · ▁▁▁▁▁█</p>
+<p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
+<p>Stars created in 6 consecutive 30-day periods through 2026-12-19 · ▁▁▁▁▁█</p>
 <p>🔌 MCP Servers</p>
 
 <p>Qorx is an MCP server and CLI for AI coding agents (Claude Code, Codex, OpenCode, Antigravity in beta). It indexes a project on the user's machine, and when the agent needs code it asks Qorx and gets back the few lines that answer the question, each cited by file and line, instead of reading whole files.</p>
@@ -34,8 +34,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Quilzo
 <div><a href="https://github.com/Quilzo/Quilzo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Quilzo/Quilzo"><img src="https://img.shields.io/github/stars/Quilzo/Quilzo?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rsh1k">@rsh1k</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/763">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Quilzo">@Quilzo</a></p>
-<p>⭐ 5 stars · Growth: today 0 stars (+0.0%) · 8d 0 stars (+0.0%)</p>
-<p>Stars created in 4 consecutive 30-day periods through 2026-12-18 · ▄▁██</p>
+<p>⭐ 5 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-19 · ▄▁██</p>
 <p>🤖 AI Agents | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>A self-hosted control plane for agent tasks that provides action approvals and records activity for auditing.</p>
@@ -47,8 +47,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Quorum
 <div><a href="https://github.com/Detrol/quorum-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Detrol/quorum-cli"><img src="https://img.shields.io/github/stars/Detrol/quorum-cli?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Detrol">@Detrol</a></p>
-<p>⭐ 136 stars · Growth: today 0 stars (+0.0%) · 8d +2 stars (+1.5%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-18 · ▅▂▅▄█▂▃▂▁▃▅▃</p>
+<p>⭐ 136 stars · Growth: today 0 stars (+0.0%) · 7d +2 stars (+1.5%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-19 · ▆▃▅▅█▃▄▂▁▄▅▄</p>
 <p>🤖 AI Agents</p>
 
 <p>Quorum lets multiple AI models and agent CLIs conduct structured debates using formal methods, critique, and synthesis, through a terminal UI, MCP, and a web version.</p>

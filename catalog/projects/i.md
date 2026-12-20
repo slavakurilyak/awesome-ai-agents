@@ -22,7 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### iAfri x402 MCP
 <div><a href="https://github.com/hpower2/iafri-x402-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/hpower2/iafri-x402-mcp"><img src="https://img.shields.io/github/stars/hpower2/iafri-x402-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hpower2">@hpower2</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1179">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/hpower2">@hpower2</a></p>
-<p>⭐ 0 stars · Growth: today 0 stars (+0.0%) · 8d 0 stars (+0.0%)</p>
+<p>⭐ 0 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>Zero-dependency Python stdio-to-Streamable-HTTP MCP bridge and remote server exposing 74 pay-per-call AI, DeFi, security, web, macro, and dev tools plus keyless LLM inference settled per call in Base and Solana USDC via x402 v2 and MPP.</p>
@@ -34,8 +34,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### IMBA Wallet Agent MCP
 <div><a href="https://github.com/IMBAwallet/agent-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/IMBAwallet/agent-mcp"><img src="https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/clnt2021">@clnt2021</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1216">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/IMBAwallet">@IMBAwallet</a></p>
-<p>⭐ 0 stars · Growth: today 0 stars (+0.0%) · 8d 0 stars (+0.0%)</p>
-<p>Stars created in 3 consecutive 30-day periods through 2026-12-18 · ▁▁▁</p>
+<p>⭐ 0 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-19 · ▁▁▁</p>
 <p>🔌 MCP Servers</p>
 
 <p>Open-source MCP servers and a cross-agent skill giving autonomous AI agents prepaid purchasing power for virtual Visa and Mastercard cards, travel eSIMs, and digital gift cards from an isolated prepaid USD balance, with replay-protected Ed25519 request signing.</p>
@@ -46,7 +46,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### improvemyagent
 <div><a href="https://github.com/AgnostAI/improvemyagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AgnostAI/improvemyagent"><img src="https://img.shields.io/github/stars/AgnostAI/improvemyagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ShubhamPalriwala">@ShubhamPalriwala</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/963">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AgnostAI">@AgnostAI</a></p>
-<p>⭐ 5 stars · Growth: today 0 stars (+0.0%) · 8d 0 stars (+0.0%)</p>
+<p>⭐ 5 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>A tool that captures repeated corrections to coding agents and proposes persistent project instructions for later sessions.</p>
@@ -58,8 +58,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### INAM Protocol
 <div><a href="https://github.com/inamprotocol/inam-protocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/inamprotocol/inam-protocol"><img src="https://img.shields.io/github/stars/inamprotocol/inam-protocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/hheskihoran">@hheskihoran</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/737">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/inamprotocol">@inamprotocol</a></p>
-<p>⭐ 3 stars · Growth: today 0 stars (+0.0%) · 8d 0 stars (+0.0%)</p>
-<p>Stars created in 3 consecutive 30-day periods through 2026-12-18 · ▄█▁</p>
+<p>⭐ 4 stars · Growth: today +1 stars (+33.3%) · 7d +1 stars (+33.3%)</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-19 · ▁█▄▄</p>
 <p>🛡️ Safety Guardrails (Safeguarding) | 📏 Standardization</p>
 
 <p>A protocol for checking agent work-history receipts and verifying eligibility before a configured payment is made.</p>
@@ -71,8 +71,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Instructor
 <div><a href="https://github.com/567-labs/instructor"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/567-labs/instructor"><img src="https://img.shields.io/github/stars/567-labs/instructor?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/567-labs">@567-labs</a></p>
-<p>⭐ 14,203 stars · Growth: today +2 stars (+0.0%) · 8d +19 stars (+0.1%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-18 · ▄▄▄▅▄▄█▄▄▃▂▂</p>
+<p>⭐ 14,203 stars · Growth: today 0 stars (+0.0%) · 7d +17 stars (+0.1%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-19 · ▄▄▄▅▄▄█▃▄▃▂▂</p>
 <p>🏗️ Structured Outputs</p>
 
 <p>Instructor, a Python library, facilitates working with structured outputs from large language models (LLMs), offering features like response model specification, retry management, validation, and streaming support, primarily aimed at enhancing workflows of AI agents utilizing LLMs</p>
@@ -83,8 +83,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### InsumerAPI Agent Tools
 <div><a href="https://github.com/insumerapi/mcp-server-insumer"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/insumerapi/mcp-server-insumer"><img src="https://img.shields.io/github/stars/insumerapi/mcp-server-insumer?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/douglasborthwick-crypto">@douglasborthwick-crypto</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/70">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/482">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/insumerapi">@insumerapi</a></p>
-<p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 8d 0 stars (+0.0%)</p>
-<p>Stars created in 9 consecutive 30-day periods through 2026-12-18 · ▁▁▁█▁▁█▁▁</p>
+<p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
+<p>Stars created in 10 consecutive 30-day periods through 2026-12-19 · ▁▁▁▁█▁▁█▁▁</p>
 <p>🤖 AI Agents</p>
 
 <p>Open-source MCP and LangChain integrations for calling Insumer’s hosted service to verify on-chain wallet conditions and return signed attestations.</p>
@@ -97,8 +97,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Intent
 <div><a href="https://github.com/intent-hq/intent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/intent-hq/intent"><img src="https://img.shields.io/github/stars/intent-hq/intent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/wookiehangover">@wookiehangover</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1141">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/intent-hq">@intent-hq</a></p>
-<p>⭐ 522 stars · Growth: today 0 stars (+0.0%) · 8d +13 stars (+2.6%)</p>
-<p>Stars created in 6 consecutive 30-day periods through 2026-12-18 · ▁▁▄█▄▃</p>
+<p>⭐ 522 stars · Growth: today 0 stars (+0.0%) · 7d +10 stars (+2.0%)</p>
+<p>Stars created in 6 consecutive 30-day periods through 2026-12-19 · ▁▁▄█▄▃</p>
 <p>🤖 AI Agents</p>
 
 <p>Desktop app that coordinates Claude Code, Codex and Cursor from a shared living spec, with an isolated workspace for each parallel task.</p>
@@ -109,8 +109,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### intentic
 <div><a href="https://github.com/intentic/intentic"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/intentic/intentic"><img src="https://img.shields.io/github/stars/intentic/intentic?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/radarsu">@radarsu</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1227">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/intentic">@intentic</a></p>
-<p>⭐ 108 stars · Growth: today 0 stars (+0.0%) · 8d +3 stars (+2.9%)</p>
-<p>Stars created in 4 consecutive 30-day periods through 2026-12-18 · ▄█▂▃</p>
+<p>⭐ 108 stars · Growth: today 0 stars (+0.0%) · 7d +2 stars (+1.9%)</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-19 · ▄█▂▃</p>
 <p>🤖 AI Agents</p>
 
 <p>intentic is a workspace for running coding agents (Claude Code, Codex, Grok, Kimi Code and Google Antigravity natively; OpenCode, Gemini CLI and other ACP agents through an ACP bridge). Each agent gets a Docker sandbox on your own laptop, desktop or VPS and a git worktree of its own, so several can work on one repo at once.</p>
@@ -121,8 +121,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Ironheights
 <div><a href="https://github.com/Frank-Masciopinto/ironheights"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Frank-Masciopinto/ironheights"><img src="https://img.shields.io/github/stars/Frank-Masciopinto/ironheights?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Frank-Masciopinto">@Frank-Masciopinto</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/768">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Frank-Masciopinto">@Frank-Masciopinto</a></p>
-<p>⭐ 6 stars · Growth: today 0 stars (+0.0%) · 8d 0 stars (+0.0%)</p>
-<p>Stars created in 2 consecutive 30-day periods through 2026-12-18 · █▄</p>
+<p>⭐ 6 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-19 · █▄</p>
 <p>🛡️ Safety Guardrails (Safeguarding) | 💻 Terminal-Friendly</p>
 
 <p>A defensive scanner that checks agent skills and configurations for risky behavior and reports findings.</p>
