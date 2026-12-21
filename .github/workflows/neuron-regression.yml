@@ -1,0 +1,30 @@
+name: Neuron regression
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  neuron:
+    name: Missing repository refresh and health flag
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+          cache: false
+      - name: Run Neuron 404 regression test
+        shell: bash
+        run: |
+          test_name=TestNeuron404CompletesRefreshAndFlagsHealth
+          go test -count=1 -v -run "^${test_name}$" ./cmd/update-github-stars | tee "$RUNNER_TEMP/neuron.log"
+          # Go exits successfully even when the filter matches zero tests.
+          grep -q "^--- PASS: $test_name " "$RUNNER_TEMP/neuron.log"
