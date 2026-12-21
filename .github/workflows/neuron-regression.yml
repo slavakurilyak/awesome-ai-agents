@@ -2,9 +2,8 @@ name: Neuron regression
 
 on:
   pull_request:
-  workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, 'star-snapshot-*']
 
 permissions:
   contents: read
@@ -23,9 +22,4 @@ jobs:
           go-version-file: go.mod
           cache: false
       - name: Run Neuron 404 regression test
-        shell: bash
-        run: |
-          test_name=TestNeuron404CompletesRefreshAndFlagsHealth
-          go test -count=1 -v -run "^${test_name}$" ./cmd/update-github-stars | tee "$RUNNER_TEMP/neuron.log"
-          # Go exits successfully even when the filter matches zero tests.
-          grep -q "^--- PASS: $test_name " "$RUNNER_TEMP/neuron.log"
+        run: bash scripts/test-neuron.sh

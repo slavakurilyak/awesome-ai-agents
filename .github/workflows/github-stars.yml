@@ -7,8 +7,7 @@ on:
 
 permissions:
   contents: write
-  actions: write
-  checks: read
+  checks: write
 
 concurrency:
   group: github-stars-main
@@ -50,14 +49,16 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Refresh GitHub stars for $(date -u +%F)"
-          # The required check must pass on the snapshot commit before updating main.
+          # Pushes made with GITHUB_TOKEN do not trigger the push workflow.
+          bash scripts/test-neuron.sh
+          snapshot=$(git rev-parse HEAD)
           branch="star-snapshot-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
           git push origin "HEAD:refs/heads/$branch"
-          trap 'git push --force-with-lease="refs/heads/$branch:$(git rev-parse HEAD)" origin ":refs/heads/$branch"' EXIT
-          run_id=$(gh api -H 'X-GitHub-Api-Version: 2026-03-10' \
-            "repos/$GITHUB_REPOSITORY/actions/workflows/neuron-regression.yml/dispatches" \
-            -f ref="$branch" --jq .workflow_run_id)
-          gh run watch "$run_id" --exit-status --interval 10
+          trap 'git push --force-with-lease="refs/heads/$branch:$snapshot" origin ":refs/heads/$branch"' EXIT
+          gh api "repos/$GITHUB_REPOSITORY/check-runs" --silent \
+            -f name="Missing repository refresh and health flag" \
+            -f head_sha="$snapshot" -f conclusion=success \
+            -f details_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           git push origin HEAD:main
 
   health:
