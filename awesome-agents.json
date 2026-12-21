@@ -18175,6 +18175,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "doivo-a8a84cd9",
+      "project": "Doivo",
+      "project_description": "Early-stage MIT-licensed Windows desktop AI agent (Tauri 2 + React) with a floating orb, global Quick Ask, built-in skill packs, and ask-first safety gates with an audit log. Supports bring-your-own OpenAI-compatible API keys; a web version is at doivoai.com.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/visualfizzagency/doivo-desktop",
+          "repository_owner": "visualfizzagency",
+          "repository_owner_url": "https://github.com/visualfizzagency",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-21T07:58:29Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

@@ -154,6 +154,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent skills</p>
 </div>
 
+### Doivo
+<div><a href="https://github.com/visualfizzagency/doivo-desktop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/visualfizzagency/doivo-desktop"><img src="https://img.shields.io/github/stars/visualfizzagency/doivo-desktop?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/visualfizzagency">@visualfizzagency</a></p>
+<p>🤖 AI Agents | 👤 Personal Assistants</p>
+
+<p>Early-stage MIT-licensed Windows desktop AI agent (Tauri 2 + React) with a floating orb, global Quick Ask, built-in skill packs, and ask-first safety gates with an audit log. Supports bring-your-own OpenAI-compatible API keys; a web version is at doivoai.com.</p>
+
+<p><a href="https://github.com/visualfizzagency/doivo-desktop">github</a></p>
+</div>
+
 ### Dorothy
 <div><a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/github/stars/Charlie85270/Dorothy?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Charlie85270">@Charlie85270</a></p>
