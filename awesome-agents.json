@@ -18150,6 +18150,94 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "petri-decide-fc0411ff",
+      "project": "petri-decide",
+      "project_description": "petri-decide is an Apache-2.0 Python framework for verifiable agent orchestration. Workflows are Petri nets that are formally verified before execution, routing is decided by a local non-generative classifier with conformal calibration behind a decision gate, a PII and egress guard inspects data before it leaves, and every step is recorded in an HMAC-signed audit trail.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "capabilities": [
+        "Formally verify the Petri net workflow before execution",
+        "Route requests with a local, non-generative classifier behind a decision gate",
+        "Check data and executor outputs with a PII and egress guard",
+        "Record each step in a chained, HMAC-signed audit trail",
+        "Integrate with Pydantic AI through an optional adapter"
+      ],
+      "interfaces": [
+        "Python library",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Benyamine511/petri-decide",
+          "repository_owner": "Benyamine511",
+          "repository_owner_url": "https://github.com/Benyamine511",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-17T21:34:37Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cjson-context-e4623ae5",
+      "project": "cjson-context",
+      "project_description": "cjson-context is an Apache-2.0 Python library for stateful context engineering between agents. Agents contribute changes to a shared JSON state that is synchronized as deltas, sessions are isolated with optional HMAC authentication, and each agent receives a context projection limited to the keys it declared and to a token budget.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "capabilities": [
+        "Synchronize shared JSON state between agents as deltas or snapshots",
+        "Isolate sessions and optionally authenticate frames with HMAC-SHA256",
+        "Project a per-agent context under a strict token budget"
+      ],
+      "interfaces": [
+        "Python library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Benyamine511/cjson-context",
+          "repository_owner": "Benyamine511",
+          "repository_owner_url": "https://github.com/Benyamine511",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-17T21:34:37Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "tool-once-21e23b09",
+      "project": "tool-once",
+      "project_description": "tool-once is a zero-dependency, Apache-2.0 Python library that puts an idempotency guard in front of LLM agent tool calls. When an agent retries, restarts or repeats the same call, the duplicate gets the first result back instead of running the side effect again; it also offers a duplicate-loop breaker and deterministic replay of recorded runs in CI.",
+      "has_public_repository": true,
+      "categories": [
+        "Tool Calling (Function Calling)"
+      ],
+      "capabilities": [
+        "Deduplicate repeated or retried tool calls with one decorator, sync and async",
+        "Make identical in-flight calls wait for the first one under concurrency",
+        "Stop an agent that repeats the exact same call N times",
+        "Record a run to a JSON cassette and replay it in CI"
+      ],
+      "interfaces": [
+        "Python library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Benyamine511/tool-once",
+          "repository_owner": "Benyamine511",
+          "repository_owner_url": "https://github.com/Benyamine511",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-17T21:34:38Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
