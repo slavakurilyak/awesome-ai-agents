@@ -186,6 +186,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [MarketMirror](../projects/m.md#marketmirror) — A simulator for comparing how synthetic buyers respond to marketing materials or pricing. It records objections for later review.
 - [Markus](../projects/m.md#markus) — A web workspace for building and coordinating AI agent teams and tracking their work.
 - [Max CLI](../projects/m.md#max-cli) — A lead-intelligence CLI for discovering prospects and managing lead-generation subscriptions and workflows.
+- [MeetSpot](../projects/m.md#meetspot) — Open-source fair meeting point AI agent combining deterministic geographic midpoint and travel-time fairness checks with LLM preference parsing and explainable venue recommendations.
 - [MELRA](../projects/m.md#melra) — MELRA is an open-source local MCP runtime that sits between an AI agent and the real world. Every action (files, terminal, browser, HTTP) is planned, checked against policy, held for human approval when risky, executed once, and verified against evidence such as file hashes, page contents and HTTP checks.
 - [Mercury CLI](../projects/m.md#mercury-cli) — A terminal coding agent that supports code navigation, runtime inspection, and structured edits with cloud or local models.
 - [Mimir](../projects/m.md#mimir) — A personal AI assistant that retains memory, runs recurring tasks, and can interact through desktop or chat interfaces.

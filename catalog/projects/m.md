@@ -194,6 +194,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP · CLI</p>
 </div>
 
+### MeetSpot
+<div><a href="https://github.com/calderbuild/MeetSpot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/calderbuild/MeetSpot"><img src="https://img.shields.io/github/stars/calderbuild/MeetSpot?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/calderbuild">@calderbuild</a></p>
+<p>🤖 AI Agents | 👤 Personal Assistants</p>
+
+<p>Open-source fair meeting point AI agent combining deterministic geographic midpoint and travel-time fairness checks with LLM preference parsing and explainable venue recommendations.</p>
+
+<p><a href="https://github.com/calderbuild/MeetSpot">github</a></p>
+</div>
+
 ### Melaya SDKs
 <div><a href="https://github.com/melaya-labs/melaya"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/melaya-labs/melaya"><img src="https://img.shields.io/github/stars/melaya-labs/melaya?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/melaya-labs">@melaya-labs</a></p>
