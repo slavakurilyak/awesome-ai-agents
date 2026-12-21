@@ -334,6 +334,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/lobehub/lobehub">github</a> | <a href="https://chat-preview.lobehub.com/">website</a></p>
 </div>
 
+### Lobu
+<div><a href="https://github.com/lobu-ai/lobu/"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lobu-ai/lobu/"><img src="https://img.shields.io/github/stars/lobu-ai/lobu?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lobu-ai">@lobu-ai</a></p>
+<p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
+
+<p>Open-source context layer and ontology for AI agents that defines entities, relationships, segments, and metrics once so every agent reads them the same way, with shared permission-aware memory, live tools, and durable Automations across ChatGPT, Claude, Codex, and custom agents. Corrections preserve history.</p>
+
+<p><a href="https://github.com/lobu-ai/lobu/">github</a></p>
+</div>
+
 ### Local Agent
 <div><a href="https://github.com/nicedreamzapp/browser-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nicedreamzapp/browser-agent"><img src="https://img.shields.io/github/stars/nicedreamzapp/browser-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nicedreamzapp">@nicedreamzapp</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/778">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nicedreamzapp">@nicedreamzapp</a></p>
