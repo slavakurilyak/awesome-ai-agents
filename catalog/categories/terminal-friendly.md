@@ -55,7 +55,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Mercury CLI](../projects/m.md#mercury-cli) — A terminal coding agent that supports code navigation, runtime inspection, and structured edits with cloud or local models.
 - [mu](../projects/m.md#mu) — A decision service that routes common coding-agent choices to a smaller model and returns structured judgments.
 - [Nanocoder](../projects/n.md#nanocoder) — A local-first terminal coding agent that connects to user-selected models and supports tool calling, MCP, and custom commands.
-- [Neuron](../projects/n.md#neuron) — An open-source terminal coding agent with interactive sessions for inspecting proposed work and tool output.
 - [Olympus Coder](../projects/o.md#olympus-coder) — A desktop workbench for coordinating ACP-compatible coding agents across projects, with shared project memory and a code editor.
 - [OMK (Open Multi-Agent Kit)](../projects/o.md#omk-open-multi-agent-kit) — A terminal coding agent that supports switching models, working with subagents, and verifying task completion.
 - [Opus Manager](../projects/o.md#opus-manager) — Opus Manager is a Claude Code skill that makes Claude the manager of a coding project: it writes tickets, dispatches them to cheaper coding agent CLIs on your machine, reruns the acceptance checks itself, and has a model from another vendor review the change.

@@ -23,7 +23,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/blackwell-systems/gcf"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/blackwell-systems/gcf"><img src="https://img.shields.io/github/stars/blackwell-systems/gcf?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/blackwell-systems">@blackwell-systems</a></p>
 <p>⭐ 64 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 6 consecutive 30-day periods through 2026-12-19 · ▆█▄▅▂▁</p>
+<p>Stars created in 6 consecutive 30-day periods through 2026-12-20 · ██▅▅▂▁</p>
 <p>📏 Standardization | 🔧 Tool Calling (Function Calling)</p>
 
 <p>An AI-native structured-data wire format with implementations in six languages and a proxy for adopting compact agent tool responses.</p>
@@ -37,7 +37,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/tubeagentkit/youtube-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/tubeagentkit/youtube-mcp"><img src="https://img.shields.io/github/stars/tubeagentkit/youtube-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/pushkarsingh32">@pushkarsingh32</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/854">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/tubeagentkit">@tubeagentkit</a></p>
 <p>⭐ 10 stars · Growth: today 0 stars (+0.0%) · 7d +1 stars (+11.1%)</p>
-<p>Stars created in 3 consecutive 30-day periods through 2026-12-19 · █▄▂</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-20 · █▄▂</p>
 <p>🔌 MCP Servers</p>
 
 <p>An MCP server for retrieving video transcripts and searching YouTube videos, channels, and playlists.</p>
@@ -50,7 +50,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/giselles-ai/giselle"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/giselles-ai/giselle"><img src="https://img.shields.io/github/stars/giselles-ai/giselle?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/giselles-ai">@giselles-ai</a></p>
 <p>⭐ 565 stars · Growth: today 0 stars (+0.0%) · 7d +2 stars (+0.4%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-19 · █▂▁▁▁▁▁▁▁▁▁▁</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · █▂▁▁▁▁▁▁▁▁▁▁</p>
 <p>🤖 AI Agents</p>
 
 <p>Giselle is an open-source visual studio for building and running AI agent workflows that combine models, tools, and data sources to deliver products.</p>
@@ -74,8 +74,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### GitHub MCP Server
 <div><a href="https://github.com/github/github-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/github/github-mcp-server"><img src="https://img.shields.io/github/stars/github/github-mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/github">@github</a></p>
-<p>⭐ 35,419 stars · Growth: today +35 stars (+0.1%) · 7d +179 stars (+0.5%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-19 · ▆▇█▇▇▆▆▆▅▆▆▆</p>
+<p>⭐ 35,445 stars · Growth: today +26 stars (+0.1%) · 7d +182 stars (+0.5%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▆▇█▇▇▆▆▆▅▆▆▆</p>
 <p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
 
 <p>GitHub's official MCP server lets AI agents work with repositories, issues, pull requests, Actions, and code security through the Model Context Protocol.</p>
@@ -86,7 +86,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Global law
 <div><a href="https://github.com/lexifina/global-law"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lexifina/global-law"><img src="https://img.shields.io/github/stars/lexifina/global-law?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alan-yahya">@alan-yahya</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/951">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1061">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lexifina">@lexifina</a></p>
-<p>⭐ 2,561 stars · Growth: today +5 stars (+0.2%) · 7d +41 stars (+1.6%)</p>
+<p>⭐ 2,563 stars · Growth: today +2 stars (+0.1%) · 7d +38 stars (+1.5%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>An MCP server for searching and comparing dated versions of legislation, reading provisions, and checking citations. The public repository includes the local server implementation and legal corpora.</p>
@@ -110,7 +110,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/github/stars/alexk-dev/golemcore-bot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/alexk-dev">@alexk-dev</a></p>
 <p>⭐ 42 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 10 consecutive 30-day periods through 2026-12-19 · █▁▁▁▁▁▁▁▁▁</p>
+<p>Stars created in 10 consecutive 30-day periods through 2026-12-20 · █▁▁▁▁▁▁▁▁▁</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>GolemCore Bot is an agent platform for AI-native teams, with channel-connected agents, skills, plugins, MCP servers, memory, and execution tracing.</p>
@@ -123,8 +123,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Google ADK
 <div><a href="https://github.com/google/adk-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/google/adk-python"><img src="https://img.shields.io/github/stars/google/adk-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/google">@google</a></p>
-<p>⭐ 22,743 stars · Growth: today +23 stars (+0.1%) · 7d +103 stars (+0.5%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-19 · ▇▇█▇▇▅▇▅▄▄▄▆</p>
+<p>⭐ 22,764 stars · Growth: today +21 stars (+0.1%) · 7d +111 stars (+0.5%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▇▇▇█▇▅▇▄▅▅▄▆</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Google's open-source Agent Development Kit for building, evaluating, and deploying multi-agent systems.</p>
@@ -136,7 +136,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/huynhtanan/google-hotels-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/huynhtanan/google-hotels-mcp"><img src="https://img.shields.io/github/stars/huynhtanan/google-hotels-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/huynhtanan">@huynhtanan</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/785">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/huynhtanan">@huynhtanan</a></p>
 <p>⭐ 1 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 2 consecutive 30-day periods through 2026-12-19 · ▁▁</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-20 · ▁▁</p>
 <p>🔌 MCP Servers</p>
 
 <p>An MCP server for searching hotels and vacation rentals and viewing available pricing information.</p>
@@ -148,7 +148,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### google-trends-for-agent
 <div><a href="https://github.com/meka-im/google-trends-for-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/meka-im/google-trends-for-agent"><img src="https://img.shields.io/github/stars/meka-im/google-trends-for-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/meka-im">@meka-im</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1106">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/meka-im">@meka-im</a></p>
-<p>⭐ 704 stars · Growth: today +10 stars (+1.4%) · 7d +119 stars (+20.3%)</p>
+<p>⭐ 729 stars · Growth: today +25 stars (+3.6%) · 7d +100 stars (+15.9%)</p>
 <p>🔌 MCP Servers</p>
 
 <p>An open-source (MIT) TypeScript CLI (gtfa) and local MCP server (gtfa-mcp, published on the Official MCP Registry) that gives AI agents direct access to Google Trends data with calibrated absolute daily search volume.</p>
@@ -159,8 +159,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### GPT Pilot
 <div><a href="https://github.com/Pythagora-io/gpt-pilot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Pythagora-io/gpt-pilot"><img src="https://img.shields.io/github/stars/Pythagora-io/gpt-pilot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Pythagora-io">@Pythagora-io</a></p>
-<p>⭐ 33,610 stars · Growth: today -4 stars (-0.0%) · 7d -12 stars (-0.0%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-19 · ▇█▆▅▄▂▃▃▂▄▄▂</p>
+<p>⭐ 33,610 stars · Growth: today 0 stars (+0.0%) · 7d -10 stars (-0.0%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▇█▆▄▄▂▃▃▂▄▄▂</p>
 <p>🤖 AI Agents</p>
 
 <p>GPT Pilot is an open-source AI developer tool that aims to provide a comprehensive development companion, capable of writing features, debugging, and interacting with users, presenting itself as an alternative to Devin, the world's first AI software engineer developed by Cognition Labs</p>
@@ -171,8 +171,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### GPT Researcher by Tavily
 <div><a href="https://github.com/assafelovic/gpt-researcher"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/assafelovic/gpt-researcher"><img src="https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/assafelovic">@assafelovic</a></p>
-<p>⭐ 31,252 stars · Growth: today +13 stars (+0.0%) · 7d +89 stars (+0.3%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-19 · ▅▅▆▇▇▇█▆▅▇▆▅</p>
+<p>⭐ 31,267 stars · Growth: today +15 stars (+0.0%) · 7d +94 stars (+0.3%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▅▅▆▇▆▆█▅▅▇▆▅</p>
 <p>🤖 AI Agents</p>
 
 <p>GPT Researcher is an AI-powered autonomous agent designed for efficient and unbiased online research, generating detailed reports by leveraging recent advancements in AI and web scraping, with a focus on speed, reliability, and cost-effectiveness</p>
@@ -184,7 +184,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/gptme/gptme"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/gptme/gptme"><img src="https://img.shields.io/github/stars/gptme/gptme?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/gptme">@gptme</a></p>
 <p>⭐ 4,512 stars · Growth: today 0 stars (+0.0%) · 7d +2 stars (+0.0%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-19 · ▇█▇▆▅▅▅▅▄▇▆▃</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▇█▇▆▅▆▅▄▄▇▅▃</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks | 💻 Terminal-Friendly</p>
 
 <p>A provider-agnostic personal AI agent that runs in terminals from laptops and remote servers, with local tools for coding and general knowledge work.</p>
@@ -197,8 +197,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Gradbot
 <div><a href="https://github.com/gradium-ai/gradbot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/gradium-ai/gradbot"><img src="https://img.shields.io/github/stars/gradium-ai/gradbot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ashwinexe">@ashwinexe</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/987">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/987">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/gradium-ai">@gradium-ai</a></p>
-<p>⭐ 170 stars · Growth: today +1 stars (+0.6%) · 7d +2 stars (+1.2%)</p>
-<p>Stars created in 8 consecutive 30-day periods through 2026-12-19 · ▇▅▄▁▂▁█▃</p>
+<p>⭐ 171 stars · Growth: today +1 stars (+0.6%) · 7d +3 stars (+1.8%)</p>
+<p>Stars created in 8 consecutive 30-day periods through 2026-12-20 · ▇▆▄▁▂▂█▃</p>
 <p>⚙️ Development Frameworks | ⚡ Real-Time</p>
 
 <p>Gradbot is a Rust and Python framework for prototyping voice agents with concurrent speech recognition, LLM inference and speech synthesis, turn-taking, interruptions and tool calling. It uses Gradium for speech and supports OpenAI-compatible LLM endpoints.</p>
@@ -210,7 +210,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/DO-SAY-GO/gripui"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DO-SAY-GO/gripui"><img src="https://img.shields.io/github/stars/DO-SAY-GO/gripui?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dosaygocoder4">@dosaygocoder4</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1162">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DO-SAY-GO">@DO-SAY-GO</a></p>
 <p>⭐ 0 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 5 consecutive 30-day periods through 2026-12-19 · ▁▁▁▁▁</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-20 · ▁▁▁▁▁</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>Grip is a paid CLI that lets people and AI agents drive a local Chrome or Firefox browser and hand control between them.</p>
@@ -222,7 +222,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/dotcomjack/grux"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dotcomjack/grux"><img src="https://img.shields.io/github/stars/dotcomjack/grux?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dotcomjack">@dotcomjack</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/836">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1077">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dotcomjack">@dotcomjack</a></p>
 <p>⭐ 34 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 4 consecutive 30-day periods through 2026-12-19 · █▂▁▁</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-20 · █▂▁▁</p>
 <p>🤖 AI Agents | 👤 Personal Assistants</p>
 
 <p>A macOS assistant that can run a local model, keeps a readable activity log, and supports undo for shell changes.</p>
@@ -234,8 +234,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Guaardvark
 <div><a href="https://github.com/guaardvark/guaardvark"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guaardvark/guaardvark"><img src="https://img.shields.io/github/stars/guaardvark/guaardvark?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/guaardvark">@guaardvark</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1204">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/guaardvark">@guaardvark</a></p>
-<p>⭐ 427 stars · Growth: today +2 stars (+0.5%) · 7d +16 stars (+3.9%)</p>
-<p>Stars created in 9 consecutive 30-day periods through 2026-12-19 · ▁▁▇▂▄▄▄▅█</p>
+<p>⭐ 427 stars · Growth: today 0 stars (+0.0%) · 7d +16 stars (+3.9%)</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-20 · ▁▁█▁▅▅▄▆▇</p>
 <p>🤖 AI Agents | 🔌 MCP Servers</p>
 
 <p>Guaardvark is a self-hosted AI studio that runs on your own GPU. Chat, document answers and agents run on a local Ollama model; agents can work a virtual desktop and a browser, coding swarms split a markdown plan across git worktrees, and the studio generates images, video, songs and narration through ComfyUI.</p>
@@ -246,8 +246,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Guardrails
 <div><a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/guardrails-ai">@guardrails-ai</a></p>
-<p>⭐ 7,702 stars · Growth: today 0 stars (+0.0%) · 7d +17 stars (+0.2%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-19 · ▆▆▇▇█▆▇▆▆▅▄▄</p>
+<p>⭐ 7,704 stars · Growth: today +2 stars (+0.0%) · 7d +17 stars (+0.2%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▅▆▆█▇▅▇▅▆▅▄▄</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>Guardrails is a Python framework for building reliable AI applications, offering Input/Output Guards to detect and mitigate risks, along with structured data generation from large language models (LLMs)</p>
@@ -258,8 +258,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Guidance
 <div><a href="https://github.com/guidance-ai/guidance"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guidance-ai/guidance"><img src="https://img.shields.io/github/stars/guidance-ai/guidance?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/Harsha-Nori">@Harsha-Nori</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/marcotcr">@marcotcr</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/slundberg">@slundberg</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/guidance-ai">@guidance-ai</a></p>
-<p>⭐ 21,834 stars · Growth: today +1 stars (+0.0%) · 7d -3 stars (-0.0%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-19 · █▅▃▃▄▃▇▂▃▂▂▁</p>
+<p>⭐ 21,834 stars · Growth: today 0 stars (+0.0%) · 7d -3 stars (-0.0%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▇▅▃▄▄▃█▂▃▂▂▁</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>The text describes 'guidance,' a programming paradigm that enhances control and efficiency in model generation by allowing for constraints like regex and CFGs, integrating stateful control, and offering a simplified interface for complex generation scenarios</p>

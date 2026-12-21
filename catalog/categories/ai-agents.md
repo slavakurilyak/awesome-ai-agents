@@ -197,7 +197,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Mysti](../projects/m.md#mysti) — Mysti is a VS Code AI coding team that connects multiple agent backends and supports collaborative brainstorming, red-teaming, and persistent coding conversations.
 - [Nanocoder](../projects/n.md#nanocoder) — A local-first terminal coding agent that connects to user-selected models and supports tool calling, MCP, and custom commands.
 - [NarraNexus](../projects/n.md#narranexus) — An open-source AI team workspace for persistent agent identity and memory, multi-agent collaboration, and long-running work across connected channels.
-- [Neuron](../projects/n.md#neuron) — An open-source terminal coding agent with interactive sessions for inspecting proposed work and tool output.
 - [Nexus-Agent](../projects/n.md#nexus-agent) — Nexus-Agent is an autonomous software-engineering agent with a self-healing execution loop, AST pre-validation, persistent rollback, and terminal and web interfaces.
 - [NIA](../projects/n.md#nia) — A self-hosted writing workspace for preparing Substack drafts, reviewing research, and tracking publication activity.
 - [nib](../projects/n.md#nib) — nib is an open-source (MIT) minimal AI agent kernel written in a single Rust file with 1,049 core lines and 3 direct dependencies. It gives the model a single bash tool, exposes conversation state on disk so the model can prune or edit its own context between turns, and displays a live token and cost meter.
