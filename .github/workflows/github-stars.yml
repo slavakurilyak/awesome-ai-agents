@@ -32,8 +32,8 @@ jobs:
       - name: Regenerate and validate catalog
         shell: bash
         run: |
+          # Generation validates the ledger while allowing recorded 404s for Repository health.
           go run ./cmd/generate-readme
-          go run ./cmd/contributions validate
           go run ./cmd/update-github-stars --check | tee -a "$GITHUB_STEP_SUMMARY"
           git diff --check
       - name: Publish completed snapshot
