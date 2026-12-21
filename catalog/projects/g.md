@@ -106,6 +106,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP server · CLI</p>
 </div>
 
+### Gold VM Manager
+<div><a href="https://github.com/wbw20000/gold-vm-manager"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/wbw20000/gold-vm-manager"><img src="https://img.shields.io/github/stars/wbw20000/gold-vm-manager?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>wbw20000</em> · <strong>Maintained by:</strong> <em>wbw20000</em> · <strong>Repository owner:</strong> <a href="https://github.com/wbw20000">@wbw20000</a></p>
+<p>🛡️ Safety Guardrails | 🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Open-source macOS GUI that runs Claude Code, Codex, and other coding agents inside isolated Apple Silicon VMs — one-click templates, instant rebuilds, drag-and-drop file delivery, and one-line task dispatch from your existing agent system.</p>
+
+<p><a href="https://github.com/wbw20000/gold-vm-manager">github</a> · <a href="https://goldvmmanager.com">website</a></p>
+<p><strong>Capabilities:</strong> Isolated VM sandboxes for coding agents · One-click VM templates with instant rebuilds · Drag-and-drop file delivery between host and guest · Multi-agent task dispatch (Codex, Antigravity, DeepSeekHarness)</p>
+<p><strong>Interfaces:</strong> Native macOS GUI (Swift) · CLI</p>
+</div>
+
 ### GolemCore Bot
 <div><a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/alexk-dev/golemcore-bot"><img src="https://img.shields.io/github/stars/alexk-dev/golemcore-bot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/alexk-dev">@alexk-dev</a></p>
