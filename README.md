@@ -27,7 +27,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [👁️ Observability Frameworks](catalog/categories/observability-frameworks.md) (25)
 - [📱 Mobile-Friendly Frameworks](catalog/categories/mobile-friendly-frameworks.md) (7)
 - [📞 Phone Calling](catalog/categories/phone-calling.md) (7)
-- [💻 Local Inference](catalog/categories/local-inference.md) (14)
+- [💻 Local Inference](catalog/categories/local-inference.md) (15)
 - [⚡ Real-Time](catalog/categories/real-time.md) (7)
 - [📏 Standardization](catalog/categories/standardization.md) (24)
 - [₿ Bitcoin](catalog/categories/bitcoin.md) (1)
@@ -43,7 +43,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [🔄 Flow Engineering (Platform Engineering)](catalog/categories/flow-engineering-platform-engineering.md) (36)
 - [💻 Terminal-Friendly](catalog/categories/terminal-friendly.md) (58)
 - [🤖 Assistants API](catalog/categories/assistants-api.md) (1)
-- [👤 Personal Assistants](catalog/categories/personal-assistants.md) (40)
+- [👤 Personal Assistants](catalog/categories/personal-assistants.md) (41)
 - [🔌 MCP Servers](catalog/categories/mcp-servers.md) (126)
 - [ Function Calling](catalog/categories/function-calling.md) (4)
 
