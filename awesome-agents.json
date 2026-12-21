@@ -18150,6 +18150,42 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "notchi",
+      "project": "Notchi",
+      "project_description": "Local-first personal AI for Mac that lives in the notch/menu bar, with one continuing conversation, memory, reminders, web search, and connectors for Gmail, Calendar, Slack, Notion, GitHub, and 50+ other apps; chats stay on your Mac with no account, using managed models or BYOK.",
+      "has_public_repository": true,
+      "categories": [
+        "Personal Assistants"
+      ],
+      "capabilities": [
+        "continuing conversation",
+        "memory",
+        "reminders",
+        "web search",
+        "app connectors via MCP",
+        "managed models and BYOK",
+        "local-first chat storage",
+        "no account required"
+      ],
+      "interfaces": [
+        "macOS app",
+        "menu bar",
+        "MCP connectors"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/cyrus-cai/notchi",
+          "repository_owner": "cyrus-cai",
+          "repository_owner_url": "https://github.com/cyrus-cai"
+        },
+        {
+          "source": "website",
+          "source_url": "https://notch.website/connectors?utm_source=awesome-ai-agents&utm_medium=listing&utm_campaign=evergreen"
+        }
+      ]
     }
   ],
   "categories": [
