@@ -18150,6 +18150,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "castor-d038cb8f",
+      "project": "Castor",
+      "project_description": "Castor is a local-first Rust coding harness exposed as an MCP server: a cloud peer plans and reviews while a sandboxed local coworker executes file edits, shell commands, and AST-aware code tools, working with any OpenAI-compatible engine.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/usecastor/castor",
+          "repository_owner": "usecastor",
+          "repository_owner_url": "https://github.com/usecastor",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-18T07:58:39Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
