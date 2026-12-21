@@ -18150,6 +18150,38 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "tessera-9a55ae4e",
+      "project": "Tessera",
+      "project_description": "An Apache-2.0 policy broker and verifier for AI agent actions that enforces per-action policy, mints scoped credentials, and records EIP-712 signed action receipts that verify offline.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "capabilities": [
+        "Enforce per-action policy and mint scoped credentials for supported provider paths",
+        "Record EIP-712 signed action receipts in a hash-linked chain",
+        "Verify signed receipts offline with an independent verifier and CLI",
+        "Wrap MCP tool calls, LangChain, Vercel AI SDK and PydanticAI tools"
+      ],
+      "interfaces": [
+        "API",
+        "CLI",
+        "SDK",
+        "MCP adapter"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/lexagor/tessera",
+          "repository_owner": "lexagor",
+          "repository_owner_url": "https://github.com/lexagor",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-17T20:19:08Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

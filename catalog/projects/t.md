@@ -222,6 +222,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> QGIS plugin</p>
 </div>
 
+### Tessera
+<div><a href="https://github.com/lexagor/tessera"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lexagor/tessera"><img src="https://img.shields.io/github/stars/lexagor/tessera?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lexagor">@lexagor</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>An Apache-2.0 policy broker and verifier for AI agent actions that enforces per-action policy, mints scoped credentials, and records EIP-712 signed action receipts that verify offline.</p>
+
+<p><a href="https://github.com/lexagor/tessera">github</a></p>
+<p><strong>Capabilities:</strong> Enforce per-action policy and mint scoped credentials for supported provider paths · Record EIP-712 signed action receipts in a hash-linked chain · Verify signed receipts offline with an independent verifier and CLI · Wrap MCP tool calls, LangChain, Vercel AI SDK and PydanticAI tools</p>
+<p><strong>Interfaces:</strong> API · CLI · SDK · MCP adapter</p>
+</div>
+
 ### The A+ Loop
 <div><a href="https://github.com/IgorGanapolsky/aplus-loop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/IgorGanapolsky/aplus-loop"><img src="https://img.shields.io/github/stars/IgorGanapolsky/aplus-loop?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/IgorGanapolsky">@IgorGanapolsky</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1103">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/IgorGanapolsky">@IgorGanapolsky</a></p>
