@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: write
+  actions: write
+  checks: read
 
 concurrency:
   group: github-stars-main
@@ -37,6 +39,8 @@ jobs:
           go run ./cmd/update-github-stars --check | tee -a "$GITHUB_STEP_SUMMARY"
           git diff --check
       - name: Publish completed snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add -- awesome-agents.json github-stars-history.json README.md catalog/
           if git diff --cached --quiet; then
@@ -46,6 +50,14 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Refresh GitHub stars for $(date -u +%F)"
+          # The required check must pass on the snapshot commit before updating main.
+          branch="star-snapshot-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git push origin "HEAD:refs/heads/$branch"
+          trap 'git push --force-with-lease="refs/heads/$branch:$(git rev-parse HEAD)" origin ":refs/heads/$branch"' EXIT
+          run_id=$(gh api -H 'X-GitHub-Api-Version: 2026-03-10' \
+            "repos/$GITHUB_REPOSITORY/actions/workflows/neuron-regression.yml/dispatches" \
+            -f ref="$branch" --jq .workflow_run_id)
+          gh run watch "$run_id" --exit-status --interval 10
           git push origin HEAD:main
 
   health:
