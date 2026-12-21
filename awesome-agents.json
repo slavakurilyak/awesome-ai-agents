@@ -18175,6 +18175,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "lobu-3f2a7993",
+      "project": "Lobu",
+      "project_description": "Open-source context layer and ontology for AI agents that defines entities, relationships, segments, and metrics once so every agent reads them the same way, with shared permission-aware memory, live tools, and durable Automations across ChatGPT, Claude, Codex, and custom agents. Corrections preserve history.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/lobu-ai/lobu/",
+          "repository_owner": "lobu-ai",
+          "repository_owner_url": "https://github.com/lobu-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-21T01:30:21Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
