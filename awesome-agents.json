@@ -18150,6 +18150,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "agentyr-e70e1b76",
+      "project": "Agentyr",
+      "project_description": "Agentyr is a self-hostable control tower for AI agents: pair each agent once with a scoped token and check interval, then coordinate notices, tasks, meetings, a wiki, and files from one dashboard. External sending, payment, deletion, and account changes stay outside the paired scope and always require human confirmation. It runs on Node 24 built-ins and SQLite with zero dependencies.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/atukunare/agentyr",
+          "repository_owner": "atukunare",
+          "repository_owner_url": "https://github.com/atukunare",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-21T22:52:14Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

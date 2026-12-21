@@ -851,6 +851,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/manishiitg/agentworks">github</a></p>
 </div>
 
+### Agentyr
+<div><a href="https://github.com/atukunare/agentyr"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/atukunare/agentyr"><img src="https://img.shields.io/github/stars/atukunare/agentyr?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/atukunare">@atukunare</a></p>
+<p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
+
+<p>Agentyr is a self-hostable control tower for AI agents: pair each agent once with a scoped token and check interval, then coordinate notices, tasks, meetings, a wiki, and files from one dashboard. External sending, payment, deletion, and account changes stay outside the paired scope and always require human confirmation. It runs on Node 24 built-ins and SQLite with zero dependencies.</p>
+
+<p><a href="https://github.com/atukunare/agentyr">github</a></p>
+</div>
+
 ### AGiXT
 <div><a href="https://github.com/Josh-XT/AGiXT"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Josh-XT/AGiXT"><img src="https://img.shields.io/github/stars/Josh-XT/AGiXT?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Josh-XT">@Josh-XT</a></p>

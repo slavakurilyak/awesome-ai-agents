@@ -22,6 +22,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [5dive](../projects/other.md#5dive) — A self-hosted agent workspace for assigning tasks and following coding-agent work from a phone or browser.
 - [agency-runner](../projects/a.md#agency-runner) — A CLI for running the Agency Agents NEXUS pipeline as a staged workflow, with gates and support for resuming prior runs.
 - [Agentivity](../projects/a.md#agentivity) — A self-hosted platform for defining teams of AI agents and coordinating them through a web interface.
+- [Agentyr](../projects/a.md#agentyr) — Agentyr is a self-hostable control tower for AI agents: pair each agent once with a scoped token and check interval, then coordinate notices, tasks, meetings, a wiki, and files from one dashboard. External sending, payment, deletion, and account changes stay outside the paired scope and always require human confirmation. It runs on Node 24 built-ins and SQLite with zero dependencies.
 - [Aixle Flow](../projects/a.md#aixle-flow) — A workflow system for coordinating coding agents through durable runs whose steps and results can be inspected.
 - [Anselm](../projects/a.md#anselm) — A workflow platform that lets users describe and schedule work carried out by agents, functions, and automated workflows.
 - [apowerb](../projects/a.md#apowerb) — A Python framework for building agent workflows, combining tools, and coordinating execution across agents.
