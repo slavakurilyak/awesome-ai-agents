@@ -1,6 +1,23 @@
 {
   "agents": [
     {
+      "project": "TulipFarm",
+      "project_description": "Open-source, self-hostable workspace where AI agents take tasks from a team and work from shared data tables, files and knowledge, run Temporal-backed workflows with approval steps, and connect to Slack, Google Workspace, GitHub, Atlassian and official MCP servers; agents propose changes and people approve the steps they choose.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/TulipFarm/tulipfarm",
+          "repository_status": "active",
+          "repository_checked_at": "<set by forge verifier>",
+          "stars_last_updated": null
+        }
+      ]
+    },
+    {
       "id": "bello-5f3bb42a",
       "project": "Bello",
       "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
