@@ -21,7 +21,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse projects by category. Project details include contribution credit and source links.
 
-- [🤖 AI Agents](categories/ai-agents.md) (299)
+- [🤖 AI Agents](categories/ai-agents.md) (300)
 - [🧠 Long-Term Memory](categories/long-term-memory.md) (46)
 - [⚙️ Development Frameworks](categories/development-frameworks.md) (137)
 - [🚫💻 No-Code Development Frameworks](categories/no-code-development-frameworks.md) (6)
@@ -42,7 +42,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [✍️ Prompt Engineering](categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](categories/llm-friendly-languages.md) (1)
 - [🌐 Web Browsing Frameworks](categories/web-browsing-frameworks.md) (21)
-- [🔄 Flow Engineering (Platform Engineering)](categories/flow-engineering-platform-engineering.md) (36)
+- [🔄 Flow Engineering (Platform Engineering)](categories/flow-engineering-platform-engineering.md) (37)
 - [💻 Terminal-Friendly](categories/terminal-friendly.md) (58)
 - [🤖 Assistants API](categories/assistants-api.md) (1)
 - [👤 Personal Assistants](categories/personal-assistants.md) (40)
