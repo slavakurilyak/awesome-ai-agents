@@ -19,6 +19,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+- [agy-hq](../projects/a.md#agy-hq) — Apache-2.0, zero-dependency Go harness and plugin for running Google Antigravity as an always-on local personal assistant on macOS and Linux. Separates the open-source engine from a git-ignored private vault (local/), uses PreToolUse hooks to keep a pinned coordinator thread non-blocking while fanning coding work out to isolated git worktrees, runs local background cursor checks, and gates configured outbound actions behind SHA-256 approvals.
 - [AI Job Hunt OS](../projects/a.md#ai-job-hunt-os) — A collection of agent skills for analyzing job descriptions, researching employers, preparing application materials, and practicing interviews.
 - [AnyModelBot](../projects/a.md#anymodelbot) — A local-first personal AI assistant with a desktop app and locally hosted web interface. It can run background tasks and carry persistent skills across conversations, with model access through the Modelflare API.
 - [APA (Awesome Personal Agent)](../projects/a.md#apa-awesome-personal-agent) — For people who run CLI coding/personal agents (Claude Code, Codex CLI, Hermes, Pi, and others) across several parallel lines of work: APA fills the gap between a single-session agent harness and multi-day, multi-source work. An agent's lifecycle is one session; the work's lifecycle is not.
