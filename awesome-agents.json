@@ -18150,6 +18150,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "spritesheetgen-4ab3f2c8",
+      "project": "SpriteSheetGen",
+      "project_description": "MIT-licensed TypeScript stdio MCP server, CLI (@spritesheetgen/cli), and Agent Skill for 2D game development. Lets AI coding agents estimate costs, generate consistent animated characters, remove backgrounds locally, and export transparent PNG sprite sheets, TexturePacker JSON atlases, and Godot 4 SpriteFrames resources.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/terror668/spritesheetgen",
+          "repository_owner": "terror668",
+          "repository_owner_url": "https://github.com/terror668",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-22T02:05:15Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

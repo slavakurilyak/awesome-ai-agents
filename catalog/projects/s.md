@@ -612,6 +612,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/sprites-ai/ads-mcp-servers">github</a></p>
 </div>
 
+### SpriteSheetGen
+<div><a href="https://github.com/terror668/spritesheetgen"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/terror668/spritesheetgen"><img src="https://img.shields.io/github/stars/terror668/spritesheetgen?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/terror668">@terror668</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>MIT-licensed TypeScript stdio MCP server, CLI (@spritesheetgen/cli), and Agent Skill for 2D game development. Lets AI coding agents estimate costs, generate consistent animated characters, remove backgrounds locally, and export transparent PNG sprite sheets, TexturePacker JSON atlases, and Godot 4 SpriteFrames resources.</p>
+
+<p><a href="https://github.com/terror668/spritesheetgen">github</a></p>
+</div>
+
 ### Spyhop
 <div><a href="https://github.com/leeleelee3264/spyhop"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/leeleelee3264/spyhop"><img src="https://img.shields.io/github/stars/leeleelee3264/spyhop?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/leeleelee3264">@leeleelee3264</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/829">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/leeleelee3264">@leeleelee3264</a></p>
