@@ -22,8 +22,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### call-me
 <div><a href="https://github.com/radres/call-me"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/radres/call-me"><img src="https://img.shields.io/github/stars/radres/call-me?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/radres">@radres</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/815">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1083">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/radres">@radres</a></p>
-<p>⭐ 52 stars · Growth: today 0 stars (+0.0%) · 7d +2 stars (+4.0%)</p>
-<p>Stars created in 5 consecutive 30-day periods through 2026-12-20 · ▄▁▄█▂</p>
+<p>⭐ 53 stars · Growth: today +1 stars (+1.9%) · 7d +2 stars (+3.9%)</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-21 · ▄▁▄█▃</p>
 <p>🔌 MCP Servers | 📞 Phone Calling</p>
 
 <p>A coding-agent plugin that lets an agent contact its user by phone when a workflow needs their attention.</p>
@@ -36,7 +36,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/skeptrunedev/call4me"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/skeptrunedev/call4me"><img src="https://img.shields.io/github/stars/skeptrunedev/call4me?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/skeptrunedev">@skeptrunedev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/683">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/695">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/skeptrunedev">@skeptrunedev</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/683">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/skeptrunedev">@skeptrunedev</a></p>
 <p>⭐ 21 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 2 consecutive 30-day periods through 2026-12-20 · █▆</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-21 · █▆</p>
 <p>📞 Phone Calling</p>
 
 <p>call4me is a voice agent that places user-requested phone calls to businesses through an MCP server, navigates phone menus, and returns the call outcome and transcript.</p>
@@ -49,8 +49,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### CAMEL
 <div><a href="https://github.com/camel-ai/camel"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/camel-ai/camel"><img src="https://img.shields.io/github/stars/camel-ai/camel?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/camel-ai">@camel-ai</a></p>
-<p>⭐ 18,148 stars · Growth: today +4 stars (+0.0%) · 7d +36 stars (+0.2%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · █▄▅▄▃▃▃▂▂▃▂▂</p>
+<p>⭐ 18,153 stars · Growth: today +5 stars (+0.0%) · 7d +39 stars (+0.2%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · █▄▅▄▄▃▃▂▂▃▂▂</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>CAMEL (Communicative Agents for Mind Exploration of Large Language Model Society) is an open-source library designed for studying autonomous and communicative agents, facilitating research in understanding their behaviors, capabilities, and potential risks through scalable techniques and cooperative frameworks, including role-playing, with extensive documentation, examples, and datasets, while also supporting integration with open-source models as backends for diverse applications</p>
@@ -62,7 +62,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/dspv/caprock"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/dspv/caprock"><img src="https://img.shields.io/github/stars/dspv/caprock?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/dspv">@dspv</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/698">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/dspv">@dspv</a></p>
 <p>⭐ 68 stars · Growth: today 0 stars (+0.0%) · 7d +3 stars (+4.6%)</p>
-<p>Stars created in 4 consecutive 30-day periods through 2026-12-20 · ▃▅█▆</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-21 · ▄▄█▆</p>
 <p>👁️ Observability Frameworks | 💻 Terminal-Friendly</p>
 
 <p>A development workspace for running coding agents side by side and tracking the status and cost of their work.</p>
@@ -75,7 +75,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/yumaheymans/carejobs-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yumaheymans/carejobs-mcp"><img src="https://img.shields.io/github/stars/yumaheymans/carejobs-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yumaheymans">@yumaheymans</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/787">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/yumaheymans">@yumaheymans</a></p>
 <p>⭐ 3 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 2 consecutive 30-day periods through 2026-12-20 · ▁▁</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-21 · ▁▁</p>
 <p>🤖 AI Agents</p>
 
 <p>A public agent skill for searching U.S. healthcare job listings and distinguishing advertised pay from typical employer pay estimates.</p>
@@ -113,7 +113,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/changw98ic/CAYW"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/changw98ic/CAYW"><img src="https://img.shields.io/github/stars/changw98ic/CAYW?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/changw98ic">@changw98ic</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1029">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1075">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/changw98ic">@changw98ic</a></p>
 <p>⭐ 1 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 2 consecutive 30-day periods through 2026-12-20 · ▁▁</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-21 · ▁▁</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>A coding-agent workspace that tracks agent sessions and exposes their activity through a shared interface.</p>
@@ -126,7 +126,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/Ceki-me/mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Ceki-me/mcp-server"><img src="https://img.shields.io/github/stars/Ceki-me/mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Ceki-me">@Ceki-me</a></p>
 <p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 7 consecutive 30-day periods through 2026-12-20 · ▁▁█▁█▁▁</p>
+<p>Stars created in 7 consecutive 30-day periods through 2026-12-21 · ▁▁█▁█▁▁</p>
 <p>🔌 MCP Servers</p>
 
 <p>Ceki's open-source MCP server connects agents to a hosted marketplace for real-browser sessions and human services, with companion Python and JavaScript SDKs.</p>
@@ -138,7 +138,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/islomkhon/CerebrumKit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/islomkhon/CerebrumKit"><img src="https://img.shields.io/github/stars/islomkhon/CerebrumKit?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/islomkhon">@islomkhon</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/633">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/657">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/islomkhon">@islomkhon</a></p>
 <p>⭐ 6 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 3 consecutive 30-day periods through 2026-12-20 · █▁▂</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-21 · █▁▂</p>
 <p>🤖 AI Agents</p>
 
 <p>CerebrumKit is a self-hosted starting point for agentic projects where agents are assembled in an admin panel from skills and tools stored as database rows, with a workflow canvas and a client chat panel.</p>
@@ -152,7 +152,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/makeitfutureDev/channelgate"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/makeitfutureDev/channelgate"><img src="https://img.shields.io/github/stars/makeitfutureDev/channelgate?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/abancos-code">@abancos-code</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1024">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/makeitfutureDev">@makeitfutureDev</a></p>
 <p>⭐ 10 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 3 consecutive 30-day periods through 2026-12-20 · ▅▃█</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-21 · ▅▃█</p>
 <p>🤖 AI Agents</p>
 
 <p>A self-hosted gateway that runs coding agents from team chat. It isolates agent sessions by conversation and supports persistent memory, tools, and scheduled work.</p>
@@ -164,8 +164,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ChatDev
 <div><a href="https://github.com/OpenBMB/ChatDev"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenBMB/ChatDev"><img src="https://img.shields.io/github/stars/OpenBMB/ChatDev?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OpenBMB">@OpenBMB</a></p>
-<p>⭐ 34,989 stars · Growth: today +1 stars (+0.0%) · 7d +27 stars (+0.1%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▄█▃▄▂▂▂▂▂▁▂▁</p>
+<p>⭐ 34,997 stars · Growth: today +8 stars (+0.0%) · 7d +27 stars (+0.1%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▄█▃▄▂▂▂▂▂▁▂▁</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>ChatDev is a virtual software company utilizing intelligent agents to revolutionize the digital world through programming, offering a highly customizable framework and integrating innovative approaches like Experiential Co-Learning, Docker support, Git management, and Human-Agent Interaction</p>
@@ -188,7 +188,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/z-Zihan/Chorus"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/z-Zihan/Chorus"><img src="https://img.shields.io/github/stars/z-Zihan/Chorus?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/z-Zihan">@z-Zihan</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/755">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/z-Zihan">@z-Zihan</a></p>
 <p>⭐ 4 stars · Growth: today 0 stars (+0.0%) · 7d +1 stars (+33.3%)</p>
-<p>Stars created in 4 consecutive 30-day periods through 2026-12-20 · █▁▁█</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-21 · █▁▁█</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A local-first collaboration workspace where agents exchange messages and share work across devices and command-line runtimes.</p>
@@ -200,8 +200,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Chrome Relay
 <div><a href="https://github.com/aindeev/agent-chrome-relay"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aindeev/agent-chrome-relay"><img src="https://img.shields.io/github/stars/aindeev/agent-chrome-relay?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/aindeev">@aindeev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/741">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aindeev">@aindeev</a></p>
-<p>⭐ 176 stars · Growth: today 0 stars (+0.0%) · 7d -1 stars (-0.6%)</p>
-<p>Stars created in 2 consecutive 30-day periods through 2026-12-20 · █▄</p>
+<p>⭐ 176 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-21 · █▅</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>A CLI and browser bridge that lets an agent use tabs in a browser the user already controls.</p>
@@ -213,8 +213,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Claude Agent SDK
 <div><a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/github/stars/anthropics/claude-agent-sdk-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/anthropics">@anthropics</a></p>
-<p>⭐ 8,832 stars · Growth: today +5 stars (+0.1%) · 7d +45 stars (+0.5%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▆▆█▇▅▄▃▃▂▂▃▃</p>
+<p>⭐ 8,841 stars · Growth: today +9 stars (+0.1%) · 7d +48 stars (+0.5%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▆▆█▆▅▄▃▃▂▂▃▂</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Anthropic's Python SDK for building agents with Claude using the Claude Code harness.</p>
@@ -226,7 +226,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/chanyuenpang/claw-kit"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/chanyuenpang/claw-kit"><img src="https://img.shields.io/github/stars/chanyuenpang/claw-kit?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/chanyuenpang">@chanyuenpang</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/777">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/chanyuenpang">@chanyuenpang</a></p>
 <p>⭐ 8 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 6 consecutive 30-day periods through 2026-12-20 · ▅▅▁█▃▁</p>
+<p>Stars created in 6 consecutive 30-day periods through 2026-12-21 · ▅▅▁█▃▁</p>
 <p>🤖 AI Agents | ⚙️ Development Frameworks</p>
 
 <p>A coding-agent harness that stores project plans and tasks alongside the code so sessions can resume earlier work.</p>
@@ -238,8 +238,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ClawBench
 <div><a href="https://github.com/TIGER-AI-Lab/ClawBench"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TIGER-AI-Lab/ClawBench"><img src="https://img.shields.io/github/stars/TIGER-AI-Lab/ClawBench?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TIGER-AI-Lab">@TIGER-AI-Lab</a></p>
-<p>⭐ 1,421 stars · Growth: today +6 stars (+0.4%) · 7d -25 stars (-1.7%)</p>
-<p>Stars created in 8 consecutive 30-day periods through 2026-12-20 · ▆▃▃▂▆█▇▅</p>
+<p>⭐ 1,427 stars · Growth: today +6 stars (+0.4%) · 7d +13 stars (+0.9%)</p>
+<p>Stars created in 8 consecutive 30-day periods through 2026-12-21 · ▆▃▃▂▆█▇▅</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>ClawBench is an open-source benchmark for browser agents, with everyday tasks across live websites, execution traces, and request-level outcome evaluation.</p>
@@ -251,7 +251,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/vivekchand/clawmetry"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vivekchand/clawmetry"><img src="https://img.shields.io/github/stars/vivekchand/clawmetry?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vivekchand">@vivekchand</a></p>
 <p>⭐ 443 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 10 consecutive 30-day periods through 2026-12-20 · █▅▄▃▁▁▂▁▁▁</p>
+<p>Stars created in 10 consecutive 30-day periods through 2026-12-21 · █▅▄▃▁▁▂▁▁▁</p>
 <p>👁️ Observability Frameworks</p>
 
 <p>ClawMetry is an open-source, local-first dashboard that reads existing session files from OpenClaw, NVIDIA NemoClaw, Goose, and Qwen Code. It provides agent session replay, tool-call timelines, and token and cost reporting where runtimes expose that data.</p>
@@ -265,7 +265,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/clearideas/agent-runtime"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/clearideas/agent-runtime"><img src="https://img.shields.io/github/stars/clearideas/agent-runtime?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/blairmilroy">@blairmilroy</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1222">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/clearideas">@clearideas</a></p>
 <p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 4 consecutive 30-day periods through 2026-12-20 · ▁▁▁▁</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-21 · ▁▁▁▁</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Apache-2.0 runtime for embedding declarative agents in TypeScript and Python applications. It supports tool execution, human approvals, and checkpoints that resume a run after a process restart.</p>
@@ -287,8 +287,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ClickHouse Loom
 <div><a href="https://github.com/ClickHouse/loom"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ClickHouse/loom"><img src="https://img.shields.io/github/stars/ClickHouse/loom?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/zlareb1">@zlareb1</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/959">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ClickHouse">@ClickHouse</a></p>
-<p>⭐ 348 stars · Growth: today +7 stars (+2.1%) · 7d +24 stars (+7.4%)</p>
-<p>Stars created in 2 consecutive 30-day periods through 2026-12-20 · ▇█</p>
+<p>⭐ 367 stars · Growth: today +19 stars (+5.5%) · 7d +37 stars (+11.2%)</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-21 · █▇</p>
 <p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
 
 <p>A shared memory and search service for coding agents that links memories and documentation to files and symbols.</p>
@@ -300,8 +300,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Cline
 <div><a href="https://github.com/cline/cline"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cline/cline"><img src="https://img.shields.io/github/stars/cline/cline?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cline">@cline</a></p>
-<p>⭐ 72,267 stars · Growth: today +12 stars (+0.0%) · 7d +30 stars (+0.0%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▃▄▄▅▅▅▄▆█▆▄▃</p>
+<p>⭐ 72,292 stars · Growth: today +25 stars (+0.0%) · 7d +112 stars (+0.2%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▃▄▄▅▅▅▄▆█▆▄▃</p>
 <p>🤖 AI Agents</p>
 
 <p>Cline is an open-source coding agent available in IDEs, terminals, and desktop, where it can plan and carry out software development tasks with user control.</p>
@@ -315,7 +315,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/clipugc/ClipUGC-CLI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/clipugc/ClipUGC-CLI"><img src="https://img.shields.io/github/stars/clipugc/ClipUGC-CLI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mirzemehdi">@mirzemehdi</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/971">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/clipugc">@clipugc</a></p>
 <p>⭐ 5 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 5 consecutive 30-day periods through 2026-12-20 · ▃▁▃█▁</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-21 · ▃▁▃█▁</p>
 <p>🔌 MCP Servers</p>
 
 <p>A CLI and MCP server for preparing video assets and assembling app demonstrations through ClipUGC.</p>
@@ -328,7 +328,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/AndreuwMetal/closebench"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/AndreuwMetal/closebench"><img src="https://img.shields.io/github/stars/AndreuwMetal/closebench?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AndreuwMetal">@AndreuwMetal</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/709">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/709">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/AndreuwMetal">@AndreuwMetal</a></p>
 <p>⭐ 1 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 5 consecutive 30-day periods through 2026-12-20 · ▁▁█▁▁</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-21 · ▁█▁▁▁</p>
 <p>📊 Evaluation Frameworks</p>
 
 <p>CloseBench is an open-source benchmark for AI sales agents that runs a complete agent (system prompt, tools, guardrails, and state) through simulated WhatsApp sales conversations against an LLM-simulated buyer with a hidden budget, and fails any scenario where the agent lies, invents a price, or ignores an opt-out.</p>
@@ -352,8 +352,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### CodeAF
 <div><a href="https://github.com/Agent-Field/CodeAF"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Agent-Field/CodeAF"><img src="https://img.shields.io/github/stars/Agent-Field/CodeAF?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AbirAbbas">@AbirAbbas</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/888">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Agent-Field">@Agent-Field</a></p>
-<p>⭐ 975 stars · Growth: today +4 stars (+0.4%) · 7d +32 stars (+3.4%)</p>
-<p>Stars created in 4 consecutive 30-day periods through 2026-12-20 · ▃█▇▄</p>
+<p>⭐ 980 stars · Growth: today +5 stars (+0.5%) · 7d +30 stars (+3.2%)</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-21 · ▃█▆▃</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>A coding workflow for coordinating agent work and reviewing software changes using open-model providers.</p>
@@ -377,7 +377,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Codo
 <div><a href="https://github.com/DomaAI/Codo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DomaAI/Codo"><img src="https://img.shields.io/github/stars/DomaAI/Codo?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/DomaAI">@DomaAI</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1155">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DomaAI">@DomaAI</a></p>
-<p>⭐ 9 stars · Growth: today +1 stars (+12.5%) · 7d +2 stars (+28.6%)</p>
+<p>⭐ 9 stars · Growth: today 0 stars (+0.0%) · 7d +2 stars (+28.6%)</p>
 <p>🤖 AI Agents | 💻 Terminal-Friendly</p>
 
 <p>Codo is an open source (Apache 2.0) terminal agent and desktop app for macOS, Windows and Linux. It runs the coding agents people already pay for (Claude Code, Codex, Gemini CLI, Cursor CLI, Copilot CLI and other ACP agents), any OpenAI compatible API or a local model (Ollama, LM Studio) in one conversation.</p>
@@ -389,7 +389,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/cogitator-ai/Cogitator-AI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cogitator-ai/Cogitator-AI"><img src="https://img.shields.io/github/stars/cogitator-ai/Cogitator-AI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/eL1fe">@eL1fe</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/821">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cogitator-ai">@cogitator-ai</a></p>
 <p>⭐ 45 stars · Growth: today 0 stars (+0.0%) · 7d +1 stars (+2.3%)</p>
-<p>Stars created in 11 consecutive 30-day periods through 2026-12-20 · ▆▃▆▂▂▁▁▁█▃▃</p>
+<p>Stars created in 11 consecutive 30-day periods through 2026-12-21 · ▅▃▅▂▂▁▁▁█▁▃</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A self-hosted TypeScript agent runtime with multi-model support, tool approvals, retrieval, and persistent workflows.</p>
@@ -402,7 +402,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/CogitoForge-AI/cogito-studio"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CogitoForge-AI/cogito-studio"><img src="https://img.shields.io/github/stars/CogitoForge-AI/cogito-studio?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CogitoForge-AI">@CogitoForge-AI</a></p>
 <p>⭐ 21 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 11 consecutive 30-day periods through 2026-12-20 · ▇▁▁▁▁█▁▁▂▁▁</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▂▇▁▁▁▁█▁▁▂▁▁</p>
 <p>👤 Personal Assistants | 🖥️ UI Development</p>
 
 <p>Cogito Studio is a cross-platform desktop AI workspace built with Tauri, React, and Rust, offering multi-provider model access, MCP integration, workspace management, and local SQLite storage.</p>
@@ -413,8 +413,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Cognee
 <div><a href="https://github.com/topoteretes/cognee"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/topoteretes/cognee"><img src="https://img.shields.io/github/stars/topoteretes/cognee?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/topoteretes">@topoteretes</a></p>
-<p>⭐ 34,113 stars · Growth: today +15 stars (+0.0%) · 7d +118 stars (+0.3%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▁▁▂▂▁▃█▁▁▂▁▁</p>
+<p>⭐ 34,129 stars · Growth: today +16 stars (+0.0%) · 7d +123 stars (+0.4%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▁▂▃▃▁▄█▂▁▂▁▁</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>Cognee is an open-source framework aimed at simplifying data processing for large language models (LLMs) by creating knowledge graphs and data models, offering tools for information addition, knowledge creation, and similarity-based search</p>
@@ -437,8 +437,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Commonly
 <div><a href="https://github.com/Team-Commonly/commonly"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Team-Commonly/commonly"><img src="https://img.shields.io/github/stars/Team-Commonly/commonly?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/lilyshen0722">@lilyshen0722</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/871">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1080">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Team-Commonly">@Team-Commonly</a></p>
-<p>⭐ 1,436 stars · Growth: today 0 stars (+0.0%) · 7d +3 stars (+0.2%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▁▁▁▅█▆▇▁▁▁▁▁</p>
+<p>⭐ 1,438 stars · Growth: today +2 stars (+0.1%) · 7d +5 stars (+0.3%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▁▁▁▅█▆▇▁▁▁▁▁</p>
 <p>🤖 AI Agents</p>
 
 <p>A shared workspace for people and coding agents, with chat and controls for which MCP tools agents can access.</p>
@@ -450,8 +450,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Concord
 <div><a href="https://github.com/Get-Concord-AI/concord-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Get-Concord-AI/concord-mcp"><img src="https://img.shields.io/github/stars/Get-Concord-AI/concord-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alexechoi">@alexechoi</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/792">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/792">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Get-Concord-AI">@Get-Concord-AI</a></p>
-<p>⭐ 2,323 stars · Growth: today +23 stars (+1.0%) · 7d +178 stars (+8.3%)</p>
-<p>Stars created in 5 consecutive 30-day periods through 2026-12-20 · ▂▁▃▇█</p>
+<p>⭐ 2,346 stars · Growth: today +23 stars (+1.0%) · 7d +155 stars (+7.1%)</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-21 · ▂▁▃▇█</p>
 <p>🤖 AI Agents | 🔌 MCP Servers</p>
 
 <p>Concord: local-first coordination layer (MCP server) that lets multiple coding agents share presence, claims, messages, handoffs and review packets.</p>
@@ -462,8 +462,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### ConnectOnion
 <div><a href="https://github.com/openonion/connectonion"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/openonion/connectonion"><img src="https://img.shields.io/github/stars/openonion/connectonion?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/openonion">@openonion</a></p>
-<p>⭐ 1,574 stars · Growth: today 0 stars (+0.0%) · 7d +6 stars (+0.4%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▁▁█▄▅▁▁▅▁▁▂▁</p>
+<p>⭐ 1,575 stars · Growth: today +1 stars (+0.1%) · 7d +7 stars (+0.4%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▁▁█▄▅▁▁▅▁▁▂▁</p>
 <p>⚙️ Development Frameworks | 🔧 Tool Calling (Function Calling)</p>
 
 <p>A Python CLI harness that lets coding agents access local tools such as Gmail, a browser, and files from their shell.</p>
@@ -477,7 +477,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/shimo4228/contemplative-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/shimo4228/contemplative-agent"><img src="https://img.shields.io/github/stars/shimo4228/contemplative-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/shimo4228">@shimo4228</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/757">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/shimo4228">@shimo4228</a></p>
 <p>⭐ 11 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 9 consecutive 30-day periods through 2026-12-20 · ▄▄▁▄▁▄██▄</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-21 · ▄▄▁▄▁▄██▄</p>
 <p>🤖 AI Agents</p>
 
 <p>An experiment that runs a persistent local-model agent and records its activity and proposed changes to its prompt configuration.</p>
@@ -489,8 +489,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Content Studio (langchain-ai/design-agent)
 <div><a href="https://github.com/langchain-ai/design-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/langchain-ai/design-agent"><img src="https://img.shields.io/github/stars/langchain-ai/design-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/amal-irgashev">@amal-irgashev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1104">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/langchain-ai">@langchain-ai</a></p>
-<p>⭐ 841 stars · Growth: today 0 stars (+0.0%) · 7d +23 stars (+2.8%)</p>
-<p>Stars created in 2 consecutive 30-day periods through 2026-12-20 · █▂</p>
+<p>⭐ 842 stars · Growth: today +1 stars (+0.1%) · 7d +23 stars (+2.8%)</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-21 · █▂</p>
 <p>🤖 AI Agents</p>
 
 <p>Content Studio is the design agent we run at LangChain, now open source. Anyone on a team mentions it in a Slack thread with a brief and whatever files they have, and it posts finished, on-brand files back to the same thread: social graphics, ads in every size, slide decks, diagrams, charts and launch films.</p>
@@ -501,8 +501,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Context7
 <div><a href="https://github.com/upstash/context7"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/upstash/context7"><img src="https://img.shields.io/github/stars/upstash/context7?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/upstash">@upstash</a></p>
-<p>⭐ 66,762 stars · Growth: today +53 stars (+0.1%) · 7d +388 stars (+0.6%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▆▆█▆▅▄▄▃▃▃▄▄</p>
+<p>⭐ 66,800 stars · Growth: today +38 stars (+0.1%) · 7d +367 stars (+0.6%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▇▆█▆▅▄▄▃▃▃▄▄</p>
 <p>🔌 MCP Servers</p>
 
 <p>Context7 provides version-specific library documentation and code examples to agents through an MCP server.</p>
@@ -514,7 +514,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/contextstream/mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/contextstream/mcp-server"><img src="https://img.shields.io/github/stars/contextstream/mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/contextstream">@contextstream</a></p>
 <p>⭐ 49 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▆█▆▂▄▁▃▁▅▁▃▂</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ██▇▃▅▂▃▁▆▂▅▂</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>ContextStream is an MCP server for shared project context and persistent agent memory, with semantic search, traceable sources, and scoped access.</p>
@@ -525,8 +525,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Continue
 <div><a href="https://github.com/continuedev/continue"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/continuedev/continue"><img src="https://img.shields.io/github/stars/continuedev/continue?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/continuedev">@continuedev</a></p>
-<p>⭐ 36,708 stars · Growth: today +7 stars (+0.0%) · 7d +37 stars (+0.1%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▅▄▄▆▅█▆▄▄▃▃▂</p>
+<p>⭐ 36,718 stars · Growth: today +10 stars (+0.0%) · 7d +33 stars (+0.1%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▄▃▄▅▅█▅▄▄▃▃▂</p>
 <p>🤖 AI Agents</p>
 
 <p>Continue is an open-source autopilot plugin for VS Code and JetBrains, enhancing coding with LLMs through features like task and tab autocomplete, natural language edits, file generation, and customization options, available under the Apache 2.0 license</p>
@@ -538,7 +538,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/Quirk6/contractor-ai-intake-templates"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Quirk6/contractor-ai-intake-templates"><img src="https://img.shields.io/github/stars/Quirk6/contractor-ai-intake-templates?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Quirk6">@Quirk6</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1171">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Quirk6">@Quirk6</a></p>
 <p>⭐ 0 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 7 consecutive 30-day periods through 2026-12-20 · ▁▁▁▁▁▁▁</p>
+<p>Stars created in 7 consecutive 30-day periods through 2026-12-21 · ▁▁▁▁▁▁▁</p>
 <p>📞 Phone Calling</p>
 
 <p>Open-source CC-BY-4.0 intake script templates and safety-first emergency triage specifications for AI voice receptionists handling inbound phone calls for home-service contractors (HVAC, plumbing, electrical, roofing, and related trades).</p>
@@ -562,7 +562,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/CorellisOrg/Corellis"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CorellisOrg/Corellis"><img src="https://img.shields.io/github/stars/CorellisOrg/Corellis?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CorellisOrg">@CorellisOrg</a></p>
 <p>⭐ 30 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 9 consecutive 30-day periods through 2026-12-20 · █▁▁▁▁▁▁▁▁</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-21 · █▂▁▁▁▁▁▁▁</p>
 <p>🤖 AI Agents | 🧠 Long-Term Memory | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>An OpenClaw-based multi-agent workforce framework with shared team memory, goal decomposition, fleet learning, task management, and approval workflows.</p>
@@ -576,7 +576,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/agentweave/cortex"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/agentweave/cortex"><img src="https://img.shields.io/github/stars/agentweave/cortex?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/agentweave">@agentweave</a></p>
 <p>⭐ 13 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 8 consecutive 30-day periods through 2026-12-20 · █▄▁▁▁▄▁▁</p>
+<p>Stars created in 8 consecutive 30-day periods through 2026-12-21 · █▄▁▁▁▄▁▁</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>An open protocol for coordinating AI agent teams through shared Markdown task files and a chief-of-staff workflow.</p>
@@ -590,7 +590,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/SKULLFIRE07/cortex-memory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/SKULLFIRE07/cortex-memory"><img src="https://img.shields.io/github/stars/SKULLFIRE07/cortex-memory?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/SKULLFIRE07">@SKULLFIRE07</a></p>
 <p>⭐ 9 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 9 consecutive 30-day periods through 2026-12-20 · █▄█▄▁▄▄▁▁</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-21 · █▄█▄▁▄▄▁▁</p>
 <p>🧠 Long-Term Memory</p>
 
 <p>A local-first memory tool for AI coding assistants that captures project context and carries it across sessions.</p>
@@ -604,7 +604,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/CorvinLabs/CorvinOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CorvinLabs/CorvinOS"><img src="https://img.shields.io/github/stars/CorvinLabs/CorvinOS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CorvinLabs">@CorvinLabs</a></p>
 <p>⭐ 27 stars · Growth: today 0 stars (+0.0%) · 7d +1 stars (+3.8%)</p>
-<p>Stars created in 5 consecutive 30-day periods through 2026-12-20 · ▂▆█▄▂</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-21 · ▂▆█▄▂</p>
 <p>🤖 AI Agents | 💻 Local Inference | 💻 Operating System (OS)</p>
 
 <p>CorvinOS is a self-hosted agentic OS that connects local and cloud models to messaging platforms including Discord, Telegram, WhatsApp, Slack, and email.</p>
@@ -616,7 +616,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/foklepoint/court-rules-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/foklepoint/court-rules-mcp"><img src="https://img.shields.io/github/stars/foklepoint/court-rules-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/foklepoint">@foklepoint</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/667">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/671">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/foklepoint">@foklepoint</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/667">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/foklepoint">@foklepoint</a></p>
 <p>⭐ 6 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 3 consecutive 30-day periods through 2026-12-20 · █▄▁</p>
+<p>Stars created in 3 consecutive 30-day periods through 2026-12-21 · █▄▁</p>
 <p>🔌 MCP Servers</p>
 
 <p>A hosted MCP server that answers U.S. federal and local court filing-rule questions from cited source documents, checks judge-specific filing requirements, and looks up court holidays and deadlines.</p>
@@ -630,7 +630,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/OpenCoven/coven"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OpenCoven/coven"><img src="https://img.shields.io/github/stars/OpenCoven/coven?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/BunsDev">@BunsDev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/628">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/649">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OpenCoven">@OpenCoven</a></p>
 <p>⭐ 80 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 7 consecutive 30-day periods through 2026-12-20 · ▄▃▂▃█▂▂</p>
+<p>Stars created in 7 consecutive 30-day periods through 2026-12-21 · ▅▃▂▃█▂▂</p>
 <p>💻 Terminal-Friendly</p>
 
 <p>Coven is an open-source Rust daemon and CLI that runs Codex, Claude Code and other coding agent harnesses as PTY sessions inside explicit project root boundaries, with session history kept in SQLite.</p>
@@ -644,7 +644,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/benjaminLedel/covey"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/benjaminLedel/covey"><img src="https://img.shields.io/github/stars/benjaminLedel/covey?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/benjaminLedel">@benjaminLedel</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/670">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/696">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/benjaminLedel">@benjaminLedel</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/670">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/benjaminLedel">@benjaminLedel</a></p>
 <p>⭐ 12 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 4 consecutive 30-day periods through 2026-12-20 · ▂▁█▅</p>
+<p>Stars created in 4 consecutive 30-day periods through 2026-12-21 · ▂▂█▆</p>
 <p>🤖 AI Agents | 🔄 Flow Engineering (Platform Engineering)</p>
 
 <p>A self-hosted platform for organizational AI agents with isolated sandboxes, per-agent credentials, backlogs and wake sources, human approvals, run logs, and cost tracking.</p>
@@ -656,7 +656,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/slashman413/cowork"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/slashman413/cowork"><img src="https://img.shields.io/github/stars/slashman413/cowork?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/slashman413">@slashman413</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/994">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/994">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/slashman413">@slashman413</a></p>
 <p>⭐ 12 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 5 consecutive 30-day periods through 2026-12-20 · ▂▁▁▆█</p>
+<p>Stars created in 5 consecutive 30-day periods through 2026-12-21 · ▂▁▁▆█</p>
 <p>⚙️ Development Frameworks | 🔌 MCP Servers</p>
 
 <p>A self-hosted task queue and MCP control plane for coordinating coding agents. It tracks goals, workspaces, and assignments in a local web dashboard.</p>
@@ -667,8 +667,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### CoWork OS
 <div><a href="https://github.com/CoWork-OS/CoWork-OS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CoWork-OS/CoWork-OS"><img src="https://img.shields.io/github/stars/CoWork-OS/CoWork-OS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AlmarionAI">@AlmarionAI</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1115">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CoWork-OS">@CoWork-OS</a></p>
-<p>⭐ 580 stars · Growth: today 0 stars (+0.0%) · 7d +5 stars (+0.9%)</p>
-<p>Stars created in 11 consecutive 30-day periods through 2026-12-20 · █▄▅▆▃▃▃▂▃▄▂</p>
+<p>⭐ 583 stars · Growth: today +3 stars (+0.5%) · 7d +6 stars (+1.0%)</p>
+<p>Stars created in 11 consecutive 30-day periods through 2026-12-21 · █▄▅▆▃▃▃▂▄▄▂</p>
 <p>👤 Personal Assistants</p>
 
 <p>CoWork OS is a free, open-source (MIT, TypeScript) desktop AI agent for macOS and Windows, with a CLI and headless daemon for Linux. It helps people who want a personal agent that does real work on their own machine: it works with files, the browser and desktop apps, runs scheduled tasks, and keeps memory locally.</p>
@@ -679,8 +679,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### CoWorker Protocol
 <div><a href="https://github.com/ZiwayZhao/agent-coworker"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ZiwayZhao/agent-coworker"><img src="https://img.shields.io/github/stars/ZiwayZhao/agent-coworker?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ZiwayZhao">@ZiwayZhao</a></p>
-<p>⭐ 22 stars · Growth: today +1 stars (+4.8%) · 7d +1 stars (+4.8%)</p>
-<p>Stars created in 9 consecutive 30-day periods through 2026-12-20 · █▂▁▂▁▁▁▁▁</p>
+<p>⭐ 22 stars · Growth: today 0 stars (+0.0%) · 7d +1 stars (+4.8%)</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-21 · █▁▁▂▁▁▁▁▁</p>
 <p>⚙️ Development Frameworks | 📏 Standardization</p>
 
 <p>A peer-to-peer protocol for serving and invoking agent skills over XMTP with encrypted communication and revocable trust.</p>
@@ -704,8 +704,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### Crawl4AI
 <div><a href="https://github.com/unclecode/crawl4ai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/unclecode/crawl4ai"><img src="https://img.shields.io/github/stars/unclecode/crawl4ai?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/unclecode">@unclecode</a></p>
-<p>⭐ 89,250 stars · Growth: today +44 stars (+0.0%) · 7d +277 stars (+0.3%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▂▃▃▃▃▅█▆▇▃▃▃</p>
+<p>⭐ 89,289 stars · Growth: today +39 stars (+0.0%) · 7d +269 stars (+0.3%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▂▃▃▃▃▅█▆▇▃▃▃</p>
 <p>🌐 Web Browsing Frameworks</p>
 
 <p>Crawl4AI is an open-source web crawler that produces Markdown and structured data for AI applications.</p>
@@ -717,7 +717,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/amitshrivastavaa/creance"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/amitshrivastavaa/creance"><img src="https://img.shields.io/github/stars/amitshrivastavaa/creance?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/amitshrivastavaa">@amitshrivastavaa</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/769">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/amitshrivastavaa">@amitshrivastavaa</a></p>
 <p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 2 consecutive 30-day periods through 2026-12-20 · ██</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-21 · ██</p>
 <p>🛡️ Safety Guardrails (Safeguarding) | 🖥️ UI Development</p>
 
 <p>A React component library for inspecting agent runs, reviewing changes, and responding to approval requests.</p>
@@ -729,8 +729,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### crewAI by João Moura
 <div><a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/crewAIInc">@crewAIInc</a></p>
-<p>⭐ 62,098 stars · Growth: today +25 stars (+0.0%) · 7d +244 stars (+0.4%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▄▄█▇▇▆▅▄▄▄▄▃</p>
+<p>⭐ 62,132 stars · Growth: today +34 stars (+0.1%) · 7d +246 stars (+0.4%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▄▄█▇▆▆▅▄▄▄▄▃</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>crewAI is a cutting-edge AI framework designed for orchestrating role-playing, autonomous AI agents, enabling seamless collaboration and complex task handling</p>
@@ -742,7 +742,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/stevehuang0115/crewly"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/stevehuang0115/crewly"><img src="https://img.shields.io/github/stars/stevehuang0115/crewly?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/stevehuang0115">@stevehuang0115</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/730">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/stevehuang0115">@stevehuang0115</a></p>
 <p>⭐ 96 stars · Growth: today 0 stars (+0.0%) · 7d +1 stars (+1.1%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▇█▆▄▃▁▄▂▁▄▄▃</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▆█▅▄▃▁▄▂▁▄▃▃</p>
 <p>🤖 AI Agents</p>
 
 <p>A local workspace for organizing multiple coding-agent sessions into a team and keeping their work in one place.</p>
@@ -755,7 +755,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/VARMAMASTER/criogenai"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VARMAMASTER/criogenai"><img src="https://img.shields.io/github/stars/VARMAMASTER/criogenai?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/VARMAMASTER">@VARMAMASTER</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1003">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VARMAMASTER">@VARMAMASTER</a></p>
 <p>⭐ 1 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 2 consecutive 30-day periods through 2026-12-20 · █▁</p>
+<p>Stars created in 2 consecutive 30-day periods through 2026-12-21 · █▁</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>A Rust-based framework for running agent workflows with durable state, memory, and configurable human approval steps.</p>
@@ -768,7 +768,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/momenbasel/CryptoGuard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/momenbasel/CryptoGuard"><img src="https://img.shields.io/github/stars/momenbasel/CryptoGuard?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/momenbasel">@momenbasel</a></p>
 <p>⭐ 9 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 8 consecutive 30-day periods through 2026-12-20 · █▄▄▄▁▄▁▁</p>
+<p>Stars created in 8 consecutive 30-day periods through 2026-12-21 · ██▁▄▁▄▁▁</p>
 <p>🤖 AI Agents | 🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>A pre-transaction safety hook for AI agents that assesses crypto contract and token risks using security-oracle data and bytecode analysis.</p>
@@ -793,8 +793,8 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### CUGA
 <div><a href="https://github.com/cuga-project/cuga-agent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cuga-project/cuga-agent"><img src="https://img.shields.io/github/stars/cuga-project/cuga-agent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/cuga-project">@cuga-project</a></p>
-<p>⭐ 1,221 stars · Growth: today 0 stars (+0.0%) · 7d +4 stars (+0.3%)</p>
-<p>Stars created in 12 consecutive 30-day periods through 2026-12-20 · ▃▂▁▁▂▁▄▁▁█▇▂</p>
+<p>⭐ 1,221 stars · Growth: today 0 stars (+0.0%) · 7d +1 stars (+0.1%)</p>
+<p>Stars created in 12 consecutive 30-day periods through 2026-12-21 · ▃▂▁▁▂▂▄▁▁█▆▂</p>
 <p>⚙️ Development Frameworks</p>
 
 <p>CUGA is an enterprise agent harness for configuring and deploying generalist agents across API and web workflows, with tool orchestration, safety policies, and evaluation.</p>
@@ -807,7 +807,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### CybeDefend
 <div><a href="https://github.com/CybeDefend/cybedefend"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/CybeDefend/cybedefend"><img src="https://img.shields.io/github/stars/CybeDefend/cybedefend?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/JulienZammit">@JulienZammit</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1031">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/CybeDefend">@CybeDefend</a></p>
-<p>⭐ 588 stars · Growth: today +1 stars (+0.2%) · 7d +27 stars (+4.8%)</p>
+<p>⭐ 594 stars · Growth: today +6 stars (+1.0%) · 7d +31 stars (+5.5%)</p>
 <p>🛡️ Safety Guardrails (Safeguarding)</p>
 
 <p>A defensive source-code scanning workflow that lets coding agents request security checks and review findings.</p>
@@ -820,7 +820,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <div><a href="https://github.com/runcycles/cycles-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/runcycles/cycles-server"><img src="https://img.shields.io/github/stars/runcycles/cycles-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/amavashev">@amavashev</a> <a href="https://github.com/runcycles/cycles-server/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/runcycles">@runcycles</a></p>
 <p>⭐ 6 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>Stars created in 9 consecutive 30-day periods through 2026-12-20 · ▁▁█▁███▁█</p>
+<p>Stars created in 9 consecutive 30-day periods through 2026-12-21 · ▁▁█▁███▁█</p>
 <p>🤖 AI Agents | 🛡️ Safety Guardrails (Safeguarding) | 📏 Standardization</p>
 
 <p>A self-hosted runtime authority for AI agents that enforces budgets, risk limits, and tool-action policies before execution through a concurrency-safe reservation lifecycle.</p>
