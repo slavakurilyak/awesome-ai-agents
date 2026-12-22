@@ -18151,6 +18151,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "mooncatcher-wire-mcp-8a4426d9",
+      "project": "Mooncatcher Wire MCP",
+      "project_description": "Mooncatcher Wire MCP is a free remote MCP server that lets AI agents read live crypto news ranked by market impact, search stories, browse topic pages and fetch a daily AI digest without an API key.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/TEA-Core/mooncatcherwire-mcp",
+          "repository_owner": "TEA-Core",
+          "repository_owner_url": "https://github.com/TEA-Core",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-22T22:53:04Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
