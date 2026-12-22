@@ -23,6 +23,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (46)
 - [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (137)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (6)
+- [🔌 Best MCP Servers](https://github.com/Partridge12/best-mcp-servers) - Curated open directory of Model Context Protocol (MCP) servers for AI agents ([BestMCPServers.ai](https://bestmcpservers.ai))
 - [📊 Evaluation Frameworks](catalog/categories/evaluation-frameworks.md) (42)
 - [👁️ Observability Frameworks](catalog/categories/observability-frameworks.md) (25)
 - [📱 Mobile-Friendly Frameworks](catalog/categories/mobile-friendly-frameworks.md) (7)
