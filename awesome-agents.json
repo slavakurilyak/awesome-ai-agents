@@ -18150,6 +18150,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "agy-hq-85a6fa50",
+      "project": "agy-hq",
+      "project_description": "Apache-2.0, zero-dependency Go harness and plugin for running Google Antigravity as an always-on local personal assistant on macOS and Linux. Separates the open-source engine from a git-ignored private vault (local/), uses PreToolUse hooks to keep a pinned coordinator thread non-blocking while fanning coding work out to isolated git worktrees, runs local background cursor checks, and gates configured outbound actions behind SHA-256 approvals.",
+      "has_public_repository": true,
+      "categories": [
+        "Personal Assistants",
+        "Long-Term Memory"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/zjshen14/agy-hq",
+          "repository_owner": "zjshen14",
+          "repository_owner_url": "https://github.com/zjshen14",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-22T06:03:27Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

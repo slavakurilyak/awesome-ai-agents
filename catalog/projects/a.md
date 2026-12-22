@@ -902,6 +902,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · Local web dashboard · macOS desktop app · npm package</p>
 </div>
 
+### agy-hq
+<div><a href="https://github.com/zjshen14/agy-hq"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/zjshen14/agy-hq"><img src="https://img.shields.io/github/stars/zjshen14/agy-hq?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/zjshen14">@zjshen14</a></p>
+<p>🧠 Long-Term Memory | 👤 Personal Assistants</p>
+
+<p>Apache-2.0, zero-dependency Go harness and plugin for running Google Antigravity as an always-on local personal assistant on macOS and Linux. Separates the open-source engine from a git-ignored private vault (local/), uses PreToolUse hooks to keep a pinned coordinator thread non-blocking while fanning coding work out to isolated git worktrees, runs local background cursor checks, and gates configured outbound actions behind SHA-256 approvals.</p>
+
+<p><a href="https://github.com/zjshen14/agy-hq">github</a></p>
+</div>
+
 ### AI App Builder Open
 <div><a href="https://github.com/totalumlabs/ai-app-builder-open"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/totalumlabs/ai-app-builder-open"><img src="https://img.shields.io/github/stars/totalumlabs/ai-app-builder-open?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/speed-paradigm">@speed-paradigm</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1231">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/totalumlabs">@totalumlabs</a></p>

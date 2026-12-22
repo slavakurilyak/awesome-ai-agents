@@ -21,6 +21,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 - [Agent State Stack](../projects/a.md#agent-state-stack) — A toolkit for carrying shared project state between coding agents, with session handoff and views of tasks and dependencies.
 - [Agent-Body](../projects/a.md#agent-body) — A plugin layer for DeepSeek Harness that routes intent to tools, gates unused tool schemas, and adds persistent memory, event-triggered reflexes, and recovery behavior.
+- [agy-hq](../projects/a.md#agy-hq) — Apache-2.0, zero-dependency Go harness and plugin for running Google Antigravity as an always-on local personal assistant on macOS and Linux. Separates the open-source engine from a git-ignored private vault (local/), uses PreToolUse hooks to keep a pinned coordinator thread non-blocking while fanning coding work out to isolated git worktrees, runs local background cursor checks, and gates configured outbound actions behind SHA-256 approvals.
 - [ApeRAG](../projects/a.md#aperag) — A GraphRAG framework that indexes documents and other media, retrieves context, and exposes retrieval to agents through MCP.
 - [Axonio (ClawDB engine)](../projects/a.md#axonio-clawdb-engine) — The public ClawDB memory engine used by Axonio. It stores agent memories, supports vector and graph retrieval, and lets agents work with separate branches of memory.
 - [Big Agentic Brain](../projects/b.md#big-agentic-brain) — An agent coordination service with shared memory, reminders, and messages between agents.
