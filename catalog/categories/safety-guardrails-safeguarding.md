@@ -82,6 +82,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [SUNGLASSES](../projects/s.md#sunglasses) — SUNGLASSES is an open-source local input firewall for AI agents that scans text and files for prompt injection, credential leaks and data exfiltration, and reports both what it matched and what it could not read.
 - [TealTiger](../projects/t.md#tealtiger) — An open-source security and governance SDK for AI applications, providing deterministic policy enforcement, guardrails, cost tracking, and audit evidence.
 - [Verified Action Protocol](../projects/v.md#verified-action-protocol) — An execution layer that journals planned agent actions, verifies side effects, and reconciles the recorded state before retrying.
+- [VOLENT](../projects/v.md#volent) — CLI that runs AI agents in a sealed VM on a Mac or Linux PC. Outbound traffic is refused except to sites you allowed, actions listed as risky (such as payments) wait for a person's approval, and every run ends with a signed record that can be verified offline. The VM image is signature-checked before every start.
 - [vulnify-examples](../projects/v.md#vulnify-examples) — Runnable SDK examples that show how to check and review proposed agent tool calls before execution.
 
 ## 🙋‍♂️ Hire Me

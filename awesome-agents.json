@@ -18151,6 +18151,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "volent-780007ed",
+      "project": "VOLENT",
+      "project_description": "CLI that runs AI agents in a sealed VM on a Mac or Linux PC. Outbound traffic is refused except to sites you allowed, actions listed as risky (such as payments) wait for a person's approval, and every run ends with a signed record that can be verified offline. The VM image is signature-checked before every start.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/vinpatel/volent-cli",
+          "repository_owner": "vinpatel",
+          "repository_owner_url": "https://github.com/vinpatel",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-23T03:18:49Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
