@@ -18125,6 +18125,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "pipedm-remote-mcp-672672e7",
+      "project": "PipeDM Remote MCP",
+      "project_description": "Remote Streamable HTTP MCP server and zero-dependency Node.js stdio bridge (npx -y pipedm-mcp) exposing 11 tools, 3 resources, and 3 prompts to manage a 6-inbox social DM sales pipeline across Instagram, LinkedIn, Sales Navigator, WhatsApp Web, X, Messenger, and TikTok. Enforces human-in-the-loop safety by allowing AI agents to triage leads, mint tracked links, and queue reply drafts while rejecting automated draft approval with HTTP 403.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/vinzify/pipedm-mcp",
+          "repository_owner": "vinzify",
+          "repository_owner_url": "https://github.com/vinzify",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-23T14:24:48Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
