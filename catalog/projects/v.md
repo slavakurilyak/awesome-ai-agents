@@ -70,6 +70,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · Project template</p>
 </div>
 
+### VOLENT
+<div><a href="https://github.com/vinpatel/volent-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vinpatel/volent-cli"><img src="https://img.shields.io/github/stars/vinpatel/volent-cli?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vinpatel">@vinpatel</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>CLI that runs AI agents in a sealed VM on a Mac or Linux PC. Outbound traffic is refused except to sites you allowed, actions listed as risky (such as payments) wait for a person's approval, and every run ends with a signed record that can be verified offline. The VM image is signature-checked before every start.</p>
+
+<p><a href="https://github.com/vinpatel/volent-cli">github</a></p>
+</div>
+
 ### VoltageGPU CLI
 <div><a href="https://github.com/VoltageGPU/VOLTAGEGPU-CLI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VoltageGPU/VOLTAGEGPU-CLI"><img src="https://img.shields.io/github/stars/VoltageGPU/VOLTAGEGPU-CLI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Jabsama">@Jabsama</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/873">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/VoltageGPU">@VoltageGPU</a></p>
