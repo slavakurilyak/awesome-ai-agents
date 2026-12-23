@@ -411,6 +411,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/tradermarketcap/tradermarketcap-open">github</a></p>
 </div>
 
+### traxy
+<div><a href="https://github.com/traxy-ai/traxy-plugin"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/traxy-ai/traxy-plugin"><img src="https://img.shields.io/github/stars/traxy-ai/traxy-plugin?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/traxy-ai">@traxy-ai</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>traxy is an AI GTM engine for B2B teams whose agents find the buyers already talking about what you sell. Connect via OAuth remote MCP (https://api.traxy.ai/api/v1/mcp) or plugin to find B2B leads, run ICP prospecting MCP workflows, and launch LinkedIn & email outbound.</p>
+
+<p><a href="https://github.com/traxy-ai/traxy-plugin">github</a> | <a href="https://traxy.ai">website</a> | <a href="https://docs.traxy.ai/integrations/ai-clients">docs</a></p>
+</div>
+
 ### Tree Ring Memory Framework
 <div><a href="https://github.com/TerminallyLazy/Tree-Ring-Memory"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TerminallyLazy/Tree-Ring-Memory"><img src="https://img.shields.io/github/stars/TerminallyLazy/Tree-Ring-Memory?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TerminallyLazy">@TerminallyLazy</a></p>

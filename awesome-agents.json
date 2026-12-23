@@ -35,6 +35,37 @@
       ]
     },
     {
+      "id": "traxy-f70b7d54",
+      "project": "traxy",
+      "project_description": "traxy is an AI GTM engine for B2B teams whose agents find the buyers already talking about what you sell. Connect via OAuth remote MCP (https://api.traxy.ai/api/v1/mcp) or plugin to find B2B leads, run ICP prospecting MCP workflows, and launch LinkedIn \u0026 email outbound.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/traxy-ai/traxy-plugin",
+          "repository_owner": "traxy-ai",
+          "repository_owner_url": "https://github.com/traxy-ai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-22T21:26:16Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "website",
+          "source_url": "https://traxy.ai",
+          "stars_last_updated": null
+        },
+        {
+          "source": "docs",
+          "source_url": "https://docs.traxy.ai/integrations/ai-clients",
+          "stars_last_updated": null
+        }
+      ]
+    },
+    {
       "id": "wa-mcp-d8b5bae1",
       "project": "WA MCP",
       "project_description": "WA MCP searches linked WhatsApp chats and voice transcripts through a local bridge. Sending is off by default.",
