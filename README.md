@@ -36,7 +36,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [🏗️ Structured Outputs](catalog/categories/structured-outputs.md) (6)
 - [🔀 Model Merges](catalog/categories/model-merges.md) (1)
 - [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (37)
-- [🖥️ UI Development](catalog/categories/ui-development.md) (14)
+- [🖥️ UI Development](catalog/categories/ui-development.md) (15)
 - [✍️ Prompt Engineering](catalog/categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](catalog/categories/llm-friendly-languages.md) (1)
 - [🌐 Web Browsing Frameworks](catalog/categories/web-browsing-frameworks.md) (21)

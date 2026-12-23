@@ -18125,6 +18125,37 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "archify-a419b2c8",
+      "project": "Archify",
+      "project_description": "Archify is an open-source (Apache-2.0) interactive and editable architecture diagram engine and agent skill for Claude Code, Codex, Cursor, and other coding agents. It renders deterministic SVG/HTML across 10 diagram types with offline Shift+E Direct Edit, .excalidraw export, local zero-upload codebase analysis with file:line provenance, PR diff walkthroughs (archify-pr), and CI drift checks via archify-action.",
+      "has_public_repository": true,
+      "categories": [
+        "UI Development"
+      ],
+      "capabilities": [
+        "Deterministic SVG and self-contained HTML rendering across 10 diagram types",
+        "Offline Shift+E Direct Edit with recoverable localStorage drafts and .excalidraw export",
+        "Local zero-upload static codebase analysis with file:line source provenance",
+        "PR diff walkthroughs (archify-pr) and CI drift checks (archify-action)"
+      ],
+      "interfaces": [
+        "Agent Skills",
+        "CLI",
+        "GitHub Action"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/tt-a1i/archify",
+          "repository_owner": "tt-a1i",
+          "repository_owner_url": "https://github.com/tt-a1i",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-23T16:24:26Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
