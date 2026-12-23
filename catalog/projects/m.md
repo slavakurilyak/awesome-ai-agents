@@ -458,6 +458,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP</p>
 </div>
 
+### Mooncatcher Wire MCP
+<div><a href="https://github.com/TEA-Core/mooncatcherwire-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/TEA-Core/mooncatcherwire-mcp"><img src="https://img.shields.io/github/stars/TEA-Core/mooncatcherwire-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/TEA-Core">@TEA-Core</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Mooncatcher Wire MCP is a free remote MCP server that lets AI agents read live crypto news ranked by market impact, search stories, browse topic pages and fetch a daily AI digest without an API key.</p>
+
+<p><a href="https://github.com/TEA-Core/mooncatcherwire-mcp">github</a></p>
+</div>
+
 ### Moss
 <div><a href="https://github.com/usemoss/moss"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/usemoss/moss"><img src="https://img.shields.io/github/stars/usemoss/moss?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/usemoss">@usemoss</a></p>
