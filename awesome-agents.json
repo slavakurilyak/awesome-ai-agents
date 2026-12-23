@@ -18125,6 +18125,28 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "foxswarm-c6bfe984",
+      "project": "FoxSwarm",
+      "project_description": "Open-source (MIT) multi-stage agent swarm plugin and stdio MCP App server for Google Antigravity: applies Stage 1 Reframe & Sharpen, dispatches 1 focused specialist or 2 to 50+ parallel specialists across disjoint owned scopes with hierarchical group synthesis, runs deterministic 0-token preflight checks (syntax, contracts, secrets, optional Playwright and FFmpeg), and gates delivery on an independent multi-judge Jury with surgical self-correction, Git tree checkpoints, and a real-time 4-tab monitor.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Evaluation Frameworks",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/YanisYK/foxswarm",
+          "repository_owner": "YanisYK",
+          "repository_owner_url": "https://github.com/YanisYK",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-18T17:35:00Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
