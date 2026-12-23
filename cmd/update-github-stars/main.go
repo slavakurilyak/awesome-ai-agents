@@ -118,6 +118,9 @@ func refresh(root string, check, retry bool, client *http.Client) error {
 			return fmt.Errorf("UTC date changed during refresh; run again for the new day")
 		}
 		resp, e := getGitHub(client, root, key)
+		if e == errRateLimit {
+			return e
+		}
 		if e != nil {
 			failures++
 			setFailure(repos[key], "check_failed", fmt.Sprintf("GitHub API request failed: %v; retry next run.", e))
@@ -230,7 +233,7 @@ func getGitHub(client *http.Client, root, path string) (*http.Response, error) {
 	if token := projectdata.GitHubToken(root); token != "" {
 		req.Header.Set("Authorization", "Bearer "+token)
 	}
-	return client.Do(req)
+	return doWithRateLimit(client, req, time.Sleep)
 }
 
 func setFailure(sources []*projectdata.Source, status, detail string) {

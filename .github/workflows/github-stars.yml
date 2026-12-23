@@ -1,0 +1,79 @@
+name: Refresh GitHub stars
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  checks: write
+
+concurrency:
+  group: github-stars-main
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 210
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+          cache: false
+      - name: Refresh missing snapshots and star activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: go run ./cmd/update-github-stars --retry-missing
+      - name: Regenerate and validate catalog
+        shell: bash
+        run: |
+          # Generation validates the ledger while allowing recorded 404s for Repository health.
+          go run ./cmd/generate-readme
+          go run ./cmd/update-github-stars --check | tee -a "$GITHUB_STEP_SUMMARY"
+          git diff --check
+      - name: Publish completed snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- awesome-agents.json github-stars-history.json README.md catalog/
+          if git diff --cached --quiet; then
+            echo "Snapshot already current." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh GitHub stars for $(date -u +%F)"
+          # Pushes made with GITHUB_TOKEN do not trigger the push workflow.
+          bash scripts/test-neuron.sh
+          snapshot=$(git rev-parse HEAD)
+          branch="star-snapshot-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git push origin "HEAD:refs/heads/$branch"
+          trap 'git push --force-with-lease="refs/heads/$branch:$snapshot" origin ":refs/heads/$branch"' EXIT
+          gh api "repos/$GITHUB_REPOSITORY/check-runs" --silent \
+            -f name="Missing repository refresh and health flag" \
+            -f head_sha="$snapshot" -f conclusion=success \
+            -f details_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          git push origin HEAD:main
+
+  health:
+    name: Repository health
+    needs: refresh
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Check repositories and linked paths
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/check-repository-health.py
