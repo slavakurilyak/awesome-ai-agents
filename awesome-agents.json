@@ -9492,32 +9492,6 @@
       ]
     },
     {
-      "id": "apex-verify-3257b81d",
-      "project": "Apex Verify",
-      "project_description": "A CLI that derives verification checks from coding tasks and records whether changed behavior meets those checks.",
-      "has_public_repository": true,
-      "categories": [
-        "Evaluation Frameworks",
-        "Terminal-Friendly"
-      ],
-      "interfaces": [
-        "CLI"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/apex-engine-dev/apex-verify",
-          "repository_owner": "apex-engine-dev",
-          "repository_owner_url": "https://github.com/apex-engine-dev",
-          "stars": 4,
-          "stars_last_updated": "2026-12-21T09:12:31.512133Z",
-          "repository_checked_at": "2026-12-23T11:27:58.253667752Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
-        }
-      ]
-    },
-    {
       "id": "seekter-62994fcd",
       "project": "Seekter",
       "project_description": "A job-search agent for Claude Code that filters postings against user-defined rules and keeps a Markdown record of applications and skips.",

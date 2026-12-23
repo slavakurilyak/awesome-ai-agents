@@ -1310,18 +1310,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI</p>
 </div>
 
-### Apex Verify
-<div><a href="https://github.com/apex-engine-dev/apex-verify"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/apex-engine-dev/apex-verify"><img src="https://img.shields.io/github/stars/apex-engine-dev/apex-verify?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/apex-engine-dev">@apex-engine-dev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1050">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/apex-engine-dev">@apex-engine-dev</a></p>
-<p>⭐ 4 stars · Growth: today 0 stars (+0.0%) · 7d -1 stars (-20.0%)</p>
-<p>📊 Evaluation Frameworks | 💻 Terminal-Friendly</p>
-
-<p>A CLI that derives verification checks from coding tasks and records whether changed behavior meets those checks.</p>
-
-<p><a href="https://github.com/apex-engine-dev/apex-verify">github</a></p>
-<p><strong>Interfaces:</strong> CLI</p>
-</div>
-
 ### APort Agent Guardrails
 <div><a href="https://github.com/aporthq/aport-agent-guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aporthq/aport-agent-guardrails"><img src="https://img.shields.io/github/stars/aporthq/aport-agent-guardrails?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aporthq">@aporthq</a></p>

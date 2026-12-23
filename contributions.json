@@ -1121,20 +1121,6 @@
       ]
     },
     {
-      "project_id": "apex-verify-3257b81d",
-      "submitted_by": [
-        {
-          "github_id": 358684280,
-          "login": "apex-engine-dev",
-          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1050",
-          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1074",
-          "at": "2026-11-27T08:09:36Z",
-          "status": "accepted_submission",
-          "founder_team_claim": true
-        }
-      ]
-    },
-    {
       "project_id": "apowerb-d742bff2",
       "submitted_by": [
         {
