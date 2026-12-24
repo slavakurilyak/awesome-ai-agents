@@ -1,6 +1,34 @@
 {
   "agents": [
     {
+      "project": "HopBase MCP Server",
+      "project_description": "Official read-only MCP server (com.hop-base/mcp) for the HopBase AI gateway, providing a remote Streamable HTTP endpoint and a zero-dependency Node.js stdio-to-HTTP bridge for listing enabled models, checking model limits and docs, and inspecting key-scoped balance and usage.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "capabilities": [
+        "List enabled model IDs and effective pricing for the calling API key via list_models",
+        "Return documented endpoints, supported parameters, and context/output limits via get_model_limits",
+        "Search multilingual HopBase integration docs by model ID, parameter, or error code via search_docs",
+        "Inspect account USD balance, API key quotas/caps, and billed token usage via get_balance, get_key_info, and get_usage",
+        "Run over remote Streamable HTTP (https://api.hop-base.com/mcp) or via the zero-dependency Node.js stdio-to-HTTP bridge"
+      ],
+      "interfaces": [
+        "Remote Streamable HTTP MCP endpoint",
+        "CLI (Node.js stdio-to-HTTP bridge)",
+        "Docker"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/HopBase-AI/hopbase-mcp",
+          "repository_status": "active",
+          "stars_last_updated": null
+        }
+      ]
+    },
+    {
       "id": "bello-5f3bb42a",
       "project": "Bello",
       "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
