@@ -18104,6 +18104,28 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "dispatchrelay-da46c556",
+      "project": "DispatchRelay",
+      "project_description": "Open-source (MIT) real-time voice agent for incident and field-operations dispatch built on Twilio ConversationRelay. Callers speak or press DTMF keys; the agent handles barge-in interrupts, opens a structured P1-P3 incident ticket through tool calls, dispatches the on-call engineer, or hands the call with context to a human bridge. Includes a browser simulator on GitHub Pages.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Phone Calling",
+        "Real-Time"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/kentsmallt/dispatchrelay-twilio-voice",
+          "repository_owner": "kentsmallt",
+          "repository_owner_url": "https://github.com/kentsmallt",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-24T18:39:02Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
