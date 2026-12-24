@@ -18104,6 +18104,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "public-data-desk-x402-cf8dc8ef",
+      "project": "Public Data Desk x402",
+      "project_description": "Public Data Desk x402 is an open-source (MIT) stdio MCP server, with Python and TypeScript SDKs, that lets AI agents search a catalog of 186 pay-per-call crypto, DeFi and chain-ecosystem data endpoints and call them, paying per request in USDC on Base mainnet through x402.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Tool Calling (Function Calling)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Git2TheChoppa/public-data-desk-x402",
+          "repository_owner": "Git2TheChoppa",
+          "repository_owner_url": "https://github.com/Git2TheChoppa",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-24T16:24:51Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

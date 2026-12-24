@@ -386,6 +386,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/opcastil11/prowl-bench">github</a></p>
 </div>
 
+### Public Data Desk x402
+<div><a href="https://github.com/Git2TheChoppa/public-data-desk-x402"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Git2TheChoppa/public-data-desk-x402"><img src="https://img.shields.io/github/stars/Git2TheChoppa/public-data-desk-x402?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Git2TheChoppa">@Git2TheChoppa</a></p>
+<p>🔌 MCP Servers | 🔧 Tool Calling (Function Calling)</p>
+
+<p>Public Data Desk x402 is an open-source (MIT) stdio MCP server, with Python and TypeScript SDKs, that lets AI agents search a catalog of 186 pay-per-call crypto, DeFi and chain-ecosystem data endpoints and call them, paying per request in USDC on Base mainnet through x402.</p>
+
+<p><a href="https://github.com/Git2TheChoppa/public-data-desk-x402">github</a></p>
+</div>
+
 ### Publora MCP Server
 <div><a href="https://github.com/publora/mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/publora/mcp-server"><img src="https://img.shields.io/github/stars/publora/mcp-server?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/publora-team">@publora-team</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1092">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/publora">@publora</a></p>

@@ -35,7 +35,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (64)
 - [🏗️ Structured Outputs](catalog/categories/structured-outputs.md) (6)
 - [🔀 Model Merges](catalog/categories/model-merges.md) (1)
-- [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (37)
+- [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (38)
 - [🖥️ UI Development](catalog/categories/ui-development.md) (14)
 - [✍️ Prompt Engineering](catalog/categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](catalog/categories/llm-friendly-languages.md) (1)
@@ -44,7 +44,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [💻 Terminal-Friendly](catalog/categories/terminal-friendly.md) (57)
 - [🤖 Assistants API](catalog/categories/assistants-api.md) (1)
 - [👤 Personal Assistants](catalog/categories/personal-assistants.md) (40)
-- [🔌 MCP Servers](catalog/categories/mcp-servers.md) (126)
+- [🔌 MCP Servers](catalog/categories/mcp-servers.md) (127)
 - [ Function Calling](catalog/categories/function-calling.md) (4)
 
 **Building an AI agent?** [Hire Slava](https://cal.com/slavakurilyak/discovery-call) · [Submit your project with the optional curation skill](https://github.com/slavakurilyak/awesome-ai-agents/tree/main/skills/awesome-ai-agents-curation)
