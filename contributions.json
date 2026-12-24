@@ -4745,19 +4745,6 @@
       ]
     },
     {
-      "project_id": "openradar-live-job-market-data-for-agents-046f0fb2",
-      "submitted_by": [
-        {
-          "github_id": 101730295,
-          "login": "MikhailSagalaev",
-          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/issues/1109",
-          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1242",
-          "at": "2026-12-01T13:26:21Z",
-          "status": "accepted_submission"
-        }
-      ]
-    },
-    {
       "project_id": "opus-manager-96a85980",
       "submitted_by": [
         {

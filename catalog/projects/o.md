@@ -515,17 +515,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Android app</p>
 </div>
 
-### OpenRadar — live job-market data for agents
-<div><a href="https://github.com/MikhailSagalaev/openradar"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/MikhailSagalaev/openradar"><img src="https://img.shields.io/github/stars/MikhailSagalaev/openradar?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/MikhailSagalaev">@MikhailSagalaev</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1109">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/MikhailSagalaev">@MikhailSagalaev</a></p>
-<p>⭐ 36 stars · Growth: today +2 stars (+5.9%) · 8d +2 stars (+5.9%)</p>
-<p>🤖 AI Agents</p>
-
-<p>OpenRadar — an open-source job-market observation network. It ingests vacancies and freelance gigs from Telegram channels, ATS boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workable and 80+ vendors) and freelance platforms, deduplicates and scores them, and serves a live public feed plus a citable market-research report.</p>
-
-<p><a href="https://github.com/MikhailSagalaev/openradar">github</a></p>
-</div>
-
 ### OpenTwins
 <div><a href="https://github.com/Open-Twin/opentwins"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Open-Twin/opentwins"><img src="https://img.shields.io/github/stars/Open-Twin/opentwins?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Open-Twin">@Open-Twin</a></p>

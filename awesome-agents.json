@@ -15969,28 +15969,6 @@
       ]
     },
     {
-      "id": "openradar-live-job-market-data-for-agents-046f0fb2",
-      "project": "OpenRadar — live job-market data for agents",
-      "project_description": "OpenRadar — an open-source job-market observation network. It ingests vacancies and freelance gigs from Telegram channels, ATS boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workable and 80+ vendors) and freelance platforms, deduplicates and scores them, and serves a live public feed plus a citable market-research report.",
-      "has_public_repository": true,
-      "categories": [
-        "AI Agents"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/MikhailSagalaev/openradar",
-          "repository_owner": "MikhailSagalaev",
-          "repository_owner_url": "https://github.com/MikhailSagalaev",
-          "stars": 36,
-          "stars_last_updated": "2026-12-23T11:30:02.506827847Z",
-          "repository_checked_at": "2026-12-24T09:10:31.762295492Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
-        }
-      ]
-    },
-    {
       "id": "qorx-6f880d8b",
       "project": "Qorx",
       "project_description": "Qorx is an MCP server and CLI for AI coding agents (Claude Code, Codex, OpenCode, Antigravity in beta). It indexes a project on the user's machine, and when the agent needs code it asks Qorx and gets back the few lines that answer the question, each cited by file and line, instead of reading whole files.",
