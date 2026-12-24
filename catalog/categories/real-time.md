@@ -19,6 +19,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 [Catalog index](../README.md)
 
+- [DispatchRelay](../projects/d.md#dispatchrelay) — Open-source (MIT) real-time voice agent for incident and field-operations dispatch built on Twilio ConversationRelay. Callers speak or press DTMF keys; the agent handles barge-in interrupts, opens a structured P1-P3 incident ticket through tool calls, dispatches the on-call engineer, or hands the call with context to a human bridge. Includes a browser simulator on GitHub Pages.
 - [EchoOS](../projects/e.md#echoos) — A voice-native runtime that connects speech-to-speech models to MCP services and can require a spoken confirmation before write actions.
 - [Gradbot](../projects/g.md#gradbot) — Gradbot is a Rust and Python framework for prototyping voice agents with concurrent speech recognition, LLM inference and speech synthesis, turn-taking, interruptions and tool calling. It uses Gradium for speech and supports OpenAI-compatible LLM endpoints.
 - [LiveKit Agents](../projects/l.md#livekit-agents) — An open-source framework for building real-time, programmable participants that run on servers, enabling easy integration with LiveKit WebRTC sessions for processing or generating audio, video, and data streams
