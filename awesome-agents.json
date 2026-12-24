@@ -14360,7 +14360,7 @@
     {
       "id": "firefly-bridge-02ba3841",
       "project": "firefly-bridge",
-      "project_description": "A local Python bridge for exchanging authenticated messages between running agent sessions.",
+      "project_description": "Firefly Nexus: a local Python tool for exchanging signed messages between running agent sessions.",
       "has_public_repository": true,
       "categories": [
         "Standardization"
