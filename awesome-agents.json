@@ -18105,6 +18105,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "quickrouter-mcp-server-56c34fe6",
+      "project": "QuickRouter MCP Server",
+      "project_description": "A local stdio MCP server that lists model prices by billing group, estimates token costs without credentials, and sends chat requests with a QuickRouter API key.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/YunSongMax/quickrouter-mcp-server",
+          "repository_owner": "YunSongMax",
+          "repository_owner_url": "https://github.com/YunSongMax",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-25T10:14:25Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
