@@ -18104,6 +18104,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "llm-budget-guard-f6e40f51",
+      "project": "llm-budget-guard",
+      "project_description": "Zero-dependency Python stdlib CLI and 4-tool stdio MCP server backed by a local SQLite spend ledger that enforces fail-closed daily USD budget caps for AI agents, estimates token and USD costs across major models and free-tier endpoints, and checks OpenAI-compatible endpoint health and latency.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/chaladshop/llm-budget-guard",
+          "repository_owner": "chaladshop",
+          "repository_owner_url": "https://github.com/chaladshop",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-25T04:06:00Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
