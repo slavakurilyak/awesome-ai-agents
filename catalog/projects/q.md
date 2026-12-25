@@ -31,6 +31,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/bbrainfuckk/qorx">github</a></p>
 </div>
 
+### QuickRouter MCP Server
+<div><a href="https://github.com/YunSongMax/quickrouter-mcp-server"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/YunSongMax/quickrouter-mcp-server"><img src="https://img.shields.io/github/stars/YunSongMax/quickrouter-mcp-server?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/YunSongMax">@YunSongMax</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>A local stdio MCP server that lists model prices by billing group, estimates token costs without credentials, and sends chat requests with a QuickRouter API key.</p>
+
+<p><a href="https://github.com/YunSongMax/quickrouter-mcp-server">github</a></p>
+</div>
+
 ### Quilzo
 <div><a href="https://github.com/Quilzo/Quilzo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Quilzo/Quilzo"><img src="https://img.shields.io/github/stars/Quilzo/Quilzo?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rsh1k">@rsh1k</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/763">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Quilzo">@Quilzo</a></p>
