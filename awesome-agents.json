@@ -18105,6 +18105,31 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "agent-preflight",
+      "project_description": "agent-preflight is a fail-loud CLI and pre-commit hook that checks coding-agent input files before an agent reads them: UTF-8 readability, size limits, Python syntax, JSON/JSONL parsing, TOML and YAML syntax, with --staged, --stdin and --json modes so malformed files stop the run with a concrete error instead of silent truncation.",
+      "has_public_repository": true,
+      "categories": [
+        "Terminal-Friendly"
+      ],
+      "capabilities": [
+        "Validate .py, .json, .jsonl, .toml, .yaml and .yml files before they enter a coding-agent context",
+        "Stop on an explicit error with exit code 2 and a concrete reason instead of silent truncation",
+        "Support --staged, --stdin -z and --json for hooks and CI pipelines"
+      ],
+      "interfaces": [
+        "CLI",
+        "pre-commit hook",
+        "Python package"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/kestrelq6nb/agent-preflight",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
