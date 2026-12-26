@@ -41,12 +41,12 @@ Browse projects by category. Project details include contribution credit and sou
 - [🖥️ UI Development](categories/ui-development.md) (14)
 - [✍️ Prompt Engineering](categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](categories/llm-friendly-languages.md) (1)
-- [🌐 Web Browsing Frameworks](categories/web-browsing-frameworks.md) (21)
+- [🌐 Web Browsing Frameworks](categories/web-browsing-frameworks.md) (22)
 - [🔄 Flow Engineering (Platform Engineering)](categories/flow-engineering-platform-engineering.md) (36)
-- [💻 Terminal-Friendly](categories/terminal-friendly.md) (57)
+- [💻 Terminal-Friendly](categories/terminal-friendly.md) (58)
 - [🤖 Assistants API](categories/assistants-api.md) (1)
 - [👤 Personal Assistants](categories/personal-assistants.md) (40)
-- [🔌 MCP Servers](categories/mcp-servers.md) (126)
+- [🔌 MCP Servers](categories/mcp-servers.md) (127)
 - [ Function Calling](categories/function-calling.md) (4)
 
 ## 🙋‍♂️ Hire Me

@@ -881,6 +881,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/alexandre-sarfati/supacrm">github</a></p>
 </div>
 
+### Super Fast Agent Browser
+<div><a href="https://github.com/lazyboy1234/super-fast-agent-browser"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/lazyboy1234/super-fast-agent-browser"><img src="https://img.shields.io/github/stars/lazyboy1234/super-fast-agent-browser?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/lazyboy1234">@lazyboy1234</a></p>
+<p>🔌 MCP Servers | 💻 Terminal-Friendly | 🌐 Web Browsing Frameworks</p>
+
+<p>Zero-dependency Node.js CLI and single-tool stdio MCP server that drives real Chrome over CDP for coding agents (Claude Code, Codex, Cursor). Batches multi-step web actions in one shell call and returns compact page diffs with monotonic element handles.</p>
+
+<p><a href="https://github.com/lazyboy1234/super-fast-agent-browser">github</a></p>
+</div>
+
 ### Superagent
 <div><a href="https://github.com/superagent-ai/superagent"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/superagent-ai/superagent"><img src="https://img.shields.io/github/stars/superagent-ai/superagent?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/superagent-ai">@superagent-ai</a></p>
