@@ -18106,6 +18106,21 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "Chroma Audio MCP",
+      "project_description": "MIT-licensed Model Context Protocol server and zero-dependency Node.js stdio bridge for Chroma Audio, exposing 8 read-only tools and 3 resources for audio DSP plugin metadata, DAW mixing workflows, SHA-256 verification proofs, 5 permanently free Win64/macOS plugins, and the Chroma Pocket browser beatmaker.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/haidood/chroma-audio-mcp",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
