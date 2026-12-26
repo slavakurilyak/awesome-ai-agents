@@ -18106,6 +18106,19 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "Z-Factor",
+      "project_description": "Z-Factor is a lightweight Python framework for reproducible research with AI agents. It uses only the standard library, keeps resumable evidence records, traces which conclusions depend on a corrected measurement, and ships 12 matched GPT-6.3 Astra submissions that replay offline with one command.",
+      "has_public_repository": true,
+      "categories": ["AI Agents", "Development Frameworks"],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/nazeeh111/Z-Factor",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
