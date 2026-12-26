@@ -1,6 +1,22 @@
 {
   "agents": [
     {
+      "id": "decepticon",
+      "project": "Decepticon",
+      "project_description": "Open-source autonomous red-team agent harness for authorized security testing.",
+      "has_public_repository": true,
+      "categories": ["AI Agents"],
+      "capabilities": ["Autonomous red-team agent harness for authorized security testing"],
+      "interfaces": [],
+      "sources": [{
+        "source": "github",
+        "source_url": "https://github.com/BitterSecurity/Decepticon",
+        "repository_owner": "BitterSecurity",
+        "repository_owner_url": "https://github.com/BitterSecurity",
+        "repository_status": "active"
+      }]
+    },
+    {
       "id": "bello-5f3bb42a",
       "project": "Bello",
       "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
