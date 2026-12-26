@@ -93,6 +93,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Desktop app</p>
 </div>
 
+### PipeDM Remote MCP
+<div><a href="https://github.com/vinzify/pipedm-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vinzify/pipedm-mcp"><img src="https://img.shields.io/github/stars/vinzify/pipedm-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vinzify">@vinzify</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Remote Streamable HTTP MCP server and zero-dependency Node.js stdio bridge (npx -y pipedm-mcp) exposing 11 tools, 3 resources, and 3 prompts to manage a 6-inbox social DM sales pipeline across Instagram, LinkedIn, Sales Navigator, WhatsApp Web, X, Messenger, and TikTok. Enforces human-in-the-loop safety by allowing AI agents to triage leads, mint tracked links, and queue reply drafts while rejecting automated draft approval with HTTP 403.</p>
+
+<p><a href="https://github.com/vinzify/pipedm-mcp">github</a></p>
+</div>
+
 ### Plainly Guide MCP Server
 <div><a href="https://github.com/plainlyguide/plainly-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/plainlyguide/plainly-mcp"><img src="https://img.shields.io/github/stars/plainlyguide/plainly-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/marcirwin">@marcirwin</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/968">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/plainlyguide">@plainlyguide</a></p>
