@@ -18105,6 +18105,23 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "agentcarry",
+      "project_description": "One portable bundle - identity, memory, skills, rules, MCP config, permissions - compiled into Claude Code, Codex, Cursor, Gemini, Copilot and OpenCode formats. New project (launched December 2026), open source, daily releases.",
+      "has_public_repository": true,
+      "categories": [
+        "Standardization"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Bilal-Junaid-Jiwani/agentcarry",
+          "repository_status": "active",
+          "repository_checked_at": "<set by forge verifier>",
+          "stars_last_updated": null
+        }
+      ]
     }
   ],
   "categories": [
