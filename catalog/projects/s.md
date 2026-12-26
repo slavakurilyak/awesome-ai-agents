@@ -462,6 +462,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Android app</p>
 </div>
 
+### solana-paper-trading-mcp
+<div><a href="https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp"><img src="https://img.shields.io/github/stars/aidenrichtwitter-glitch/solana-paper-trading-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aidenrichtwitter-glitch">@aidenrichtwitter-glitch</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>MIT-licensed repository of client configs, TypeScript and Python examples, and an npm stdio bridge for the hosted OpenGrid MCP server (https://mcp.opengrid.us/mcp), which lets AI agents run free Solana paper trading grid bots and Solana devnet paper leverage on SOL, ETH and BTC. The examples need no private key, and the repository documents setup for Cursor, Claude Desktop and VS Code.</p>
+
+<p><a href="https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp">github</a></p>
+</div>
+
 ### Solenta
 <div><a href="https://github.com/currentbits/solenta"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/currentbits/solenta"><img src="https://img.shields.io/github/stars/currentbits/solenta?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/currentbits">@currentbits</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/760">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1083">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/currentbits">@currentbits</a></p>
