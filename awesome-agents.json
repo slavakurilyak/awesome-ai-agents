@@ -18106,6 +18106,25 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "computer-use-mini",
+      "project_description": "Single-binary Rust MCP server (~8 MB idle RAM) that gives AI agents (Claude, Gemini, ChatGPT, Cursor) background control of your real signed-in Chrome browser and desktop apps without stealing mouse focus, with 1-click human handoff for 2FA and double-Esc instant stop across Linux, Windows, and macOS.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/joenayer/computer-use-mini",
+          "repository_owner": "joenayer",
+          "repository_owner_url": "https://github.com/joenayer",
+          "stars_last_updated": null,
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
