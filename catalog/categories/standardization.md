@@ -32,6 +32,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [firefly-bridge](../projects/f.md#firefly-bridge) — A local Python bridge for exchanging authenticated messages between running agent sessions.
 - [GCF (Graph Compact Format)](../projects/g.md#gcf-graph-compact-format) — An AI-native structured-data wire format with implementations in six languages and a proxy for adopting compact agent tool responses.
 - [HOL Standards SDK](../projects/h.md#hol-standards-sdk) — A TypeScript SDK implementing Hashgraph Online Consensus Standards, with Registry Broker clients for agent discovery and chat.
+- [Holosol](../projects/h.md#holosol) — Zero-signup 14-chain Solana and EVM JSON-RPC, WebSocket, Yellowstone gRPC, and 10G snapshot gateway with dynamic break-even pay-per-call pricing over x402 v2, Streamable HTTP MCP (xyz.holosol/superrpc), and an A2A agent card.
 - [INAM Protocol](../projects/i.md#inam-protocol) — A protocol for checking agent work-history receipts and verifying eligibility before a configured payment is made.
 - [Model Context Protocol](../projects/m.md#model-context-protocol) — An open protocol standard for connecting AI applications to tools and data sources through a client-server interface.
 - [Open Resume Agent (ORA)](../projects/o.md#open-resume-agent-ora) — Open Resume Agent (ORA): an open spec and MCP server that turns a career record into a model-agnostic agent file; answers fit questions and generates resumes (docx, pdf, html, md, json) within the owner's privacy limits.
