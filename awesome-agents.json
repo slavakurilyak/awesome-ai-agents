@@ -18106,6 +18106,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "swarm-it-d86b0254",
+      "project": "swarm-it",
+      "project_description": "Zero-dependency MIT Python 3.9+ stdlib parallel scheduler and Agent Skill for Codex CLI, Claude Code, and Gemini CLI with speed (minimum makespan) and expiring-quota harvest modes, host CPU/RAM/disk safety floors, git write-scope verification, gentle 0.8x 429 backoff, and 30m/50m prompt-cache pacing.",
+      "has_public_repository": true,
+      "categories": [
+        "Terminal-Friendly",
+        "Flow Engineering (Platform Engineering)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/B1lli/swarm-it",
+          "repository_owner": "B1lli",
+          "repository_owner_url": "https://github.com/B1lli",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-26T22:46:16Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
