@@ -18106,6 +18106,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "quorumproof-verify-0c4a4df2",
+      "project": "QuorumProof Verify",
+      "project_description": "MIT Python 3.10+ offline CLI that verifies SHA-256 file manifests and evidence bundles using only the standard library, with optional Ed25519 signature checks (cryptography extra), plus a C# vs SQL Server decimal rounding parity check.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Quorum-Proof/quorumproof-verify",
+          "repository_owner": "Quorum-Proof",
+          "repository_owner_url": "https://github.com/Quorum-Proof",
+          "stars": 0,
+          "stars_last_updated": "2026-12-14T20:00:00Z",
+          "repository_checked_at": "2026-12-17T12:53:41Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
