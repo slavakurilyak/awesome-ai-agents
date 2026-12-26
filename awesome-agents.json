@@ -18105,6 +18105,28 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "super-fast-agent-browser-47667666",
+      "project": "Super Fast Agent Browser",
+      "project_description": "Zero-dependency Node.js CLI and single-tool stdio MCP server that drives real Chrome over CDP for coding agents (Claude Code, Codex, Cursor). Batches multi-step web actions in one shell call and returns compact page diffs with monotonic element handles.",
+      "has_public_repository": true,
+      "categories": [
+        "Web Browsing Frameworks",
+        "Terminal-Friendly",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/lazyboy1234/super-fast-agent-browser",
+          "repository_owner": "lazyboy1234",
+          "repository_owner_url": "https://github.com/lazyboy1234",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-26T09:39:47Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
