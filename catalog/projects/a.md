@@ -1363,6 +1363,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Python library · CLI · MCP integrations</p>
 </div>
 
+### Archify
+<div><a href="https://github.com/tt-a1i/archify"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/tt-a1i/archify"><img src="https://img.shields.io/github/stars/tt-a1i/archify?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/tt-a1i">@tt-a1i</a></p>
+<p>🖥️ UI Development</p>
+
+<p>Archify is an open-source (Apache-2.0) interactive and editable architecture diagram engine and agent skill for Claude Code, Codex, Cursor, and other coding agents. It renders deterministic SVG/HTML across 10 diagram types with offline Shift+E Direct Edit, .excalidraw export, local zero-upload codebase analysis with file:line provenance, PR diff walkthroughs (archify-pr), and CI drift checks via archify-action.</p>
+
+<p><a href="https://github.com/tt-a1i/archify">github</a></p>
+<p><strong>Capabilities:</strong> Deterministic SVG and self-contained HTML rendering across 10 diagram types · Offline Shift+E Direct Edit with recoverable localStorage drafts and .excalidraw export · Local zero-upload static codebase analysis with file:line source provenance · PR diff walkthroughs (archify-pr) and CI drift checks (archify-action)</p>
+<p><strong>Interfaces:</strong> Agent Skills · CLI · GitHub Action</p>
+</div>
+
 ### Archon OS
 <div><a href="https://github.com/michaelbeatman/ARCHON-OS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/michaelbeatman/ARCHON-OS"><img src="https://img.shields.io/github/stars/michaelbeatman/ARCHON-OS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/michaelbeatman">@michaelbeatman</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/965">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/michaelbeatman">@michaelbeatman</a></p>
