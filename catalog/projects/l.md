@@ -190,6 +190,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/whereisdw/lid-check">github</a></p>
 </div>
 
+### Liebreich EU Compliance & Security MCP
+<div><a href="https://github.com/Liebreich-Software/liebreich-mcp-compliance"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Liebreich-Software/liebreich-mcp-compliance"><img src="https://img.shields.io/github/stars/Liebreich-Software/liebreich-mcp-compliance?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Liebreich-Software">@Liebreich-Software</a></p>
+<p>⭐ 0 stars</p>
+<p>🔌 MCP Servers</p>
+
+<p>Zero-dependency npm stdio CLI and hosted Streamable HTTP MCP server exposing 14 deterministic compliance and cybersecurity tools for AI agents: EU NIS2 and DORA supplier KYB, CISA KEV/FIRST EPSS/NVD CVE triage, official EU VIES VAT and GLEIF LEI verification, GDPR/DSGVO tracker auditing, WCAG 2.2 AA and BFSG accessibility checks, and German XRechnung 3.0.2 / ZUGFeRD 2.3 validation.</p>
+
+<p><a href="https://github.com/Liebreich-Software/liebreich-mcp-compliance">github</a></p>
+</div>
+
 ### life
 <div><a href="https://github.com/mattabate/life-distributable"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mattabate/life-distributable"><img src="https://img.shields.io/github/stars/mattabate/life-distributable?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mattabate">@mattabate</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/842">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1082">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/mattabate">@mattabate</a></p>
