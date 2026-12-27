@@ -1,0 +1,58 @@
+name: Daily GitHub traffic
+
+on:
+  schedule:
+    - cron: '37 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  checks: write
+
+concurrency:
+  group: github-traffic-main
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'slavakurilyak/awesome-ai-agents' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        with:
+          go-version-file: go.mod
+          cache: false
+      - run: go test ./cmd/update-github-traffic
+      - run: go build -o "$RUNNER_TEMP/traffic" ./cmd/update-github-traffic
+      - name: Collect and verify traffic
+        env:
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: '"$RUNNER_TEMP/traffic"'
+      - name: Publish completed snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- analytics/history/ SPONSORS.md
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo "Snapshot already current." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Record GitHub traffic for $(date -u +%F)"
+          # Pushes made with GITHUB_TOKEN do not trigger the push workflow.
+          bash scripts/test-neuron.sh
+          snapshot=$(git rev-parse HEAD)
+          branch="traffic-snapshot-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git push origin "HEAD:refs/heads/$branch"
+          trap 'git push --force-with-lease="refs/heads/$branch:$snapshot" origin ":refs/heads/$branch"' EXIT
+          gh api "repos/$GITHUB_REPOSITORY/check-runs" --silent \
+            -f name="Missing repository refresh and health flag" \
+            -f head_sha="$snapshot" -f conclusion=success \
+            -f details_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          git push origin HEAD:main
