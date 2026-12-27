@@ -2,14 +2,14 @@
 
 Through 2026-12-27 UTC · [Download data](activity.json) · [Audience report](../SPONSORS.md) · [Methodology](README.md#developer-activity)
 
-In the last 30 days, 454 distinct user accounts contributed. GitHub recorded 410 issues and 118 pull requests opened, and the catalog accepted 413 projects.
+In the last 30 days, 454 distinct user accounts contributed. GitHub recorded 410 issues and 119 pull requests opened, and the catalog accepted 413 projects.
 
 ## Participation
 
 | Metric | Last 30 days | All time |
 | --- | ---: | ---: |
-| Pull requests opened | 118 | 707 |
-| Pull requests merged | 76 | 294 |
+| Pull requests opened | 119 | 708 |
+| Pull requests merged | 77 | 295 |
 | Issues opened | 410 | 795 |
 | Issues closed | 428 | 536 |
 | Projects accepted | 413 | 480 |
@@ -18,20 +18,20 @@ In the last 30 days, 454 distinct user accounts contributed. GitHub recorded 410
 | First-time authors | 435 | n/a |
 | Returning authors | 19 | n/a |
 | Authors with multiple submissions | 36 | 108 |
-| Median time to merge | 253.8 h | 24 s |
+| Median time to merge | 247.4 h | 24 s |
 
 First-time authors made their first submission during the period. Returning authors had already submitted before it began. See monthly cohorts below.
 
 ## AI disclosure coverage
 
-Of 528 issues and PRs opened in the last 30 days, 261 had complete responses. These self-reports describe submission preparation. They cannot establish usage in the projects themselves or overall market share.
+Of 529 issues and PRs opened in the last 30 days, 261 had complete responses. These self-reports describe submission preparation. They cannot establish usage in the projects themselves or overall market share.
 
 | Response | Last 30 days | All time |
 | --- | ---: | ---: |
 | Complete, AI used | 258 | 258 |
 | Complete, no AI used | 3 | 3 |
 | Incomplete or conflicting | 162 | 162 |
-| No recognized disclosure section | 105 | 1079 |
+| No recognized disclosure section | 106 | 1080 |
 
 ## Tools used to prepare submissions
 
@@ -172,7 +172,7 @@ Current month is partial. Months with no recorded events are omitted. [Monthly J
 
 | UTC | PRs | Merged | Issues | Closed | Projects | New authors | Returning | AI used | Complete |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12 | 93 | 11 | 386 | 147 | 137 | 413 | 18 | 258 | 261 |
+| 2026-12 | 94 | 12 | 386 | 147 | 137 | 413 | 18 | 258 | 261 |
 | 2026-11 | 47 | 65 | 154 | 282 | 276 | 154 | 11 | 0 | 0 |
 | 2026-10 | 42 | 4 | 164 | 23 | 18 | 185 | 6 | 0 | 0 |
 | 2026-09 | 234 | 213 | 34 | 79 | 49 | 54 | 3 | 0 | 0 |
