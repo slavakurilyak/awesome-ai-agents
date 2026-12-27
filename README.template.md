@@ -23,6 +23,8 @@ ${CATEGORY_LEGEND}
 
 **Building an AI agent?** [Hire Slava](https://cal.com/slavakurilyak/discovery-call) · [Submit your project with the optional curation skill](https://github.com/slavakurilyak/awesome-ai-agents/tree/main/skills/awesome-ai-agents-curation)
 
+For sponsors, see [audience and traffic data](SPONSORS.md).
+
 **Wait But Why**
 
 AI agents outperform traditional LLMs
