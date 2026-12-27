@@ -42,9 +42,11 @@ func main() {
 	var err error
 	root := projectdata.Root()
 	if len(os.Args) < 2 {
-		err = errors.New("usage: go run ./cmd/triage {fetch|disclosure|ack RFC3339-cursor}")
+		err = errors.New("usage: go run ./cmd/triage {activity|fetch|disclosure|ack RFC3339-cursor}")
 	} else {
 		switch os.Args[1] {
+		case "activity":
+			err = activityReport(root, os.Stdin, time.Now().UTC())
 		case "fetch":
 			err = fetch(root)
 		case "disclosure":
@@ -56,7 +58,7 @@ func main() {
 				err = acknowledge(root, os.Args[2])
 			}
 		default:
-			err = fmt.Errorf("unknown command %q; expected fetch, disclosure, or ack", os.Args[1])
+			err = fmt.Errorf("unknown command %q; expected activity, fetch, disclosure, or ack", os.Args[1])
 		}
 	}
 	if err != nil {
