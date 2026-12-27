@@ -50,3 +50,23 @@ func TestRollingWindows(t *testing.T) {
 		t.Fatal(string(body))
 	}
 }
+
+func TestSponsorCoverage(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "activity.json")
+	raw := `{"as_of_utc":"2026-03-01","last_30_days":{"issues_opened":8,"prs_opened":2,"ai_used":3,"no_ai":1,"harnesses":{"Cursor":2,"Codex":2},"models":{"Other":1,"Not shown":2,"Claude Opus 5":1}}}`
+	if err := os.WriteFile(path, []byte(raw), 0600); err != nil {
+		t.Fatal(err)
+	}
+	var b strings.Builder
+	if err := activitySummary(&b, path); err != nil {
+		t.Fatal(err)
+	}
+	for _, expected := range []string{"4 of 10", "40.0%", "Codex (2), Cursor (2)", "Claude Opus 5 (1)"} {
+		if !strings.Contains(b.String(), expected) {
+			t.Fatal(b.String())
+		}
+	}
+	if strings.Contains(b.String(), "Not shown") {
+		t.Fatal("hidden model counted as a named model")
+	}
+}

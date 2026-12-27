@@ -103,6 +103,9 @@ func report(dir, out string) error {
 		fmt.Fprintf(&b, "| %s | %d | %d |\n", key, *p.Count, *p.Uniques)
 	}
 	b.WriteString("\nGitHub reports unique visitors and cloners for this window. Returning visitors can appear on multiple days. Daily uniques cannot establish monthly or annual reach.\n")
+	if err := activitySummary(&b, filepath.Join(filepath.Dir(dir), "activity.json")); err != nil {
+		return err
+	}
 	h.months(&b)
 	b.WriteString("\n[Daily snapshots](analytics/history/) include GitHub’s top paths and referrers for each rolling window. These rankings overlap. Clones may include automation.\n")
 	return os.WriteFile(out, []byte(b.String()), 0644)
@@ -138,4 +141,88 @@ func (h history) months(b *strings.Builder) {
 		t := values[m]
 		fmt.Fprintf(b, "| %s | %d | %d | %d |\n", m, t.days, t.views, t.clones)
 	}
+}
+
+func activitySummary(b *strings.Builder, path string) error {
+	if b == nil {
+		panic("missing audience report")
+	}
+	if path == "" {
+		panic("missing activity file path")
+	}
+	raw, err := os.ReadFile(path)
+	if os.IsNotExist(err) {
+		return nil
+	}
+	if err != nil {
+		return err
+	}
+	var data struct {
+		Date   string `json:"as_of_utc"`
+		Recent struct {
+			Authors   int            `json:"authors"`
+			Issues    int            `json:"issues_opened"`
+			PRs       int            `json:"prs_opened"`
+			Merged    int            `json:"prs_merged"`
+			Accepted  int            `json:"projects_accepted"`
+			AI        int            `json:"ai_used"`
+			NoAI      int            `json:"no_ai"`
+			Harnesses map[string]int `json:"harnesses"`
+			Models    map[string]int `json:"models"`
+		} `json:"last_30_days"`
+	}
+	if err := json.Unmarshal(raw, &data); err != nil {
+		return err
+	}
+	if _, err := time.Parse(time.DateOnly, data.Date); err != nil {
+		return err
+	}
+	r := data.Recent
+	n := r.Issues + r.PRs
+	complete := r.AI + r.NoAI
+	if complete > n {
+		return fmt.Errorf("disclosure count exceeds submissions")
+	}
+	fmt.Fprintf(b, "\n## Developer activity · 30 days through %s UTC\n\n", data.Date)
+	fmt.Fprintf(b, "%d distinct user accounts contributed. GitHub recorded %d new issues, %d new pull requests and %d merges. The catalog accepted %d projects.\n\n", r.Authors, r.Issues, r.PRs, r.Merged, r.Accepted)
+	if complete > 0 {
+		fmt.Fprintf(b, "%d of %d submissions included complete AI disclosures (%.1f%% coverage). Of those, %d reported AI assistance with the submission.\n\n", complete, n, 100*float64(complete)/float64(n), r.AI)
+	}
+	if r.AI > 0 {
+		fmt.Fprintf(b, "The most frequently reported harnesses were %s. The most frequently reported named models were %s. Counts are submissions, and a submission can list multiple tools.\n\n", leaders(r.Harnesses), leaders(r.Models))
+	}
+	b.WriteString("[Explore harnesses, models, combinations and monthly trends](analytics/ACTIVITY.md)\n")
+	return nil
+}
+
+func leaders(counts map[string]int) string {
+	var labels []string
+	for k, n := range counts {
+		hidden := k == "Other" || k == "Not shown" || strings.Contains(k, "unspecified")
+		if hidden {
+			continue
+		}
+		if n < 1 {
+			panic("nonpositive ranking count")
+		}
+		labels = append(labels, k)
+	}
+	sort.Slice(labels, func(i, j int) bool {
+		a, b := labels[i], labels[j]
+		if counts[a] == counts[b] {
+			return a < b
+		}
+		return counts[a] > counts[b]
+	})
+	if len(labels) == 0 {
+		return "none identified"
+	}
+	var entries []string
+	for _, label := range labels[:min(3, len(labels))] {
+		if label == "" {
+			panic("empty ranking label")
+		}
+		entries = append(entries, fmt.Sprintf("%s (%d)", label, counts[label]))
+	}
+	return strings.Join(entries, ", ")
 }

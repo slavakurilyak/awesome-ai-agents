@@ -8,6 +8,8 @@ on:
 permissions:
   contents: write
   checks: write
+  issues: read
+  pull-requests: read
 
 concurrency:
   group: github-traffic-main
@@ -26,8 +28,19 @@ jobs:
         with:
           go-version-file: go.mod
           cache: false
-      - run: go test ./cmd/update-github-traffic
+      - run: go test ./cmd/update-github-traffic ./cmd/triage
       - run: go build -o "$RUNNER_TEMP/traffic" ./cmd/update-github-traffic
+      - name: Reconcile activity against GitHub
+        id: activity
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate --slurp 'repos/slavakurilyak/awesome-ai-agents/issues?state=all&sort=created&direction=asc&per_page=100' > "$RUNNER_TEMP/issues.json"
+          go run ./cmd/triage activity < "$RUNNER_TEMP/issues.json"
+      - name: Retain the last verified report if activity collection failed
+        if: steps.activity.outcome == 'failure'
+        run: git restore -- analytics/ACTIVITY.md analytics/activity.json
       - name: Collect and verify traffic
         env:
           TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
@@ -36,7 +49,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -- analytics/history/ SPONSORS.md
+          git add -- analytics/history/ analytics/activity.json analytics/ACTIVITY.md SPONSORS.md
           git diff --cached --check
           if git diff --cached --quiet; then
             echo "Snapshot already current." >> "$GITHUB_STEP_SUMMARY"
@@ -44,7 +57,7 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Record GitHub traffic for $(date -u +%F)"
+          git commit -m "Record GitHub traffic and developer activity for $(date -u +%F)"
           # Pushes made with GITHUB_TOKEN do not trigger the push workflow.
           bash scripts/test-neuron.sh
           snapshot=$(git rev-parse HEAD)
@@ -56,3 +69,6 @@ jobs:
             -f head_sha="$snapshot" -f conclusion=success \
             -f details_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           git push origin HEAD:main
+      - name: Flag incomplete activity refresh
+        if: steps.activity.outcome == 'failure'
+        run: exit 1
