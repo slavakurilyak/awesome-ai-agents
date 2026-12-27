@@ -3,7 +3,8 @@ name: Neuron regression
 on:
   pull_request:
   push:
-    branches: [main, 'star-snapshot-*']
+    # Validate the exact commit from jj git push --change before it reaches main.
+    branches: [main, 'star-snapshot-*', 'push-*']
 
 permissions:
   contents: read

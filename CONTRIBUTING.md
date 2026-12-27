@@ -91,6 +91,39 @@ Every listing shows **Submitted by** and **Maintained by**. Where a role has not
 
 When a submission is integrated directly rather than merged through its PR, keep the original submission as `evidence_url` and use the full GitHub URL of the integration commit as `acceptance_url`.
 
+## Pushing to protected main
+
+Maintainers can publish a reviewed commit without a pull request. GitHub requires
+the Neuron regression check on the exact commit before it accepts a push to
+`main`. After `jj commit`, verify that `@-` is the intended commit and push it
+to a temporary branch using the default `push-*` bookmark name.
+
+```sh
+jj git fetch --remote origin
+jj log -r 'main@origin..@-' -T 'commit_id ++ " " ++ description.first_line() ++ "\n"'
+jj git push --remote origin --change @-
+```
+
+In [Actions](https://github.com/slavakurilyak/awesome-ai-agents/actions/workflows/neuron-regression.yml),
+open the run for that branch and verify the commit ID. Wait for
+`Missing repository refresh and health flag` to pass. Replace `COMMIT_ID` below
+with the tested commit ID. If the commit changes or the update would require
+a force push, rebase onto the latest `main@origin` and repeat the check.
+
+```sh
+jj git fetch --remote origin
+jj bookmark move main --to COMMIT_ID
+jj git push --remote origin --bookmark main
+```
+
+After confirming the push succeeded, replace `push-ID` with the temporary
+bookmark printed by the first push and remove it.
+
+```sh
+jj bookmark delete push-ID
+jj git push --remote origin --bookmark push-ID
+```
+
 ## Maintainer review
 
 For an individual submission, run `go run ./cmd/verify-forge-repositories --project "Project name"` and `go run ./cmd/validate-data --project "Project name"`; do not make live checks for unrelated catalog entries. Require a successful public-repository result on GitHub, GitLab.com, or Codeberg. No specific license is required. Check the repository's default-branch commit history and require at least one substantive, non-automated commit dated within the six months before review. Do not rely on the forge profile's `updated_at` timestamp, stars, or bot-only dependency/metadata changes. If the submission has no direct qualifying repository, the forge check fails, the repository is private or inaccessible, or the activity window is exceeded, it does not meet the contribution rules and may be closed. Then review project behavior, category fit, duplicates, and presentation. Run full-catalog live audits only when specifically requested, using `--all`.
