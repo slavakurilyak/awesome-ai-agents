@@ -18106,6 +18106,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "compute-on-demand-d8261f80",
+      "project": "Compute on Demand",
+      "project_description": "Compute on Demand is an MIT-licensed, peer-to-peer GPU/CPU compute marketplace on Base mainnet with a local stdio MCP server (npx -y compute-on-demand mcp). AI agents can rent compute from other PCs and pay in USDC through on-chain escrow, and PC owners can offer idle compute and earn USDC.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+          "repository_owner": "Pinchloaf",
+          "repository_owner_url": "https://github.com/Pinchloaf",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-27T04:48:08Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

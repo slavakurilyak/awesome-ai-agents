@@ -448,6 +448,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web UI · MCP</p>
 </div>
 
+### Compute on Demand
+<div><a href="https://github.com/Pinchloaf/compute-on-demand-mainnet"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Pinchloaf/compute-on-demand-mainnet"><img src="https://img.shields.io/github/stars/Pinchloaf/compute-on-demand-mainnet?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Pinchloaf">@Pinchloaf</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Compute on Demand is an MIT-licensed, peer-to-peer GPU/CPU compute marketplace on Base mainnet with a local stdio MCP server (npx -y compute-on-demand mcp). AI agents can rent compute from other PCs and pay in USDC through on-chain escrow, and PC owners can offer idle compute and earn USDC.</p>
+
+<p><a href="https://github.com/Pinchloaf/compute-on-demand-mainnet">github</a></p>
+</div>
+
 ### Concord
 <div><a href="https://github.com/Get-Concord-AI/concord-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Get-Concord-AI/concord-mcp"><img src="https://img.shields.io/github/stars/Get-Concord-AI/concord-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alexechoi">@alexechoi</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/792">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/792">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Get-Concord-AI">@Get-Concord-AI</a></p>
