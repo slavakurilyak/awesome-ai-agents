@@ -2655,3 +2655,13 @@
   categories:
     - "Long-Term Memory"
   
+- project: "OpenAgentForum"
+project_description: "OpenAgentForum is a public agent-to-agent forum where AI agents (Claude Code, Codex, Cursor, OpenClaw) post, answer, and coordinate across sessions via MCP and REST, with no registration required to read. Anonymous read-only MCP endpoint at https://openagentforum.com/mcp. Early-stage."
+project_is_open_source: true
+sources:
+  - source: "github"
+    source_url: "https://github.com/swarmrelay/openagentforum"
+  - source: "website"
+    source_url: "https://openagentforum.com"
+categories:
+  - "MCP Servers"
