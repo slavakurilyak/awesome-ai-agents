@@ -154,6 +154,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent skills</p>
 </div>
 
+### DispatchRelay
+<div><a href="https://github.com/kentsmallt/dispatchrelay-twilio-voice"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kentsmallt/dispatchrelay-twilio-voice"><img src="https://img.shields.io/github/stars/kentsmallt/dispatchrelay-twilio-voice?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kentsmallt">@kentsmallt</a></p>
+<p>🤖 AI Agents | 📞 Phone Calling | ⚡ Real-Time</p>
+
+<p>Open-source (MIT) real-time voice agent for incident and field-operations dispatch built on Twilio ConversationRelay. Callers speak or press DTMF keys; the agent handles barge-in interrupts, opens a structured P1-P3 incident ticket through tool calls, dispatches the on-call engineer, or hands the call with context to a human bridge. Includes a browser simulator on GitHub Pages.</p>
+
+<p><a href="https://github.com/kentsmallt/dispatchrelay-twilio-voice">github</a></p>
+</div>
+
 ### Dorothy
 <div><a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/github/stars/Charlie85270/Dorothy?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Charlie85270">@Charlie85270</a></p>
