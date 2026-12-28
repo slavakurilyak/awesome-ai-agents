@@ -18107,6 +18107,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "heliumdive-1c2f37d1",
+      "project": "HeliumDive",
+      "project_description": "HeliumDive is an MIT-licensed Windows PC agent that operates the desktop from text or voice requests. It tries a Windows UI Automation fast path (~0.15s) first, then an optional local Qwen3-VL model that acts only at 0.7+ confidence, and falls back to an AI brain (OpenCode or Gemini Helium) for uncertain or multi-step tasks. Send, delete, payment, consent and install actions go through confirmation dialogs.",
+      "has_public_repository": true,
+      "categories": [
+        "Operating System (OS)",
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/yhs0719yhs/heliumdive-app",
+          "repository_owner": "yhs0719yhs",
+          "repository_owner_url": "https://github.com/yhs0719yhs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-28T02:57:21Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

@@ -108,6 +108,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://www.helicone.ai/">website</a> | <a href="https://github.com/Helicone/helicone">github</a></p>
 </div>
 
+### HeliumDive
+<div><a href="https://github.com/yhs0719yhs/heliumdive-app"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yhs0719yhs/heliumdive-app"><img src="https://img.shields.io/github/stars/yhs0719yhs/heliumdive-app?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/yhs0719yhs">@yhs0719yhs</a></p>
+<p>🤖 AI Agents | 💻 Operating System (OS)</p>
+
+<p>HeliumDive is an MIT-licensed Windows PC agent that operates the desktop from text or voice requests. It tries a Windows UI Automation fast path (~0.15s) first, then an optional local Qwen3-VL model that acts only at 0.7+ confidence, and falls back to an AI brain (OpenCode or Gemini Helium) for uncertain or multi-step tasks. Send, delete, payment, consent and install actions go through confirmation dialogs.</p>
+
+<p><a href="https://github.com/yhs0719yhs/heliumdive-app">github</a></p>
+</div>
+
 ### Hercules
 <div><a href="https://github.com/test-zeus-ai/testzeus-hercules"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/test-zeus-ai/testzeus-hercules"><img src="https://img.shields.io/github/stars/test-zeus-ai/testzeus-hercules?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/generalrobin">@generalrobin</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1134">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/test-zeus-ai">@test-zeus-ai</a></p>
