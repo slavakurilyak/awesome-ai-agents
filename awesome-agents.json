@@ -18111,7 +18111,7 @@
     {
       "id": "emet-browser-dfb915f0",
       "project": "emet-browser",
-      "project_description": "emet-browser is an MIT-licensed local browser for AI agents. After each step it checks whether the action really happened, using the HTTP status of the requests the page sent, error and refusal messages, and covered controls, so silent failures such as a save rejected with HTTP 409 are reported as failures. It returns a compact page map of readable text and usable controls.",
+      "project_description": "emet-browser is an open-source local browser for AI agents. After each step it checks whether the action really happened, using the HTTP status of the requests the page sent, error and refusal messages, and covered controls, so silent failures such as a save rejected with HTTP 409 are reported as failures. It returns a compact page map of readable text and usable controls.",
       "has_public_repository": true,
       "categories": [
         "Web Browsing Frameworks"

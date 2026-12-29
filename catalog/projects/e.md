@@ -124,7 +124,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kobima6813">@kobima6813</a></p>
 <p>🌐 Web Browsing Frameworks</p>
 
-<p>emet-browser is an MIT-licensed local browser for AI agents. After each step it checks whether the action really happened, using the HTTP status of the requests the page sent, error and refusal messages, and covered controls, so silent failures such as a save rejected with HTTP 409 are reported as failures. It returns a compact page map of readable text and usable controls.</p>
+<p>emet-browser is an open-source local browser for AI agents. After each step it checks whether the action really happened, using the HTTP status of the requests the page sent, error and refusal messages, and covered controls, so silent failures such as a save rejected with HTTP 409 are reported as failures. It returns a compact page map of readable text and usable controls.</p>
 
 <p><a href="https://github.com/kobima6813/emet-browser">github</a></p>
 <p><strong>Interfaces:</strong> CLI</p>
