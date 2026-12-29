@@ -21,19 +21,19 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse projects by category. Project details include contribution credit and source links.
 
-- [🤖 AI Agents](categories/ai-agents.md) (298)
+- [🤖 AI Agents](categories/ai-agents.md) (299)
 - [🧠 Long-Term Memory](categories/long-term-memory.md) (46)
 - [⚙️ Development Frameworks](categories/development-frameworks.md) (137)
 - [🚫💻 No-Code Development Frameworks](categories/no-code-development-frameworks.md) (6)
 - [📊 Evaluation Frameworks](categories/evaluation-frameworks.md) (41)
 - [👁️ Observability Frameworks](categories/observability-frameworks.md) (25)
-- [📱 Mobile-Friendly Frameworks](categories/mobile-friendly-frameworks.md) (7)
+- [📱 Mobile-Friendly Frameworks](categories/mobile-friendly-frameworks.md) (8)
 - [📞 Phone Calling](categories/phone-calling.md) (7)
 - [💻 Local Inference](categories/local-inference.md) (14)
 - [⚡ Real-Time](categories/real-time.md) (7)
 - [📏 Standardization](categories/standardization.md) (24)
 - [₿ Bitcoin](categories/bitcoin.md) (1)
-- [💻 Operating System (OS)](categories/operating-system-os.md) (9)
+- [💻 Operating System (OS)](categories/operating-system-os.md) (10)
 - [🛡️ Safety Guardrails (Safeguarding)](categories/safety-guardrails-safeguarding.md) (64)
 - [🏗️ Structured Outputs](categories/structured-outputs.md) (6)
 - [🔀 Model Merges](categories/model-merges.md) (1)
@@ -45,7 +45,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [🔄 Flow Engineering (Platform Engineering)](categories/flow-engineering-platform-engineering.md) (36)
 - [💻 Terminal-Friendly](categories/terminal-friendly.md) (57)
 - [🤖 Assistants API](categories/assistants-api.md) (1)
-- [👤 Personal Assistants](categories/personal-assistants.md) (40)
+- [👤 Personal Assistants](categories/personal-assistants.md) (41)
 - [🔌 MCP Servers](categories/mcp-servers.md) (126)
 - [ Function Calling](categories/function-calling.md) (4)
 

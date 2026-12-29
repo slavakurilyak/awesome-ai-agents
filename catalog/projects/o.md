@@ -67,6 +67,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/Muvon/octomind">github</a></p>
 </div>
 
+### Odkan
+<div><a href="https://github.com/tuncma/Odkan"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/tuncma/Odkan"><img src="https://img.shields.io/github/stars/tuncma/Odkan?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/tuncma">@tuncma</a></p>
+<p>🤖 AI Agents | 📱 Mobile-Friendly Frameworks | 💻 Operating System (OS) | 👤 Personal Assistants</p>
+
+<p>Odkan is an open-source, on-device autonomous Android agent and OS operator built with Kotlin and Jetpack Compose. It uses Android Accessibility Service and optional Shizuku ADB-level tools to perceive UI trees and complete multi-step tasks across any app, with offline Vosk wake-word detection, Room SQLite memory, and automatic failover across LLM providers (Gemini, NVIDIA NIM, OpenAI, Anthropic, Groq, OpenRouter, Ollama).</p>
+
+<p><a href="https://github.com/tuncma/Odkan">github</a></p>
+<p><strong>Capabilities:</strong> Perceive Android UI trees via Accessibility Service and execute multi-step tap, scroll, type, and navigation actions without hardcoded coordinates · Automatically fail over and rotate API keys across LLM providers and profiles mid-session without losing task context · Support offline Vosk wake-word detection and bilingual voice/UI operation (Turkish and English) · Optional Shizuku integration for ADB-level system control and Room SQLite local long-term memory</p>
+<p><strong>Interfaces:</strong> Android App (Jetpack Compose) · Voice Assistant</p>
+</div>
+
 ### Off Grid AI Desktop
 <div><a href="https://github.com/off-grid-ai/OGAD"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/off-grid-ai/OGAD"><img src="https://img.shields.io/github/stars/off-grid-ai/OGAD?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/alichherawalla">@alichherawalla</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1085">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/off-grid-ai">@off-grid-ai</a></p>
