@@ -18108,6 +18108,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "project-alice-02c5777c",
+      "project": "Project ALICE",
+      "project_description": "Drop an AI agent into a world you composed. Open-source (MIT) simulation sandbox that runs AI agents inside a real Linux microVM paired with a host-side DNS/HTTP/TLS gateway serving a declarative YAML world of fictional sites, files, and simulated external events, with full session trace recording and a web viewer.",
+      "has_public_repository": true,
+      "categories": [
+        "Evaluation Frameworks",
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Perry2004/project-alice",
+          "repository_owner": "Perry2004",
+          "repository_owner_url": "https://github.com/Perry2004",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-29T10:15:16Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
