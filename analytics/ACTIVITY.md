@@ -1,37 +1,37 @@
 # Developer activity and AI adoption
 
-Through 2026-12-28 UTC · [Download data](activity.json) · [Audience report](../SPONSORS.md) · [Methodology](README.md#developer-activity)
+Through 2026-12-29 UTC · [Download data](activity.json) · [Audience report](../SPONSORS.md) · [Methodology](README.md#developer-activity)
 
-In the last 30 days, 474 distinct user accounts contributed. GitHub recorded 430 issues and 124 pull requests opened, and the catalog accepted 413 projects.
+In the last 30 days, 494 distinct user accounts contributed. GitHub recorded 445 issues and 104 pull requests opened, and the catalog accepted 137 projects.
 
 ## Participation
 
 | Metric | Last 30 days | All time |
 | --- | ---: | ---: |
-| Pull requests opened | 124 | 713 |
-| Pull requests merged | 78 | 296 |
-| Issues opened | 430 | 819 |
-| Issues closed | 431 | 539 |
-| Projects accepted | 413 | 480 |
-| Issues leading to accepted projects | 358 | 417 |
-| Distinct authors | 474 | 1137 |
-| First-time authors | 456 | n/a |
-| Returning authors | 18 | n/a |
-| Authors with multiple submissions | 41 | 113 |
-| Median time to merge | 235.8 h | 24 s |
+| Pull requests opened | 104 | 717 |
+| Pull requests merged | 13 | 296 |
+| Issues opened | 445 | 839 |
+| Issues closed | 151 | 540 |
+| Projects accepted | 137 | 480 |
+| Issues leading to accepted projects | 123 | 417 |
+| Distinct authors | 494 | 1160 |
+| First-time authors | 474 | n/a |
+| Returning authors | 20 | n/a |
+| Authors with multiple submissions | 41 | 114 |
+| Median time to merge | 26 s | 24 s |
 
 First-time authors made their first submission during the period. Returning authors had already submitted before it began. See monthly cohorts below.
 
 ## AI disclosure coverage
 
-Of 554 issues and PRs opened in the last 30 days, 285 had complete responses. These self-reports describe submission preparation. They cannot establish usage in the projects themselves or overall market share.
+Of 549 issues and PRs opened in the last 30 days, 304 had complete responses. These self-reports describe submission preparation. They cannot establish usage in the projects themselves or overall market share.
 
 | Response | Last 30 days | All time |
 | --- | ---: | ---: |
-| Complete, AI used | 282 | 282 |
+| Complete, AI used | 301 | 301 |
 | Complete, no AI used | 3 | 3 |
-| Incomplete or conflicting | 165 | 165 |
-| No recognized disclosure section | 104 | 1082 |
+| Incomplete or conflicting | 169 | 169 |
+| No recognized disclosure section | 76 | 1083 |
 
 ## Tools used to prepare submissions
 
@@ -41,34 +41,33 @@ Each complete AI-assisted response counts once per distinct label in each table.
 
 | Label | Last 30 days | All time |
 | --- | ---: | ---: |
-| Claude Code | 80 | 80 |
-| Antigravity | 77 | 77 |
-| Other | 34 | 34 |
-| Grok Bot | 33 | 33 |
-| Muse | 25 | 25 |
-| Codex | 8 | 8 |
+| Claude Code | 86 | 86 |
+| Antigravity | 82 | 82 |
+| Other | 38 | 38 |
+| Grok Bot | 34 | 34 |
+| Muse | 26 | 26 |
+| Codex | 9 | 9 |
 | DeepSeek Harness | 5 | 5 |
 | OpenCode | 5 | 5 |
 | T3 Code | 5 | 5 |
+| Orca | 4 | 4 |
 | GitHub Copilot | 3 | 3 |
-| Orca | 3 | 3 |
+| Hermes Agent | 3 | 3 |
 | ChatGPT | 2 | 2 |
 | Cursor | 2 | 2 |
-| Hermes Agent | 2 | 2 |
 | OpenClaw | 2 | 2 |
-| Gemini app | 1 | 1 |
 | Pi | 1 | 1 |
 
 ### Model families
 
 | Label | Last 30 days | All time |
 | --- | ---: | ---: |
-| Not shown | 104 | 104 |
-| Claude | 84 | 84 |
-| Gemini | 42 | 42 |
-| Muse | 26 | 26 |
-| Other | 14 | 14 |
-| GPT | 8 | 8 |
+| Not shown | 109 | 109 |
+| Claude | 89 | 89 |
+| Gemini | 48 | 48 |
+| Muse | 27 | 27 |
+| Other | 15 | 15 |
+| GPT | 9 | 9 |
 | DeepSeek | 7 | 7 |
 | Grok | 1 | 1 |
 | MAI | 1 | 1 |
@@ -77,26 +76,26 @@ Each complete AI-assisted response counts once per distinct label in each table.
 
 | Label | Last 30 days | All time |
 | --- | ---: | ---: |
-| Not shown | 104 | 104 |
+| Not shown | 109 | 109 |
 | Claude Opus 5.5 | 52 | 52 |
-| Muse Spark | 22 | 22 |
-| Claude Opus 5.6 | 20 | 20 |
-| Gemini 4 Neon | 14 | 14 |
-| Other | 14 | 14 |
-| Gemini (unspecified) | 13 | 13 |
+| Claude Opus 5.6 | 25 | 25 |
+| Muse Spark | 23 | 23 |
+| Gemini (unspecified) | 15 | 15 |
+| Gemini 4 Neon | 15 | 15 |
+| Other | 15 | 15 |
+| GPT-6 | 7 | 7 |
 | Claude Fable 5.2 | 6 | 6 |
-| GPT-6 | 6 | 6 |
 | Gemini Helium | 6 | 6 |
 | DeepSeek V4.1 Flash | 5 | 5 |
+| Gemini Neon | 5 | 5 |
 | Claude Sonnet 5.5 | 3 | 3 |
-| Gemini Neon | 3 | 3 |
+| Gemini Carbon | 3 | 3 |
 | Muse Wonder | 3 | 3 |
 | Claude (unspecified) | 2 | 2 |
 | Claude Fable 5.1 | 2 | 2 |
 | GPT-6.3 Astra | 2 | 2 |
 | Gemini 4 | 2 | 2 |
 | Gemini 4 Hydrogen | 2 | 2 |
-| Gemini Carbon | 2 | 2 |
 | Claude Opus 5 | 1 | 1 |
 | DeepSeek Flash | 1 | 1 |
 | DeepSeek V4 | 1 | 1 |
@@ -110,28 +109,28 @@ Each complete AI-assisted response counts once per distinct label in each table.
 
 | Label | Last 30 days | All time |
 | --- | ---: | ---: |
-| Antigravity / Not shown | 49 | 49 |
+| Antigravity / Not shown | 52 | 52 |
 | Claude Code / Claude Opus 5.5 | 47 | 47 |
-| Grok Bot / Not shown | 31 | 31 |
-| Muse / Muse Spark | 22 | 22 |
-| Other / Not shown | 20 | 20 |
-| Claude Code / Claude Opus 5.6 | 19 | 19 |
-| Antigravity / Gemini (unspecified) | 11 | 11 |
+| Grok Bot / Not shown | 32 | 32 |
+| Claude Code / Claude Opus 5.6 | 24 | 24 |
+| Muse / Muse Spark | 23 | 23 |
+| Other / Not shown | 22 | 22 |
+| Antigravity / Gemini (unspecified) | 12 | 12 |
 | Antigravity / Gemini 4 Neon | 6 | 6 |
+| Codex / GPT-6 | 6 | 6 |
 | Antigravity / Gemini Helium | 5 | 5 |
 | Claude Code / Claude Fable 5.2 | 5 | 5 |
-| Codex / GPT-6 | 5 | 5 |
-| Claude Code / Other | 4 | 4 |
+| Claude Code / Other | 5 | 5 |
 | DeepSeek Harness / Other | 4 | 4 |
+| Other / Gemini 4 Neon | 4 | 4 |
 | T3 Code / Gemini 4 Neon | 4 | 4 |
+| Antigravity / Gemini Neon | 3 | 3 |
 | Claude Code / Claude Sonnet 5.5 | 3 | 3 |
 | Muse / Muse Wonder | 3 | 3 |
 | OpenCode / DeepSeek V4.1 Flash | 3 | 3 |
-| Other / Gemini 4 Neon | 3 | 3 |
 | Other / Other | 3 | 3 |
 | Antigravity / Gemini 4 | 2 | 2 |
 | Antigravity / Gemini 4 Hydrogen | 2 | 2 |
-| Antigravity / Gemini Neon | 2 | 2 |
 | Claude Code / Claude (unspecified) | 2 | 2 |
 | Claude Code / Claude Fable 5.1 | 2 | 2 |
 | Codex / GPT-6.3 Astra | 2 | 2 |
@@ -147,15 +146,16 @@ Each complete AI-assisted response counts once per distinct label in each table.
 | Cursor / Grok 4.7 | 1 | 1 |
 | Cursor / Not shown | 1 | 1 |
 | DeepSeek Harness / Not shown | 1 | 1 |
-| Gemini app / Not shown | 1 | 1 |
 | GitHub Copilot / MAI Code 2.1 | 1 | 1 |
 | Hermes Agent / Claude Opus 5.5 | 1 | 1 |
+| Hermes Agent / Gemini (unspecified) | 1 | 1 |
 | Hermes Agent / Gemini 4 Neon | 1 | 1 |
 | OpenClaw / Claude Fable 5.2 | 1 | 1 |
 | OpenClaw / DeepSeek V4.1 Flash | 1 | 1 |
 | OpenCode / Muse Ember 1.1 Free | 1 | 1 |
 | OpenCode / Not shown | 1 | 1 |
 | Orca / Claude Opus 5.5 | 1 | 1 |
+| Orca / Gemini Carbon | 1 | 1 |
 | Orca / Gemini Helium | 1 | 1 |
 | Orca / Gemini Neon | 1 | 1 |
 | Other / Claude Opus 5 | 1 | 1 |
@@ -164,6 +164,7 @@ Each complete AI-assisted response counts once per distinct label in each table.
 | Other / DeepSeek V4.1 Flash | 1 | 1 |
 | Other / Gemini 4 Carbon | 1 | 1 |
 | Other / Gemini Carbon | 1 | 1 |
+| Other / Gemini Neon | 1 | 1 |
 | Pi / DeepSeek V4 | 1 | 1 |
 | T3 Code / Gemini Carbon | 1 | 1 |
 
@@ -173,7 +174,7 @@ Current month is partial. Months with no recorded events are omitted. [Monthly J
 
 | UTC | PRs | Merged | Issues | Closed | Projects | New authors | Returning | AI used | Complete |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12 | 99 | 13 | 410 | 150 | 137 | 436 | 19 | 282 | 285 |
+| 2026-12 | 103 | 13 | 430 | 151 | 137 | 459 | 19 | 301 | 304 |
 | 2026-11 | 47 | 65 | 154 | 282 | 276 | 154 | 11 | 0 | 0 |
 | 2026-10 | 42 | 4 | 164 | 23 | 18 | 185 | 6 | 0 | 0 |
 | 2026-09 | 234 | 213 | 34 | 79 | 49 | 54 | 3 | 0 | 0 |
