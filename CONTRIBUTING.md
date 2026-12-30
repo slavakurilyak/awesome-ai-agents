@@ -6,7 +6,7 @@ Thanks for helping people discover useful open-source AI agent projects. Project
 
 We ask for AI disclosure so the community can understand how submissions were prepared. Projects are evaluated by the same criteria regardless of whether AI helped prepare the submission.
 
-Select one answer when opening an issue or pull request. If you select **AI was used**, fill in the **harness** (the app or CLI you used) and the **model** (the name or ID shown for that session). Enter `model not shown` if the interface hid the model. The issue form has separate fields for the first pair. For PRs and additional pairs, repeat the two labeled lines for each combination. An optional `Use:` line can describe what that pair helped with.
+**New submissions require an answer.** When opening an issue or pull request, select whether you used AI to prepare it. Answer separately for each issue and PR, even if they cover the same project. If you select **AI was used**, fill in the **harness** (the app or CLI you used) and the **model** (the name or ID shown for that session). Enter `model not shown` if the interface hid the model. The issue form has separate fields for the first pair. For PRs and additional pairs, repeat the two labeled lines for each combination. An optional `Use:` line can describe what that pair helped with.
 
 ```text
 Harness: OpenCode CLI
@@ -19,7 +19,9 @@ Harness: Cursor
 Model: model not shown
 ```
 
-If you select **AI was not used**, leave the details blank. For freeform submissions, put the answer and any tool and model lines under an **AI disclosure** heading. If a submission's disclosure is missing, conflicting, or incomplete, the maintainer will ask the contributor to update the submission. The issue and its accepting pull request each disclose the tools used to prepare that specific contribution.
+If you select **AI was not used**, leave the details blank. For freeform submissions, put the answer and any tool and model lines under an **AI disclosure** heading. Only complete answers contribute to tool and model statistics. A missing answer leaves AI use unknown.
+
+**Retrospective disclosures are optional.** If you opened an issue or PR before December 31, 2026 (UTC), you do not need to update it, even if it is still open. Missing or partial disclosures will not hold up review. If you want to add or correct information, edit the original issue or PR description.
 
 ## Recommend a project
 
@@ -90,6 +92,39 @@ Every new listing needs a `submitted_by` record in `contributions.json` before m
 Every listing shows **Submitted by** and **Maintained by**. Where a role has not yet been established, the README says so explicitly; that does not mean the project has no submitter or maintainer. Founder/team relationships reported by the submitter are labeled self-reported. Maintainer credit needs an explicit claim in a public project source, such as a maintainer roster or direct maintainer statement; claims without independent evidence are labeled self-reported. Repository ownership is read from verified forge metadata when available and does not establish maintainer status. Keep project IDs unchanged when project names or repository owners change. Historical candidates come from `go run ./cmd/contributions backfill`; review them before editing `contributions.json`.
 
 When a submission is integrated directly rather than merged through its PR, keep the original submission as `evidence_url` and use the full GitHub URL of the integration commit as `acceptance_url`.
+
+## Pushing to protected main
+
+Maintainers can publish a reviewed commit without a pull request. GitHub requires
+the Neuron regression check on the exact commit before it accepts a push to
+`main`. After `jj commit`, verify that `@-` is the intended commit and push it
+to a temporary branch using the default `push-*` bookmark name.
+
+```sh
+jj git fetch --remote origin
+jj log -r 'main@origin..@-' -T 'commit_id ++ " " ++ description.first_line() ++ "\n"'
+jj git push --remote origin --change @-
+```
+
+In [Actions](https://github.com/slavakurilyak/awesome-ai-agents/actions/workflows/neuron-regression.yml),
+open the run for that branch and verify the commit ID. Wait for
+`Missing repository refresh and health flag` to pass. Replace `COMMIT_ID` below
+with the tested commit ID. If the commit changes or the update would require
+a force push, rebase onto the latest `main@origin` and repeat the check.
+
+```sh
+jj git fetch --remote origin
+jj bookmark move main --to COMMIT_ID
+jj git push --remote origin --bookmark main
+```
+
+After confirming the push succeeded, replace `push-ID` with the temporary
+bookmark printed by the first push and remove it.
+
+```sh
+jj bookmark delete push-ID
+jj git push --remote origin --bookmark push-ID
+```
 
 ## Maintainer review
 

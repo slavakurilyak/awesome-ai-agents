@@ -22,9 +22,10 @@ func TestFetchCapturesIssueAndPRDeclarationsAcrossPolls(t *testing.T) {
 	const repository = "example/catalog"
 	issue := map[string]any{
 		"number": 1, "state": "open", "updated_at": "2026-12-01T10:00:00Z",
-		"html_url": "https://github.com/example/catalog/issues/1",
-		"user":     map[string]any{"login": "submitter", "id": 11},
-		"body":     "### AI disclosure\nAI was used\n### AI disclosure details\nOpenCode | meta/muse-ember-1.1:free",
+		"created_at": "2026-11-29T10:00:00Z",
+		"html_url":   "https://github.com/example/catalog/issues/1",
+		"user":       map[string]any{"login": "submitter", "id": 11},
+		"body":       "### AI disclosure\nAI was used\n### AI disclosure details\nOpenCode | meta/muse-ember-1.1:free",
 	}
 	pr := map[string]any{
 		"number": 2, "state": "open", "updated_at": "2026-12-01T10:01:00Z",
@@ -72,12 +73,15 @@ func TestFetchCapturesIssueAndPRDeclarationsAcrossPolls(t *testing.T) {
 	if len(items) != 2 || items[0].Disclosure == nil || items[1].Disclosure == nil {
 		t.Fatalf("expected two assessed submissions, got %+v", items)
 	}
+	if items[0].CreatedAt != issue["created_at"] || items[0].UpdatedAt != issue["updated_at"] {
+		t.Fatal("review must distinguish original submission date from later edits")
+	}
 	if items[0].Disclosure.Status != disclosureComplete || len(items[0].Disclosure.Tools) != 1 ||
 		items[0].Disclosure.Tools[0].Model != "meta/muse-ember-1.1:free" {
 		t.Fatalf("issue model was lost: %+v", items[0].Disclosure)
 	}
-	if items[1].Kind != "pull_request" || items[1].Disclosure.Status != disclosurePending || len(items[1].Disclosure.FollowUp) == 0 {
-		t.Fatalf("missing PR follow-up: %+v", items[1])
+	if items[1].Kind != "pull_request" || items[1].Disclosure.Status != disclosureIncomplete || items[1].Disclosure.Reason == "" {
+		t.Fatalf("missing PR assessment: %+v", items[1])
 	}
 	first := readLedger()
 	poll()
