@@ -338,6 +338,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Python SDK · Node.js SDK · HTTP API · WebSocket</p>
 </div>
 
+### Project ALICE
+<div><a href="https://github.com/Perry2004/project-alice"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Perry2004/project-alice"><img src="https://img.shields.io/github/stars/Perry2004/project-alice?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Perry2004">@Perry2004</a></p>
+<p>📊 Evaluation Frameworks | 🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>Drop an AI agent into a world you composed. Open-source (MIT) simulation sandbox that runs AI agents inside a real Linux microVM paired with a host-side DNS/HTTP/TLS gateway serving a declarative YAML world of fictional sites, files, and simulated external events, with full session trace recording and a web viewer.</p>
+
+<p><a href="https://github.com/Perry2004/project-alice">github</a></p>
+</div>
+
 ### Project Telos
 <div><a href="https://github.com/HarperZ9/telos"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/HarperZ9/telos"><img src="https://img.shields.io/github/stars/HarperZ9/telos?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/HarperZ9">@HarperZ9</a></p>
