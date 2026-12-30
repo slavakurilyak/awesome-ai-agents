@@ -18108,6 +18108,39 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "odkan-711378ba",
+      "project": "Odkan",
+      "project_description": "Odkan is an open-source, on-device autonomous Android agent and OS operator built with Kotlin and Jetpack Compose. It uses Android Accessibility Service and optional Shizuku ADB-level tools to perceive UI trees and complete multi-step tasks across any app, with offline Vosk wake-word detection, Room SQLite memory, and automatic failover across LLM providers (Gemini, NVIDIA NIM, OpenAI, Anthropic, Groq, OpenRouter, Ollama).",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "Personal Assistants",
+        "Mobile-Friendly Frameworks",
+        "Operating System (OS)"
+      ],
+      "capabilities": [
+        "Perceive Android UI trees via Accessibility Service and execute multi-step tap, scroll, type, and navigation actions without hardcoded coordinates",
+        "Automatically fail over and rotate API keys across LLM providers and profiles mid-session without losing task context",
+        "Support offline Vosk wake-word detection and bilingual voice/UI operation (Turkish and English)",
+        "Optional Shizuku integration for ADB-level system control and Room SQLite local long-term memory"
+      ],
+      "interfaces": [
+        "Android App (Jetpack Compose)",
+        "Voice Assistant"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/tuncma/Odkan",
+          "repository_owner": "tuncma",
+          "repository_owner_url": "https://github.com/tuncma",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-29T09:58:30Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

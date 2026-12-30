@@ -19,19 +19,19 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
-- [🤖 AI Agents](catalog/categories/ai-agents.md) (298)
+- [🤖 AI Agents](catalog/categories/ai-agents.md) (299)
 - [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (46)
 - [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (137)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (6)
 - [📊 Evaluation Frameworks](catalog/categories/evaluation-frameworks.md) (41)
 - [👁️ Observability Frameworks](catalog/categories/observability-frameworks.md) (25)
-- [📱 Mobile-Friendly Frameworks](catalog/categories/mobile-friendly-frameworks.md) (7)
+- [📱 Mobile-Friendly Frameworks](catalog/categories/mobile-friendly-frameworks.md) (8)
 - [📞 Phone Calling](catalog/categories/phone-calling.md) (7)
 - [💻 Local Inference](catalog/categories/local-inference.md) (14)
 - [⚡ Real-Time](catalog/categories/real-time.md) (7)
 - [📏 Standardization](catalog/categories/standardization.md) (24)
 - [₿ Bitcoin](catalog/categories/bitcoin.md) (1)
-- [💻 Operating System (OS)](catalog/categories/operating-system-os.md) (9)
+- [💻 Operating System (OS)](catalog/categories/operating-system-os.md) (10)
 - [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (64)
 - [🏗️ Structured Outputs](catalog/categories/structured-outputs.md) (6)
 - [🔀 Model Merges](catalog/categories/model-merges.md) (1)
@@ -43,7 +43,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [🔄 Flow Engineering (Platform Engineering)](catalog/categories/flow-engineering-platform-engineering.md) (36)
 - [💻 Terminal-Friendly](catalog/categories/terminal-friendly.md) (57)
 - [🤖 Assistants API](catalog/categories/assistants-api.md) (1)
-- [👤 Personal Assistants](catalog/categories/personal-assistants.md) (40)
+- [👤 Personal Assistants](catalog/categories/personal-assistants.md) (41)
 - [🔌 MCP Servers](catalog/categories/mcp-servers.md) (126)
 - [ Function Calling](catalog/categories/function-calling.md) (4)
 
