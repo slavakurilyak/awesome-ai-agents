@@ -1,30 +1,41 @@
 package main
 
 import (
-	"fmt"
 	"regexp"
 	"slices"
 	"strings"
 )
 
 const (
-	disclosureComplete = "complete"
-	disclosurePending  = "needs_follow_up"
-	modelNotShown      = "model not shown"
+	disclosureComplete   = "complete"
+	disclosureMissing    = "missing"
+	disclosureIncomplete = "incomplete"
+	disclosureReview     = "needs_review"
+	modelNotShown        = "model not shown"
 )
 
 var (
 	disclosureHeading = regexp.MustCompile(`(?i)^(?:#{1,6}\s+)?(?:\*\*|__)?AI disclosure( harness| model| details| \(required\))?(?:\*\*|__)?\s*:?(?:\*\*|__)?(?:\s+(.*))?$`)
-	markdownHeading   = regexp.MustCompile(`^#{1,6}\s+`)
-	disclosureChoice  = regexp.MustCompile(`(?i)^(?:(?:[-*+]\s+)?\[([ x])\]\s+)?(AI was (?:not )?used)[.!]?$`)
+	markdownHeading   = regexp.MustCompile(`^#{1,6}\s+|^(?:\*\*|__)[^:*]+:?(?:\*\*|__)(?:\s|$)`)
 	disclosureBullet  = regexp.MustCompile(`^[-*+]\s+`)
+	disclosureChoice  = regexp.MustCompile(`(?i)^(?:\[([ x])\]\s+|dropdown:\s*)?AI was (not )?used(?:[.!]?|,? (?:to|for) [^.!?]*\b(?:submission|issue|pull request|PR)\b[^.!?]*[.!]?)$`)
+	assisted          = regexp.MustCompile(`(?i)^(?:yes[.!]?$|(?:yes\W+)?(?:an AI assistant was used\b|I used (?:an? )?AI\b|AI[- ]assisted (?:with|drafting|implementation))|used AI to prepare this contribution: yes\b)`)
+	submissionClaim   = regexp.MustCompile(`(?i)^(?:disclosure: [^.]*\. )?this (?:submission(?: text)?|pull request|pr) was (?:prepared|drafted|written) with AI assistance\b`)
+	agentClaim        = regexp.MustCompile(`(?i)^I(?:'m| am) .+, an AI agent\b.*\bthis (?:submission|PR) was prepared by me[.!]?$`)
+	explicitUse       = regexp.MustCompile(`(?i)^use:\s*(?:drafted|prepared|wrote|formatted) (?:this|the) (?:submission|issue|pull request|PR)\b`)
+	preparedWith      = regexp.MustCompile(`(?i)^prepared with ([^()|]+) \((model not shown)\)\.?$`)
+	inlineField       = regexp.MustCompile(`(?i)\.?\s+((?:harness|model|use|details):\s+)`)
+	formHeading       = regexp.MustCompile(`\s+(###\s+)`)
+	explicitNo        = regexp.MustCompile(`(?i)^(?:no AI was used|I did not use AI)(?: to prepare this (?:submission|issue|pull request|PR))?[.!]?$`)
+	negativeUsage     = regexp.MustCompile(`(?i)\b(?:no AI (?:was )?used|did not use AI|not (?:for |to prepare )?(?:this|the) (?:submission|issue|pull request|PR)|AI was not used)\b`)
+	modelInProse      = regexp.MustCompile(`(?i)^([^()|:]+) \(((?:Claude (?:Opus|Sonnet|Haiku)|GPT|Gemini)[- ]\d[\w. -]*)\) (?:drafted (?:this|the) (?:submission|PR)|was used to (?:draft|check|prepare))\b`)
 )
 
 type submissionDisclosure struct {
-	Status   string            `json:"status"`
-	AIUsed   *bool             `json:"ai_used,omitempty"`
-	Tools    []declaredToolUse `json:"tools,omitempty"`
-	FollowUp []string          `json:"follow_up,omitempty"`
+	Status string            `json:"status"`
+	AIUsed *bool             `json:"ai_used,omitempty"`
+	Tools  []declaredToolUse `json:"tools,omitempty"`
+	Reason string            `json:"reason,omitempty"`
 }
 
 type declaredToolUse struct {
@@ -33,78 +44,182 @@ type declaredToolUse struct {
 	Use   string `json:"use,omitempty"`
 }
 
-// assessSubmissionDisclosure reads the author's response in the issue or PR
-// body. Scanner and account signals cannot supply or complete a declaration.
+// Only the author's visible statement about this submission can establish
+// usage. Never derive it from a tool name, project description or account.
 func assessSubmissionDisclosure(body string) submissionDisclosure {
-	var section string
-	var choices []bool
+	var yes, no, ambiguous, prose bool
 	var rows []string
-	for _, line := range visibleMarkdownLines(body) {
-		if match := disclosureHeading.FindStringSubmatch(line); match != nil {
-			section = "choice"
-			if field := strings.TrimSpace(strings.ToLower(match[1])); field == "details" || field == "harness" || field == "model" {
-				section = field
-			}
-			line = strings.TrimSpace(match[2])
-		} else if markdownHeading.MatchString(line) {
-			section = ""
-		}
-		if section == "" || line == "" || strings.EqualFold(line, "_No response_") || legacyDisclosureInstructions(line) {
-			continue
-		}
-		if match := disclosureChoice.FindStringSubmatch(line); section == "choice" && match != nil {
-			if match[1] != " " {
-				choices = append(choices, strings.EqualFold(match[2], "AI was used"))
+	for _, line := range disclosureLines(body) {
+		text := line.text
+		if match := disclosureChoice.FindStringSubmatch(text); match != nil {
+			switch {
+			case match[1] == " ":
+				// Unselected template option.
+			case match[2] != "":
+				no = true
+			default:
+				yes = true
+				no = no || negativeUsage.MatchString(text)
 			}
 			continue
 		}
-		if section == "harness" || section == "model" {
-			line = section + ": " + line
+		if explicitNo.MatchString(text) {
+			no = true
+			continue
 		}
-		rows = append(rows, line)
+		if negativeUsage.MatchString(text) {
+			return submissionDisclosure{Status: disclosureReview, Reason: "Unclear or conflicting answer about AI use."}
+		}
+		if submissionClaim.MatchString(text) || agentClaim.MatchString(text) ||
+			(line.section == "choice" && assisted.MatchString(text)) {
+			yes = true
+			continue
+		}
+		if match := preparedWith.FindStringSubmatch(strings.ReplaceAll(text, "`", "")); match != nil {
+			yes = true
+			rows = append(rows, "Harness: "+match[1], "Model: "+match[2])
+			continue
+		}
+		if match := modelInProse.FindStringSubmatch(text); match != nil {
+			rows = append(rows, "Harness: "+match[1], "Model: "+match[2])
+			continue
+		}
+		if explicitUse.MatchString(text) {
+			yes = true
+		}
+		if strings.HasPrefix(strings.ToLower(text), "models:") || (isDisclosureField(text) && strings.Contains(text, "|")) {
+			ambiguous = true
+		}
+		// Form details often include plain prose before an optional Use
+		// line. Do not treat those sentences as extra tool rows.
+		if isDisclosureNote(text) {
+			prose = true
+			continue
+		}
+		rows = append(rows, text)
 	}
 
-	result := submissionDisclosure{Status: disclosurePending}
-	if len(choices) != 1 {
-		if len(choices) == 0 {
-			result.FollowUp = []string{"Select whether AI was used to prepare this submission."}
-		} else {
-			result.FollowUp = []string{"Select exactly one AI disclosure answer."}
-		}
-		return result
+	if no && (yes || len(rows) > 0 || prose) {
+		return submissionDisclosure{Status: disclosureReview, Reason: "Conflicting disclosure answers or details."}
 	}
-	result.AIUsed = &choices[0]
-	if !choices[0] {
-		if len(rows) > 0 {
-			result.FollowUp = []string{"Confirm the no-AI answer or update it and provide the tool and model details."}
-			return result
-		}
-		result.Status = disclosureComplete
-		return result
+	if no {
+		used := false
+		return submissionDisclosure{Status: disclosureComplete, AIUsed: &used}
 	}
-	if len(rows) == 0 {
-		result.FollowUp = []string{"List each tool and its model (or model not shown)."}
-		return result
+	if !yes {
+		if len(rows) == 0 && !prose {
+			return submissionDisclosure{Status: disclosureMissing}
+		}
+		return submissionDisclosure{Status: disclosureReview, Reason: "No clear answer about AI use in this submission."}
 	}
 
+	return assessToolRows(rows, ambiguous)
+}
+
+func assessToolRows(rows []string, ambiguous bool) submissionDisclosure {
+	used := true
 	var tools []declaredToolUse
-	for i := 0; i < len(rows); i++ {
-		lineNumber := i + 1
+	var incomplete bool
+	for i := 0; i < len(rows); {
 		tool, consumed, ok := readToolUse(rows[i:])
-		i += consumed - 1
+		i += consumed
 		if !ok {
-			result.FollowUp = append(result.FollowUp, fmt.Sprintf("Give disclosure detail line %d a Harness and matching Model (or model not shown).", lineNumber))
+			incomplete = true
 			continue
+		}
+		if ambiguousPair(tool) {
+			ambiguous = true
 		}
 		if !slices.Contains(tools, tool) {
 			tools = append(tools, tool)
 		}
 	}
-	if len(result.FollowUp) == 0 {
-		result.Status = disclosureComplete
-		result.Tools = tools
+	if ambiguous {
+		return submissionDisclosure{Status: disclosureReview, AIUsed: &used, Reason: "Unclear pairing of tools and models."}
 	}
-	return result
+	if incomplete || len(tools) == 0 {
+		return submissionDisclosure{Status: disclosureIncomplete, AIUsed: &used, Reason: "Missing tool or matching model."}
+	}
+	return submissionDisclosure{Status: disclosureComplete, AIUsed: &used, Tools: tools}
+}
+
+type disclosureLine struct {
+	section string
+	text    string
+}
+
+// Separate form fields, including answers pasted on the same line as a
+// heading. Ignore quoted examples, code and hidden instructions first.
+func disclosureLines(body string) []disclosureLine {
+	var lines []disclosureLine
+	var section string
+	for _, line := range visibleMarkdownLines(body) {
+		if strings.HasPrefix(line, "### ") {
+			line = formHeading.ReplaceAllString(line, "\n$1")
+		}
+		for _, part := range strings.Split(line, "\n") {
+			if match := disclosureHeading.FindStringSubmatch(part); match != nil {
+				section = strings.ToLower(strings.TrimSpace(match[1]))
+				if section == "" || section == "(required)" {
+					section = "choice"
+				}
+				part = match[2]
+			}
+			if part == "" || strings.EqualFold(part, "_No response_") || legacyDisclosureInstructions(part) {
+				continue
+			}
+			plain := strings.ReplaceAll(disclosureBullet.ReplaceAllString(part, ""), "**", "")
+			if section == "" && !agentClaim.MatchString(plain) && !submissionClaim.MatchString(plain) {
+				continue
+			}
+			if markdownHeading.MatchString(part) && !isDisclosureField(plain) &&
+				!disclosureChoice.MatchString(plain) && !assisted.MatchString(plain) {
+				section = ""
+				continue
+			}
+			if _, use := disclosureField(plain, "Use"); !use {
+				plain = inlineField.ReplaceAllString(plain, "\n$1")
+			}
+			for _, text := range strings.Split(plain, "\n") {
+				// An issue form field has one value. Accept labeled lines
+				// pasted into that field without adding a second label.
+				if section == "harness" || section == "model" {
+					if !isDisclosureField(text) {
+						text = section + ": " + text
+					}
+					section = "details"
+				}
+				lines = append(lines, disclosureLine{section: section, text: text})
+			}
+		}
+	}
+	return lines
+}
+
+func isDisclosureNote(line string) bool {
+	if isDisclosureField(line) || strings.Contains(line, "|") {
+		return false
+	}
+	return strings.HasPrefix(line, "https://") || strings.HasPrefix(line, "🤖 Generated with ") ||
+		(strings.Contains(line, " ") && strings.HasSuffix(strings.TrimRight(line, "*"), "."))
+}
+
+func isDisclosureField(line string) bool {
+	for _, label := range []string{"Harness", "Model", "Use"} {
+		if _, ok := disclosureField(line, label); ok {
+			return true
+		}
+	}
+	return false
+}
+
+func ambiguousPair(tool declaredToolUse) bool {
+	switch strings.ToLower(tool.Tool) {
+	case "ai assistant", "ai coding assistant", "coding assistant", "ai agent":
+		return true
+	}
+	return strings.Contains(tool.Model, " / ") || strings.Contains(tool.Model, ", ") ||
+		strings.Contains(tool.Tool, ", ") && !strings.Contains(tool.Tool, "(")
 }
 
 // readToolUse consumes one labeled pair or a legacy pipe-delimited row.
@@ -163,11 +278,11 @@ func validatedToolUse(harness, model, use string) (declaredToolUse, bool) {
 	clean := func(value string) string {
 		return strings.TrimSpace(strings.Trim(strings.TrimSpace(value), "`"))
 	}
-	harness, model = clean(harness), clean(model)
+	harness, model = clean(harness), strings.TrimSuffix(clean(model), ".")
 	if missingDetail(harness) || missingDetail(model) || strings.EqualFold(harness, modelNotShown) {
 		return declaredToolUse{}, false
 	}
-	if strings.EqualFold(model, modelNotShown) {
+	if strings.EqualFold(model, modelNotShown) || strings.HasPrefix(strings.ToLower(model), modelNotShown+" (") {
 		model = modelNotShown
 	}
 	return declaredToolUse{Tool: harness, Model: model, Use: clean(use)}, true
@@ -176,6 +291,7 @@ func validatedToolUse(harness, model, use string) (declaredToolUse, bool) {
 func legacyDisclosureInstructions(line string) bool {
 	switch line {
 	case "We ask for AI disclosure so the community can understand how submissions were prepared. Projects are evaluated by the same criteria regardless of whether AI helped prepare the submission.",
+		"We ask for AI disclosure so the community can understand how submissions were prepared. Projects are judged on their own merits.",
 		"Select exactly one option. If you used AI to prepare this pull request, list the tools and explain how you used them.":
 		return true
 	}

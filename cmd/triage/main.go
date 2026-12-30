@@ -26,6 +26,7 @@ type candidate struct {
 	Number     int                   `json:"number"`
 	Title      string                `json:"title"`
 	URL        string                `json:"url"`
+	CreatedAt  string                `json:"created_at"`
 	UpdatedAt  string                `json:"updated_at"`
 	Author     string                `json:"author"`
 	AuthorID   int64                 `json:"author_id"`
@@ -130,6 +131,7 @@ func fetchRepository(root, repository string, client *http.Client, output io.Wri
 			Number    int    `json:"number"`
 			Title     string `json:"title"`
 			HTMLURL   string `json:"html_url"`
+			CreatedAt string `json:"created_at"`
 			UpdatedAt string `json:"updated_at"`
 			State     string `json:"state"`
 			Body      string `json:"body"`
@@ -164,7 +166,8 @@ func fetchRepository(root, repository string, client *http.Client, output io.Wri
 			}
 			submission := candidate{
 				Kind: kind, Number: item.Number, Title: item.Title, URL: item.HTMLURL,
-				UpdatedAt: item.UpdatedAt, Author: item.User.Login, AuthorID: item.User.ID, Labels: labels, Body: item.Body,
+				CreatedAt: item.CreatedAt, UpdatedAt: item.UpdatedAt,
+				Author: item.User.Login, AuthorID: item.User.ID, Labels: labels, Body: item.Body,
 			}
 			assessment := assessSubmissionDisclosure(item.Body)
 			submission.Disclosure = &assessment

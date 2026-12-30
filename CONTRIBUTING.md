@@ -6,7 +6,7 @@ Thanks for helping people discover useful open-source AI agent projects. Project
 
 We ask for AI disclosure so the community can understand how submissions were prepared. Projects are evaluated by the same criteria regardless of whether AI helped prepare the submission.
 
-Select one answer when opening an issue or pull request. If you select **AI was used**, fill in the **harness** (the app or CLI you used) and the **model** (the name or ID shown for that session). Enter `model not shown` if the interface hid the model. The issue form has separate fields for the first pair. For PRs and additional pairs, repeat the two labeled lines for each combination. An optional `Use:` line can describe what that pair helped with.
+**New submissions require an answer.** When opening an issue or pull request, select whether you used AI to prepare it. Answer separately for each issue and PR, even if they cover the same project. If you select **AI was used**, fill in the **harness** (the app or CLI you used) and the **model** (the name or ID shown for that session). Enter `model not shown` if the interface hid the model. The issue form has separate fields for the first pair. For PRs and additional pairs, repeat the two labeled lines for each combination. An optional `Use:` line can describe what that pair helped with.
 
 ```text
 Harness: OpenCode CLI
@@ -19,7 +19,9 @@ Harness: Cursor
 Model: model not shown
 ```
 
-If you select **AI was not used**, leave the details blank. For freeform submissions, put the answer and any tool and model lines under an **AI disclosure** heading. If a submission's disclosure is missing, conflicting, or incomplete, the maintainer will ask the contributor to update the submission. The issue and its accepting pull request each disclose the tools used to prepare that specific contribution.
+If you select **AI was not used**, leave the details blank. For freeform submissions, put the answer and any tool and model lines under an **AI disclosure** heading. Only complete answers contribute to tool and model statistics. A missing answer leaves AI use unknown.
+
+**Retrospective disclosures are optional.** If you opened an issue or PR before December 31, 2026 (UTC), you do not need to update it, even if it is still open. Missing or partial disclosures will not hold up review. If you want to add or correct information, edit the original issue or PR description.
 
 ## Recommend a project
 

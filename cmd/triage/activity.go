@@ -45,6 +45,7 @@ type period struct {
 	Median         *float64       `json:"median_merge_hours"`
 	AI             int            `json:"ai_used"`
 	NoAI           int            `json:"no_ai"`
+	NeedsReview    int            `json:"needs_review"`
 	Incomplete     int            `json:"incomplete"`
 	Missing        int            `json:"missing"`
 	Harness        map[string]int `json:"harnesses"`
@@ -131,7 +132,7 @@ func (a *activityData) add(t ticket, first bool) {
 				}
 			}
 		}
-		p.countDisclosure(disclosure, t.Body)
+		p.countDisclosure(disclosure)
 	})
 	if t.PR == nil {
 		if t.Closed != nil {

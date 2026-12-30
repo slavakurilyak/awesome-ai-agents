@@ -67,7 +67,7 @@ Model: Claude Opus 5.5
 Harness: Cursor
 Model: model not shown`,
 		"## AI disclosure\nAI was used\nHarness: [link](https://example.com)\nModel: private-value"} {
-		p.countDisclosure(assessSubmissionDisclosure(body), body)
+		p.countDisclosure(assessSubmissionDisclosure(body))
 	}
 	got := [8]int{p.Incomplete, p.Missing, p.NoAI, p.AI, p.Pairs["Claude Code / Claude Opus 5.5"], p.Models["Not shown"], p.Families["Claude"], p.Harness["Claude Code"]}
 	if got != [8]int{1, 1, 1, 2, 1, 1, 1, 1} {
@@ -81,5 +81,21 @@ Model: model not shown`,
 		if strings.Contains(string(raw), value) {
 			t.Fatal("raw submission content published")
 		}
+	}
+}
+
+func TestDisclosureCoverageKeepsUncertainAnswersOutOfRankings(t *testing.T) {
+	p := newPeriod()
+	for _, body := range []string{
+		"No answer",
+		"## AI disclosure\nAI was used\nHarness: Editor",
+		"## AI disclosure\nAI was used\nAI was not used\nEditor | v2",
+		"## AI disclosure\nAI was not used",
+	} {
+		p.countDisclosure(assessSubmissionDisclosure(body))
+	}
+	if p.Missing != 1 || p.Incomplete != 1 || p.NeedsReview != 1 || p.NoAI != 1 || p.AI != 0 ||
+		len(p.Harness)+len(p.Models)+len(p.Families)+len(p.Pairs) != 0 {
+		t.Fatalf("incorrect disclosure coverage: %+v", p)
 	}
 }

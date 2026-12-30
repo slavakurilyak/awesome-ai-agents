@@ -10,11 +10,11 @@ import (
 
 func TestAssessSubmissionDisclosure(t *testing.T) {
 	tests := []struct {
-		name      string
-		body      string
-		choice    string
-		tools     []declaredToolUse
-		needsHelp bool
+		name   string
+		body   string
+		choice string
+		tools  []declaredToolUse
+		status string
 	}{
 		{
 			name: "issue dropdown and model for each tool",
@@ -55,48 +55,47 @@ func TestAssessSubmissionDisclosure(t *testing.T) {
 			choice: "not used",
 		},
 		{
-			name:      "legacy AI statement without model",
-			body:      "**AI disclosure:** Drafted with Claude Code",
-			needsHelp: true,
+			name:   "legacy AI statement without model",
+			body:   "**AI disclosure:** Drafted with Claude Code",
+			status: disclosureReview,
 		},
 		{
-			name:      "both boxes checked",
-			body:      "## AI disclosure (required)\n- [x] AI was used\n- [x] AI was not used\nCursor | model not shown",
-			needsHelp: true,
+			name:   "both boxes checked",
+			body:   "## AI disclosure (required)\n- [x] AI was used\n- [x] AI was not used\nCursor | model not shown",
+			status: disclosureReview,
 		},
 		{
-			name:      "one tool lacks a model",
-			body:      "### AI disclosure\nAI was used\n### AI disclosure details\nOpenCode | meta/muse-ember-1.1:free\nCursor",
-			choice:    "used",
-			needsHelp: true,
+			name:   "one tool lacks a model",
+			body:   "### AI disclosure\nAI was used\n### AI disclosure details\nOpenCode | meta/muse-ember-1.1:free\nCursor",
+			choice: "used",
+			status: disclosureIncomplete,
 		},
 		{
-			name:      "placeholder model",
-			body:      "## AI disclosure (required)\n- [x] AI was used\nCursor | <model>",
-			choice:    "used",
-			needsHelp: true,
+			name:   "placeholder model",
+			body:   "## AI disclosure (required)\n- [x] AI was used\nCursor | <model>",
+			choice: "used",
+			status: disclosureIncomplete,
 		},
 		{
-			name:      "no AI declaration contradicts detail",
-			body:      "## AI disclosure (required)\n- [x] AI was not used\nCursor | model not shown",
-			choice:    "not used",
-			needsHelp: true,
+			name:   "no AI declaration contradicts detail",
+			body:   "## AI disclosure (required)\n- [x] AI was not used\nCursor | model not shown",
+			status: disclosureReview,
 		},
 		{
 			name: "quotes and hidden text cannot supply declaration",
 			body: "<!--\n## AI disclosure\nAI was not used\n-->\n" +
 				"~~~md\n## AI disclosure\nAI was not used\n~~~\n> ## AI disclosure\n> AI was not used",
-			needsHelp: true,
+			status: disclosureMissing,
 		},
 	}
 	for _, test := range tests {
 		t.Run(test.name, func(t *testing.T) {
 			got := assessSubmissionDisclosure(test.body)
-			wantStatus := disclosureComplete
-			if test.needsHelp {
-				wantStatus = disclosurePending
+			wantStatus := test.status
+			if wantStatus == "" {
+				wantStatus = disclosureComplete
 			}
-			if got.Status != wantStatus || (len(got.FollowUp) > 0) != test.needsHelp || !reflect.DeepEqual(got.Tools, test.tools) {
+			if got.Status != wantStatus || (got.Reason != "") != (wantStatus == disclosureIncomplete || wantStatus == disclosureReview) || !reflect.DeepEqual(got.Tools, test.tools) {
 				t.Fatalf("unexpected assessment: %+v", got)
 			}
 			switch test.choice {
@@ -116,7 +115,7 @@ func TestAssessSubmissionDisclosure(t *testing.T) {
 func TestAssessmentRejectsPlaceholderPairs(t *testing.T) {
 	for _, row := range []string{"Tool | Model", "AI was used | declined", "declined | declined"} {
 		result := assessSubmissionDisclosure("## AI disclosure\nAI was used\n" + row)
-		if result.Status != disclosurePending || len(result.FollowUp) == 0 || len(result.Tools) > 0 {
+		if result.Status != disclosureIncomplete || result.Reason == "" || len(result.Tools) > 0 {
 			t.Fatalf("placeholder pair %q received attribution: %+v", row, result)
 		}
 	}
@@ -134,7 +133,7 @@ func TestPRTemplateInstructionsAreNotDisclosures(t *testing.T) {
 			if result.AIUsed == nil || *result.AIUsed != (answer == "AI was used") {
 				t.Fatalf("template choice did not parse: %+v", result)
 			}
-			if answer == "AI was used" && (result.Status != disclosurePending || len(result.Tools) > 0) {
+			if answer == "AI was used" && (result.Status != disclosureIncomplete || len(result.Tools) > 0) {
 				t.Fatalf("template examples counted as AI disclosure: %+v", result)
 			}
 			if answer == "AI was not used" && result.Status != disclosureComplete {
@@ -158,8 +157,69 @@ func TestSeparateHarnessAndModel(t *testing.T) {
 		}
 	}
 	for _, details := range []string{"Harness: Cursor", "Model: model not shown", "Harness: Cursor\nHarness: OpenCode\nModel: example", "### AI disclosure harness\n_No response_\n### AI disclosure model\nexample"} {
-		if got := assessSubmissionDisclosure(choice + details); got.Status != disclosurePending || len(got.Tools) != 0 {
+		if got := assessSubmissionDisclosure(choice + details); got.Status != disclosureIncomplete || len(got.Tools) != 0 {
 			t.Fatalf("unpaired values accepted: %+v", got)
 		}
+	}
+}
+
+func TestFreeformDisclosure(t *testing.T) {
+	for _, test := range []struct {
+		name, body, tool, model string
+	}{
+		{"form with optional explanation", "### AI disclosure\nAI was used\n### AI disclosure harness\nEditor\n### AI disclosure model\nv2\n### AI disclosure details\nI reviewed the draft.\nUse: formatted the listing", "Editor", "v2"},
+		{"inline bold labels", "**AI disclosure:** AI was used. **Harness:** Editor. **Model:** v2.\n**Other section**\nHarness: unrelated", "Editor", "v2"},
+		{"bulleted text", "## AI disclosure\n- AI was used to prepare this submission.\n- Harness: Editor\n- Model: v2", "Editor", "v2"},
+		{"flattened form", "### AI disclosure  AI was used  ### AI disclosure harness  Editor  ### AI disclosure model  v2  ### Suggested category  Tools", "Editor", "v2"},
+		{"one field with multiple labels", "### AI disclosure\nAI was used\n### AI disclosure harness\nHarness: Editor\nModel: v2", "Editor", "v2"},
+		{"repeated same answer", "AI disclosure: AI was used. Harness: Editor. Model: v2.\n### AI disclosure\nAI was used\nEditor | v2", "Editor", "v2"},
+		{"freeform answer", "## AI disclosure\nAI assisted with drafting this issue.\nHarness: Editor\nModel: v2", "Editor", "v2"},
+		{"explicit role", "**AI disclosure**\nHarness: Editor\nModel: v2\nUse: drafted this submission", "Editor", "v2"},
+		{"hidden model", "## AI disclosure\nPrepared with Editor (model not shown).", "Editor", modelNotShown},
+		{"model in sentence", "## AI disclosure\nAI was used\nEditor (GPT-6) drafted this submission.", "Editor", "GPT-6"},
+	} {
+		t.Run(test.name, func(t *testing.T) {
+			got := assessSubmissionDisclosure(test.body)
+			if got.Status != disclosureComplete || got.AIUsed == nil || !*got.AIUsed ||
+				len(got.Tools) != 1 || got.Tools[0].Tool != test.tool || got.Tools[0].Model != test.model {
+				t.Fatalf("unexpected assessment: %+v", got)
+			}
+		})
+	}
+}
+
+func TestDisclosureEvidenceBoundaries(t *testing.T) {
+	const yes = "## AI disclosure\nAI was used\n"
+	const pair = "Harness: Editor\nModel: v2"
+	for _, test := range []struct {
+		name, body, status string
+	}{
+		{"no answer", "## AI disclosure\n_No response_", disclosureMissing},
+		{"empty template", "## AI disclosure\n- [ ] AI was used\n- [ ] AI was not used", disclosureMissing},
+		{"project mentions", "Editor supports GPT-6.\nHarness: Editor\nModel: v2", disclosureMissing},
+		{"project only", "## AI disclosure\nAI was used for the project, not this submission.\n" + pair, disclosureReview},
+		{"missing model after prose", yes + pair + "\nI reviewed the draft.\nHarness: Another", disclosureIncomplete},
+		{"checked and unchecked", "## AI disclosure\n- [ ] AI was not used\n- [x] AI was used", disclosureIncomplete},
+		{"unconfirmed pair", "## AI disclosure\n" + pair, disclosureReview},
+		{"ambiguous models", yes + "Harness: Editor\nModel: Gemini / GPT", disclosureReview},
+		{"unspecified tool", yes + "Harness: AI coding assistant\nModel: model not shown", disclosureReview},
+		{"mixed statements", yes + pair + "\nI did not use AI to prepare this submission.", disclosureReview},
+		{"conflicting inline", "AI disclosure: AI was not used. AI was used.", disclosureReview},
+		{"unresolved extra tool", yes + pair + "\nHarness: another tool", disclosureIncomplete},
+		{"explicit use without details", "This submission was drafted with AI assistance.", disclosureIncomplete},
+		{"unavailable model is not unknown", yes + "Harness: Editor\nModel: unknown", disclosureIncomplete},
+		{"example only", yes + "~~~text\n" + pair + "\n~~~\n> Editor | v2\n<!-- Editor | v2 -->", disclosureIncomplete},
+		{"unrelated fields", yes + "## Project\n" + pair, disclosureIncomplete},
+		{"ambiguous inline row", yes + pair + "\nModel: model not shown | Harness: Editor", disclosureReview},
+	} {
+		t.Run(test.name, func(t *testing.T) {
+			got := assessSubmissionDisclosure(test.body)
+			if got.Status != test.status || len(got.Tools) > 0 || (got.AIUsed != nil && !*got.AIUsed) {
+				t.Fatalf("unexpected attribution: %+v", got)
+			}
+			if test.status == disclosureMissing && got.AIUsed != nil {
+				t.Fatal("inferred AI use from missing disclosure")
+			}
+		})
 	}
 }

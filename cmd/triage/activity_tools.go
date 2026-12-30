@@ -82,21 +82,24 @@ func modelLabel(raw string) (string, string) {
 	return "Other", "Other"
 }
 
-func (p *period) countDisclosure(d submissionDisclosure, body string) {
+func (p *period) countDisclosure(d submissionDisclosure) {
 	if p.Harness == nil {
 		panic("uninitialized harness counts")
 	}
 	if p.Pairs == nil {
 		panic("uninitialized pair counts")
 	}
-	if d.Status != disclosureComplete {
-		for _, line := range visibleMarkdownLines(body) {
-			if disclosureHeading.MatchString(line) {
-				p.Incomplete++
-				return
-			}
-		}
+	switch d.Status {
+	case disclosureMissing:
 		p.Missing++
+		return
+	case disclosureIncomplete:
+		p.Incomplete++
+		return
+	case disclosureComplete:
+		// Only complete declarations contribute to rankings.
+	default:
+		p.NeedsReview++
 		return
 	}
 	if !*d.AIUsed {
