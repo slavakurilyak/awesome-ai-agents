@@ -29,6 +29,10 @@ var (
 	explicitNo        = regexp.MustCompile(`(?i)^(?:no AI was used|I did not use AI)(?: to prepare this (?:submission|issue|pull request|PR))?[.!]?$`)
 	negativeUsage     = regexp.MustCompile(`(?i)\b(?:no AI (?:was )?used|did not use AI|not (?:for |to prepare )?(?:this|the) (?:submission|issue|pull request|PR)|AI was not used)\b`)
 	modelInProse      = regexp.MustCompile(`(?i)^([^()|:]+) \(((?:Claude (?:Opus|Sonnet|Haiku)|GPT|Gemini)[- ]\d[\w. -]*)\) (?:drafted (?:this|the) (?:submission|PR)|was used to (?:draft|check|prepare))\b`)
+	hiddenModelNote   = regexp.MustCompile(`(?i)^model:\s*model not shown\s*\|\s*harness:\s*([^|]+)$`)
+	scopedHarness     = regexp.MustCompile(`(?i)^harness:\s*(.+?)\s+\(use:\s*([^()]+)\)\.?$`)
+	scopedModel       = regexp.MustCompile(`(?i)\s+/\s+model:\s*`)
+	repositoryWork    = regexp.MustCompile(`(?i)^(?:ongoing )?(?:development|documentation|verification|testing|maintenance)(?:(?:,|,? and) (?:development|documentation|verification|testing|maintenance))* of (?:the |this )?(?:repository|project)\.?$`)
 )
 
 type submissionDisclosure struct {
@@ -87,7 +91,8 @@ func assessSubmissionDisclosure(body string) submissionDisclosure {
 		if explicitUse.MatchString(text) {
 			yes = true
 		}
-		if strings.HasPrefix(strings.ToLower(text), "models:") || (isDisclosureField(text) && strings.Contains(text, "|")) {
+		if strings.HasPrefix(strings.ToLower(text), "models:") ||
+			(isDisclosureField(text) && strings.Contains(text, "|") && !hiddenModelNote.MatchString(text)) {
 			ambiguous = true
 		}
 		// Form details often include plain prose before an optional Use
@@ -119,8 +124,23 @@ func assessSubmissionDisclosure(body string) submissionDisclosure {
 func assessToolRows(rows []string, ambiguous bool) submissionDisclosure {
 	used := true
 	var tools []declaredToolUse
-	var incomplete bool
+	var incomplete, unnamed bool
+	if scoped, ok := submissionTools(rows); ok {
+		rows = scoped
+	}
 	for i := 0; i < len(rows); {
+		if note := hiddenModelNote.FindStringSubmatch(rows[i]); note != nil {
+			// A correction can refine a product label, never erase a
+			// specific model ID or change a different harness.
+			if i == len(rows)-1 && len(tools) == 1 && strings.EqualFold(tools[0].Tool, strings.TrimSpace(note[1])) &&
+				strings.EqualFold(tools[0].Tool, tools[0].Model+" App") {
+				tools[0].Model = modelNotShown
+			} else {
+				ambiguous = true
+			}
+			i++
+			continue
+		}
 		tool, consumed, ok := readToolUse(rows[i:])
 		i += consumed
 		if !ok {
@@ -130,12 +150,19 @@ func assessToolRows(rows []string, ambiguous bool) submissionDisclosure {
 		if ambiguousPair(tool) {
 			ambiguous = true
 		}
+		switch strings.ToLower(tool.Tool) {
+		case "ai assistant", "ai coding assistant", "coding assistant", "ai agent":
+			unnamed = true
+		}
 		if !slices.Contains(tools, tool) {
 			tools = append(tools, tool)
 		}
 	}
 	if ambiguous {
 		return submissionDisclosure{Status: disclosureReview, AIUsed: &used, Reason: "Unclear pairing of tools and models."}
+	}
+	if unnamed {
+		return submissionDisclosure{Status: disclosureIncomplete, AIUsed: &used, Reason: "The AI tool was not named."}
 	}
 	if incomplete || len(tools) == 0 {
 		return submissionDisclosure{Status: disclosureIncomplete, AIUsed: &used, Reason: "Missing tool or matching model."}
@@ -177,7 +204,7 @@ func disclosureLines(body string) []disclosureLine {
 				section = ""
 				continue
 			}
-			if _, use := disclosureField(plain, "Use"); !use {
+			if _, use := disclosureField(plain, "Use"); !use && !hiddenModelNote.MatchString(plain) && !scopedHarness.MatchString(plain) {
 				plain = inlineField.ReplaceAllString(plain, "\n$1")
 			}
 			for _, text := range strings.Split(plain, "\n") {
@@ -214,12 +241,68 @@ func isDisclosureField(line string) bool {
 }
 
 func ambiguousPair(tool declaredToolUse) bool {
-	switch strings.ToLower(tool.Tool) {
-	case "ai assistant", "ai coding assistant", "coding assistant", "ai agent":
-		return true
-	}
 	return strings.Contains(tool.Model, " / ") || strings.Contains(tool.Model, ", ") ||
 		strings.Contains(tool.Tool, ", ") && !strings.Contains(tool.Tool, "(")
+}
+
+// A combined issue-form overview can cover both submission and project
+// work. Use the detailed rows only when every role is explicit. Never
+// match a list of tools to a list of models by position.
+func submissionTools(rows []string) ([]string, bool) {
+	if len(rows) == 0 || !scopedHarness.MatchString(rows[len(rows)-1]) {
+		return nil, false
+	}
+	var harnesses, models []string
+	if !scopedHarness.MatchString(rows[0]) {
+		tool, consumed, ok := readToolUse(rows)
+		if !ok || !ambiguousPair(tool) || tool.Use != "" {
+			return nil, false
+		}
+		group := strings.ToLower(tool.Tool)
+		if _, members, found := strings.Cut(group, " (with "); found {
+			group = strings.TrimSuffix(members, ")")
+		}
+		harnesses = disclosureList(group)
+		models = disclosureList(tool.Model)
+		rows = rows[consumed:]
+	}
+	var result []string
+	var assigned []string
+	for _, row := range rows {
+		match := scopedHarness.FindStringSubmatch(row)
+		if match == nil {
+			return nil, false
+		}
+		if repositoryWork.MatchString(match[2]) {
+			tools, _, _ := strings.Cut(strings.ToLower(match[1]), " coordinated via ")
+			assigned = append(assigned, disclosureList(tools)...)
+			continue
+		}
+		pair := scopedModel.Split(match[1], -1)
+		if len(pair) != 2 || !explicitUse.MatchString("Use: "+match[2]) {
+			return nil, false
+		}
+		if harnesses != nil && (!slices.Contains(harnesses, strings.ToLower(pair[0])) ||
+			!slices.Contains(models, strings.ToLower(pair[1]))) {
+			return nil, false
+		}
+		result = append(result, "Harness: "+pair[0], "Model: "+pair[1], "Use: "+match[2])
+		assigned = append(assigned, strings.ToLower(pair[0]))
+	}
+	for _, name := range harnesses {
+		if !slices.Contains(assigned, name) {
+			return nil, false
+		}
+	}
+	return result, len(result) > 0
+}
+
+func disclosureList(value string) []string {
+	names := strings.Split(strings.ReplaceAll(strings.ToLower(value), " and ", ", "), ",")
+	for i, name := range names {
+		names[i] = strings.TrimSpace(name)
+	}
+	return slices.DeleteFunc(names, func(name string) bool { return name == "" })
 }
 
 // readToolUse consumes one labeled pair or a legacy pipe-delimited row.

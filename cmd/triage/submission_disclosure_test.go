@@ -202,7 +202,7 @@ func TestDisclosureEvidenceBoundaries(t *testing.T) {
 		{"checked and unchecked", "## AI disclosure\n- [ ] AI was not used\n- [x] AI was used", disclosureIncomplete},
 		{"unconfirmed pair", "## AI disclosure\n" + pair, disclosureReview},
 		{"ambiguous models", yes + "Harness: Editor\nModel: Gemini / GPT", disclosureReview},
-		{"unspecified tool", yes + "Harness: AI coding assistant\nModel: model not shown", disclosureReview},
+		{"unspecified tool", yes + "Harness: AI coding assistant\nModel: model not shown", disclosureIncomplete},
 		{"mixed statements", yes + pair + "\nI did not use AI to prepare this submission.", disclosureReview},
 		{"conflicting inline", "AI disclosure: AI was not used. AI was used.", disclosureReview},
 		{"unresolved extra tool", yes + pair + "\nHarness: another tool", disclosureIncomplete},
@@ -221,5 +221,68 @@ func TestDisclosureEvidenceBoundaries(t *testing.T) {
 				t.Fatal("inferred AI use from missing disclosure")
 			}
 		})
+	}
+}
+
+func TestDisclosureClarifications(t *testing.T) {
+	const answer = "### AI disclosure\nAI was used\n"
+	const overview = "### AI disclosure harness\nWorkspace (with Editor, Builder, and Tester)\n" +
+		"### AI disclosure model\nAlpha, Beta, and Gamma\n### AI disclosure details\n"
+	const draft = "Harness: Editor / Model: Alpha (Use: drafted this submission from repository documentation)"
+	const project = "Harness: Builder and Tester (Use: ongoing development, documentation, and verification of the repository)"
+	const app = "Harness: Example App\nModel: Example\nUse: formatted the listing\n"
+	const correction = "Model: model not shown | Harness: Example App"
+	for _, test := range []struct {
+		name, details string
+		want          declaredToolUse
+	}{
+		{"product name clarified by author", app + correction,
+			declaredToolUse{"Example App", modelNotShown, "formatted the listing"}},
+		{"submission separated from project work", overview + draft + "\n" + project,
+			declaredToolUse{"Editor", "Alpha", "drafted this submission from repository documentation"}},
+		{"scoped pair alone", draft,
+			declaredToolUse{"Editor", "Alpha", "drafted this submission from repository documentation"}},
+	} {
+		t.Run(test.name, func(t *testing.T) {
+			got := assessSubmissionDisclosure(answer + test.details)
+			if got.Status != disclosureComplete || got.AIUsed == nil || !*got.AIUsed ||
+				len(got.Tools) != 1 || got.Tools[0] != test.want || got.Reason != "" {
+				t.Fatalf("unexpected attribution: %+v", got)
+			}
+		})
+	}
+
+	for _, test := range []struct {
+		name, body string
+	}{
+		{"unspecified use", "## AI disclosure\nModel: Example | Harness: Example App"},
+		{"different app", answer + app + "Model: model not shown | Harness: Other App"},
+		{"specific model", answer + "Harness: Example App\nModel: Example 2.0\n" + correction},
+		{"conflicting choice", answer + app + correction + "\nAI was not used"},
+		{"unassigned roles", answer + overview + draft},
+		{"unassigned extra harness", answer + overview + draft + "\nHarness: Builder (Use: testing of the repository)"},
+		{"partial tool name", answer + overview + strings.Replace(draft, "Editor", "Edit", 1) + "\n" + project},
+		{"mixed project and submission use", answer + overview + draft + "\nHarness: Builder (Use: testing and submission formatting)"},
+		{"model outside overview", answer + overview + strings.Replace(draft, "Alpha", "Delta", 1) + "\n" + project},
+		{"parallel lists", answer + "Harness: Editor + Builder\nModel: Alpha / Beta"},
+		{"one model for two tools", answer + "Harness: Editor, Builder\nModel: Alpha"},
+		{"multiple unpaired models", answer + "Harness: Editor\nModels: Alpha, Beta"},
+	} {
+		t.Run(test.name, func(t *testing.T) {
+			got := assessSubmissionDisclosure(test.body)
+			if got.Status != disclosureReview || len(got.Tools) > 0 {
+				t.Fatalf("ambiguous response received attribution: %+v", got)
+			}
+		})
+	}
+}
+
+func TestUnnamedAssistantIsIncomplete(t *testing.T) {
+	for _, note := range []string{"Prepared with an AI coding assistant.", "Use: drafting the submission and README"} {
+		got := assessSubmissionDisclosure("### AI disclosure\nAI was used\n### AI disclosure harness\nAI coding assistant\n" +
+			"### AI disclosure model\nmodel not shown\n### AI disclosure details\n" + note)
+		if got.Status != disclosureIncomplete || got.AIUsed == nil || !*got.AIUsed || len(got.Tools) != 0 || got.Reason == "" {
+			t.Fatalf("expected reported use without attribution: %+v", got)
+		}
 	}
 }

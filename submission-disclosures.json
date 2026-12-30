@@ -3916,9 +3916,15 @@
       "author": "joenayer",
       "author_id": 132517651,
       "ai_disclosure": {
-        "status": "needs_review",
+        "status": "complete",
         "ai_used": true,
-        "reason": "Unclear pairing of tools and models."
+        "tools": [
+          {
+            "tool": "Gemini App",
+            "model": "model not shown",
+            "use": "Formatted the JSON entry and drafted the pull request description."
+          }
+        ]
       }
     },
     "slavakurilyak/awesome-ai-agents#1344": {
@@ -7757,9 +7763,9 @@
       "author": "0marwalied",
       "author_id": 96862135,
       "ai_disclosure": {
-        "status": "needs_review",
+        "status": "incomplete",
         "ai_used": true,
-        "reason": "Unclear pairing of tools and models."
+        "reason": "The AI tool was not named."
       }
     },
     "slavakurilyak/awesome-ai-agents#1538": {
@@ -8240,9 +8246,9 @@
       "author": "qkrgusdn1",
       "author_id": 163072109,
       "ai_disclosure": {
-        "status": "needs_review",
+        "status": "incomplete",
         "ai_used": true,
-        "reason": "Unclear pairing of tools and models."
+        "reason": "The AI tool was not named."
       }
     },
     "slavakurilyak/awesome-ai-agents#1563": {
@@ -9623,9 +9629,15 @@
       "author": "Loudsi",
       "author_id": 9286507,
       "ai_disclosure": {
-        "status": "needs_review",
+        "status": "complete",
         "ai_used": true,
-        "reason": "Unclear pairing of tools and models."
+        "tools": [
+          {
+            "tool": "Antigravity CLI",
+            "model": "Gemini",
+            "use": "drafted this submission from repository documentation"
+          }
+        ]
       }
     },
     "slavakurilyak/awesome-ai-agents#1635": {
