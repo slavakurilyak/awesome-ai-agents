@@ -107,6 +107,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/benocodes/zooid">github</a></p>
 </div>
 
+### ZZ Geo
+<div><a href="https://github.com/honestTai/geo-console"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/honestTai/geo-console"><img src="https://img.shields.io/github/stars/honestTai/geo-console?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/honestTai">@honestTai</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>Zero-key, MCP-first open-source GEO evidence workspace and multi-agent platform with 46 stdio MCP tools for browser-agent AI search sampling across 9 web platforms, immutable verbatim citation ledgers, deterministic V2 visibility metrics, site crawlability audits, Obsidian-style knowledge vault, and human-approved remediation and report drafts.</p>
+
+<p><a href="https://github.com/honestTai/geo-console">github</a></p>
+</div>
+
 ## 🙋‍♂️ Hire Me
 
 Do you want to develop a custom agentic AI solution or looking launch your own AI agent?

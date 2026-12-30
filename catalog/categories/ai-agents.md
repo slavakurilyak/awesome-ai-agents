@@ -314,6 +314,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [XMACNA Funcionario Digital AgentGet Pack](../projects/x.md#xmacna-funcionario-digital-agentget-pack) — An installable AgentGet knowledge pack and Claude Code agent for designing AI sales workflows, including WhatsApp lead qualification, CRM hygiene, and supervised business automation.
 - [YouTube Skills for AI Agents](../projects/y.md#youtube-skills-for-ai-agents) — A collection of agent skills for retrieving YouTube transcripts, searching videos, browsing channels, and extracting playlists through TranscriptAPI.
 - [Zaru](../projects/z.md#zaru) — Zaru is a pre-alpha open-source Rust terminal harness for LLM agents that runs the tools a model asks for under a permission model and records every step in a transcript.
+- [ZZ Geo](../projects/z.md#zz-geo) — Zero-key, MCP-first open-source GEO evidence workspace and multi-agent platform with 46 stdio MCP tools for browser-agent AI search sampling across 9 web platforms, immutable verbatim citation ledgers, deterministic V2 visibility metrics, site crawlability audits, Obsidian-style knowledge vault, and human-approved remediation and report drafts.
 
 ## 🙋‍♂️ Hire Me
 
