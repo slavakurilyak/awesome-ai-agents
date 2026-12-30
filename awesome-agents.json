@@ -1825,32 +1825,6 @@
       ]
     },
     {
-      "id": "guardrails-f52d8665",
-      "project": "Guardrails",
-      "project_description": "Guardrails is a Python framework for building reliable AI applications, offering Input/Output Guards to detect and mitigate risks, along with structured data generation from large language models (LLMs)",
-      "has_public_repository": true,
-      "categories": [
-        "Safety Guardrails (Safeguarding)"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/guardrails-ai/guardrails",
-          "repository_owner": "guardrails-ai",
-          "repository_owner_url": "https://github.com/guardrails-ai",
-          "stars": 7728,
-          "stars_last_updated": "2026-12-30T11:52:57.495196123Z",
-          "repository_checked_at": "2026-12-30T11:52:57.495196123Z",
-          "repository_status": "archived"
-        },
-        {
-          "source": "twitter",
-          "source_url": "https://twitter.com/guardrails_ai",
-          "stars_last_updated": null
-        }
-      ]
-    },
-    {
       "id": "nemo-guardrails-46f9fdb1",
       "project": "NeMo Guardrails",
       "project_description": "NeMo Guardrails is an open-source toolkit facilitating the integration of programmable guardrails, essential for steering and safeguarding AI agents' conversational outputs, into large language model-based applications",
@@ -2246,7 +2220,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/VedankPurohit/LiveRecall",
+          "source_url": "https://github.com/ThisisVedank/LiveRecall",
           "repository_owner": "ThisisVedank",
           "repository_owner_url": "https://github.com/ThisisVedank",
           "stars": 167,
@@ -2488,7 +2462,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/vostride/agent-qa",
+          "source_url": "https://github.com/vostride/vostride",
           "repository_owner": "vostride",
           "repository_owner_url": "https://github.com/vostride",
           "stars": 848,
@@ -7557,7 +7531,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/yanauto/broco",
+          "source_url": "https://github.com/IanStanwell/broco",
           "repository_owner": "IanStanwell",
           "repository_owner_url": "https://github.com/IanStanwell",
           "stars": 65,
@@ -8644,7 +8618,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/nirholas/three.ws",
+          "source_url": "https://github.com/threews/three.ws",
           "repository_owner": "threews",
           "repository_owner_url": "https://github.com/threews",
           "stars": 315,
@@ -10401,31 +10375,6 @@
       ]
     },
     {
-      "id": "teambot-270719c3",
-      "project": "TeamBot",
-      "project_description": "A desktop workspace for running teams of AI agents on a user’s computer, with shared task coordination.",
-      "has_public_repository": true,
-      "categories": [
-        "AI Agents"
-      ],
-      "interfaces": [
-        "Desktop app"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/milronski-cmd/teambot",
-          "repository_owner": "milronski-cmd",
-          "repository_owner_url": "https://github.com/milronski-cmd",
-          "stars": 1,
-          "stars_last_updated": "2026-12-27T11:11:08.362333383Z",
-          "repository_checked_at": "2026-12-30T11:53:51.856389547Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
-        }
-      ]
-    },
-    {
       "id": "archon-os-e320427a",
       "project": "Archon OS",
       "project_description": "A self-hosted workspace for coordinating specialist agents, routing work, and tracking decisions in a shared task board.",
@@ -11976,32 +11925,6 @@
           "stars_last_updated": "2026-12-30T11:53:26.67434264Z",
           "repository_checked_at": "2026-12-30T11:53:26.67434264Z",
           "repository_status": "active"
-        }
-      ]
-    },
-    {
-      "id": "creance-c3a3ec92",
-      "project": "Creance",
-      "project_description": "A React component library for inspecting agent runs, reviewing changes, and responding to approval requests.",
-      "has_public_repository": true,
-      "categories": [
-        "Safety Guardrails (Safeguarding)",
-        "UI Development"
-      ],
-      "interfaces": [
-        "React library"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/amitshrivastavaa/creance",
-          "repository_owner": "amitshrivastavaa",
-          "repository_owner_url": "https://github.com/amitshrivastavaa",
-          "stars": 2,
-          "stars_last_updated": "2026-12-25T11:30:35.762893648Z",
-          "repository_checked_at": "2026-12-30T11:51:47.275066436Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
         }
       ]
     },
@@ -15939,7 +15862,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/ichikuruma22-star/agent-hub",
+          "source_url": "https://github.com/utazora/utazora",
           "repository_owner": "utazora",
           "repository_owner_url": "https://github.com/utazora",
           "stars": 253,
@@ -16120,28 +16043,6 @@
       ]
     },
     {
-      "id": "agentworks-c34f6efb",
-      "project": "AgentWorks",
-      "project_description": "Open-source workspace where people run their coding agents side by side on one project. Claude Code, Codex, Cursor CLI, Antigravity, Pi and Muse each run in their own chat tab with their own model. The project's files, memory, skills, tools and browser are shared. Agents can hand work to each other. Teammates' agents can share a project through an AgentWorks server.",
-      "has_public_repository": true,
-      "categories": [
-        "AI Agents"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/manishiitg/agentworks",
-          "repository_owner": "manishiitg",
-          "repository_owner_url": "https://github.com/manishiitg",
-          "stars": 1,
-          "stars_last_updated": "2026-12-24T09:10:23.174255254Z",
-          "repository_checked_at": "2026-12-30T11:53:42.562868347Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
-        }
-      ]
-    },
-    {
       "id": "hermes-super-agent-4856905d",
       "project": "Hermes Super Agent",
       "project_description": "Hermes Super Agent is an MIT-licensed governance and orchestration plugin for Hermes Agent. It keeps the main chat assistant responsive while background workers execute by enforcing structured subagent briefings, turn-budget gating that excludes human-in-the-loop waiting time, repeat-loop detection on worker outputs, and a local SQLite task ledger.",
@@ -16309,28 +16210,6 @@
           "stars_last_updated": "2026-12-30T11:55:36.209737556Z",
           "repository_checked_at": "2026-12-30T11:55:36.209737556Z",
           "repository_status": "active"
-        }
-      ]
-    },
-    {
-      "id": "zaowu-fef0a2e4",
-      "project": "ZaoWu",
-      "project_description": "Desktop multi-agent studio for image and video creation, with plain-text workflow files and human review loops.",
-      "has_public_repository": true,
-      "categories": [
-        "AI Agents"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "source_url": "https://github.com/wqe1212/zaowu",
-          "repository_owner": "wqe1212",
-          "repository_owner_url": "https://github.com/wqe1212",
-          "stars": 3,
-          "stars_last_updated": "2026-12-26T11:01:59.182215338Z",
-          "repository_checked_at": "2026-12-30T11:55:34.487144441Z",
-          "repository_status": "not_found",
-          "repository_status_detail": "GitHub returned 404; repository may be deleted, private, or renamed."
         }
       ]
     },
@@ -17036,7 +16915,7 @@
       "sources": [
         {
           "source": "github",
-          "source_url": "https://github.com/katonic-dev/katonic-simulated-companies",
+          "source_url": "https://github.com/katonic-dev/sicaya",
           "repository_owner": "katonic-dev",
           "repository_owner_url": "https://github.com/katonic-dev",
           "stars": 2,

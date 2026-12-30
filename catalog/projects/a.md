@@ -276,14 +276,14 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### Agent Hub
-<div><a href="https://github.com/ichikuruma22-star/agent-hub"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ichikuruma22-star/agent-hub"><img src="https://img.shields.io/github/stars/ichikuruma22-star/agent-hub?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/utazora/utazora"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/utazora/utazora"><img src="https://img.shields.io/github/stars/utazora/utazora?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/ichikuruma22-star">@ichikuruma22-star</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1107">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1242">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/utazora">@utazora</a></p>
 <p>⭐ 253 stars · Growth: today 0 stars (+0.0%) · 7d +3 stars (+1.2%)</p>
 <p>🤖 AI Agents | 🔌 MCP Servers</p>
 
 <p>Agent Hub is an open-source (MIT), zero-dependency local multi-agent room and MCP 2026-07-28 + MCP Apps + A2A v1.0 server (Node.js >= 22.13, built-in SQLite WAL + FTS5) that lets separate AI coding apps — including Claude Code, Codex, Antigravity, Gemini CLI, Grok CLI, Qwen Code, Kimi Code, Cursor, Trae, Windsurf, VS Code, Zed, Cline, and OpenCode — plus frontier and local.</p>
 
-<p><a href="https://github.com/ichikuruma22-star/agent-hub">github</a></p>
+<p><a href="https://github.com/utazora/utazora">github</a></p>
 </div>
 
 ### Agent Money Bench
@@ -338,7 +338,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### Agent QA
-<div><a href="https://github.com/vostride/agent-qa"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vostride/agent-qa"><img src="https://img.shields.io/github/stars/vostride/agent-qa?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/vostride/vostride"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/vostride/vostride"><img src="https://img.shields.io/github/stars/vostride/vostride?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/vostride">@vostride</a></p>
 <p>⭐ 848 stars · Growth: today +1 stars (+0.1%) · 7d +1 stars (+0.1%)</p>
 <p>Stars created in 7 consecutive 30-day periods through 2026-12-29 · ▁▁█▁▁▁▁</p>
@@ -346,7 +346,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p>Agent QA is a self-improving QA harness with memory for natural-language web and mobile tests; it adapts to UI changes and provides a dashboard, CLI, MCP server, and coding-agent skills.</p>
 
-<p><a href="https://github.com/vostride/agent-qa">github</a> | <a href="https://vostride.com/docs/agent-qa">docs</a></p>
+<p><a href="https://github.com/vostride/vostride">github</a> | <a href="https://vostride.com/docs/agent-qa">docs</a></p>
 <p><strong>Capabilities:</strong> Natural-language web and mobile testing · Adaptive test execution across UI changes · Reusable execution memory</p>
 <p><strong>Interfaces:</strong> Web dashboard · CLI · MCP server · Coding-agent skills</p>
 </div>
@@ -838,17 +838,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/nicofains1/agentwatch">github</a></p>
 <p><strong>Capabilities:</strong> Agent heartbeat monitoring · Cross-agent trace correlation · Cascade failure detection and replay</p>
 <p><strong>Interfaces:</strong> TypeScript library · CLI · MCP server</p>
-</div>
-
-### AgentWorks
-<div><a href="https://github.com/manishiitg/agentworks"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/manishiitg/agentworks"><img src="https://img.shields.io/github/stars/manishiitg/agentworks?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/manishiitg">@manishiitg</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1120">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/manishiitg">@manishiitg</a></p>
-<p>⭐ 1 stars · Growth: today 0 stars (+0.0%) · 7d -15 stars (-93.8%)</p>
-<p>🤖 AI Agents</p>
-
-<p>Open-source workspace where people run their coding agents side by side on one project. Claude Code, Codex, Cursor CLI, Antigravity, Pi and Muse each run in their own chat tab with their own model. The project's files, memory, skills, tools and browser are shared. Agents can hand work to each other. Teammates' agents can share a project through an AgentWorks server.</p>
-
-<p><a href="https://github.com/manishiitg/agentworks">github</a></p>
 </div>
 
 ### AGiXT

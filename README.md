@@ -19,7 +19,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
-- [🤖 AI Agents](catalog/categories/ai-agents.md) (298)
+- [🤖 AI Agents](catalog/categories/ai-agents.md) (295)
 - [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (46)
 - [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (137)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (6)
@@ -32,11 +32,11 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [📏 Standardization](catalog/categories/standardization.md) (24)
 - [₿ Bitcoin](catalog/categories/bitcoin.md) (1)
 - [💻 Operating System (OS)](catalog/categories/operating-system-os.md) (9)
-- [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (64)
+- [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (62)
 - [🏗️ Structured Outputs](catalog/categories/structured-outputs.md) (6)
 - [🔀 Model Merges](catalog/categories/model-merges.md) (1)
 - [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (37)
-- [🖥️ UI Development](catalog/categories/ui-development.md) (14)
+- [🖥️ UI Development](catalog/categories/ui-development.md) (13)
 - [✍️ Prompt Engineering](catalog/categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](catalog/categories/llm-friendly-languages.md) (1)
 - [🌐 Web Browsing Frameworks](catalog/categories/web-browsing-frameworks.md) (21)
@@ -71,7 +71,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### Trending Yesterday
 
-<p><em>Measured for 246 of 247 eligible repositories through 2026-12-29.</em></p>
+<p><em>Measured for 246 of 246 eligible repositories through 2026-12-29.</em></p>
 <ol>
 <li><a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><strong>100x Engineer Skill</strong></a> · 747 stars created<br>i maintain this one, submitting it myself. it is a skill suite for coding agents (Claude Code, Codex, Cursor and Grok), not an agent on its own, want to be upfront about that. what it gives the agent is a working method: plan before writing code, keep changes small, and before it claims something is done it has to run the smallest real check that could prove the claim wrong.</li>
 <li><a href="https://github.com/yungSNAT/reformed-agent"><strong>Reformed Agent</strong></a> · 529 stars created<br>Reformed Agent is a Rust port of Hermes Agent: an autonomous agent you run from the command line, with a terminal UI, or through chat platforms such as Discord, Slack, Telegram, Matrix, Signal and WhatsApp. It installs as a prebuilt Rust binary for Linux, macOS and Windows and needs no Python or Node.js runtime.</li>
@@ -87,7 +87,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### Trending This Week
 
-<p><em>Measured for 246 of 247 eligible repositories through 2026-12-29.</em></p>
+<p><em>Measured for 246 of 246 eligible repositories through 2026-12-29.</em></p>
 <ol>
 <li><a href="https://github.com/future-agi/future-agi"><strong>Future AGI</strong></a> · 4,168 stars created<br>A platform for evaluating and observing AI applications with execution traces, datasets, and simulation workflows.</li>
 <li><a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><strong>100x Engineer Skill</strong></a> · 3,219 stars created<br>i maintain this one, submitting it myself. it is a skill suite for coding agents (Claude Code, Codex, Cursor and Grok), not an agent on its own, want to be upfront about that. what it gives the agent is a working method: plan before writing code, keep changes small, and before it claims something is done it has to run the smallest real check that could prove the claim wrong.</li>
@@ -103,7 +103,7 @@ Additional November 3 totals come from [OSRepos](https://osrepos.com/methodology
 
 ### Trending This Month
 
-<p><em>Measured for 243 of 247 eligible repositories through 2026-12-29.</em></p>
+<p><em>Measured for 243 of 246 eligible repositories through 2026-12-29.</em></p>
 <ol>
 <li><a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><strong>100x Engineer Skill</strong></a> · 9,930 stars created<br>i maintain this one, submitting it myself. it is a skill suite for coding agents (Claude Code, Codex, Cursor and Grok), not an agent on its own, want to be upfront about that. what it gives the agent is a working method: plan before writing code, keep changes small, and before it claims something is done it has to run the smallest real check that could prove the claim wrong.</li>
 <li><a href="https://github.com/future-agi/future-agi"><strong>Future AGI</strong></a> · 5,729 stars created<br>A platform for evaluating and observing AI applications with execution traces, datasets, and simulation workflows.</li>

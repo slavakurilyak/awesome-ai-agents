@@ -34,14 +34,14 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### Katonic simulated companies
-<div><a href="https://github.com/katonic-dev/katonic-simulated-companies"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/katonic-dev/katonic-simulated-companies"><img src="https://img.shields.io/github/stars/katonic-dev/katonic-simulated-companies?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/katonic-dev/sicaya"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/katonic-dev/sicaya"><img src="https://img.shields.io/github/stars/katonic-dev/sicaya?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/premnaraindas">@premnaraindas</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1176">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/katonic-dev">@katonic-dev</a></p>
 <p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>📊 Evaluation Frameworks | 🔌 MCP Servers</p>
 
 <p>17 simulated companies to test AI agents on. Each one is a small service that plays a company's back-office systems (a bank, an insurer, a telecom operator, a hospital network, a city authority and others), and each system is an MCP server and an OpenAPI API.</p>
 
-<p><a href="https://github.com/katonic-dev/katonic-simulated-companies">github</a></p>
+<p><a href="https://github.com/katonic-dev/sicaya">github</a></p>
 </div>
 
 ### KinetAios

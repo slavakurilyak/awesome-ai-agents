@@ -714,18 +714,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/unclecode/crawl4ai">github</a></p>
 </div>
 
-### Creance
-<div><a href="https://github.com/amitshrivastavaa/creance"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/amitshrivastavaa/creance"><img src="https://img.shields.io/github/stars/amitshrivastavaa/creance?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/amitshrivastavaa">@amitshrivastavaa</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/769">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/amitshrivastavaa">@amitshrivastavaa</a></p>
-<p>⭐ 2 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>🛡️ Safety Guardrails (Safeguarding) | 🖥️ UI Development</p>
-
-<p>A React component library for inspecting agent runs, reviewing changes, and responding to approval requests.</p>
-
-<p><a href="https://github.com/amitshrivastavaa/creance">github</a></p>
-<p><strong>Interfaces:</strong> React library</p>
-</div>
-
 ### crewAI by João Moura
 <div><a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/crewAIInc/crewAI"><img src="https://img.shields.io/github/stars/crewAIInc/crewAI?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/crewAIInc">@crewAIInc</a></p>

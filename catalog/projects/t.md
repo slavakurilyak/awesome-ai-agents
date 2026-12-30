@@ -113,18 +113,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> TypeScript package on npm · Python package on PyPI · MCP servers · Docker sidecar</p>
 </div>
 
-### TeamBot
-<div><a href="https://github.com/milronski-cmd/teambot"><img src="https://img.shields.io/badge/Repository-Unavailable-red" alt="Repository verification"></a> <a href="https://github.com/milronski-cmd/teambot"><img src="https://img.shields.io/github/stars/milronski-cmd/teambot?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/milronski-cmd">@milronski-cmd</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/966">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/milronski-cmd">@milronski-cmd</a></p>
-<p>⭐ 1 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
-<p>🤖 AI Agents</p>
-
-<p>A desktop workspace for running teams of AI agents on a user’s computer, with shared task coordination.</p>
-
-<p><a href="https://github.com/milronski-cmd/teambot">github</a></p>
-<p><strong>Interfaces:</strong> Desktop app</p>
-</div>
-
 ### TeamHero
 <div><a href="https://github.com/sagiyaacoby/Orchivra"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sagiyaacoby/Orchivra"><img src="https://img.shields.io/github/stars/sagiyaacoby/Orchivra?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sagiyaacoby">@sagiyaacoby</a></p>
@@ -323,7 +311,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### three.ws
-<div><a href="https://github.com/nirholas/three.ws"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nirholas/three.ws"><img src="https://img.shields.io/github/stars/nirholas/three.ws?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/threews/three.ws"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/threews/three.ws"><img src="https://img.shields.io/github/stars/threews/three.ws?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/nirholas">@nirholas</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/740">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/740">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/threews">@threews</a></p>
 <p>⭐ 315 stars · Growth: today +1 stars (+0.3%) · 7d +4 stars (+1.3%)</p>
 <p>Stars created in 11 consecutive 30-day periods through 2026-12-29 · ▁▁▁▁▂▂▂█▃▂▂</p>
@@ -331,7 +319,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p>Open-source platform for 3D AI agents: rigged, animated GLB or VRM avatars with an LLM tool loop, memory and a Solana wallet, embeddable in any page through the agent-3d web component, plus an MCP server that exposes its tools to other agents.</p>
 
-<p><a href="https://github.com/nirholas/three.ws">github</a></p>
+<p><a href="https://github.com/threews/three.ws">github</a></p>
 </div>
 
 ### Thursday

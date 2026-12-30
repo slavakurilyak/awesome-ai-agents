@@ -244,17 +244,6 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/guaardvark/guaardvark">github</a></p>
 </div>
 
-### Guardrails
-<div><a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guardrails-ai/guardrails"><img src="https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social" alt="GitHub stars"></a></div>
-<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/guardrails-ai">@guardrails-ai</a></p>
-<p>⭐ 7,728 stars · Growth: today +2 stars (+0.0%) · 7d +22 stars (+0.3%)</p>
-<p>🛡️ Safety Guardrails (Safeguarding)</p>
-
-<p>Guardrails is a Python framework for building reliable AI applications, offering Input/Output Guards to detect and mitigate risks, along with structured data generation from large language models (LLMs)</p>
-
-<p><a href="https://github.com/guardrails-ai/guardrails">github</a> | <a href="https://twitter.com/guardrails_ai">twitter</a></p>
-</div>
-
 ### Guidance
 <div><a href="https://github.com/guidance-ai/guidance"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/guidance-ai/guidance"><img src="https://img.shields.io/github/stars/guidance-ai/guidance?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <a href="https://github.com/Harsha-Nori">@Harsha-Nori</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/marcotcr">@marcotcr</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a>, <a href="https://github.com/slundberg">@slundberg</a> <a href="https://github.com/guidance-ai/guidance/blob/main/MAINTAINERS.md">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/guidance-ai">@guidance-ai</a></p>

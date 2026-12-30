@@ -559,7 +559,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### Opus Manager
-<div><a href="https://github.com/yanauto/broco"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/yanauto/broco"><img src="https://img.shields.io/github/stars/yanauto/broco?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/IanStanwell/broco"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/IanStanwell/broco"><img src="https://img.shields.io/github/stars/IanStanwell/broco?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/yanauto">@yanauto</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/641">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/654">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/yanauto">@yanauto</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/641">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/IanStanwell">@IanStanwell</a></p>
 <p>⭐ 65 stars · Growth: today 0 stars (+0.0%) · 7d -1 stars (-1.5%)</p>
 <p>Stars created in 3 consecutive 30-day periods through 2026-12-29 · █▃▁</p>
@@ -567,7 +567,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p>Opus Manager is a Claude Code skill that makes Claude the manager of a coding project: it writes tickets, dispatches them to cheaper coding agent CLIs on your machine, reruns the acceptance checks itself, and has a model from another vendor review the change.</p>
 
-<p><a href="https://github.com/yanauto/broco">github</a></p>
+<p><a href="https://github.com/IanStanwell/broco">github</a></p>
 <p><strong>Capabilities:</strong> Write each task as a ticket file and dispatch it to a worker CLI such as pi, cursor-agent or codex · Rerun the ticket acceptance commands itself and check each review finding against the code before accepting it · Keep tickets, receipts and reviews as plain Markdown in the repository</p>
 <p><strong>Interfaces:</strong> Claude Code skill · CLI</p>
 </div>

@@ -252,7 +252,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 </div>
 
 ### LiveRecall
-<div><a href="https://github.com/VedankPurohit/LiveRecall"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/VedankPurohit/LiveRecall"><img src="https://img.shields.io/github/stars/VedankPurohit/LiveRecall?style=social" alt="GitHub stars"></a></div>
+<div><a href="https://github.com/ThisisVedank/LiveRecall"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/ThisisVedank/LiveRecall"><img src="https://img.shields.io/github/stars/ThisisVedank/LiveRecall?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/ThisisVedank">@ThisisVedank</a></p>
 <p>⭐ 167 stars · Growth: today 0 stars (+0.0%) · 7d 0 stars (+0.0%)</p>
 <p>Stars created in 12 consecutive 30-day periods through 2026-12-29 · █▅▅▅▃▃▃▃▃█▁▁</p>
@@ -260,7 +260,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 <p>LiveRecall, an open-source alternative to Microsoft's Recall, utilizes semantic search and encryption to capture and retrieve screen snapshots, enabling AI agents to assist creators in researching and augmenting tasks like journaling or blog post creation based on indexed personal activities</p>
 
-<p><a href="https://github.com/VedankPurohit/LiveRecall">github</a></p>
+<p><a href="https://github.com/ThisisVedank/LiveRecall">github</a></p>
 </div>
 
 ### Living Planet AI Simulation
