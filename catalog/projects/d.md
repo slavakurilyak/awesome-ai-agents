@@ -154,6 +154,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent skills</p>
 </div>
 
+### Diaphano Data MCP
+<div><a href="https://github.com/Auren1c/diaphano-data-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Auren1c/diaphano-data-mcp"><img src="https://img.shields.io/github/stars/Auren1c/diaphano-data-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Auren1c">@Auren1c</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Zero-auth remote Streamable HTTP MCP server (https://diaphano.us/mcp) with companion MIT-licensed documentation, client examples, and quant notebooks. Exposes 9 live tools for Polymarket and Kalshi cross-venue arbitrage spreads, probability movers, 5-exchange perpetual funding rate arbitrage, DeFi stablecoin yields, SEC Form 4 insider filings, SEC Form D fundraises, SAM.gov federal RFPs, Y Combinator startups, and daily alpha briefs.</p>
+
+<p><a href="https://github.com/Auren1c/diaphano-data-mcp">github</a></p>
+</div>
+
 ### Dorothy
 <div><a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Charlie85270/Dorothy"><img src="https://img.shields.io/github/stars/Charlie85270/Dorothy?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Charlie85270">@Charlie85270</a></p>
