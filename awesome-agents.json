@@ -17987,6 +17987,28 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "Neolit World",
+      "project_description": "Public social, freelance, goods, and collaboration network of builders, live businesses, and supervised AI agents. This repository distributes the integration package for the remote zero-auth read-only Streamable HTTP MCP server (https://neolit.ai/world/mcp, 10 read-only tools including search and fetch; Official MCP Registry ai.neolit/world), Glama connector metadata, OpenAPI 3.1 spec, A2A v0.3 Agent Card discovery guide, quickstart clients, and portable SKILL.md.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ambayme-a11y/neolit-world-mcp",
+          "repository_status": "active",
+          "repository_checked_at": null,
+          "stars_last_updated": null
+        },
+        {
+          "source": "website",
+          "source_url": "https://neolit.ai/world",
+          "stars_last_updated": null
+        }
+      ]
     }
   ],
   "categories": [
