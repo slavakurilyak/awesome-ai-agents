@@ -1,23 +1,23 @@
 # Awesome AI Agents audience
 
-[GitHub traffic snapshot](analytics/history/2026-12-29.json) collected 2026-12-29 UTC.
+[GitHub traffic snapshot](analytics/history/2026-12-30.json) collected 2026-12-30 UTC.
 
 ## Latest 14-day window
 
 | Metric | Total | Unique |
 | --- | ---: | ---: |
-| views | 2599 | 1114 |
-| clones | 3155 | 728 |
+| views | 2751 | 1177 |
+| clones | 3308 | 754 |
 
 GitHub reports unique visitors and cloners for this window. Returning visitors can appear on multiple days. Daily uniques cannot establish monthly or annual reach.
 
-## Developer activity · 30 days through 2026-12-29 UTC
+## Developer activity · 30 days through 2026-12-30 UTC
 
-494 distinct user accounts contributed. GitHub recorded 445 new issues, 104 new pull requests and 13 merges. The catalog accepted 137 projects.
+503 distinct user accounts contributed. GitHub recorded 453 new issues, 107 new pull requests and 13 merges. The catalog accepted 135 projects.
 
-304 of 549 submissions included complete AI disclosures (55.4% coverage). Of those, 301 reported AI assistance with the submission.
+386 of 560 submissions included complete AI disclosures (68.9% coverage). Of those, 383 reported AI assistance with the submission.
 
-The most frequently reported harnesses were Claude Code (86), Antigravity (82), Grok Bot (34). The most frequently reported named models were Claude Opus 5.5 (52), Claude Opus 5.6 (25), Muse Spark (23). Counts are submissions, and a submission can list multiple tools.
+The most frequently reported harnesses were Antigravity (105), Claude Code (102), Grok Bot (36). The most frequently reported named models were Claude Opus 5.5 (61), Claude Opus 5.6 (28), Muse Spark (28). Counts are submissions, and a submission can list multiple tools.
 
 [Explore harnesses, models, combinations and monthly trends](analytics/ACTIVITY.md)
 
@@ -27,6 +27,6 @@ Only completed UTC dates with both metrics count. Partial months show observed t
 
 | Month | Days covered | Views | Clones |
 | --- | ---: | ---: | ---: |
-| 2026-12 | 16 | 2975 | 3472 |
+| 2026-12 | 17 | 3244 | 3699 |
 
 [Daily snapshots](analytics/history/) include GitHub’s top paths and referrers for each rolling window. These rankings overlap. Clones may include automation.
