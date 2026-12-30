@@ -249,7 +249,9 @@
       "author": "reBuzz-llc",
       "author_id": 328291797,
       "ai_disclosure": {
-        "status": "missing"
+        "status": "incomplete",
+        "ai_used": true,
+        "reason": "Missing tool or matching model."
       }
     },
     "slavakurilyak/awesome-ai-agents#1106": {
@@ -310,7 +312,9 @@
       "author": "bbrainfuckk",
       "author_id": 55968278,
       "ai_disclosure": {
-        "status": "missing"
+        "status": "incomplete",
+        "ai_used": true,
+        "reason": "Missing tool or matching model."
       }
     },
     "slavakurilyak/awesome-ai-agents#1111": {
@@ -370,7 +374,9 @@
       "author": "AlmarionAI",
       "author_id": 150292831,
       "ai_disclosure": {
-        "status": "missing"
+        "status": "incomplete",
+        "ai_used": true,
+        "reason": "Missing tool or matching model."
       }
     },
     "slavakurilyak/awesome-ai-agents#1116": {
@@ -406,7 +412,9 @@
       "author": "juw12",
       "author_id": 73946469,
       "ai_disclosure": {
-        "status": "missing"
+        "status": "incomplete",
+        "ai_used": true,
+        "reason": "Missing tool or matching model."
       }
     },
     "slavakurilyak/awesome-ai-agents#1119": {
@@ -1035,7 +1043,9 @@
       "author": "DC-ET",
       "author_id": 20962939,
       "ai_disclosure": {
-        "status": "missing"
+        "status": "incomplete",
+        "ai_used": true,
+        "reason": "Missing tool or matching model."
       }
     },
     "slavakurilyak/awesome-ai-agents#1169": {

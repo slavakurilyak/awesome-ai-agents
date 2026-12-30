@@ -227,6 +227,51 @@ func TestDisclosureEvidenceBoundaries(t *testing.T) {
 	}
 }
 
+func TestFreeformSubmissionClaims(t *testing.T) {
+	const footer = "🤖 Generated with [Claude Code](https://claude.com/claude-code)"
+	const claim = "This submission was prepared with the help of an AI assistant."
+	for _, test := range []struct {
+		name, body, status string
+	}{
+		{"submission after project work", "Its commits are made with AI coding agents, and this submission was prepared with AI and approved by the project's owner.", disclosureIncomplete},
+		{"issue footer", "### Public evidence for current maintainers\n\nRepository owner\n\n" + footer, disclosureIncomplete},
+		{"footer after affiliation", "Disclosure: I'm a maintainer.\r\n\r\n" + footer + "\r\n", disclosureIncomplete},
+		{"unnamed assistant", "Disclosure: I'm the author. " + claim, disclosureIncomplete},
+		{"inline PR declaration", "🤖 AI disclosure: This PR was prepared with AI assistance (ZCode). A human checked the links.", disclosureIncomplete},
+		{"project only", "This project was prepared with AI and approved by the owner.", disclosureMissing},
+		{"another submission", "Issue #12 states that this submission was prepared with AI assistance.", disclosureMissing},
+		{"example", "Example: " + claim, disclosureMissing},
+		{"quoted", "> " + claim + "\n> " + footer, disclosureMissing},
+		{"hidden", "<!-- " + claim + "\n" + footer + "\n-->", disclosureMissing},
+		{"code", "```text\n" + claim + "\n" + footer + "\n```", disclosureMissing},
+		{"embedded footer", "The README ends with " + footer, disclosureMissing},
+		{"sample footer", "Example footer:\n\n" + footer, disclosureMissing},
+		{"nonterminal footer", footer + "\n\n## Project details\nDescription", disclosureMissing},
+		{"different destination", "🤖 Generated with [Claude Code](https://example.org/claude-code)", disclosureMissing},
+		{"conflicting choice", "## AI disclosure\nAI was not used\n\n" + footer, disclosureReview},
+		{"unconfirmed fields", "## AI disclosure\nHarness: Editor\nModel: v2\n\n" + footer, disclosureReview},
+	} {
+		t.Run(test.name, func(t *testing.T) {
+			got := assessSubmissionDisclosure(test.body)
+			if got.Status != test.status || len(got.Tools) != 0 {
+				t.Fatalf("unexpected assessment: %+v", got)
+			}
+			if test.status == disclosureIncomplete {
+				if got.AIUsed == nil || !*got.AIUsed || got.Reason == "" {
+					t.Fatalf("expected reported use without attribution: %+v", got)
+				}
+			} else if got.AIUsed != nil {
+				t.Fatalf("inferred AI use: %+v", got)
+			}
+		})
+	}
+
+	body := "## AI disclosure\nAI was used\nHarness: Claude Code\nModel: Claude Opus 5.5"
+	if got := assessSubmissionDisclosure(body + "\n\n" + footer); !reflect.DeepEqual(got, assessSubmissionDisclosure(body)) {
+		t.Fatalf("footer changed a complete disclosure: %+v", got)
+	}
+}
+
 func TestSubmissionAgentPairs(t *testing.T) {
 	const issue = "### AI disclosure\nAI was used\n### AI disclosure details\n"
 	const pr = "## AI disclosure (required)\n- [x] AI was used\n- [ ] AI was not used\n"

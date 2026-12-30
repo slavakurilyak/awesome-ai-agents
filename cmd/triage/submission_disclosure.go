@@ -12,18 +12,21 @@ const (
 	disclosureIncomplete = "incomplete"
 	disclosureReview     = "needs_review"
 	modelNotShown        = "model not shown"
+	claudeCodeFooter     = "🤖 Generated with [Claude Code](https://claude.com/claude-code)"
 
+	submissionPrep   = `this (?:submission(?: text)?|issue|pull request|pr) was (?:prepared|drafted|written) with `
 	agentDescription = `an? AI (?:coding )?(?:assistant|agent)(?: on the [^()]+ team)? \(([^()]+)\)`
 	agentModel       = `((?:Claude(?: (?:Opus|Sonnet|Haiku|Fable))?|Gemini|GPT)(?:[ -]\d+(?:\.\d+)*)?)`
 )
 
 var (
-	disclosureHeading = regexp.MustCompile(`(?i)^(?:#{1,6}\s+)?(?:\*\*|__)?AI disclosure( harness| model| details| \(required\))?(?:\*\*|__)?\s*:?(?:\*\*|__)?(?:\s+(.*))?$`)
+	disclosureHeading = regexp.MustCompile(`(?i)^(?:#{1,6}\s+)?(?:🤖\s+)?(?:\*\*|__)?AI disclosure( harness| model| details| \(required\))?(?:\*\*|__)?\s*:?(?:\*\*|__)?(?:\s+(.*))?$`)
 	markdownHeading   = regexp.MustCompile(`^#{1,6}\s+|^(?:\*\*|__)[^:*]+:?(?:\*\*|__)(?:\s|$)`)
 	disclosureBullet  = regexp.MustCompile(`^[-*+]\s+`)
 	disclosureChoice  = regexp.MustCompile(`(?i)^(?:\[([ x])\]\s+|dropdown:\s*)?AI was (not )?used(?:[.!]?|,? (?:to|for) [^.!?]*\b(?:submission|issue|pull request|PR)\b[^.!?]*[.!]?)$`)
 	assisted          = regexp.MustCompile(`(?i)^(?:yes[.!]?$|(?:yes\W+)?(?:an AI assistant was used\b|I used (?:an? )?AI\b|AI[- ]assisted (?:with|drafting|implementation))|used AI to prepare this contribution: yes\b)`)
-	submissionClaim   = regexp.MustCompile(`(?i)^(?:disclosure: [^.]*\. )?this (?:submission(?: text)?|pull request|pr) was (?:prepared|drafted|written) with AI assistance\b`)
+	submissionClaim   = regexp.MustCompile(`(?i)^(?:disclosure: [^.]*\. )?` + submissionPrep + `(?:AI assistance\b|(?:the help of )?an AI (?:coding )?assistant\b|AI[.!]?$)`)
+	approvedClaim     = regexp.MustCompile(`(?i)(?:^|, and )` + submissionPrep + `AI and (?:approved|reviewed) by [^.!?]+[.!]?$`)
 	agentClaim        = regexp.MustCompile(`(?i)^I(?:'m| am) .+, an AI agent\b.*\bthis (?:submission|PR) was prepared by me[.!]?$`)
 	explicitUse       = regexp.MustCompile(`(?i)^use:\s*(?:drafted|prepared|wrote|formatted) (?:this|the) (?:submission|issue|pull request|PR)\b`)
 	preparedWith      = regexp.MustCompile(`(?i)^prepared with ([^()|]+) \((model not shown)\)\.?$`)
@@ -57,6 +60,10 @@ type declaredToolUse struct {
 	Use   string `json:"use,omitempty"`
 }
 
+func claimsSubmissionUse(text string) bool {
+	return submissionClaim.MatchString(text) || approvedClaim.MatchString(text) || agentClaim.MatchString(text)
+}
+
 // Only the author's visible statement about this submission can establish
 // usage. Never derive it from a tool name, project description or account.
 func assessSubmissionDisclosure(body string) submissionDisclosure {
@@ -64,6 +71,14 @@ func assessSubmissionDisclosure(body string) submissionDisclosure {
 	var rows []string
 	for _, line := range disclosureLines(body) {
 		text := line.text
+		if line.section == "footer" {
+			// A footer alone establishes use. It cannot validate an
+			// unconfirmed tool and model pair elsewhere in the body.
+			if len(rows) == 0 && !prose {
+				yes = true
+			}
+			continue
+		}
 		if match := disclosureChoice.FindStringSubmatch(text); match != nil {
 			switch {
 			case match[1] == " ":
@@ -83,8 +98,7 @@ func assessSubmissionDisclosure(body string) submissionDisclosure {
 		if negativeUsage.MatchString(text) {
 			return submissionDisclosure{Status: disclosureReview, Reason: "Unclear or conflicting answer about AI use."}
 		}
-		if submissionClaim.MatchString(text) || agentClaim.MatchString(text) ||
-			(line.section == "choice" && assisted.MatchString(text)) {
+		if claimsSubmissionUse(text) || (line.section == "choice" && assisted.MatchString(text)) {
 			yes = true
 			continue
 		}
@@ -220,7 +234,12 @@ type disclosureLine struct {
 func disclosureLines(body string) []disclosureLine {
 	var lines []disclosureLine
 	var section string
-	for _, line := range visibleMarkdownLines(body) {
+	visible := visibleMarkdownLines(body)
+	for i, line := range visible {
+		if line == claudeCodeFooter && i == len(visible)-1 && (i == 0 || !strings.HasSuffix(visible[i-1], ":")) {
+			lines = append(lines, disclosureLine{section: "footer", text: line})
+			continue
+		}
 		if strings.HasPrefix(line, "### ") {
 			line = formHeading.ReplaceAllString(line, "\n$1")
 		}
@@ -236,7 +255,7 @@ func disclosureLines(body string) []disclosureLine {
 				continue
 			}
 			plain := strings.ReplaceAll(disclosureBullet.ReplaceAllString(part, ""), "**", "")
-			if section == "" && !agentClaim.MatchString(plain) && !submissionClaim.MatchString(plain) {
+			if section == "" && !claimsSubmissionUse(plain) {
 				continue
 			}
 			if markdownHeading.MatchString(part) && !isDisclosureField(plain) &&
