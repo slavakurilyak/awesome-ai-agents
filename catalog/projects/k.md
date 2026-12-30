@@ -175,6 +175,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent skills</p>
 </div>
 
+### Kylrix
+<div><a href="https://github.com/Kylrix/kylrix"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Kylrix/kylrix"><img src="https://img.shields.io/github/stars/Kylrix/kylrix?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Kylrix">@Kylrix</a></p>
+<p>🧠 Long-Term Memory | 🔌 MCP Servers</p>
+
+<p>Kylrix is an open-source, local-first workspace and MCP server for AI agents. It provides persistent memory for ideas, goals, events, chats, and agent sessions, plus a secret vault for credentials and API keys, and can be self-hosted or used hosted at https://kylrix.tech.</p>
+
+<p><a href="https://github.com/Kylrix/kylrix">github</a></p>
+</div>
+
 ## 🙋‍♂️ Hire Me
 
 Do you want to develop a custom agentic AI solution or looking launch your own AI agent?

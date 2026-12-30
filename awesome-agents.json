@@ -9569,6 +9569,27 @@
       ]
     },
     {
+      "id": "kylrix-6fbde705",
+      "project": "Kylrix",
+      "project_description": "Kylrix is an open-source, local-first workspace and MCP server for AI agents. It provides persistent memory for ideas, goals, events, chats, and agent sessions, plus a secret vault for credentials and API keys, and can be self-hosted or used hosted at https://kylrix.tech.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory",
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Kylrix/kylrix",
+          "repository_owner": "Kylrix",
+          "repository_owner_url": "https://github.com/Kylrix",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-30T18:04:31Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "farna-control-16f9a65c",
       "project": "Farna Control",
       "project_description": "A platform for coordinating agent delivery workflows with human approvals and evaluation gates.",
