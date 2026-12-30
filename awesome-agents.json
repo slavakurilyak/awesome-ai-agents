@@ -18108,6 +18108,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "mcp-tool-lint-bbc24bb1",
+      "project": "mcp-tool-lint",
+      "project_description": "Open-source static linter for Model Context Protocol (MCP) tool definitions that catches broken JSON Schemas, missing tool annotations, prompt-injection surfaces, and bloated token descriptions before agent loops load them.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Evaluation Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/tidybytetools/mcp-tool-lint",
+          "repository_owner": "tidybytetools",
+          "repository_owner_url": "https://github.com/tidybytetools",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-30T05:57:35Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

@@ -194,6 +194,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP · CLI</p>
 </div>
 
+### mcp-tool-lint
+<div><a href="https://github.com/tidybytetools/mcp-tool-lint"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/tidybytetools/mcp-tool-lint"><img src="https://img.shields.io/github/stars/tidybytetools/mcp-tool-lint?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/tidybytetools">@tidybytetools</a></p>
+<p>📊 Evaluation Frameworks | 🔌 MCP Servers</p>
+
+<p>Open-source static linter for Model Context Protocol (MCP) tool definitions that catches broken JSON Schemas, missing tool annotations, prompt-injection surfaces, and bloated token descriptions before agent loops load them.</p>
+
+<p><a href="https://github.com/tidybytetools/mcp-tool-lint">github</a></p>
+</div>
+
 ### Melaya SDKs
 <div><a href="https://github.com/melaya-labs/melaya"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/melaya-labs/melaya"><img src="https://img.shields.io/github/stars/melaya-labs/melaya?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/melaya-labs">@melaya-labs</a></p>
