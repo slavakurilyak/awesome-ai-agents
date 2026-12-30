@@ -12,6 +12,9 @@ const (
 	disclosureIncomplete = "incomplete"
 	disclosureReview     = "needs_review"
 	modelNotShown        = "model not shown"
+
+	agentDescription = `an? AI (?:coding )?(?:assistant|agent)(?: on the [^()]+ team)? \(([^()]+)\)`
+	agentModel       = `((?:Claude(?: (?:Opus|Sonnet|Haiku|Fable))?|Gemini|GPT)(?:[ -]\d+(?:\.\d+)*)?)`
 )
 
 var (
@@ -29,6 +32,12 @@ var (
 	explicitNo        = regexp.MustCompile(`(?i)^(?:no AI was used|I did not use AI)(?: to prepare this (?:submission|issue|pull request|PR))?[.!]?$`)
 	negativeUsage     = regexp.MustCompile(`(?i)\b(?:no AI (?:was )?used|did not use AI|not (?:for |to prepare )?(?:this|the) (?:submission|issue|pull request|PR)|AI was not used)\b`)
 	modelInProse      = regexp.MustCompile(`(?i)^([^()|:]+) \(((?:Claude (?:Opus|Sonnet|Haiku)|GPT|Gemini)[- ]\d[\w. -]*)\) (?:drafted (?:this|the) (?:submission|PR)|was used to (?:draft|check|prepare))\b`)
+	agentDrafted      = regexp.MustCompile(`(?i)^` + agentDescription + ` (?:(?:drafted|prepared|wrote|formatted|opened) (?:this|the) (?:submission|issue|pull request|PR)|read [^!?()]+, and opened this (?:pull request|PR))\b`)
+	draftedByAgent    = regexp.MustCompile(`(?i)^(?:this (?:submission(?: text)?|issue|pull request|PR)|(?:[^().!?]+ and )?the text of this submission) (?:was|were) (?:prepared|drafted|written) (?:by|with) ` + agentDescription)
+	agentRunsModel    = regexp.MustCompile(`(?i)^([^,]+), running (?:an? )?` + agentModel + `(?: model)?$`)
+	modelViaAgent     = regexp.MustCompile(`(?i)^` + agentModel + `, (?:(?:run |running )?through|running as) (?:an? )?([^,]+)$`)
+	agentToolName     = regexp.MustCompile(`^\p{Lu}[\p{L}\p{N}.'’_ -]*$`)
+	fencedUse         = regexp.MustCompile(`(?i)^AI was used to (?:help )?(?:prepare|draft|write|format|edit) this (?:submission|issue|pull request|PR)[.!]?$`)
 	hiddenModelNote   = regexp.MustCompile(`(?i)^model:\s*model not shown\s*\|\s*harness:\s*([^|]+)$`)
 	scopedHarness     = regexp.MustCompile(`(?i)^harness:\s*(.+?)\s+\(use:\s*([^()]+)\)\.?$`)
 	scopedModel       = regexp.MustCompile(`(?i)\s+/\s+model:\s*`)
@@ -84,8 +93,8 @@ func assessSubmissionDisclosure(body string) submissionDisclosure {
 			rows = append(rows, "Harness: "+match[1], "Model: "+match[2])
 			continue
 		}
-		if match := modelInProse.FindStringSubmatch(text); match != nil {
-			rows = append(rows, "Harness: "+match[1], "Model: "+match[2])
+		if tool, model := prosePair(text); tool != "" {
+			rows = append(rows, "Harness: "+tool, "Model: "+model)
 			continue
 		}
 		if explicitUse.MatchString(text) {
@@ -119,6 +128,37 @@ func assessSubmissionDisclosure(body string) submissionDisclosure {
 	}
 
 	return assessToolRows(rows, ambiguous)
+}
+
+// Require the agent to be preparing this submission. A model named in a
+// description of the project's own development is not submission evidence.
+func prosePair(text string) (tool, model string) {
+	if match := modelInProse.FindStringSubmatch(text); match != nil {
+		return match[1], match[2]
+	}
+	// Do not pick one agent out of several descriptions on the same line.
+	if strings.Count(text, "(") != 1 || strings.Count(text, ")") != 1 {
+		return "", ""
+	}
+	sentence, _, _ := strings.Cut(text, ". ")
+	agent := agentDrafted.FindStringSubmatch(sentence)
+	if agent == nil {
+		agent = draftedByAgent.FindStringSubmatch(sentence)
+	}
+	if agent == nil {
+		return "", ""
+	}
+	if pair := agentRunsModel.FindStringSubmatch(agent[1]); pair != nil {
+		tool, model = pair[1], pair[2]
+	} else if pair := modelViaAgent.FindStringSubmatch(agent[1]); pair != nil {
+		model, tool = pair[1], pair[2]
+	}
+	name := strings.ToLower(tool)
+	if !agentToolName.MatchString(tool) || strings.HasPrefix(name, "ai ") ||
+		strings.Contains(name, " and ") || strings.Contains(name, " or ") {
+		return "", ""
+	}
+	return tool, model
 }
 
 func assessToolRows(rows []string, ambiguous bool) submissionDisclosure {
@@ -391,10 +431,27 @@ func missingDetail(value string) bool {
 	return strings.HasPrefix(value, "<") && strings.HasSuffix(value, ">")
 }
 
+// A generic checkbox cannot turn an example into evidence. Only a text
+// block directly after a specific use can supply the two labeled fields.
+func fencedPair(lines []string) []string {
+	if len(lines) != 2 {
+		return nil
+	}
+	harness, model := strings.TrimSpace(lines[0]), strings.TrimSpace(lines[1])
+	_, hasHarness := disclosureField(harness, "Harness")
+	_, hasModel := disclosureField(model, "Model")
+	if !hasHarness || !hasModel {
+		return nil
+	}
+	return []string{harness, model}
+}
+
 func visibleMarkdownLines(body string) []string {
 	var visible []string
 	var fence string
-	for _, line := range strings.Split(htmlComment.ReplaceAllString(body, ""), "\n") {
+	pairStart := -1
+	lines := strings.Split(htmlComment.ReplaceAllString(body, ""), "\n")
+	for i, line := range lines {
 		content := strings.TrimLeft(line, " ")
 		if len(line)-len(content) > 3 || strings.HasPrefix(content, "\t") {
 			continue
@@ -402,12 +459,22 @@ func visibleMarkdownLines(body string) []string {
 		content = strings.TrimRight(content, " \t\r")
 		if fence != "" {
 			if strings.HasPrefix(content, fence) && strings.TrimLeft(content, fence[:1]) == "" {
+				if pairStart >= 0 {
+					visible = append(visible, fencedPair(lines[pairStart:i])...)
+					pairStart = -1
+				}
 				fence = ""
 			}
 			continue
 		}
 		if strings.HasPrefix(content, "```") || strings.HasPrefix(content, "~~~") {
 			fence = content[:len(content)-len(strings.TrimLeft(content, content[:1]))]
+			if strings.EqualFold(content, fence+"text") && len(visible) > 0 {
+				previous := visible[len(visible)-1]
+				if previous == strings.TrimSpace(lines[i-1]) && fencedUse.MatchString(previous) {
+					pairStart = i + 1
+				}
+			}
 			continue
 		}
 		if content != "" && !strings.HasPrefix(content, ">") {

@@ -820,9 +820,14 @@
       "author": "agentxagi",
       "author_id": 268396123,
       "ai_disclosure": {
-        "status": "incomplete",
+        "status": "complete",
         "ai_used": true,
-        "reason": "Missing tool or matching model."
+        "tools": [
+          {
+            "tool": "Claude Code",
+            "model": "Claude"
+          }
+        ]
       }
     },
     "slavakurilyak/awesome-ai-agents#1154": {
@@ -1234,9 +1239,14 @@
       "author": "sanscreates",
       "author_id": 217472806,
       "ai_disclosure": {
-        "status": "incomplete",
+        "status": "complete",
         "ai_used": true,
-        "reason": "Missing tool or matching model."
+        "tools": [
+          {
+            "tool": "Eaon Worker",
+            "model": "Claude"
+          }
+        ]
       }
     },
     "slavakurilyak/awesome-ai-agents#1184": {
@@ -1624,9 +1634,14 @@
       "author": "LittleChenLiya",
       "author_id": 64821731,
       "ai_disclosure": {
-        "status": "incomplete",
+        "status": "complete",
         "ai_used": true,
-        "reason": "Missing tool or matching model."
+        "tools": [
+          {
+            "tool": "Qoder",
+            "model": "Claude"
+          }
+        ]
       }
     },
     "slavakurilyak/awesome-ai-agents#1212": {
@@ -1778,9 +1793,14 @@
       "author": "noodly88",
       "author_id": 63294549,
       "ai_disclosure": {
-        "status": "incomplete",
+        "status": "complete",
         "ai_used": true,
-        "reason": "Missing tool or matching model."
+        "tools": [
+          {
+            "tool": "OpenBot",
+            "model": "Claude"
+          }
+        ]
       }
     },
     "slavakurilyak/awesome-ai-agents#1225": {
@@ -1902,9 +1922,14 @@
       "author": "janik-sauerbier",
       "author_id": 10620257,
       "ai_disclosure": {
-        "status": "incomplete",
+        "status": "complete",
         "ai_used": true,
-        "reason": "Missing tool or matching model."
+        "tools": [
+          {
+            "tool": "Taskdesk's own growth bot",
+            "model": "Claude"
+          }
+        ]
       }
     },
     "slavakurilyak/awesome-ai-agents#1235": {
@@ -3647,9 +3672,14 @@
       "author": "pav1ovv",
       "author_id": 89986496,
       "ai_disclosure": {
-        "status": "incomplete",
+        "status": "complete",
         "ai_used": true,
-        "reason": "Missing tool or matching model."
+        "tools": [
+          {
+            "tool": "Antigravity",
+            "model": "Gemini"
+          }
+        ]
       }
     },
     "slavakurilyak/awesome-ai-agents#1330": {

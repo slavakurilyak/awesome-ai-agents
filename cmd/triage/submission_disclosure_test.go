@@ -201,6 +201,9 @@ func TestDisclosureEvidenceBoundaries(t *testing.T) {
 		{"missing model after prose", yes + pair + "\nI reviewed the draft.\nHarness: Another", disclosureIncomplete},
 		{"checked and unchecked", "## AI disclosure\n- [ ] AI was not used\n- [x] AI was used", disclosureIncomplete},
 		{"unconfirmed pair", "## AI disclosure\n" + pair, disclosureReview},
+		{"unconfirmed agent", "## AI disclosure\nAn AI agent (Editor, running Claude) wrote this issue.", disclosureReview},
+		{"conflicting agent", "## AI disclosure\nAI was not used\nAn AI agent (Editor, running Claude) drafted this submission.", disclosureReview},
+		{"conflicting block", "## AI disclosure\nAI was used to draft this issue.\n```text\n" + pair + "\n```\nAI was not used", disclosureReview},
 		{"ambiguous models", yes + "Harness: Editor\nModel: Gemini / GPT", disclosureReview},
 		{"unspecified tool", yes + "Harness: AI coding assistant\nModel: model not shown", disclosureIncomplete},
 		{"mixed statements", yes + pair + "\nI did not use AI to prepare this submission.", disclosureReview},
@@ -219,6 +222,68 @@ func TestDisclosureEvidenceBoundaries(t *testing.T) {
 			}
 			if test.status == disclosureMissing && got.AIUsed != nil {
 				t.Fatal("inferred AI use from missing disclosure")
+			}
+		})
+	}
+}
+
+func TestSubmissionAgentPairs(t *testing.T) {
+	const issue = "### AI disclosure\nAI was used\n### AI disclosure details\n"
+	const pr = "## AI disclosure (required)\n- [x] AI was used\n- [ ] AI was not used\n"
+	for _, test := range []struct {
+		name, body, tool, model string
+	}{
+		{"model through tool", pr + "An AI agent on the project team (Claude, through Claude Code) read CONTRIBUTING.md, wrote the entry, and opened this PR.", "Claude Code", "Claude"},
+		{"model running as worker", issue + "An AI assistant (Claude, running as an Eaon Worker) drafted this submission text from the README.", "Eaon Worker", "Claude"},
+		{"agent running model", issue + "The repository research and the text of this submission were prepared with an AI coding agent (Qoder, running Claude). The agent drafted this issue.", "Qoder", "Claude"},
+		{"model family", issue + "This submission was prepared by an AI agent (OpenBot, running a Claude model) working for the team.", "OpenBot", "Claude"},
+		{"custom bot", issue + "This submission text was prepared by an AI agent (Claude, run through Taskdesk's own growth bot) from the project README.", "Taskdesk's own growth bot", "Claude"},
+		{"version preserved", issue + "An AI agent (Editor, running Gemini 4) prepared this issue.", "Editor", "Gemini 4"},
+		{"labeled text block", "### AI Disclosure\r\nAI was used to help format this submission.\r\n```text\r\nHarness: Antigravity\r\nModel: Gemini\r\n```\r\n", "Antigravity", "Gemini"},
+	} {
+		t.Run(test.name, func(t *testing.T) {
+			got := assessSubmissionDisclosure(test.body)
+			want := []declaredToolUse{{Tool: test.tool, Model: test.model}}
+			if got.Status != disclosureComplete || got.AIUsed == nil || !*got.AIUsed || got.Reason != "" || !reflect.DeepEqual(got.Tools, want) {
+				t.Fatalf("unexpected attribution: %+v", got)
+			}
+		})
+	}
+}
+
+func TestSubmissionAgentBoundaries(t *testing.T) {
+	const yes = "## AI disclosure\nAI was used\n"
+	const format = "## AI disclosure\nAI was used to format this submission.\n"
+	const pair = "Harness: Editor\nModel: Gemini\n"
+	const block = "```text\n" + pair + "```"
+	for _, test := range []struct {
+		name, body string
+	}{
+		{"shorthand", yes + "An AI assistant (Antigravity / Gemini) drafted this submission."},
+		{"alias", yes + "Claude (Claude Code) drafted this submission."},
+		{"no model", yes + "An AI agent (Droid, running Claude Code) wrote this submission."},
+		{"unnamed agent", yes + "An AI agent (AI assistant, running Claude) wrote this submission."},
+		{"multiple tools", yes + "An AI agent (Claude, through Editor and Builder) wrote this submission."},
+		{"multiple models", yes + "An AI agent (Editor, running Claude or Gemini) wrote this submission."},
+		{"multiple agents", yes + "An AI agent (Editor, running Claude) drafted this submission with another agent (Builder, running Gemini)."},
+		{"project only", yes + "An AI agent (Editor, running Claude) wrote the project README. I drafted this issue."},
+		{"example", yes + "For example, an AI agent (Editor, running Claude) drafted this issue."},
+		{"unassigned tool", yes + "An AI agent (Editor, running Claude) drafted this issue.\nHarness: Another"},
+		{"generic answer", yes + block},
+		{"indented example", yes + "    AI was used to format this submission.\n" + block},
+		{"hidden example", yes + "<!-- AI was used to format this submission. -->\n" + block},
+		{"placeholder", format + "```text\nHarness: Editor\nModel: <model>\n```"},
+		{"example block", format + "Example:\n" + block},
+		{"code block", format + "```go\n" + pair + "```"},
+		{"unterminated block", format + "```text\n" + pair},
+		{"extra content", format + "```text\n" + pair + "Example only\n```"},
+		{"quoted block", format + "> ```text\n> Harness: Editor\n> Model: Gemini\n> ```"},
+		{"unlabeled pair", format + "```text\nEditor\nGemini\n```"},
+	} {
+		t.Run(test.name, func(t *testing.T) {
+			got := assessSubmissionDisclosure(test.body)
+			if got.Status != disclosureIncomplete || got.AIUsed == nil || !*got.AIUsed || len(got.Tools) != 0 {
+				t.Fatalf("unexpected attribution: %+v", got)
 			}
 		})
 	}
