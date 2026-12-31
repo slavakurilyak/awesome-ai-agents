@@ -17987,6 +17987,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "maraca-ab559a9f",
+      "project": "Maraca",
+      "project_description": "Open-source (MIT) proof-verified package manager, registry, and Model Context Protocol (MCP) server for the Rattle programming language. Provides local stdio (`maraca mcp`) and public Streamable HTTP (`https://maraca.dev/mcp`) MCP endpoints so coding agents can search, inspect, verify, audit, and install formally verified packages with SLSA Build L3 release provenance.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/apenugon/maraca",
+          "repository_owner": "apenugon",
+          "repository_owner_url": "https://github.com/apenugon",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-31T19:52:41Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
