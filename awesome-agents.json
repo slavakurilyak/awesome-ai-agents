@@ -17987,6 +17987,24 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "JEV Perspective & Video Safety Gate MCP",
+      "project_description": "Drop-in Google Perspective API migration and multimodal short-video safety gate MCP server (stdio + Apify PPE) providing deterministic toxicity, hate-speech, and pre-publish policy scoring.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp",
+          "repository_status": "active",
+          "repository_checked_at": "2026-12-29T11:50:00Z",
+          "stars_last_updated": null
+        }
+      ]
     }
   ],
   "categories": [
