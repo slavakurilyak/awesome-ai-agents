@@ -280,6 +280,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Desktop app</p>
 </div>
 
+### Holosol
+<div><a href="https://github.com/staccDOTsol/holosol-iaas"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/staccDOTsol/holosol-iaas"><img src="https://img.shields.io/github/stars/staccDOTsol/holosol-iaas?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/staccDOTsol">@staccDOTsol</a></p>
+<p>🔌 MCP Servers | 📏 Standardization</p>
+
+<p>Zero-signup 14-chain Solana and EVM JSON-RPC, WebSocket, Yellowstone gRPC, and 10G snapshot gateway with dynamic break-even pay-per-call pricing over x402 v2, Streamable HTTP MCP (xyz.holosol/superrpc), and an A2A agent card.</p>
+
+<p><a href="https://github.com/staccDOTsol/holosol-iaas">github</a></p>
+</div>
+
 ### hone
 <div><a href="https://github.com/kyu1204/hone"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kyu1204/hone"><img src="https://img.shields.io/github/stars/kyu1204/hone?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/kyu1204">@kyu1204</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/772">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kyu1204">@kyu1204</a></p>
