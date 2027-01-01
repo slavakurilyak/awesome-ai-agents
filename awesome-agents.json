@@ -17987,6 +17987,27 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "zz-geo-20efbbfa",
+      "project": "ZZ Geo",
+      "project_description": "Zero-key, MCP-first open-source GEO evidence workspace and multi-agent platform with 46 stdio MCP tools for browser-agent AI search sampling across 9 web platforms, immutable verbatim citation ledgers, deterministic V2 visibility metrics, site crawlability audits, Obsidian-style knowledge vault, and human-approved remediation and report drafts.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers",
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/honestTai/geo-console",
+          "repository_owner": "honestTai",
+          "repository_owner_url": "https://github.com/honestTai",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-30T15:54:21Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

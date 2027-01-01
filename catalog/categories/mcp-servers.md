@@ -145,6 +145,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [WikiDrive MCP](../projects/w.md#wikidrive-mcp) — MIT-licensed zero-dependency MCP stdio bridge and Agent Skill connecting ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI to one plain-text workspace for standing working rules, prompts, and boundary playbooks. It masks secrets before writes and preserves version history with one-step undo.
 - [WireVCR](../projects/w.md#wirevcr) — WireVCR is an open-source, zero-dependency Go flight recorder, deterministic replay harness, and MCP server (wirevcr mcp) for AI coding and tool-calling agents (Claude Code, Codex, OpenCode, Gemini CLI, Antigravity).
 - [xmcp Docs](../projects/x.md#xmcp-docs) — A documentation MCP server for the xmcp TypeScript framework. It lets agents search the docs, list pages, and retrieve individual pages.
+- [ZZ Geo](../projects/z.md#zz-geo) — Zero-key, MCP-first open-source GEO evidence workspace and multi-agent platform with 46 stdio MCP tools for browser-agent AI search sampling across 9 web platforms, immutable verbatim citation ledgers, deterministic V2 visibility metrics, site crawlability audits, Obsidian-style knowledge vault, and human-approved remediation and report drafts.
 
 ## 🙋‍♂️ Hire Me
 
