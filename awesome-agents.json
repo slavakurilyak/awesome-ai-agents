@@ -17987,6 +17987,21 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "FinHot MCP",
+      "project_description": "MIT-licensed MCP server reference implementation, OpenAPI 3.1 specification mirror, agent skills, methodology doc, and zero-dependency audit utilities connecting AI agents to FinHot's free, anonymous, read-only Streamable HTTP MCP server (7 tools) and REST API v1 for bilingual (EN/ZH) global and China financial news hot lists, story timelines, search, and daily/weekly/monthly briefs. The hosted production backend is closed-source.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/wangdada8208/finhot-mcp",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
