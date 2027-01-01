@@ -84,6 +84,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent skill</p>
 </div>
 
+### Castor
+<div><a href="https://github.com/usecastor/castor"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/usecastor/castor"><img src="https://img.shields.io/github/stars/usecastor/castor?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/usecastor">@usecastor</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Castor is a local-first Rust coding harness exposed as an MCP server: a cloud peer plans and reviews while a sandboxed local coworker executes file edits, shell commands, and AST-aware code tools, working with any OpenAI-compatible engine.</p>
+
+<p><a href="https://github.com/usecastor/castor">github</a></p>
+</div>
+
 ### Causal Bazaar
 <div><a href="https://github.com/pjrpjr/causal-bazaar"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pjrpjr/causal-bazaar"><img src="https://img.shields.io/github/stars/pjrpjr/causal-bazaar?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/pjrpjr">@pjrpjr</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1181">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1238">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pjrpjr">@pjrpjr</a></p>
