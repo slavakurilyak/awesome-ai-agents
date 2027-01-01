@@ -17987,6 +17987,177 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "echo-2e16cd55",
+      "project": "Echo",
+      "project_description": "Echo is a skill for coding agents that builds a profile from source material and uses it to review code and designs. Users can inspect the sources behind each principle and revise the profile.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "capabilities": [
+        "Review code against documented principles",
+        "Export a reusable review brief"
+      ],
+      "interfaces": [
+        "Agent skill"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/romene-dev/echo",
+          "repository_owner": "romene-dev",
+          "repository_owner_url": "https://github.com/romene-dev",
+          "stars_last_updated": null,
+          "repository_checked_at": "2027-01-01T20:14:24Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "lgui-f0373545",
+      "project": "LGUI",
+      "project_description": "LGUI lets coding agents build game interfaces in TypeScript, preview them in a browser and run UI tests before exporting the interface to Unity.",
+      "has_public_repository": true,
+      "categories": [
+        "UI Development",
+        "Development Frameworks"
+      ],
+      "capabilities": [
+        "Preview game interfaces without running a game engine",
+        "Test UI behavior and export to Unity"
+      ],
+      "interfaces": [
+        "CLI",
+        "Browser UI",
+        "Agent skills"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/LumioGames/LGUI",
+          "repository_owner": "LumioGames",
+          "repository_owner_url": "https://github.com/LumioGames",
+          "stars_last_updated": null,
+          "repository_checked_at": "2027-01-01T20:14:25Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "stop-authority-ca699d2a",
+      "project": "stop-authority",
+      "project_description": "stop-authority lets an application check whether an agent may perform an action. It can block guarded actions after a stop request and audit activity logs for actions that still occurred.",
+      "has_public_repository": true,
+      "categories": [
+        "Safety Guardrails (Safeguarding)"
+      ],
+      "capabilities": [
+        "Check permissions before tool calls",
+        "Audit activity after a stop request"
+      ],
+      "interfaces": [
+        "Python library",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/mylessaulibio/stop-authority",
+          "repository_owner": "mylessaulibio",
+          "repository_owner_url": "https://github.com/mylessaulibio",
+          "stars_last_updated": null,
+          "repository_checked_at": "2027-01-01T20:14:26Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "nuttle-930d79f1",
+      "project": "Nuttle",
+      "project_description": "Nuttle turns requests from group conversations into tasks for coding agents running on a local computer. Users can compare results with the original messages and approve work from a paired phone.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "capabilities": [
+        "Create tasks from conversations",
+        "Trace results to source messages"
+      ],
+      "interfaces": [
+        "Desktop app",
+        "Mobile companion",
+        "MCP server"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/shiyue1250/nuttle",
+          "repository_owner": "shiyue1250",
+          "repository_owner_url": "https://github.com/shiyue1250",
+          "stars_last_updated": null,
+          "repository_checked_at": "2027-01-01T20:14:26Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cocomem-3a63a782",
+      "project": "cocomem",
+      "project_description": "cocomem indexes local coding agent sessions so agents can search past conversations and retrieve the original turns. It redacts secrets when returning session text.",
+      "has_public_repository": true,
+      "categories": [
+        "Long-Term Memory"
+      ],
+      "capabilities": [
+        "Search session history across coding agents",
+        "Retrieve matching turns with surrounding context"
+      ],
+      "interfaces": [
+        "CLI",
+        "MCP server"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/cocoindex-io/cocomem",
+          "repository_owner": "cocoindex-io",
+          "repository_owner_url": "https://github.com/cocoindex-io",
+          "stars_last_updated": null,
+          "repository_checked_at": "2027-01-01T20:14:27Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "splee-b4e0ff0f",
+      "project": "Splee",
+      "project_description": "Splee is a self-hosted sales agent that researches prospective buyers, drafts personalized emails and classifies replies. Users can review drafts before sending through their own mailbox.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "capabilities": [
+        "Find companies and contacts from a website brief",
+        "Draft outreach and sort replies for review"
+      ],
+      "interfaces": [
+        "Web UI",
+        "REST API",
+        "MCP server"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Iweisc/splee",
+          "repository_owner": "Iweisc",
+          "repository_owner_url": "https://github.com/Iweisc",
+          "stars_last_updated": null,
+          "repository_checked_at": "2027-01-01T20:14:28Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
