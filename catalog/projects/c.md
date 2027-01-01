@@ -210,6 +210,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · Browser integration</p>
 </div>
 
+### cjson-context
+<div><a href="https://github.com/Benyamine511/cjson-context"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Benyamine511/cjson-context"><img src="https://img.shields.io/github/stars/Benyamine511/cjson-context?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Benyamine511">@Benyamine511</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1404">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1404">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/Benyamine511">@Benyamine511</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1404">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/Benyamine511">@Benyamine511</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>cjson-context lets agents share changes to JSON state. Developers choose which fields each agent receives and set a token budget for its context.</p>
+
+<p><a href="https://github.com/Benyamine511/cjson-context">github</a></p>
+<p><strong>Capabilities:</strong> Synchronize changes between agents · Drop lower-priority fields to fit a token budget · Report when required fields exceed the budget</p>
+<p><strong>Interfaces:</strong> Python library</p>
+</div>
+
 ### Claude Agent SDK
 <div><a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/anthropics/claude-agent-sdk-python"><img src="https://img.shields.io/github/stars/anthropics/claude-agent-sdk-python?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/anthropics">@anthropics</a></p>

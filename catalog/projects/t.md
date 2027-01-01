@@ -363,6 +363,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> MCP Server · Streamable HTTP · CLI · Node.js package</p>
 </div>
 
+### tool-once
+<div><a href="https://github.com/Benyamine511/tool-once"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Benyamine511/tool-once"><img src="https://img.shields.io/github/stars/Benyamine511/tool-once?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Benyamine511">@Benyamine511</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1404">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1404">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/Benyamine511">@Benyamine511</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1404">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/Benyamine511">@Benyamine511</a></p>
+<p>🔧 Tool Calling (Function Calling)</p>
+
+<p>tool-once wraps Python tools so repeated calls can reuse a previous result. Developers can limit duplicate calls and replay recorded results in tests.</p>
+
+<p><a href="https://github.com/Benyamine511/tool-once">github</a></p>
+<p><strong>Capabilities:</strong> Reuse results for matching tool calls · Stop repeated calls at a configured limit · Replay recorded tool calls in tests</p>
+<p><strong>Interfaces:</strong> Python library</p>
+</div>
+
 ### traceroot
 <div><a href="https://github.com/traceroot-ai/traceroot"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/traceroot-ai/traceroot"><img src="https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/TanZeyu">@TanZeyu</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1230">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1245">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/traceroot-ai">@traceroot-ai</a></p>

@@ -23,7 +23,7 @@ Browse projects by category. Project details include contribution credit and sou
 
 - [🤖 AI Agents](categories/ai-agents.md) (298)
 - [🧠 Long-Term Memory](categories/long-term-memory.md) (47)
-- [⚙️ Development Frameworks](categories/development-frameworks.md) (138)
+- [⚙️ Development Frameworks](categories/development-frameworks.md) (140)
 - [🚫💻 No-Code Development Frameworks](categories/no-code-development-frameworks.md) (6)
 - [📊 Evaluation Frameworks](categories/evaluation-frameworks.md) (41)
 - [👁️ Observability Frameworks](categories/observability-frameworks.md) (25)
@@ -37,7 +37,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [🛡️ Safety Guardrails (Safeguarding)](categories/safety-guardrails-safeguarding.md) (63)
 - [🏗️ Structured Outputs](categories/structured-outputs.md) (6)
 - [🔀 Model Merges](categories/model-merges.md) (1)
-- [🔧 Tool Calling (Function Calling)](categories/tool-calling-function-calling.md) (37)
+- [🔧 Tool Calling (Function Calling)](categories/tool-calling-function-calling.md) (38)
 - [🖥️ UI Development](categories/ui-development.md) (14)
 - [✍️ Prompt Engineering](categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](categories/llm-friendly-languages.md) (1)
