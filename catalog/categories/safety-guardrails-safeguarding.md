@@ -76,6 +76,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Sipar](../projects/s.md#sipar) — A programming language and runtime for agent workflows that applies rules to how untrusted inputs reach model and tool calls.
 - [Squidbrake](../projects/s.md#squidbrake) — A change-control layer for agent actions that applies allow, approve, or block rules and records decisions in a linked audit log.
 - [SteerPlane](../projects/s.md#steerplane) — A runtime policy layer for monitoring agent actions and applying configurable guardrails.
+- [stop-authority](../projects/s.md#stop-authority) — stop-authority lets an application check whether an agent may perform an action. It can block guarded actions after a stop request and audit activity logs for actions that still occurred.
 - [Submilli](../projects/s.md#submilli) — A runtime for executing agent-authored code with explicit controls over tool and resource access.
 - [SUNGLASSES](../projects/s.md#sunglasses) — SUNGLASSES is an open-source local input firewall for AI agents that scans text and files for prompt injection, credential leaks and data exfiltration, and reports both what it matched and what it could not read.
 - [TealTiger](../projects/t.md#tealtiger) — An open-source security and governance SDK for AI applications, providing deterministic policy enforcement, guardrails, cost tracking, and audit evidence.

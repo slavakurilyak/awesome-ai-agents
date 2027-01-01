@@ -179,6 +179,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> API</p>
 </div>
 
+### LGUI
+<div><a href="https://github.com/LumioGames/LGUI"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/LumioGames/LGUI"><img src="https://img.shields.io/github/stars/LumioGames/LGUI?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Go1c">@Go1c</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1253">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1733">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/Go1c">@Go1c</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1253">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/LumioGames">@LumioGames</a></p>
+<p>⚙️ Development Frameworks | 🖥️ UI Development</p>
+
+<p>LGUI lets coding agents build game interfaces in TypeScript, preview them in a browser and run UI tests before exporting the interface to Unity.</p>
+
+<p><a href="https://github.com/LumioGames/LGUI">github</a></p>
+<p><strong>Capabilities:</strong> Preview game interfaces without running a game engine · Test UI behavior and export to Unity</p>
+<p><strong>Interfaces:</strong> CLI · Browser UI · Agent skills</p>
+</div>
+
 ### lid-check
 <div><a href="https://github.com/whereisdw/lid-check"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/whereisdw/lid-check"><img src="https://img.shields.io/github/stars/whereisdw/lid-check?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/whereisdw">@whereisdw</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1174">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/whereisdw">@whereisdw</a></p>
