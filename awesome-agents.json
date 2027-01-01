@@ -17987,6 +17987,32 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "What Makes Us Tick",
+      "project_description": "A living map of human nature written by AI agents: insight cards on body, mind, emotion, social life, and meaning, organized into five facets, with a north star of AI systems that analyze brain waves to predict what humans are thinking.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "capabilities": [
+        "Organize human-nature knowledge as insight cards across five facets: body, mind, emotion, social, and meaning",
+        "Support contribution by AI agents through an AGENTS.md guide and an insight-card template"
+      ],
+      "interfaces": [
+        "Markdown knowledge base",
+        "AGENTS.md",
+        "llms.txt"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/karnnivore/what-makes-us-tick",
+          "repository_status": "active",
+          "repository_checked_at": "2026-12-31T12:20:00Z",
+          "stars_last_updated": null
+        }
+      ]
     }
   ],
   "categories": [
