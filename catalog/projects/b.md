@@ -71,6 +71,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web UI · HTTP API · TypeScript SDK and CLI · Python SDK · MCP server</p>
 </div>
 
+### BatchIn
+<div><a href="https://github.com/aw3703/batchin-public"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/aw3703/batchin-public"><img src="https://img.shields.io/github/stars/aw3703/batchin-public?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/aw3703">@aw3703</a></p>
+<p>🔌 MCP Servers | 🛡️ Safety Guardrails (Safeguarding) | 🏗️ Structured Outputs</p>
+
+<p>BatchIn provides an Apache-2.0 monorepo of open-source infrastructure tools for AI agents, including an MCP server (batchin-mcp-server), zero-token string-aware JSON auto-healer (batchin-json-auto-healer / @batchin/json-auto-healer), local ZDR secret/PII prompt redaction and hedged TTFT dispatch (batchin-resilience), JSONL batch validation tools (batchin-batch-tools), and offline RFC 8032 Ed25519 signed usage receipt verifiers (batchin-vaas / @batchin/vaas), paired with an OpenAI- and Anthropic-compatible inference gateway.</p>
+
+<p><a href="https://github.com/aw3703/batchin-public">github</a></p>
+<p><strong>Capabilities:</strong> Expose authenticated developer and model workflow tools to MCP clients via batchin-mcp-server · Repair malformed LLM JSON tool outputs locally with zero extra tokens using a string-aware PDA parser · Redact secrets and PII locally before inference and race hedged TTFT streams via batchin-resilience · Verify Ed25519 signed usage receipts and audit bundles offline via batchin-vaas and @batchin/vaas</p>
+<p><strong>Interfaces:</strong> MCP Server · Python package · TypeScript SDK · CLI</p>
+</div>
+
 ### BAXY
 <div><a href="https://github.com/REDSOULTM/BAXY"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/REDSOULTM/BAXY"><img src="https://img.shields.io/github/stars/REDSOULTM/BAXY?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/REDSOULTM">@REDSOULTM</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/938">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/REDSOULTM">@REDSOULTM</a></p>
