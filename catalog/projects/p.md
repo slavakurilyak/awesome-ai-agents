@@ -30,6 +30,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/lazy9sascha/p-999k">github</a></p>
 </div>
 
+### Paddock
+<div><a href="https://github.com/wenfengwang/paddock"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/wenfengwang/paddock"><img src="https://img.shields.io/github/stars/wenfengwang/paddock?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/wenfengwang">@wenfengwang</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>Self-hosted platform that runs Claude Code, Codex or Pi unmodified as long-lived agents, each with its own sandbox, memory and git history. Each agent's instructions, skills, tools and triggers live in a git repository that the agent edits and commits; Paddock checks each commit and rolls back a version that does not start. Agents wake on webhooks and cron schedules, sleep when idle, resume after crashes, and are driven from TypeScript and Go SDKs or an HTTP API, with React hooks to stream sessions into a UI.</p>
+
+<p><a href="https://github.com/wenfengwang/paddock">github</a></p>
+</div>
+
 ### pando
 <div><a href="https://github.com/xseman/pando"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/xseman/pando"><img src="https://img.shields.io/github/stars/xseman/pando?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/xseman">@xseman</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/921">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/xseman">@xseman</a></p>
