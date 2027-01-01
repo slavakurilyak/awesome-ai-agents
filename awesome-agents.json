@@ -17987,6 +17987,29 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "emet-browser-dfb915f0",
+      "project": "emet-browser",
+      "project_description": "emet-browser is an open-source local browser for AI agents. After each step it checks whether the action really happened, using the HTTP status of the requests the page sent, error and refusal messages, and covered controls, so silent failures such as a save rejected with HTTP 409 are reported as failures. It returns a compact page map of readable text and usable controls.",
+      "has_public_repository": true,
+      "categories": [
+        "Web Browsing Frameworks"
+      ],
+      "interfaces": [
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/kobima6813/emet-browser",
+          "repository_owner": "kobima6813",
+          "repository_owner_url": "https://github.com/kobima6813",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-27T18:17:45Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

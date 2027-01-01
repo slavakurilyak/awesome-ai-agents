@@ -119,6 +119,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · GitHub Actions</p>
 </div>
 
+### emet-browser
+<div><a href="https://github.com/kobima6813/emet-browser"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/kobima6813/emet-browser"><img src="https://img.shields.io/github/stars/kobima6813/emet-browser?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/kobima6813">@kobima6813</a></p>
+<p>🌐 Web Browsing Frameworks</p>
+
+<p>emet-browser is an open-source local browser for AI agents. After each step it checks whether the action really happened, using the HTTP status of the requests the page sent, error and refusal messages, and covered controls, so silent failures such as a save rejected with HTTP 409 are reported as failures. It returns a compact page map of readable text and usable controls.</p>
+
+<p><a href="https://github.com/kobima6813/emet-browser">github</a></p>
+<p><strong>Interfaces:</strong> CLI</p>
+</div>
+
 ### EngageLab Agent Email MCP Server
 <div><a href="https://github.com/Metaverse-Cloud/engagelab-email-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Metaverse-Cloud/engagelab-email-mcp"><img src="https://img.shields.io/github/stars/Metaverse-Cloud/engagelab-email-mcp?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/R1ghtHereWaiting">@R1ghtHereWaiting</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1001">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1076">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Metaverse-Cloud">@Metaverse-Cloud</a></p>
