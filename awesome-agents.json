@@ -18158,6 +18158,90 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "petri-decide-fc0411ff",
+      "project": "petri-decide",
+      "project_description": "petri-decide models agent workflows as Petri nets and checks for dead ends and unbounded retries before execution. Developers can inspect the sequence of decisions in an audit log.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "capabilities": [
+        "Check workflow control flow before execution",
+        "Trace routing decisions and tool outcomes"
+      ],
+      "interfaces": [
+        "Python library",
+        "CLI"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Benyamine511/petri-decide",
+          "repository_owner": "Benyamine511",
+          "repository_owner_url": "https://github.com/Benyamine511",
+          "stars_last_updated": null,
+          "repository_checked_at": "2027-01-01T20:28:26Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cjson-context-e4623ae5",
+      "project": "cjson-context",
+      "project_description": "cjson-context lets agents share changes to JSON state. Developers choose which fields each agent receives and set a token budget for its context.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "capabilities": [
+        "Synchronize changes between agents",
+        "Drop lower-priority fields to fit a token budget",
+        "Report when required fields exceed the budget"
+      ],
+      "interfaces": [
+        "Python library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Benyamine511/cjson-context",
+          "repository_owner": "Benyamine511",
+          "repository_owner_url": "https://github.com/Benyamine511",
+          "stars_last_updated": null,
+          "repository_checked_at": "2027-01-01T20:28:27Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
+      "id": "tool-once-21e23b09",
+      "project": "tool-once",
+      "project_description": "tool-once wraps Python tools so repeated calls can reuse a previous result. Developers can limit duplicate calls and replay recorded results in tests.",
+      "has_public_repository": true,
+      "categories": [
+        "Tool Calling (Function Calling)"
+      ],
+      "capabilities": [
+        "Reuse results for matching tool calls",
+        "Stop repeated calls at a configured limit",
+        "Replay recorded tool calls in tests"
+      ],
+      "interfaces": [
+        "Python library"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Benyamine511/tool-once",
+          "repository_owner": "Benyamine511",
+          "repository_owner_url": "https://github.com/Benyamine511",
+          "stars_last_updated": null,
+          "repository_checked_at": "2027-01-01T20:28:28Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [

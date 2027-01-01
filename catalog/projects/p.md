@@ -68,6 +68,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/developersdigest/llm-answer-engine">github</a> | <a href="https://github.com/developersdigest">github profile</a></p>
 </div>
 
+### petri-decide
+<div><a href="https://github.com/Benyamine511/petri-decide"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Benyamine511/petri-decide"><img src="https://img.shields.io/github/stars/Benyamine511/petri-decide?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Benyamine511">@Benyamine511</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1404">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1404">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/Benyamine511">@Benyamine511</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1404">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/Benyamine511">@Benyamine511</a></p>
+<p>⚙️ Development Frameworks</p>
+
+<p>petri-decide models agent workflows as Petri nets and checks for dead ends and unbounded retries before execution. Developers can inspect the sequence of decisions in an audit log.</p>
+
+<p><a href="https://github.com/Benyamine511/petri-decide">github</a></p>
+<p><strong>Capabilities:</strong> Check workflow control flow before execution · Trace routing decisions and tool outcomes</p>
+<p><strong>Interfaces:</strong> Python library · CLI</p>
+</div>
+
 ### Pilot Protocol
 <div><a href="https://github.com/pilot-protocol/pilotprotocol"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/pilot-protocol/pilotprotocol"><img src="https://img.shields.io/github/stars/pilot-protocol/pilotprotocol?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/pilot-protocol">@pilot-protocol</a></p>

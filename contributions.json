@@ -1766,6 +1766,29 @@
       ]
     },
     {
+      "project_id": "cjson-context-e4623ae5",
+      "submitted_by": [
+        {
+          "github_id": 53655913,
+          "login": "Benyamine511",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1404",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1404",
+          "at": "2026-12-17T21:35:12Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ],
+      "maintained_by": [
+        {
+          "github_id": 53655913,
+          "login": "Benyamine511",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1404",
+          "at": "2026-12-17T21:35:12Z",
+          "status": "self_reported"
+        }
+      ]
+    },
+    {
       "project_id": "claw-kit-5a9df4da",
       "submitted_by": [
         {
@@ -4965,6 +4988,29 @@
       ]
     },
     {
+      "project_id": "petri-decide-fc0411ff",
+      "submitted_by": [
+        {
+          "github_id": 53655913,
+          "login": "Benyamine511",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1404",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1404",
+          "at": "2026-12-17T21:35:12Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ],
+      "maintained_by": [
+        {
+          "github_id": 53655913,
+          "login": "Benyamine511",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1404",
+          "at": "2026-12-17T21:35:12Z",
+          "status": "self_reported"
+        }
+      ]
+    },
+    {
       "project_id": "piomio-6be233bf",
       "submitted_by": [
         {
@@ -6712,6 +6758,29 @@
           "at": "2026-12-08T14:41:22Z",
           "status": "accepted_submission",
           "founder_team_claim": true
+        }
+      ]
+    },
+    {
+      "project_id": "tool-once-21e23b09",
+      "submitted_by": [
+        {
+          "github_id": 53655913,
+          "login": "Benyamine511",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1404",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1404",
+          "at": "2026-12-17T21:35:12Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ],
+      "maintained_by": [
+        {
+          "github_id": 53655913,
+          "login": "Benyamine511",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1404",
+          "at": "2026-12-17T21:35:12Z",
+          "status": "self_reported"
         }
       ]
     },
