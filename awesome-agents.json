@@ -17987,6 +17987,23 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "project": "Manor AI",
+      "project_description": "Manor AI builds AI agent workspaces for businesses. Teams set up agents that work on their own documents, tasks and tools, and agents ask for human approval before acting on an outside system. You can try it in the cloud or run it locally with Docker Compose.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/manor-os/manor-ai",
+          "repository_status": "active",
+          "repository_checked_at": null,
+          "stars_last_updated": null
+        }
+      ]
     }
   ],
   "categories": [
