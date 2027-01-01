@@ -67,6 +67,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Sno Station](../projects/s.md#sno-station) — A workspace for handing work between coding agents while keeping shared project context and session memory.
 - [Solenta](../projects/s.md#solenta) — A desktop workspace for running coding agents in parallel, with Git worktrees and shared project context.
 - [Spyhop](../projects/s.md#spyhop) — A macOS dashboard for tracking active coding-agent sessions and viewing their progress across terminal applications.
+- [Super Fast Agent Browser](../projects/s.md#super-fast-agent-browser) — Zero-dependency Node.js CLI and single-tool stdio MCP server that drives real Chrome over CDP for coding agents (Claude Code, Codex, Cursor). Batches multi-step web actions in one shell call and returns compact page diffs with monotonic element handles.
 - [TernaryCode](../projects/t.md#ternarycode) — A terminal-oriented workspace for running multiple coding-agent sessions and seeing which ones need user input.
 - [Turnloom](../projects/t.md#turnloom) — A coding agent with inspectable conversation context, reviewable edits, and per-call usage tracking.
 - [VibeDesk](../projects/v.md#vibedesk) — A Windows workspace that shows multiple Claude Code sessions, their approval requests, project files, and previews.

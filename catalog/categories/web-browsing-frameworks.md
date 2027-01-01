@@ -40,6 +40,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Skyvern](../projects/s.md#skyvern) — Skyvern automates browser workflows with language models and computer vision, including logging into portals, filling forms, downloading user-requested files, and extracting structured data.
 - [Stagehand](../projects/s.md#stagehand) — Stagehand adds natural-language act, extract, and observe APIs to Playwright for browser automation.
 - [Steel Browser](../projects/s.md#steel-browser) — An open-source browser API and sandbox that provides managed browser sessions for AI agents and web automation.
+- [Super Fast Agent Browser](../projects/s.md#super-fast-agent-browser) — Zero-dependency Node.js CLI and single-tool stdio MCP server that drives real Chrome over CDP for coding agents (Claude Code, Codex, Cursor). Batches multi-step web actions in one shell call and returns compact page diffs with monotonic element handles.
 
 ## 🙋‍♂️ Hire Me
 
