@@ -23,7 +23,7 @@ Browse projects by category. Project details include contribution credit and sou
 
 - [🤖 AI Agents](categories/ai-agents.md) (295)
 - [🧠 Long-Term Memory](categories/long-term-memory.md) (46)
-- [⚙️ Development Frameworks](categories/development-frameworks.md) (137)
+- [⚙️ Development Frameworks](categories/development-frameworks.md) (138)
 - [🚫💻 No-Code Development Frameworks](categories/no-code-development-frameworks.md) (6)
 - [📊 Evaluation Frameworks](categories/evaluation-frameworks.md) (41)
 - [👁️ Observability Frameworks](categories/observability-frameworks.md) (25)

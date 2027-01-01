@@ -17987,6 +17987,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "paddock-e24c8251",
+      "project": "Paddock",
+      "project_description": "Self-hosted platform that runs Claude Code, Codex or Pi unmodified as long-lived agents, each with its own sandbox, memory and git history. Each agent's instructions, skills, tools and triggers live in a git repository that the agent edits and commits; Paddock checks each commit and rolls back a version that does not start. Agents wake on webhooks and cron schedules, sleep when idle, resume after crashes, and are driven from TypeScript and Go SDKs or an HTTP API, with React hooks to stream sessions into a UI.",
+      "has_public_repository": true,
+      "categories": [
+        "Development Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/wenfengwang/paddock",
+          "repository_owner": "wenfengwang",
+          "repository_owner_url": "https://github.com/wenfengwang",
+          "stars_last_updated": null,
+          "repository_checked_at": "2027-01-01T19:53:24Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
