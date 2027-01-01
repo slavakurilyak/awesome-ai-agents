@@ -58,6 +58,7 @@ AI agents outperform traditional LLMs
 According to [Andrew Ng (@andrewyng)](https://github.com/andrewyng):
 
 > "GPT-3.5 with an agentic workflow actually outperforms GPT-4"
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension that extracts DESIGN.md specs, color/font tokens, and Tailwind v4 variables from any webpage for AI coding agents.
 
 ## 📈 Trending Projects
 
