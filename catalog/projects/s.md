@@ -607,6 +607,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/anton-abyzov/persi">github</a></p>
 </div>
 
+### Splee
+<div><a href="https://github.com/Iweisc/splee"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Iweisc/splee"><img src="https://img.shields.io/github/stars/Iweisc/splee?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Iweisc">@Iweisc</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1730">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1733">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/Iweisc">@Iweisc</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1730">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/Iweisc">@Iweisc</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Splee is a self-hosted sales agent that researches prospective buyers, drafts personalized emails and classifies replies. Users can review drafts before sending through their own mailbox.</p>
+
+<p><a href="https://github.com/Iweisc/splee">github</a></p>
+<p><strong>Capabilities:</strong> Find companies and contacts from a website brief · Draft outreach and sort replies for review</p>
+<p><strong>Interfaces:</strong> Web UI · REST API · MCP server</p>
+</div>
+
 ### Sprites
 <div><a href="https://github.com/sprites-ai/ads-mcp-servers"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/sprites-ai/ads-mcp-servers"><img src="https://img.shields.io/github/stars/sprites-ai/ads-mcp-servers?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/siamakf">@siamakf</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1157">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1244">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/sprites-ai">@sprites-ai</a></p>
@@ -746,6 +758,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/stoneforge-ai/stoneforge">github</a></p>
 <p><strong>Capabilities:</strong> Dispatch coding tasks to multiple agents in parallel · Isolate agent work and coordinate task states · Monitor agent activity and recover from failures</p>
 <p><strong>Interfaces:</strong> Web dashboard · CLI · Local runtime</p>
+</div>
+
+### stop-authority
+<div><a href="https://github.com/mylessaulibio/stop-authority"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/mylessaulibio/stop-authority"><img src="https://img.shields.io/github/stars/mylessaulibio/stop-authority?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/mylessaulibio">@mylessaulibio</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1254">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1733">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/mylessaulibio">@mylessaulibio</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1254">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/mylessaulibio">@mylessaulibio</a></p>
+<p>🛡️ Safety Guardrails (Safeguarding)</p>
+
+<p>stop-authority lets an application check whether an agent may perform an action. It can block guarded actions after a stop request and audit activity logs for actions that still occurred.</p>
+
+<p><a href="https://github.com/mylessaulibio/stop-authority">github</a></p>
+<p><strong>Capabilities:</strong> Check permissions before tool calls · Audit activity after a stop request</p>
+<p><strong>Interfaces:</strong> Python library · CLI</p>
 </div>
 
 ### StoryRoute

@@ -19,9 +19,9 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse the [full catalog](catalog/README.md) by category. Projects can appear in more than one category.
 
-- [🤖 AI Agents](catalog/categories/ai-agents.md) (295)
-- [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (46)
-- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (137)
+- [🤖 AI Agents](catalog/categories/ai-agents.md) (298)
+- [🧠 Long-Term Memory](catalog/categories/long-term-memory.md) (47)
+- [⚙️ Development Frameworks](catalog/categories/development-frameworks.md) (138)
 - [🚫💻 No-Code Development Frameworks](catalog/categories/no-code-development-frameworks.md) (6)
 - [📊 Evaluation Frameworks](catalog/categories/evaluation-frameworks.md) (41)
 - [👁️ Observability Frameworks](catalog/categories/observability-frameworks.md) (25)
@@ -32,11 +32,11 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [📏 Standardization](catalog/categories/standardization.md) (24)
 - [₿ Bitcoin](catalog/categories/bitcoin.md) (1)
 - [💻 Operating System (OS)](catalog/categories/operating-system-os.md) (9)
-- [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (62)
+- [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (63)
 - [🏗️ Structured Outputs](catalog/categories/structured-outputs.md) (6)
 - [🔀 Model Merges](catalog/categories/model-merges.md) (1)
 - [🔧 Tool Calling (Function Calling)](catalog/categories/tool-calling-function-calling.md) (37)
-- [🖥️ UI Development](catalog/categories/ui-development.md) (13)
+- [🖥️ UI Development](catalog/categories/ui-development.md) (14)
 - [✍️ Prompt Engineering](catalog/categories/prompt-engineering.md) (1)
 - [🗣️ LLM-Friendly Languages](catalog/categories/llm-friendly-languages.md) (1)
 - [🌐 Web Browsing Frameworks](catalog/categories/web-browsing-frameworks.md) (21)

@@ -350,6 +350,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/cloudgpu-app/cloudgpu-mcp">github</a></p>
 </div>
 
+### cocomem
+<div><a href="https://github.com/cocoindex-io/cocomem"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/cocoindex-io/cocomem"><img src="https://img.shields.io/github/stars/cocoindex-io/cocomem?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/badmonster0">@badmonster0</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1259">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1733">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/badmonster0">@badmonster0</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1259">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/cocoindex-io">@cocoindex-io</a></p>
+<p>🧠 Long-Term Memory</p>
+
+<p>cocomem indexes local coding agent sessions so agents can search past conversations and retrieve the original turns. It redacts secrets when returning session text.</p>
+
+<p><a href="https://github.com/cocoindex-io/cocomem">github</a></p>
+<p><strong>Capabilities:</strong> Search session history across coding agents · Retrieve matching turns with surrounding context</p>
+<p><strong>Interfaces:</strong> CLI · MCP server</p>
+</div>
+
 ### CodeAF
 <div><a href="https://github.com/Agent-Field/CodeAF"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Agent-Field/CodeAF"><img src="https://img.shields.io/github/stars/Agent-Field/CodeAF?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/AbirAbbas">@AbirAbbas</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/888">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Agent-Field">@Agent-Field</a></p>

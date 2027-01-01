@@ -223,6 +223,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI</p>
 </div>
 
+### Nuttle
+<div><a href="https://github.com/shiyue1250/nuttle"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/shiyue1250/nuttle"><img src="https://img.shields.io/github/stars/shiyue1250/nuttle?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/shiyue1250">@shiyue1250</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1258">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1733">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/shiyue1250">@shiyue1250</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1258">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/shiyue1250">@shiyue1250</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Nuttle turns requests from group conversations into tasks for coding agents running on a local computer. Users can compare results with the original messages and approve work from a paired phone.</p>
+
+<p><a href="https://github.com/shiyue1250/nuttle">github</a></p>
+<p><strong>Capabilities:</strong> Create tasks from conversations · Trace results to source messages</p>
+<p><strong>Interfaces:</strong> Desktop app · Mobile companion · MCP server</p>
+</div>
+
 ## 🙋‍♂️ Hire Me
 
 Do you want to develop a custom agentic AI solution or looking launch your own AI agent?

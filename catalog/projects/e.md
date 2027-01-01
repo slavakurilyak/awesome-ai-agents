@@ -43,6 +43,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/eaonlabs/eaon-desktop">github</a></p>
 </div>
 
+### Echo
+<div><a href="https://github.com/romene-dev/echo"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/romene-dev/echo"><img src="https://img.shields.io/github/stars/romene-dev/echo?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/romene-dev">@romene-dev</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1251">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1733">accepted PR</a> · <strong>Maintained by:</strong> <a href="https://github.com/romene-dev">@romene-dev</a> <small>(self-reported)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1251">evidence</a> · <strong>Repository owner:</strong> <a href="https://github.com/romene-dev">@romene-dev</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Echo is a skill for coding agents that builds a profile from source material and uses it to review code and designs. Users can inspect the sources behind each principle and revise the profile.</p>
+
+<p><a href="https://github.com/romene-dev/echo">github</a></p>
+<p><strong>Capabilities:</strong> Review code against documented principles · Export a reusable review brief</p>
+<p><strong>Interfaces:</strong> Agent skill</p>
+</div>
+
 ### EchoOS
 <div><a href="https://github.com/justDance-everybody/EchoOS"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/justDance-everybody/EchoOS"><img src="https://img.shields.io/github/stars/justDance-everybody/EchoOS?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/justDance-everybody">@justDance-everybody</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1032">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1074">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/justDance-everybody">@justDance-everybody</a></p>
