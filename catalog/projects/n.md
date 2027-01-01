@@ -147,6 +147,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/arian-gogani/nobulex-registry">github</a></p>
 </div>
 
+### NoctHost MCP
+<div><a href="https://github.com/DanielChernov7/nocthost-mcp"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DanielChernov7/nocthost-mcp"><img src="https://img.shields.io/github/stars/DanielChernov7/nocthost-mcp?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DanielChernov7">@DanielChernov7</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Hosted Streamable HTTP MCP server for NoctHost that lets AI assistants inspect plans, quote costs, and create, reboot, or manage hourly-billed cloud servers, bare metal, and NVIDIA GPU instances across Hetzner, Vultr, DigitalOcean, Linode, OVHcloud, and Cherry Servers with scoped API keys (read, deploy, destroy).</p>
+
+<p><a href="https://github.com/DanielChernov7/nocthost-mcp">github</a> | <a href="https://nocthost.com/docs/mcp">website</a></p>
+</div>
+
 ### nodecode
 <div><a href="https://github.com/nodecode-ai/nodecode"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/nodecode-ai/nodecode"><img src="https://img.shields.io/github/stars/nodecode-ai/nodecode?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/pomterre">@pomterre</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/877">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1081">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/nodecode-ai">@nodecode-ai</a></p>

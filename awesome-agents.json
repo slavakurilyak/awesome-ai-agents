@@ -1,6 +1,31 @@
 {
   "agents": [
     {
+      "id": "nocthost-mcp-d6f90268",
+      "project": "NoctHost MCP",
+      "project_description": "Hosted Streamable HTTP MCP server for NoctHost that lets AI assistants inspect plans, quote costs, and create, reboot, or manage hourly-billed cloud servers, bare metal, and NVIDIA GPU instances across Hetzner, Vultr, DigitalOcean, Linode, OVHcloud, and Cherry Servers with scoped API keys (read, deploy, destroy).",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/DanielChernov7/nocthost-mcp",
+          "repository_owner": "DanielChernov7",
+          "repository_owner_url": "https://github.com/DanielChernov7",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-24T22:32:37Z",
+          "repository_status": "active"
+        },
+        {
+          "source": "website",
+          "source_url": "https://nocthost.com/docs/mcp",
+          "stars_last_updated": null
+        }
+      ]
+    },
+    {
       "id": "bello-5f3bb42a",
       "project": "Bello",
       "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
