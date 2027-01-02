@@ -18280,6 +18280,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "diaphano-data-mcp-af8541c9",
+      "project": "Diaphano Data MCP",
+      "project_description": "Zero-auth remote Streamable HTTP MCP server (https://diaphano.us/mcp) with companion MIT-licensed documentation, client examples, and quant notebooks. Exposes 9 live tools for Polymarket and Kalshi cross-venue arbitrage spreads, probability movers, 5-exchange perpetual funding rate arbitrage, DeFi stablecoin yields, SEC Form 4 insider filings, SEC Form D fundraises, SAM.gov federal RFPs, Y Combinator startups, and daily alpha briefs.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Auren1c/diaphano-data-mcp",
+          "repository_owner": "Auren1c",
+          "repository_owner_url": "https://github.com/Auren1c",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-30T13:16:49Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
