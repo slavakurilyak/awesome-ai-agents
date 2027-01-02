@@ -507,6 +507,20 @@
       ]
     },
     {
+      "project_id": "agentcarry-79e12791",
+      "submitted_by": [
+        {
+          "github_id": 134957611,
+          "login": "Bilal-Junaid-Jiwani",
+          "evidence_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1568",
+          "acceptance_url": "https://github.com/slavakurilyak/awesome-ai-agents/pull/1568",
+          "at": "2026-12-26T03:34:38Z",
+          "status": "accepted_submission",
+          "founder_team_claim": true
+        }
+      ]
+    },
+    {
       "project_id": "agentcostguard-6f6a283f",
       "submitted_by": [
         {

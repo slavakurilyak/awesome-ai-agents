@@ -576,6 +576,18 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> CLI · Docker · Cloud virtual machines · Claude Code · Codex · OpenCode</p>
 </div>
 
+### agentcarry
+<div><a href="https://github.com/Bilal-Junaid-Jiwani/agentcarry"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Bilal-Junaid-Jiwani/agentcarry"><img src="https://img.shields.io/github/stars/Bilal-Junaid-Jiwani/agentcarry?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Bilal-Junaid-Jiwani">@Bilal-Junaid-Jiwani</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1568">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1568">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Bilal-Junaid-Jiwani">@Bilal-Junaid-Jiwani</a></p>
+<p>📏 Standardization</p>
+
+<p>agentcarry converts a shared bundle of memory, skills, rules and MCP settings into configuration files for coding agents. Users can inspect the generated files and check for configuration drift before switching tools.</p>
+
+<p><a href="https://github.com/Bilal-Junaid-Jiwani/agentcarry">github</a></p>
+<p><strong>Capabilities:</strong> Sync shared context across coding agents · Translate permission preferences into agent instructions · Check for configuration drift and exposed secrets</p>
+<p><strong>Interfaces:</strong> CLI</p>
+</div>
+
 ### AgentCostGuard
 <div><a href="https://github.com/rwachtendorff/agent-cost-guard"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/rwachtendorff/agent-cost-guard"><img src="https://img.shields.io/github/stars/rwachtendorff/agent-cost-guard?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/rwachtendorff">@rwachtendorff</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/1142">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1243">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/rwachtendorff">@rwachtendorff</a></p>

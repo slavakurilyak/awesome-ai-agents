@@ -29,7 +29,7 @@ Browse the [full catalog](catalog/README.md) by category. Projects can appear in
 - [📞 Phone Calling](catalog/categories/phone-calling.md) (7)
 - [💻 Local Inference](catalog/categories/local-inference.md) (14)
 - [⚡ Real-Time](catalog/categories/real-time.md) (7)
-- [📏 Standardization](catalog/categories/standardization.md) (24)
+- [📏 Standardization](catalog/categories/standardization.md) (25)
 - [₿ Bitcoin](catalog/categories/bitcoin.md) (1)
 - [💻 Operating System (OS)](catalog/categories/operating-system-os.md) (9)
 - [🛡️ Safety Guardrails (Safeguarding)](catalog/categories/safety-guardrails-safeguarding.md) (63)
