@@ -18242,6 +18242,26 @@
           "repository_status": "active"
         }
       ]
+    },
+    {
+      "id": "rules-first-then-reasoning-fd9b482e",
+      "project": "Rules First, Then Reasoning",
+      "project_description": "Salesforce Agentforce sales agent that collects quote details and relays discount decisions made by Apex and Flow.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/saradhi0003/rules-first-agentforce",
+          "repository_owner": "saradhi0003",
+          "repository_owner_url": "https://github.com/saradhi0003",
+          "stars_last_updated": null,
+          "repository_checked_at": "2027-01-02T00:12:29Z",
+          "repository_status": "active"
+        }
+      ]
     }
   ],
   "categories": [
