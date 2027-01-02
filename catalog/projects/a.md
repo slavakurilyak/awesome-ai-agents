@@ -579,6 +579,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 ### agentcarry
 <div><a href="https://github.com/Bilal-Junaid-Jiwani/agentcarry"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Bilal-Junaid-Jiwani/agentcarry"><img src="https://img.shields.io/github/stars/Bilal-Junaid-Jiwani/agentcarry?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/Bilal-Junaid-Jiwani">@Bilal-Junaid-Jiwani</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1568">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1568">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Bilal-Junaid-Jiwani">@Bilal-Junaid-Jiwani</a></p>
+<p>⭐ 0 stars</p>
 <p>📏 Standardization</p>
 
 <p>agentcarry converts a shared bundle of memory, skills, rules and MCP settings into configuration files for coding agents. Users can inspect the generated files and check for configuration drift before switching tools.</p>
