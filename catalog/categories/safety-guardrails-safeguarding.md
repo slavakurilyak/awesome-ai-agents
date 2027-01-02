@@ -35,14 +35,12 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Authsome](../projects/a.md#authsome) — A local credential broker for AI agents that stores credentials in an encrypted vault and injects them through a local HTTPS proxy, keeping raw secrets away from agent processes.
 - [Browser Agent Blueprint](../projects/b.md#browser-agent-blueprint) — A set of browser-agent skills and examples covering session isolation, retries, and recovery.
 - [Corellis](../projects/c.md#corellis) — An OpenClaw-based multi-agent workforce framework with shared team memory, goal decomposition, fleet learning, task management, and approval workflows.
-- [Creance](../projects/c.md#creance) — A React component library for inspecting agent runs, reviewing changes, and responding to approval requests.
 - [CryptoGuard](../projects/c.md#cryptoguard) — A pre-transaction safety hook for AI agents that assesses crypto contract and token risks using security-oracle data and bytecode analysis.
 - [CybeDefend](../projects/c.md#cybedefend) — A defensive source-code scanning workflow that lets coding agents request security checks and review findings.
 - [Cycles](../projects/c.md#cycles) — A self-hosted runtime authority for AI agents that enforces budgets, risk limits, and tool-action policies before execution through a concurrency-safe reservation lifecycle.
 - [Deedglass](../projects/d.md#deedglass) — A policy and verification layer for agent actions that checks which operations are allowed and compares reported changes with stored records.
 - [EchoOS](../projects/e.md#echoos) — A voice-native runtime that connects speech-to-speech models to MCP services and can require a spoken confirmation before write actions.
 - [Farna Control](../projects/f.md#farna-control) — A platform for coordinating agent delivery workflows with human approvals and evaluation gates.
-- [Guardrails](../projects/g.md#guardrails) — Guardrails is a Python framework for building reliable AI applications, offering Input/Output Guards to detect and mitigate risks, along with structured data generation from large language models (LLMs)
 - [Guidance](../projects/g.md#guidance) — The text describes 'guidance,' a programming paradigm that enhances control and efficiency in model generation by allowing for constraints like regex and CFGs, integrating stateful control, and offering a simplified interface for complex generation scenarios
 - [Hermes Plant](../projects/h.md#hermes-plant) — The open-source Hermes Plant MCP server connects agents to action safety and commerce assurance services for shell, Git, SQL, deployment, and x402 workflows.
 - [HVTracker](../projects/h.md#hvtracker) — An open-source trust registry that aggregates public evidence about AI agents and MCP servers, with project comparisons, score history, and machine-readable data.
@@ -78,6 +76,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [Sipar](../projects/s.md#sipar) — A programming language and runtime for agent workflows that applies rules to how untrusted inputs reach model and tool calls.
 - [Squidbrake](../projects/s.md#squidbrake) — A change-control layer for agent actions that applies allow, approve, or block rules and records decisions in a linked audit log.
 - [SteerPlane](../projects/s.md#steerplane) — A runtime policy layer for monitoring agent actions and applying configurable guardrails.
+- [stop-authority](../projects/s.md#stop-authority) — stop-authority lets an application check whether an agent may perform an action. It can block guarded actions after a stop request and audit activity logs for actions that still occurred.
 - [Submilli](../projects/s.md#submilli) — A runtime for executing agent-authored code with explicit controls over tool and resource access.
 - [SUNGLASSES](../projects/s.md#sunglasses) — SUNGLASSES is an open-source local input firewall for AI agents that scans text and files for prompt injection, credential leaks and data exfiltration, and reports both what it matched and what it could not read.
 - [TealTiger](../projects/t.md#tealtiger) — An open-source security and governance SDK for AI applications, providing deterministic policy enforcement, guardrails, cost tracking, and audit evidence.

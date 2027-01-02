@@ -113,3 +113,66 @@ exit 1
 		t.Fatalf("missing or incorrect Neuron health flag:\n%s", output)
 	}
 }
+
+func TestDailyRefreshDispatch(t *testing.T) {
+	var workflow struct {
+		Jobs map[string]struct {
+			Steps []struct{ Run string }
+		}
+	}
+	raw, err := os.ReadFile(filepath.Join(projectdata.Root(), ".github/workflows/schedule-github-stars.yml"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err := yaml.Unmarshal(raw, &workflow); err != nil {
+		t.Fatal(err)
+	}
+	script := workflow.Jobs["dispatch"].Steps[0].Run
+	dir := t.TempDir()
+	// Pin the actual UTC date even when the cron event was due yesterday.
+	for name, body := range map[string]string{
+		"date": `test "$*" = "-u +%FT00:00:00Z"
+echo 2027-01-01T00:00:00Z`,
+		"gh": `workflow=repos/owner/repo/actions/workflows/github-stars.yml
+case "$*" in
+  "api --paginate $workflow/runs?branch=main&per_page=100")
+    printf '%s' "$PAGES"
+    exit "$API_STATUS" ;;
+  "api --method POST $workflow/dispatches -f ref=main")
+    echo dispatched ;;
+  *) exit 2 ;;
+esac`,
+	} {
+		if err := os.WriteFile(filepath.Join(dir, name), []byte("#!/bin/sh -e\n"+body+"\n"), 0755); err != nil {
+			t.Fatal(err)
+		}
+	}
+	t.Setenv("PATH", dir+string(os.PathListSeparator)+os.Getenv("PATH"))
+	t.Setenv("GITHUB_REPOSITORY", "owner/repo")
+	const yesterday = `{"workflow_runs":[{"status":"completed","created_at":"2026-12-31T02:00:00Z","run_started_at":"2026-12-31T02:00:01Z"}]}`
+	for _, tc := range []struct {
+		name, pages, status string
+		wantDispatches      int
+		wantError           bool
+	}{
+		{"new day", yesterday, "0", 1, false},
+		{"first run", `{"workflow_runs":[]}`, "0", 1, false},
+		{"in flight", `{"workflow_runs":[{"status":"in_progress","created_at":"2026-12-31T23:59:00Z"}]}`, "0", 0, false},
+		{"queued", `{"workflow_runs":[{"status":"queued","run_started_at":null}]}`, "0", 0, false},
+		{"published", `{"workflow_runs":[{"status":"completed","conclusion":"success","created_at":"2027-01-01T01:00:00Z"}]}`, "0", 0, false},
+		{"failed today", `{"workflow_runs":[{"status":"completed","conclusion":"failure","created_at":"2027-01-01T00:00:00Z"}]}`, "0", 0, false},
+		{"older rerun", yesterday + "\n" + `{"workflow_runs":[{"status":"completed","created_at":"2026-12-01T02:00:00Z","run_started_at":"2027-01-01T01:00:00Z"}]}`, "0", 0, false},
+		{"pagination failed", yesterday, "1", 0, true},
+		{"empty response", "", "0", 0, true},
+		{"invalid response", `{"message":"Forbidden"}`, "0", 0, true},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			t.Setenv("PAGES", tc.pages)
+			t.Setenv("API_STATUS", tc.status)
+			output, err := exec.Command("bash", "-eo", "pipefail", "-c", script).CombinedOutput()
+			if (err != nil) != tc.wantError || strings.Count(string(output), "dispatched\n") != tc.wantDispatches {
+				t.Fatalf("unexpected scheduler result: %v\n%s", err, output)
+			}
+		})
+	}
+}

@@ -26,6 +26,7 @@ type candidate struct {
 	Number     int                   `json:"number"`
 	Title      string                `json:"title"`
 	URL        string                `json:"url"`
+	CreatedAt  string                `json:"created_at"`
 	UpdatedAt  string                `json:"updated_at"`
 	Author     string                `json:"author"`
 	AuthorID   int64                 `json:"author_id"`
@@ -42,9 +43,11 @@ func main() {
 	var err error
 	root := projectdata.Root()
 	if len(os.Args) < 2 {
-		err = errors.New("usage: go run ./cmd/triage {fetch|disclosure|ack RFC3339-cursor}")
+		err = errors.New("usage: go run ./cmd/triage {activity|fetch|disclosure|ack RFC3339-cursor}")
 	} else {
 		switch os.Args[1] {
+		case "activity":
+			err = activityReport(root, os.Stdin, time.Now().UTC())
 		case "fetch":
 			err = fetch(root)
 		case "disclosure":
@@ -56,7 +59,7 @@ func main() {
 				err = acknowledge(root, os.Args[2])
 			}
 		default:
-			err = fmt.Errorf("unknown command %q; expected fetch, disclosure, or ack", os.Args[1])
+			err = fmt.Errorf("unknown command %q; expected activity, fetch, disclosure, or ack", os.Args[1])
 		}
 	}
 	if err != nil {
@@ -128,6 +131,7 @@ func fetchRepository(root, repository string, client *http.Client, output io.Wri
 			Number    int    `json:"number"`
 			Title     string `json:"title"`
 			HTMLURL   string `json:"html_url"`
+			CreatedAt string `json:"created_at"`
 			UpdatedAt string `json:"updated_at"`
 			State     string `json:"state"`
 			Body      string `json:"body"`
@@ -162,7 +166,8 @@ func fetchRepository(root, repository string, client *http.Client, output io.Wri
 			}
 			submission := candidate{
 				Kind: kind, Number: item.Number, Title: item.Title, URL: item.HTMLURL,
-				UpdatedAt: item.UpdatedAt, Author: item.User.Login, AuthorID: item.User.ID, Labels: labels, Body: item.Body,
+				CreatedAt: item.CreatedAt, UpdatedAt: item.UpdatedAt,
+				Author: item.User.Login, AuthorID: item.User.ID, Labels: labels, Body: item.Body,
 			}
 			assessment := assessSubmissionDisclosure(item.Body)
 			submission.Disclosure = &assessment

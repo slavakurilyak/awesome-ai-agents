@@ -43,7 +43,7 @@ func TestDisclosureLedgerReplacesEditedDeclarations(t *testing.T) {
 	if issueRecord.AuthorID != issue.AuthorID || issueRecord.Author != issue.Author || issueRecord.URL != issue.URL {
 		t.Fatalf("unexpected provenance: %+v", issueRecord)
 	}
-	if issueRecord.Disclosure.Status != disclosurePending || len(issueRecord.Disclosure.Tools) != 0 {
+	if issueRecord.Disclosure.Status != disclosureIncomplete || len(issueRecord.Disclosure.Tools) != 0 {
 		t.Fatalf("incomplete edit left stale attribution: %+v", issueRecord.Disclosure)
 	}
 	if prRecord := got.Submissions["test/repo#2"]; prRecord.Disclosure.Status != disclosureComplete || len(prRecord.Disclosure.Tools) != 1 {

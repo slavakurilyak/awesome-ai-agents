@@ -1,0 +1,272 @@
+{
+  "repository": "slavakurilyak/awesome-ai-agents",
+  "captured_at": "2026-12-29T15:23:38.883223233Z",
+  "traffic": {
+    "clones": {
+      "count": 3155,
+      "uniques": 728,
+      "clones": [
+        {
+          "timestamp": "2026-12-15T00:00:00Z",
+          "count": 74,
+          "uniques": 45
+        },
+        {
+          "timestamp": "2026-12-16T00:00:00Z",
+          "count": 63,
+          "uniques": 40
+        },
+        {
+          "timestamp": "2026-12-17T00:00:00Z",
+          "count": 1480,
+          "uniques": 53
+        },
+        {
+          "timestamp": "2026-12-18T00:00:00Z",
+          "count": 92,
+          "uniques": 52
+        },
+        {
+          "timestamp": "2026-12-19T00:00:00Z",
+          "count": 121,
+          "uniques": 56
+        },
+        {
+          "timestamp": "2026-12-20T00:00:00Z",
+          "count": 97,
+          "uniques": 60
+        },
+        {
+          "timestamp": "2026-12-21T00:00:00Z",
+          "count": 204,
+          "uniques": 79
+        },
+        {
+          "timestamp": "2026-12-22T00:00:00Z",
+          "count": 161,
+          "uniques": 80
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 111,
+          "uniques": 67
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 156,
+          "uniques": 82
+        },
+        {
+          "timestamp": "2026-12-25T00:00:00Z",
+          "count": 105,
+          "uniques": 65
+        },
+        {
+          "timestamp": "2026-12-26T00:00:00Z",
+          "count": 161,
+          "uniques": 89
+        },
+        {
+          "timestamp": "2026-12-27T00:00:00Z",
+          "count": 168,
+          "uniques": 88
+        },
+        {
+          "timestamp": "2026-12-28T00:00:00Z",
+          "count": 162,
+          "uniques": 90
+        }
+      ]
+    },
+    "popular/paths": [
+      {
+        "path": "/slavakurilyak/awesome-ai-agents",
+        "title": "Overview",
+        "count": 1023,
+        "uniques": 657
+      },
+      {
+        "path": "/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/ai-agents.md",
+        "title": "/blob/main/catalog/categories/ai-agents.md",
+        "count": 124,
+        "uniques": 103
+      },
+      {
+        "path": "/slavakurilyak/awesome-ai-agents/issues/new",
+        "title": "/issues/new",
+        "count": 65,
+        "uniques": 49
+      },
+      {
+        "path": "/slavakurilyak/awesome-ai-agents/issues",
+        "title": "/issues",
+        "count": 46,
+        "uniques": 19
+      },
+      {
+        "path": "/slavakurilyak/awesome-ai-agents/blob/main/catalog/projects/a.md",
+        "title": "/blob/main/catalog/projects/a.md",
+        "count": 43,
+        "uniques": 31
+      },
+      {
+        "path": "/slavakurilyak/awesome-ai-agents/pull/1186",
+        "title": "/pull/1186",
+        "count": 30,
+        "uniques": 4
+      },
+      {
+        "path": "/slavakurilyak/awesome-ai-agents/blob/main/catalog/README.md",
+        "title": "/blob/main/catalog/README.md",
+        "count": 27,
+        "uniques": 25
+      },
+      {
+        "path": "/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/mcp-servers.md",
+        "title": "/blob/main/catalog/categories/mcp-servers.md",
+        "count": 26,
+        "uniques": 19
+      },
+      {
+        "path": "/slavakurilyak/awesome-ai-agents/pulls",
+        "title": "/pulls",
+        "count": 26,
+        "uniques": 15
+      },
+      {
+        "path": "/slavakurilyak/awesome-ai-agents/commits",
+        "title": "/commits",
+        "count": 19,
+        "uniques": 7
+      }
+    ],
+    "popular/referrers": [
+      {
+        "referrer": "github.com",
+        "count": 300,
+        "uniques": 194
+      },
+      {
+        "referrer": "Google",
+        "count": 127,
+        "uniques": 106
+      },
+      {
+        "referrer": "Bing",
+        "count": 84,
+        "uniques": 73
+      },
+      {
+        "referrer": "DuckDuckGo",
+        "count": 43,
+        "uniques": 41
+      },
+      {
+        "referrer": "linkedin.com",
+        "count": 22,
+        "uniques": 13
+      },
+      {
+        "referrer": "com.twitter.android",
+        "count": 18,
+        "uniques": 13
+      },
+      {
+        "referrer": "t.co",
+        "count": 12,
+        "uniques": 12
+      },
+      {
+        "referrer": "reddit.com",
+        "count": 12,
+        "uniques": 4
+      },
+      {
+        "referrer": "x.com",
+        "count": 8,
+        "uniques": 8
+      },
+      {
+        "referrer": "stackoverflow.com",
+        "count": 5,
+        "uniques": 5
+      }
+    ],
+    "views": {
+      "count": 2599,
+      "uniques": 1114,
+      "views": [
+        {
+          "timestamp": "2026-12-15T00:00:00Z",
+          "count": 117,
+          "uniques": 70
+        },
+        {
+          "timestamp": "2026-12-16T00:00:00Z",
+          "count": 135,
+          "uniques": 81
+        },
+        {
+          "timestamp": "2026-12-17T00:00:00Z",
+          "count": 230,
+          "uniques": 116
+        },
+        {
+          "timestamp": "2026-12-18T00:00:00Z",
+          "count": 154,
+          "uniques": 84
+        },
+        {
+          "timestamp": "2026-12-19T00:00:00Z",
+          "count": 174,
+          "uniques": 79
+        },
+        {
+          "timestamp": "2026-12-20T00:00:00Z",
+          "count": 123,
+          "uniques": 71
+        },
+        {
+          "timestamp": "2026-12-21T00:00:00Z",
+          "count": 171,
+          "uniques": 89
+        },
+        {
+          "timestamp": "2026-12-22T00:00:00Z",
+          "count": 259,
+          "uniques": 125
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 247,
+          "uniques": 104
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 224,
+          "uniques": 100
+        },
+        {
+          "timestamp": "2026-12-25T00:00:00Z",
+          "count": 137,
+          "uniques": 87
+        },
+        {
+          "timestamp": "2026-12-26T00:00:00Z",
+          "count": 196,
+          "uniques": 95
+        },
+        {
+          "timestamp": "2026-12-27T00:00:00Z",
+          "count": 227,
+          "uniques": 103
+        },
+        {
+          "timestamp": "2026-12-28T00:00:00Z",
+          "count": 205,
+          "uniques": 91
+        }
+      ]
+    }
+  }
+}
