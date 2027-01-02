@@ -1,8 +1,7 @@
 name: Refresh GitHub stars
 
 on:
-  schedule:
-    - cron: '17 4 * * *'
+  # schedule-github-stars.yml dispatches this workflow once per UTC day.
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,43 @@
+name: Schedule GitHub star refresh
+
+on:
+  schedule:
+    # GitHub has delivered cron events up to nine hours late. Evening slots
+    # can land after midnight UTC. The morning slots cover on-time delivery.
+    - cron: '23 0,2,4,16,18,20,22 * * *'
+  workflow_dispatch:
+
+# Only inspect and dispatch runs. No checkout or contents permission.
+permissions:
+  actions: write
+
+concurrency:
+  group: schedule-github-stars-main
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    if: github.repository == 'slavakurilyak/awesome-ai-agents' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Start the first refresh of the UTC day
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          workflow="repos/$GITHUB_REPOSITORY/actions/workflows/github-stars.yml"
+          midnight=$(date -u +%FT00:00:00Z)
+          # Include manual runs, reruns of older runs and work still in flight.
+          # Leave failed runs for review.
+          existing=$(gh api --paginate "$workflow/runs?branch=main&per_page=100" |
+            jq -ser --arg since "$midnight" '
+              if length == 0 then error("Empty workflow run response") else . end |
+              [.[].workflow_runs[] | select(
+                .status != "completed" or .created_at >= $since or .run_started_at >= $since
+              )] | length')
+          if (( existing > 0 )); then
+            echo "Refresh active or already attempted since $midnight."
+            exit 0
+          fi
+          gh api --method POST "$workflow/dispatches" -f ref=main
