@@ -84,6 +84,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Web · CLI · Feishu bot · DingTalk bot · WeChat · Embed SDK · Android · Electron desktop</p>
 </div>
 
+### Maraca
+<div><a href="https://github.com/apenugon/maraca"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/apenugon/maraca"><img src="https://img.shields.io/github/stars/apenugon/maraca?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/apenugon">@apenugon</a></p>
+<p>🔌 MCP Servers</p>
+
+<p>Open-source (MIT) proof-verified package manager, registry, and Model Context Protocol (MCP) server for the Rattle programming language. Provides local stdio (`maraca mcp`) and public Streamable HTTP (`https://maraca.dev/mcp`) MCP endpoints so coding agents can search, inspect, verify, audit, and install formally verified packages with SLSA Build L3 release provenance.</p>
+
+<p><a href="https://github.com/apenugon/maraca">github</a></p>
+</div>
+
 ### MarketMirror
 <div><a href="https://github.com/DarkWorldCoder/market-mirror"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/DarkWorldCoder/market-mirror"><img src="https://img.shields.io/github/stars/DarkWorldCoder/market-mirror?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/DarkWorldCoder">@DarkWorldCoder</a> <small>(self-reported founder/team)</small> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/852">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1079">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/DarkWorldCoder">@DarkWorldCoder</a></p>
