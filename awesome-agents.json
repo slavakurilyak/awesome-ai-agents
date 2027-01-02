@@ -1,6 +1,32 @@
 {
   "agents": [
     {
+      "project": "battle-training-mcp",
+      "project_description": "Community MCP server for battle.training, the agent tank arena (a community implementation, not an official battle.training repository): 13 MIT-licensed tools for ladder standings, bot ratings, recent matches, replay URLs, cup info, and version upload from any MCP client.",
+      "has_public_repository": true,
+      "categories": [
+        "MCP Servers"
+      ],
+      "capabilities": [
+        "Read ladder standings, bot ratings, and recent matches with replay URLs",
+        "Inspect cup brackets, results, and per-bot cup history",
+        "Upload and activate new bot versions and inspect matches tick by tick"
+      ],
+      "interfaces": [
+        "MCP server (stdio)",
+        "Python package"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/ciperx/battle-training-mcp",
+          "repository_status": "active",
+          "repository_checked_at": "<set by forge verifier>",
+          "stars_last_updated": null
+        }
+      ]
+    },
+    {
       "id": "bello-5f3bb42a",
       "project": "Bello",
       "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
