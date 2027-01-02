@@ -286,6 +286,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><a href="https://github.com/Undertone0809/rudder">github</a></p>
 </div>
 
+### Rules First, Then Reasoning
+<div><a href="https://github.com/saradhi0003/rules-first-agentforce"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/saradhi0003/rules-first-agentforce"><img src="https://img.shields.io/github/stars/saradhi0003/rules-first-agentforce?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/saradhi0003">@saradhi0003</a></p>
+<p>🤖 AI Agents</p>
+
+<p>Salesforce Agentforce sales agent that collects quote details and relays discount decisions made by Apex and Flow.</p>
+
+<p><a href="https://github.com/saradhi0003/rules-first-agentforce">github</a></p>
+</div>
+
 ### Runi
 <div><a href="https://github.com/OmniMindNB/ai-assistant-for-browsers"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/OmniMindNB/ai-assistant-for-browsers"><img src="https://img.shields.io/github/stars/OmniMindNB/ai-assistant-for-browsers?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <a href="https://github.com/cache1990">@cache1990</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/issues/805">submission</a> <a href="https://github.com/slavakurilyak/awesome-ai-agents/pull/1078">accepted PR</a> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/OmniMindNB">@OmniMindNB</a></p>
