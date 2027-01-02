@@ -23,6 +23,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [auto-xhs](../projects/a.md#auto-xhs) — A workflow toolkit for managing social-media publishing tasks and reviewing outputs across connected platforms.
 - [Browsentic](../projects/b.md#browsentic) — A browser extension that lets users connect an AI agent to an existing browser session and interact with pages from a side panel.
 - [Browser Agent Blueprint](../projects/b.md#browser-agent-blueprint) — A set of browser-agent skills and examples covering session isolation, retries, and recovery.
+- [Browser CLI](../projects/b.md#browser-cli) — Browser CLI is a command-line tool and Agent Skill that lets Claude Code, Codex, Cursor or any agent with a shell drive the user's own signed-in Chrome, Arc, Brave, Edge or Firefox: open pages, click, type, read pages, take screenshots and capture console and network traffic, each agent in its own tabs, locally or on a remote machine over SSH.
 - [browser-use](../projects/b.md#browser-use) — browser-use lets AI agents interact with websites through a browser using page structure and vision.
 - [Chrome Relay](../projects/c.md#chrome-relay) — A CLI and browser bridge that lets an agent use tabs in a browser the user already controls.
 - [Crawl4AI](../projects/c.md#crawl4ai) — Crawl4AI is an open-source web crawler that produces Markdown and structured data for AI applications.

@@ -314,6 +314,16 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent skills</p>
 </div>
 
+### Browser CLI
+<div><a href="https://github.com/phnx-labs/browser-cli"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/phnx-labs/browser-cli"><img src="https://img.shields.io/github/stars/phnx-labs/browser-cli?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/phnx-labs">@phnx-labs</a></p>
+<p>🌐 Web Browsing Frameworks</p>
+
+<p>Browser CLI is a command-line tool and Agent Skill that lets Claude Code, Codex, Cursor or any agent with a shell drive the user's own signed-in Chrome, Arc, Brave, Edge or Firefox: open pages, click, type, read pages, take screenshots and capture console and network traffic, each agent in its own tabs, locally or on a remote machine over SSH.</p>
+
+<p><a href="https://github.com/phnx-labs/browser-cli">github</a></p>
+</div>
+
 ### browser-use
 <div><a href="https://github.com/browser-use/browser-use"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/browser-use/browser-use"><img src="https://img.shields.io/github/stars/browser-use/browser-use?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/browser-use">@browser-use</a></p>

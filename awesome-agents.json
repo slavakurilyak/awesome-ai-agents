@@ -1,6 +1,26 @@
 {
   "agents": [
     {
+      "id": "browser-cli-12a6105f",
+      "project": "Browser CLI",
+      "project_description": "Browser CLI is a command-line tool and Agent Skill that lets Claude Code, Codex, Cursor or any agent with a shell drive the user's own signed-in Chrome, Arc, Brave, Edge or Firefox: open pages, click, type, read pages, take screenshots and capture console and network traffic, each agent in its own tabs, locally or on a remote machine over SSH.",
+      "has_public_repository": true,
+      "categories": [
+        "Web Browsing Frameworks"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/phnx-labs/browser-cli",
+          "repository_owner": "phnx-labs",
+          "repository_owner_url": "https://github.com/phnx-labs",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-15T06:24:21Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "bello-5f3bb42a",
       "project": "Bello",
       "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
